@@ -47,5 +47,5 @@ Things GAME.md leaves open, and what was chosen.
 - GitHub builds sign with a throwaway key; the released APK is signed afterwards with `tools/make_signature.sh` and the workflow Release and then tested as released.
 
 ## Testing
-- The Android emulator on GitHub has an Intel processor. Its translator stops at an instruction that every 64-bit phone has, so there the released APK runs with only the engine file swapped for the x86 build of the same Godot. The game, its assets and all scripts are the released ones.
+- The Android emulator on GitHub has an Intel processor. Android 12 and newer images translate the ARM code of the released APK (Android 11 stops at an instruction every phone has), which is very slow. For whole rounds the engine file alone is swapped for the x86 build of the same Godot; the game, its assets and all scripts stay the released ones.
 - Without a graphics card a picture takes seconds, so the screens are photographed while the game's clock nearly stands still.

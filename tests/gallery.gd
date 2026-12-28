@@ -27,6 +27,8 @@ func _until(what: Callable, longest := 60.0) -> bool:
 
 
 func _shot(name_: String, pause := 0.8) -> void:
+	if Platform.arg("round_only") != "" and main.game == null and name_ != "room":
+		return
 	await _wait(pause)
 	# Without a graphics card one picture of the shop takes seconds. So the shop is drawn only for the picture, while time nearly stands still.
 	Engine.time_scale = 0.01
@@ -56,7 +58,7 @@ func _run() -> void:
 			if c is SettingsPage:
 				c.queue_free()
 		await get_tree().process_frame
-	main._message(tr("NET_NOT_REACHED"))
+	main._message(tr("NET_NOT_REACHED"), [tr("NET_HELP_1"), tr("NET_HELP_2"), tr("NET_HELP_3")])
 	await _shot("message", 1.0)
 	for c in main.ui.get_children():
 		if c.name == "message":

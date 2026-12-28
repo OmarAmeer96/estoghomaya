@@ -54,6 +54,7 @@ func _cloud(count: int, life: float, size: float, speed: float, alpha: float) ->
 	g.explosiveness = 0.95
 	g.emitting = false
 	g.layers = Shop.LAYER_THINGS
+	g.gi_mode = GeometryInstance3D.GI_MODE_DYNAMIC
 	g.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	g.visibility_aabb = AABB(-Vector3.ONE * 5, Vector3.ONE * 10)
 	var m := ParticleProcessMaterial.new()
@@ -88,7 +89,7 @@ func _cloud(count: int, life: float, size: float, speed: float, alpha: float) ->
 	q.size = Vector2.ONE * size
 	var paint := StandardMaterial3D.new()
 	paint.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-	paint.shading_mode = BaseMaterial3D.SHADING_MODE_PER_VERTEX
+	paint.shading_mode = BaseMaterial3D.SHADING_MODE_PER_PIXEL      # by corner it would miss the light of the probes and turn black
 	paint.vertex_color_use_as_albedo = true
 	paint.billboard_mode = BaseMaterial3D.BILLBOARD_PARTICLES
 	paint.albedo_texture = _smoke()
