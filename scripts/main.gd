@@ -792,7 +792,7 @@ func _show_scores() -> void:
 ## --host, --join=CODE or --join=ADDRESS, --practice=hider: goes there by itself. See tests/.
 func _auto() -> void:
 	if Platform.arg("bot") != "":
-		var b = load("res://scripts/bot.gd").new()
+		var b = load("res://tests/gallery.gd" if Platform.arg("bot") == "gallery" else "res://scripts/bot.gd").new()
 		b.main = self
 		add_child(b)
 	if Platform.arg("host") != "":
