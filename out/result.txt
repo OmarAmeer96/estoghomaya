@@ -1,0 +1,7 @@
+  FAILED  hosts: the phone opens a room
+  FAILED  hosts: round 1 ended the same for all 4
+  FAILED  hosts: round 2 ended the same for all 4
+  FAILED  hosts: everybody had the same shop
+  ok      hosts: the app is still running
+  FAILED  hosts: no crash
+  ok      hosts: no errors in its log

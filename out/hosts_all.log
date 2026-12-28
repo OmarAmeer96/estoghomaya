@@ -1,0 +1,124 @@
+12-28 21:08:35.885  4825  4825 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:35.887  4825  4825 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:35.993  3468  4175 I BugleRcsEngine: [142] xly.c: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:08:36.250  1944  1944 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.omar.estoghomaya. Reason: package android.intent.action.PACKAGE_ADDED
+12-28 21:08:36.252  1778  1778 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) }
+12-28 21:08:36.254   750   750 D AvrcpMediaPlayerList: Name of package changed: com.omar.estoghomaya
+12-28 21:08:36.395  2980  3059 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:08:36.395  2980  3059 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:08:36.824     0     0 I apexd   : Found "/apex/com.android.art@1" backed by file /system/apex/com.android.art.debug.apex
+12-28 21:08:36.721  3468  3740 I BugleRcsEngine: [108] xly.c: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:08:36.779  1449  4744 I PeopleInitIntentOp: Not initializing debuggability
+12-28 21:08:38.445   512  1833 I ActivityManager: Force stopping com.omar.estoghomaya appid=10167 user=0: from pid 5022
+12-28 21:08:39.341   512  1835 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:39.565  2980  5019 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:08:39.565  2980  5019 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:08:40.222   760  1542 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:40.298   512  4851 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} from uid 0
+12-28 21:08:40.521  2980  5019 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:40.768   512   557 I ActivityManager: Start proc 5098:com.omar.estoghomaya/u0a167 for pre-top-activity {com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:08:42.782  5098  5098 D GodotActivity: Launch intent Intent { flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher } with parameters []
+12-28 21:08:42.834  5098  5098 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-28 21:08:43.006  5098  5098 W linker  : Warning: "/data/app/~~BXsrRPzotIpOuaxnppAZtg==/com.omar.estoghomaya-ZlqprW5RsrtpEpDqyBz3Yg==/lib/arm64/libc++_shared.so" unused DT entry: unknown processor-specific (type 0x70000001 arg 0x0) (ignor
+12-28 21:08:43.459  1219  3072 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (ha
+12-28 21:08:43.460  1219  2390 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (ha
+12-28 21:08:43.854  1449  4855 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperat
+12-28 21:08:43.878  1449  4855 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://35_cJXk8GBf_YfEDr9OyOuu8EDjpq0-pxjZBRA00c4ipntRe4OKl1t8shHRwiyyO3MuYHzEN9rELyaFIW94MEg==@com.omar.estoghomaya/ w
+12-28 21:08:44.397  4660  4805 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:08:44.397  4660  4805 I FA      : To enable faster debug mode event logging run:
+12-28 21:08:44.397  4660  4805 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.youtube
+12-28 21:08:45.934   431   431 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-28 21:08:46.241  5098  5098 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:46.252  5098  5098 D vulkan  : searching for layers in '/data/app/~~BXsrRPzotIpOuaxnppAZtg==/com.omar.estoghomaya-ZlqprW5RsrtpEpDqyBz3Yg==/lib/arm64'
+12-28 21:08:46.253  5098  5098 D vulkan  : searching for layers in '/data/app/~~BXsrRPzotIpOuaxnppAZtg==/com.omar.estoghomaya-ZlqprW5RsrtpEpDqyBz3Yg==/base.apk!/lib/arm64-v8a'
+12-28 21:08:46.406  5098  5098 D Godot   : renderingDevice: vulkan (ProjectSettings)
+12-28 21:08:46.831  5098  5132 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:47.157  5098  5132 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:47.545   512   550 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{7fceb63 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:08:47.803   512  1206 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{7fceb63 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:08:49.933  5264  5301 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:50.174  5231  5297 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:08:50.174  5231  5297 I FA      : To enable faster debug mode event logging run:
+12-28 21:08:50.174  5231  5297 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.messaging
+12-28 21:08:50.220  5098  5197 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:08:50.229  5098  5197 I chatty  : uid=10167(com.omar.estoghomaya) identical 8 lines
+12-28 21:08:50.229  5098  5197 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:08:50.234  5098  5197 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:50.241  5098  5197 I godot   : Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+12-28 21:08:50.477  5264  5330 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:08:50.478  5264  5330 I FA      : To enable faster debug mode event logging run:
+12-28 21:08:50.478  5264  5330 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.maps
+12-28 21:08:50.579  2980  5112 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:50.828  2980  5112 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:08:50.828  2980  5112 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:08:52.554  5471  5471 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:52.555  5471  5471 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:52.579  2171  5469 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:52.581  2171  5469 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:52.656  5471  5537 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-28 21:08:54.784  5471  5510 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:08:54.784  5471  5510 I FA      : To enable faster debug mode event logging run:
+12-28 21:08:54.784  5471  5510 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.youtube.music
+12-28 21:08:55.209   512  1832 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.packageinstall
+12-28 21:08:55.209   512   556 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.gms/.games.chi
+12-28 21:08:55.209   512   556 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chim
+12-28 21:08:55.210   512   556 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.G
+12-28 21:08:55.210   512   556 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.googlequicksea
+12-28 21:08:55.210   512   556 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.ims/.receivers
+12-28 21:08:56.683  5665  5665 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-bloc
+12-28 21:08:58.281  1219  3856 I ChmraDebugLogger: [53] +vision.ocr:-1
+12-28 21:08:58.412  2980  5019 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:08:58.413  2980  5019 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:09:03.833  5760  5760 I GAv4    : Google Analytics 201.7.02 is starting up. To enable debug logging on a device run:
+12-28 21:09:03.833  5760  5760 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-28 21:09:04.074  5793  5793 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:09:04.074  5793  5793 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:09:04.609  5793  5821 I GAv4    : Google Analytics 202.3.00 is starting up. To enable debug logging on a device run:
+12-28 21:09:04.609  5793  5821 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-28 21:09:09.642  1219  5457 I PTCommittedOperation: Receive new configuration for com.google.android.gms.chimera_debug
+12-28 21:09:14.966  5098  5197 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 5197 (VkThread), pid 5098 (mar.estoghomaya)
+12-28 21:09:15.019  6074  6074 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstone
+12-28 21:09:15.025  6074  6074 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-28 21:09:15.025  6074  6074 F DEBUG   : Build fingerprint: 'google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys'
+12-28 21:09:15.025  6074  6074 F DEBUG   : Revision: '0'
+12-28 21:09:15.025  6074  6074 F DEBUG   : ABI: 'x86_64'
+12-28 21:09:15.026  6074  6074 F DEBUG   : Timestamp: 2026-12-28 21:09:15+0000
+12-28 21:09:15.026  6074  6074 F DEBUG   : pid: 5098, tid: 5197, name: VkThread  >>> com.omar.estoghomaya <<<
+12-28 21:09:15.026  6074  6074 F DEBUG   : uid: 10167
+12-28 21:09:15.026  6074  6074 F DEBUG   : signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-28 21:09:15.026  6074  6074 F DEBUG   :     rax 0000000000000000  rbx 00007af985a1bfe8  rcx 00007b007d9cac77  rdx 0000000000000004
+12-28 21:09:15.026  6074  6074 F DEBUG   :     r8  0000000000000001  r9  0000000000000001  r10 00007fff4d5380a8  r11 0000000000000202
+12-28 21:09:15.026  6074  6074 F DEBUG   :     r12 000000005ea1b842  r13 00000000007af990  r14 0000000000000002  r15 0000000000000004
+12-28 21:09:15.026  6074  6074 F DEBUG   :     rdi 00000000000013ea  rsi 000000000000144d
+12-28 21:09:15.026  6074  6074 F DEBUG   :     rbp 00007af985a1b600  rsp 00007af985a1b3a8  rip 00007b007d9cac77
+12-28 21:09:15.030  6074  6074 F DEBUG   : backtrace:
+12-28 21:09:15.030  6074  6074 F DEBUG   :       #00 pc 00000000000b1c77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: edf0af8d613e7bdf6a416ec8f4edeb0d)
+12-28 21:09:15.030  6074  6074 F DEBUG   :       #01 pc 00000000001473a2  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::DecodeSimdScala
+12-28 21:09:15.030  6074  6074 F DEBUG   :       #02 pc 000000000013f066  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::DecodeDataProce
+12-28 21:09:15.030  6074  6074 F DEBUG   :       #03 pc 000000000013b2ca  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::Decode(unsigned
+12-28 21:09:15.030  6074  6074 F DEBUG   :       #04 pc 000000000013ae26  /system/lib64/libndk_translation.so (ndk_translation::InterpretInsn(ndk_translation::ProcessState*)+118) (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-28 21:09:15.030  6074  6074 F DEBUG   :       #05 pc 0000000000170d3e  /system/lib64/libndk_translation.so (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-28 21:09:15.229   512  6081 W ActivityTaskManager:   Force finishing activity com.omar.estoghomaya/com.godot.game.GodotAppLauncher
+12-28 21:09:15.250   512  6083 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:09:15.347   512  1832 I ActivityManager: Process com.omar.estoghomaya (pid 5098) has died: prcp TOP 
+12-28 21:09:15.371   512  3605 I WindowManager: WIN DEATH: Window{7fceb63 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:09:15.371   512  3605 W InputDispatcher: Attempted to unregister already unregistered input channel '7fceb63 com.omar.estoghomaya/com.godot.game.GodotAppLauncher (server)'
+12-28 21:09:15.558  2101  2781 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:09:15.771   760  1542 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:09:17.480  6095  6095 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:09:17.480  6095  6095 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:09:17.688  6095  6132 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-28 21:09:18.210  6095  6130 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:09:18.210  6095  6130 I FA      : To enable faster debug mode event logging run:
+12-28 21:09:18.210  6095  6130 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.youtube.music
+12-28 21:09:36.153  2980  5112 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:09:36.153  2980  5112 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:09:36.239  2171  6307 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:09:36.239  2171  6307 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:09:38.490  1449  5577 I ChmraDebugLogger: [79] COMMIT_TIMEOUT
+12-28 21:09:38.501  1449  5577 I ChmraDebugLogger: [52] null
+12-28 21:10:37.393  6390  6390 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:59.002  1449  1497 I ChmraDebugLogger: [52] null
+12-28 21:10:59.102  2980  5019 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:10:59.102  2980  5019 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:13:43.119  6495  6495 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
