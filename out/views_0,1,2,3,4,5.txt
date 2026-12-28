@@ -1,0 +1,6 @@
+saved corner         seen:  122792 triangles   58 draw calls   shadows:  153517 triangles   79 draw calls   memory: 546 MB pictures
+saved whole_front    seen:  209346 triangles  124 draw calls   shadows:  155903 triangles   84 draw calls   memory: 546 MB pictures
+saved counter        seen:  117193 triangles   62 draw calls   shadows:   82394 triangles   22 draw calls   memory: 546 MB pictures
+saved from_the_floor seen:  190975 triangles  123 draw calls   shadows:  136251 triangles   58 draw calls   memory: 546 MB pictures
+saved shutter        seen:   85910 triangles   50 draw calls   shadows:   78578 triangles   40 draw calls   memory: 546 MB pictures
+saved back_shelves   seen:  116549 triangles   63 draw calls   shadows:  146703 triangles   69 draw calls   memory: 546 MB pictures
