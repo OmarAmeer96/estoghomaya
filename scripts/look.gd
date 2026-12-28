@@ -158,7 +158,7 @@ static func dot(d: int, color: Color) -> Texture2D:
 		for y in d * 2:
 			for x in d * 2:
 				var r := Vector2(x + 0.5 - d, y + 0.5 - d).length()
-				im.set_pixel(x, y, Color(color, clampf(d - 1.0 - r, 0, 1)))
+				im.set_pixel(x, y, Color(color.darkened(0.28 * smoothstep(d - 5.0, d - 3.0, r)), clampf(d - 1.0 - r, 0, 1)))
 		im.resize(d, d, Image.INTERPOLATE_LANCZOS)
 		_dots[key] = ImageTexture.create_from_image(im)
 	return _dots[key]

@@ -741,12 +741,15 @@ func _show_scores() -> void:
 	_result_ui.add_child(p)
 	var win: String = {"hiders": "HIDERS_WIN", "hunters": "HUNTERS_WIN"}.get(game.result.winner, "NOBODY_WINS")
 	var stamp := Look.Stamp.new()
-	stamp.setup(win, 118.0)
+	var many: bool = Room.members.size() > 5
+	stamp.setup(win, 88.0 if many else 118.0)
 	stamp.custom_minimum_size.x = 440
 	stamp.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 	p.inside.add_child(stamp)
 	stamp.land.call_deferred(0.3)
 	p.inside.add_child(Look.label(tr("SCORES"), 26, Look.PEN, true))
+	var list := Look.column(0 if many else 8)
+	p.inside.add_child(list)
 	var ids := Room.members.keys()
 	ids.sort_custom(func(a, b): return Room.members[a].points > Room.members[b].points)
 	for id in ids:
@@ -766,7 +769,7 @@ func _show_scores() -> void:
 		all.custom_minimum_size.x = 54
 		all.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		r.add_child(all)
-		p.inside.add_child(r)
+		list.add_child(r)
 	p.inside.add_child(Look.space(4))
 	if Room.is_host():
 		var again := Look.sticker("PLAY_AGAIN", Room.start, Look.STICKER, 28)
