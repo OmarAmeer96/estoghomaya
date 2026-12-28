@@ -1,0 +1,84 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.7 s
+[net] trying 10.1.0.136
+BOT سارة 2.4 joined
+BOT سارة 2.5 code 157294 at 10.1.0.136
+BOT سارة 43.9 role hunter seed 661860 first (-19.61, 1.0, 3.26)
+BOT سارة 46.2 event {"changes":2,"hits_left":3,"id":1793707499,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 53.5 event {"changes":2,"hits_left":3,"id":1999183560,"kind":"cardboard_box","look":0,"what":"become"}
+BOT سارة 53.5 event {"changes":2,"hits_left":3,"id":1521803042,"kind":"rice_sack","look":0,"what":"become"}
+BOT سارة 53.5 event {"changes":2,"hits_left":3,"id":294454941,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 53.5 event {"changes":2,"hits_left":3,"id":1660742961,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 53.5 event {"changes":2,"hits_left":3,"id":294454941,"kind":"cardboard_box","look":0,"what":"become"}
+BOT سارة 53.5 event {"changes":2,"hits_left":3,"id":294454941,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 53.5 event {"changes":2,"hits_left":3,"id":525465783,"kind":"bottle_crate","look":0,"what":"become"}
+BOT سارة 68.0 event {"changes":2,"hits_left":3,"id":525465783,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 164.6 event {"what":"hunt"}
+BOT سارة 165.9 event {"id":1793707499,"next":33.7166666666667,"own":true,"what":"whistle","whistles":2}
+BOT سارة 177.3 event {"id":1521803042,"next":33.5160000000001,"own":true,"what":"whistle","whistles":2}
+BOT سارة 177.3 event {"id":1521803042,"next":33.5160000000001,"own":true,"what":"whistle","whistles":1}
+BOT سارة 182.3 event {"id":1660742961,"next":33.5153333333334,"own":true,"what":"whistle","whistles":2}
+BOT سارة 182.3 event {"id":525465783,"next":33.5153333333334,"own":true,"what":"whistle","whistles":2}
+BOT سارة 182.3 event {"id":1660742961,"next":33.5153333333334,"own":true,"what":"whistle","whistles":1}
+BOT سارة 182.3 event {"id":525465783,"next":33.5153333333334,"own":true,"what":"whistle","whistles":1}
+BOT سارة 182.3 event {"id":1999183560,"next":33.5151666666668,"own":true,"what":"whistle","whistles":2}
+BOT سارة 182.3 event {"id":1660742961,"next":33.5151666666668,"own":true,"what":"whistle","whistles":0}
+BOT سارة 189.0 event {"id":1999183560,"next":33.5136666666668,"own":true,"what":"whistle","whistles":1}
+BOT سارة 189.0 event {"id":1999183560,"next":33.5136666666668,"own":true,"what":"whistle","whistles":0}
+BOT سارة 202.2 event {"id":1521803042,"next":33.5111666666668,"own":true,"what":"whistle","whistles":0}
+BOT سارة 202.2 event {"id":525465783,"next":33.5106666666668,"own":true,"what":"whistle","whistles":0}
+BOT سارة 227.1 event {"id":294454941,"next":32.6735000000002,"own":true,"what":"whistle","whistles":2}
+BOT سارة 227.1 event {"id":294454941,"next":32.6735000000002,"own":true,"what":"whistle","whistles":1}
+BOT سارة 227.1 event {"id":294454941,"next":32.6735000000002,"own":true,"what":"whistle","whistles":0}
+BOT سارة 235.1 event {"id":1793707499,"next":32.6721666666669,"own":true,"what":"whistle","whistles":1}
+BOT سارة 235.1 event {"id":1793707499,"next":32.6721666666669,"own":true,"what":"whistle","whistles":0}
+BOT سارة 250.2 event {"places":{"1":{"at":"(-14.76776, -0.011834, -0.865094)","found":false,"kind":"tea_tin","look":0,"yaw":-1.00858899747155},"294454941":{"at":"(-6.814, 2.916, 6.122)","found":false,"kind":"wooden_stool","look":0,"yaw":-0.081878723293731},"525465783":{"at":"(-6.846, 2.914, 4.572)","found":false,"kind":"wooden_stool","look":0,"yaw":-1.25330055140006},"1521803042":{"at":"(-3.812, -0.036, 1.974)","found":false,"kind":"rice_sack","look":0,"yaw":2.42107906394999},"1660742961":{"at":"(-2.852, -0.034, -1.178)","found":false,"kind":"wooden_stool","look":0,"yaw":-1.57266592293568},"1793707499":{"at":"(4.444, -0.044, -0.604)","found":false,"kind":"wooden_stool","look":0,"yaw":0.886763831081637},"1999183560":{"at":"(-6.672, -0.02, 1.948)","found":false,"kind":"cardboard_box","look":0,"yaw":-2.98723112606882}},"points":{"1":3,"294454941":6,"525465783":6,"943131887":0,"1521803042":6,"1660742961":6,"1793707499":6,"1999183560":6},"what":"over","winner":"hiders"}
+BOT سارة 250.2 round 1 done, winner hiders
+BOT سارة 329.5 role hider seed 31308 first (11.08, 10.0, -5.2)
+BOT سارة 337.3 event {"changes":2,"hits_left":3,"id":294454941,"kind":"cardboard_box","look":0,"what":"become"}
+BOT سارة 337.3 event {"changes":2,"hits_left":3,"id":943131887,"kind":"paint_bucket","look":0,"what":"become"}
+BOT سارة 345.5 event {"changes":2,"hits_left":3,"id":1793707499,"kind":"oil_tin","look":0,"what":"become"}
+BOT سارة 346.0 event {"changes":2,"hits_left":3,"id":943131887,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 346.5 event {"changes":2,"hits_left":3,"id":1999183560,"kind":"oil_tin","look":0,"what":"become"}
+BOT سارة 347.3 event {"changes":2,"hits_left":3,"id":1521803042,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 349.3 event {"changes":2,"hits_left":3,"id":1793707499,"kind":"rice_sack","look":0,"what":"become"}
+BOT سارة 349.7 event {"changes":2,"hits_left":3,"id":1999183560,"kind":"rice_sack","look":0,"what":"become"}
+BOT سارة 351.2 event {"changes":2,"hits_left":3,"id":943131887,"kind":"cardboard_box","look":0,"what":"become"}
+BOT سارة 352.5 event {"changes":2,"hits_left":3,"id":525465783,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 355.0 event {"changes":2,"hits_left":3,"id":1793707499,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 356.2 event {"changes":2,"hits_left":3,"id":943131887,"kind":"paint_bucket","look":0,"what":"become"}
+BOT سارة 357.5 event {"changes":2,"hits_left":3,"id":943131887,"kind":"cardboard_box","look":0,"what":"become"}
+BOT سارة 357.5 event {"changes":2,"hits_left":3,"id":1660742961,"kind":"rice_sack","look":0,"what":"become"}
+BOT سارة 360.9 event {"changes":2,"hits_left":3,"id":1660742961,"kind":"paint_bucket","look":0,"what":"become"}
+BOT سارة 362.3 event {"changes":2,"hits_left":3,"id":1521803042,"kind":"cardboard_box","look":0,"what":"become"}
+BOT سارة 362.4 event {"changes":2,"hits_left":3,"id":1660742961,"kind":"rice_sack","look":0,"what":"become"}
+BOT سارة 363.7 event {"changes":2,"hits_left":3,"id":1660742961,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 364.2 event {"changes":2,"hits_left":3,"id":294454941,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 364.5 event {"changes":2,"hits_left":3,"id":1521803042,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 365.4 event {"changes":2,"hits_left":3,"id":1999183560,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 370.5 event {"changes":2,"hits_left":3,"id":943131887,"kind":"wooden_stool","look":0,"what":"become"}
+BOT سارة 377.0 locked as wooden_stool at (-9.03, -0.04, 7.05)
+BOT سارة 384.7 event {"what":"hunt"}
+BOT سارة 386.3 event {"id":1660742961,"next":33.4333333333334,"own":true,"what":"whistle","whistles":2}
+BOT سارة 393.5 event {"id":1660742961,"next":32.0831666666668,"own":true,"what":"whistle","whistles":1}
+BOT سارة 399.1 event {"id":1793707499,"next":32.0820000000002,"own":true,"what":"whistle","whistles":2}
+BOT سارة 399.1 event {"id":943131887,"next":32.0815000000002,"own":true,"what":"whistle","whistles":2}
+BOT سارة 410.5 event {"id":1660742961,"next":32.0793333333335,"own":true,"what":"whistle","whistles":0}
+BOT سارة 410.5 event {"id":1999183560,"next":32.0793333333335,"own":true,"what":"whistle","whistles":2}
+BOT سارة 410.5 event {"id":1521803042,"next":32.0793333333335,"own":true,"what":"whistle","whistles":2}
+BOT سارة 410.5 event {"id":1793707499,"next":32.0791666666669,"own":true,"what":"whistle","whistles":1}
+BOT سارة 410.5 event {"id":943131887,"next":32.0790000000002,"own":true,"what":"whistle","whistles":1}
+BOT سارة 416.2 event {"id":943131887,"next":32.0778333333336,"own":true,"what":"whistle","whistles":0}
+BOT سارة 416.2 event {"id":1793707499,"next":32.0776666666669,"own":true,"what":"whistle","whistles":0}
+BOT سارة 416.2 event {"id":525465783,"next":32.0775000000002,"own":true,"what":"whistle","whistles":2}
+BOT سارة 416.2 event {"id":525465783,"next":32.0775000000002,"own":true,"what":"whistle","whistles":1}
+BOT سارة 421.9 event {"id":1999183560,"next":32.0600000000002,"own":true,"what":"whistle","whistles":1}
+BOT سارة 421.9 event {"id":1999183560,"next":32.0600000000002,"own":true,"what":"whistle","whistles":0}
+BOT سارة 421.9 event {"id":294454941,"next":32.0433333333336,"own":true,"what":"whistle","whistles":2}
+BOT سارة 421.9 event {"id":294454941,"next":32.0433333333336,"own":true,"what":"whistle","whistles":1}
+BOT سارة 428.1 event {"id":525465783,"next":31.5765000000003,"own":true,"what":"whistle","whistles":0}
+BOT سارة 428.1 event {"id":294454941,"next":31.5765000000003,"own":true,"what":"whistle","whistles":0}
+BOT سارة 440.6 event {"id":1521803042,"next":31.5738333333336,"own":true,"what":"whistle","whistles":1}
+BOT سارة 440.6 event {"id":1521803042,"next":31.5738333333336,"own":true,"what":"whistle","whistles":0}
+BOT سارة 461.1 event {"id":1,"what":"wound_down"}
