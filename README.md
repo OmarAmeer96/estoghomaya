@@ -8,7 +8,7 @@ Hide and seek for 2 to 8 friends on the same Wi-Fi, in a small old Cairo grocery
 Take the newest files from **Releases**.
 
 - **Android** (64-bit, Android 7 or newer): open `estoghomaya.apk` on the phone and allow installing from that app. New versions install over old ones.
-- **Windows 10 or 11** (64-bit): unpack `estoghomaya-windows.zip` anywhere and start `Estoghomaya.exe`. Windows may say it does not know the program: *More info*, then *Run anyway*. When the firewall asks, allow **Private networks**, otherwise friends cannot reach a room on this PC.
+- **Windows 10 or 11** (64-bit): unpack `estoghomaya-windows.zip` anywhere and start `Estoghomaya.exe`. Windows may say it does not know the program: *More info*, then *Run anyway*. When the firewall asks, allow **Private networks**, otherwise friends cannot reach a room on this PC. A graphics card with 4 GB is right for High; with 2 GB choose Medium or Low.
 
 ## Play
 1. Everybody joins the same Wi-Fi, or the hotspot of one phone.
