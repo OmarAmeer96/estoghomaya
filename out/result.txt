@@ -1,0 +1,8 @@
+  FAILED  winhosts: the Windows program opens a room
+  FAILED  winhosts: round 1 ended the same for all 4
+  FAILED  winhosts: round 2 ended the same for all 4
+  FAILED  winhosts: everybody had the same shop
+  ok      winhosts: the app is still running
+  FAILED  winhosts: no crash
+  ok      winhosts: no errors in its log
+  FAILED  winjoins: the phone opens a room

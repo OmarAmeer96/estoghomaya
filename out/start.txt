@@ -1,0 +1,14 @@
+Starting: Intent { cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher }
+Status: ok
+LaunchState: COLD
+Activity: com.omar.estoghomaya/com.godot.game.GodotAppLauncher
+TotalTime: 3561
+WaitTime: 3571
+Complete
+Starting: Intent { cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher }
+Status: ok
+LaunchState: COLD
+Activity: com.omar.estoghomaya/com.godot.game.GodotAppLauncher
+TotalTime: 2491
+WaitTime: 2493
+Complete
