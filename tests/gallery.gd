@@ -2,7 +2,7 @@ extends Node
 ## Photographs every screen of the real game, one after the other, with three other copies in the room. tests/gallery.sh starts it all.
 ## --bot=gallery --out=FOLDER --players=N
 var main: Node
-var out := ""
+var out := ""                 # --round_only: no menus. --hunter_only: only the hunter's half of the round
 var number := 0
 
 
@@ -33,7 +33,7 @@ func _until(what: Callable, longest := 60.0) -> bool:
 
 
 func _shot(name_: String, pause := 0.8) -> void:
-	if Platform.arg("round_only") != "" and main.game == null and name_ != "room":
+	if Platform.arg("round_only") != "" and main.game == null and name_ not in ["room"]:
 		return
 	await _wait(pause)
 	# Without a graphics card one picture of the shop takes seconds. So the shop is drawn only for the picture, while time nearly stands still.
@@ -72,6 +72,34 @@ func _run() -> void:
 			c.queue_free()
 	main._create()
 	await _until(func(): return Room.members.size() >= int(Platform.arg("players", "4")), 120)
+	if Platform.arg("hunter_only") == "":
+		await _hider()
+	var g: Match = main.game
+	# hunting
+	Platform._args["hunter"] = "host"
+	Room.start()
+	await _until(func(): return main.game and main.game != g and main.game.stage == Match.CARD, 90)
+	g = main.game
+	await _shot("card_hunter", 0.9)
+	await _until(func(): return g.stage == Match.HIDE)
+	await _shot("box_waiting", 2.5)
+	await _until(func(): return g.stage == Match.HUNT)
+	await _wait(1.2)
+	g.me.wish.move = Vector2(0, -1)
+	await _wait(1.3)
+	g.me.wish.move = Vector2.ZERO
+	await _shot("hunt_hunter", 0.4)
+	g.me.wish.yaw += 0.9
+	g.me.wish.fire = true
+	await _shot("hunt_shooting", 0.5)
+	await _until(func(): return g.energy <= 0.0, 20)
+	await _shot("hunt_spring_empty", 0.6)
+	g.me.wish.fire = false
+	print("GALLERY done")
+	OS.kill(OS.get_process_id())
+
+
+func _hider() -> void:
 	await _shot("room", 1.6)
 	# hiding
 	Platform._args["hunter"] = "other"
@@ -97,28 +125,6 @@ func _run() -> void:
 	await _shot("result_flight", 2.6)
 	await _until(func(): return main._result_ui and main._result_ui.has_node("scores"), 60)
 	await _shot("scores", 1.8)
-	# hunting
-	Platform._args["hunter"] = "host"
-	Room.start()
-	await _until(func(): return main.game and main.game != g and main.game.stage == Match.CARD, 90)
-	g = main.game
-	await _shot("card_hunter", 0.9)
-	await _until(func(): return g.stage == Match.HIDE)
-	await _shot("box_waiting", 2.5)
-	await _until(func(): return g.stage == Match.HUNT)
-	await _wait(1.2)
-	g.me.wish.move = Vector2(0, -1)
-	await _wait(1.3)
-	g.me.wish.move = Vector2.ZERO
-	await _shot("hunt_hunter", 0.4)
-	g.me.wish.yaw += 0.9
-	g.me.wish.fire = true
-	await _shot("hunt_shooting", 0.5)
-	await _until(func(): return g.energy <= 0.0, 20)
-	await _shot("hunt_spring_empty", 0.6)
-	g.me.wish.fire = false
-	print("GALLERY done")
-	OS.kill(OS.get_process_id())
 
 
 ## Turns until an object is in the middle.
