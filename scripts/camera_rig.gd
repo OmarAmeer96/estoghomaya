@@ -135,7 +135,11 @@ func _exit_tree() -> void:
 
 ## What is exactly in the middle of the screen: {collider, position, normal} or nothing. Hiders reach from their own place.
 func looking_at(reach: float, mask := Layers.SOLID | Layers.ROBOTS) -> Dictionary:
+	if not is_instance_valid(player):
+		return {}
 	var ahead := -global_basis.z
-	var skip: Array[RID] = [player.get_rid(), player.target.get_rid()]
+	var skip: Array[RID] = [player.get_rid()]
+	if is_instance_valid(player.target):        # not there yet in a player's very first moment
+		skip.append(player.target.get_rid())
 	var start := global_position + (ahead * _distance * 0.9 if not player.hunter else Vector3.ZERO)
 	return get_world_3d().direct_space_state.intersect_ray(PhysicsRayQueryParameters3D.create(start, start + ahead * reach, mask, skip))

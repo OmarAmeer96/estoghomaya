@@ -663,8 +663,9 @@ func _on_finished() -> void:
 	hud.controls.playing = false
 	hud.controls.release()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	var over := game
 	await get_tree().create_timer(1.1).timeout
-	if game == null:
+	if game == null or game != over or not game.result.has("places"):      # the next round can already have begun
 		return
 	camera.follow(null)
 	hud.visible = false
