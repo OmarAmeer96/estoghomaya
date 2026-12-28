@@ -1,0 +1,4 @@
+  FAILED  hosts: the phone opens a room
+  ok      hosts: the app is still running
+  ok      hosts: no crash
+  ok      hosts: no errors in its log
