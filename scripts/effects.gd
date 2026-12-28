@@ -93,6 +93,9 @@ func _cloud(count: int, life: float, size: float, speed: float, alpha: float) ->
 	paint.vertex_color_use_as_albedo = true
 	paint.billboard_mode = BaseMaterial3D.BILLBOARD_PARTICLES
 	paint.albedo_texture = _smoke()
+	paint.distance_fade_mode = BaseMaterial3D.DISTANCE_FADE_PIXEL_ALPHA      # never a fog right in front of the eyes
+	paint.distance_fade_min_distance = 1.0
+	paint.distance_fade_max_distance = 5.0
 	paint.disable_receive_shadows = true
 	q.material = paint
 	g.draw_pass_1 = q
