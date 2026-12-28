@@ -78,6 +78,7 @@ func be_thing(kind_: String, look_ := 0) -> void:
 		add_child(body)
 	else:
 		body.mesh = Kinds.mesh(kind, look)
+		Shop.fit_patch(body, kind)
 	body.basis = Basis.IDENTITY
 	body.visible = true
 	_target_shape.shape = Kinds.shape(kind)

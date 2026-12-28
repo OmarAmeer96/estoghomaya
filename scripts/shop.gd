@@ -16,6 +16,10 @@ var back_bulb: OmniLight3D
 var world: WorldEnvironment
 var light_map: LightmapGI
 var fan: MeshInstance3D
+static var _patch_paint: ShaderMaterial
+var _beams: Node3D
+var _dust: GPUParticles3D
+var _probes: Array[ReflectionProbe] = []
 var baking := false
 var forward := true                             ## Forward+ rather than the phone's renderer
 
@@ -197,10 +201,148 @@ func _light() -> void:
 	add_child(world)
 
 
+## Sun without shadows would shine through the walls, so then its light comes from a second light map.
+func use_sun_map(on: bool) -> void:
+	sun.visible = not on
+	var file := Mats.path("shop", "light_sun.tres" if on else "light.tres")
+	if light_map and ResourceLoader.exists(file):
+		var data: LightmapGIData = load(file)
+		if light_map.light_data != data:
+			light_map.light_data = data
+
+
+## Phones: soft shafts of light behind the slats, instead of real haze.
+func show_beams(on: bool) -> void:
+	if on and _beams == null:
+		_beams = _make_beams()
+		add_child(_beams)
+	if _beams:
+		_beams.visible = on
+
+
+func _make_beams() -> Node3D:
+	var n := Node3D.new()
+	n.name = "beams"
+	var paint := ShaderMaterial.new()
+	paint.shader = preload("res://assets/shaders/beam.gdshader")
+	# each shaft is a flat sheet along the sun's way, from the opening to the floor and the shelves
+	var way := SUN.normalized()
+	var across := Vector3.RIGHT
+	for i in 9:
+		var q := QuadMesh.new()
+		q.size = Vector2(27.0, 34.0)
+		var m := MeshInstance3D.new()
+		m.mesh = q
+		m.material_override = paint
+		m.layers = LAYER_FIXED
+		m.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
+		m.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		var top := Vector3(-3.0, 1.5 + i * 2.5, 17.2)
+		var side := (across - way * across.dot(way)).normalized()
+		m.basis = Basis(side, -way, side.cross(-way))
+		m.position = top + way * 17.0
+		m.set_instance_shader_parameter("strength", 1.0 if i < 4 else 0.45)
+		n.add_child(m)
+	return n
+
+
+## Dust hanging in the sun.
+func show_dust(on: bool) -> void:
+	if on and _dust == null:
+		_dust = GPUParticles3D.new()
+		_dust.name = "dust"
+		_dust.amount = 260 if forward else 90
+		_dust.lifetime = 14.0
+		_dust.preprocess = 14.0
+		_dust.layers = LAYER_FIXED
+		_dust.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		_dust.visibility_aabb = AABB(Vector3(-20, -9, -16), Vector3(40, 20, 34))
+		_dust.position = Vector3(-4, 9, 2)
+		var m := ParticleProcessMaterial.new()
+		m.emission_shape = ParticleProcessMaterial.EMISSION_SHAPE_BOX
+		m.emission_box_extents = Vector3(17, 8, 14)
+		m.gravity = Vector3.ZERO
+		m.initial_velocity_min = 0.1
+		m.initial_velocity_max = 0.45
+		m.direction = Vector3(1, 0.4, 0)
+		m.spread = 180.0
+		m.turbulence_enabled = forward
+		m.turbulence_noise_strength = 0.12
+		m.scale_min = 0.5
+		m.scale_max = 1.3
+		_dust.process_material = m
+		var q := QuadMesh.new()
+		q.size = Vector2.ONE * 0.045
+		var s := StandardMaterial3D.new()
+		s.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		s.billboard_mode = BaseMaterial3D.BILLBOARD_PARTICLES
+		s.shading_mode = BaseMaterial3D.SHADING_MODE_PER_VERTEX if not forward else BaseMaterial3D.SHADING_MODE_PER_PIXEL
+		s.diffuse_mode = BaseMaterial3D.DIFFUSE_LAMBERT_WRAP
+		s.roughness = 1.0
+		s.albedo_texture = Effects._smoke()
+		s.albedo_color = Color(1, 0.95, 0.85, 0.75)
+		q.material = s
+		_dust.draw_pass_1 = q
+		add_child(_dust)
+	if _dust:
+		_dust.visible = on
+		_dust.emitting = on
+
+
+## What shiny things mirror: only the building and furniture, never an object or a player.
+func use_probes(level: int) -> void:
+	if _probes.is_empty():
+		for b: Array in [[Vector3(-2, 14, 0), Vector3(45, 28, 35), Vector3(-1, -4, 2)], [Vector3(0, 14, -29.5), Vector3(45, 28, 20), Vector3(0, -3, 0)], [Vector3(18, 9, 2), Vector3(9, 18.5, 31), Vector3(-1, 1, 0)]]:
+			var p := ReflectionProbe.new()
+			p.position = b[0]
+			p.size = b[1]
+			p.origin_offset = b[2]
+			p.box_projection = true
+			p.interior = true
+			p.enable_shadows = forward
+			p.cull_mask = LAYER_FIXED
+			p.reflection_mask = 0xFFFFF
+			p.ambient_mode = ReflectionProbe.AMBIENT_DISABLED
+			p.update_mode = ReflectionProbe.UPDATE_ONCE
+			p.max_distance = 70.0
+			p.intensity = 0.8
+			p.blend_distance = 1.5
+			add_child(p)
+			_probes.append(p)
+	for i in _probes.size():
+		_probes[i].visible = i < (3 if level > 0 else 2)
+
+
 ## One thing: the same node, whether it is a real thing or a player.
 static func thing(kind: String, look := 0) -> MeshInstance3D:
 	var m := MeshInstance3D.new()
 	m.mesh = Kinds.mesh(kind, look)
 	m.gi_mode = GeometryInstance3D.GI_MODE_DYNAMIC
 	m.layers = LAYER_THINGS
+	m.add_child(_patch())
+	fit_patch(m, kind)
 	return m
+
+
+## The soft dark patch under an object, seen only when shadows are switched off. Part of every thing and every hider alike.
+static func _patch() -> MeshInstance3D:
+	if _patch_paint == null:
+		_patch_paint = ShaderMaterial.new()
+		_patch_paint.shader = preload("res://assets/shaders/patch.gdshader")
+	var p := MeshInstance3D.new()
+	p.name = "patch"
+	var q := PlaneMesh.new()
+	q.size = Vector2.ONE
+	p.mesh = q
+	p.material_override = _patch_paint
+	p.layers = LAYER_THINGS
+	p.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	p.position.y = 0.03
+	p.visible = Graphics.contact
+	p.add_to_group("contact")
+	return p
+
+
+static func fit_patch(m: MeshInstance3D, kind: String) -> void:
+	var b := Kinds.bounds(kind)
+	m.get_node("patch").scale = Vector3(b.x * 1.5 + 0.25, 1, b.z * 1.5 + 0.25)

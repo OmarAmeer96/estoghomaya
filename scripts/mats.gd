@@ -33,7 +33,9 @@ const WALLS := {
 }
 
 static var quality := "pc"                 ## which set of files this device uses
+static var smaller_by := 0                 ## texture setting: leaves out this many of the finest steps of every picture
 static var _made := {}
+static var _small := {}
 
 
 static func path(folder: String, file: String) -> String:
@@ -42,7 +44,22 @@ static func path(folder: String, file: String) -> String:
 
 static func texture(folder: String, name: String, map: String) -> Texture2D:
 	var p := path(folder, "%s_%s.jpg" % [name, map])
-	return load(p) if ResourceLoader.exists(p) else null
+	return _fit(p) if ResourceLoader.exists(p) else null
+
+
+## Fewer pixels, less memory: keeps only the smaller steps of a picture. Big ones lose most, small ones nothing.
+static func _fit(p: String) -> Texture2D:
+	var t: Texture2D = load(p)
+	if smaller_by <= 0 or t.get_width() <= 512:
+		return t
+	if not _small.has(p):
+		var im := t.get_image()
+		var steps := mini(smaller_by, int(log(t.get_width() / 512.0) / log(2.0) + 0.01))
+		if im == null or not im.has_mipmaps() or steps <= 0:
+			return t
+		var part := Image.create_from_data(im.get_width() >> steps, im.get_height() >> steps, true, im.get_format(), im.get_data().slice(im.get_mipmap_offset(steps)))
+		_small[p] = ImageTexture.create_from_image(part)
+	return _small[p]
 
 
 static func find(name: String) -> Material:

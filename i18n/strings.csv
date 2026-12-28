@@ -1,0 +1,180 @@
+keys,ar,en
+GAME_NAME,استغماية,Estoghomaya
+SUBTITLE,في بقالة عم شوقي,in Uncle Shawky's shop
+LOADING,بنفتح الدكان…,Opening the shop…
+MEASURING,بنظبط الصورة على جهازك…,Setting the picture for your device…
+PLAYER,لاعب,Player
+YOUR_NAME,اسمك,Your name
+YOUR_COLOR,لونك,Your colour
+CREATE_ROOM,افتح أوضة,Create room
+JOIN_ROOM,ادخل أوضة,Join room
+PRACTICE,تدريب,Practice
+SETTINGS,الإعدادات,Settings
+HOW_TO_PLAY,إزاي تلعب,How to play
+QUIT,خروج,Quit
+BACK,رجوع,Back
+CLOSE,تمام,Close
+ROOMS_NEAR,الأوض اللي حواليك,Rooms nearby
+LOOKING,بندوّر على أوض على نفس الواي فاي…,Looking for rooms on the same Wi-Fi…
+NONE_FOUND,مفيش أوض ظاهرة. خد الكود من صاحب الأوضة واكتبه هنا.,No rooms showing. Ask the host for the code and type it here.
+CODE,الكود,Code
+ENTER,ادخل,Join
+WRONG_CODE,الكود ده مش مظبوط. راجعه تاني.,That code isn't right. Please check it.
+CONNECTING,بندخل الأوضة…,Joining the room…
+CANCEL,إلغاء,Cancel
+ROOM_OF_X,أوضة %s,%s's room
+PLAYING_NOW,بيلعبوا دلوقتي,playing now
+OTHER_VERSION_X,إصدار %s,version %s
+LOBBY,الأوضة,The room
+ROOM_CODE,كود الأوضة,Room code
+CODE_HINT,صحابك على نفس الواي فاي هيشوفوا الأوضة لوحدها، أو يكتبوا الكود ده.,Friends on the same Wi-Fi see the room by itself or type this code.
+ROUND_LENGTH,وقت البحث,Hunt time
+MINUTES_X,%d دقايق,%d min
+WATCH_ONLY,اللي يتمسك يتفرج بس,Found players only watch
+START,ابدأ,Start
+NEEDS_TWO,لازم اتنين على الأقل,At least 2 players needed
+HOST_STARTS,مستنيين صاحب الأوضة يبدأ,Waiting for the host to start
+ROUND_RUNNING,في دور شغال. هتدخل في اللي بعده.,A round is on. You're in the next one.
+LEAVE_ROOM,اخرج من الأوضة,Leave room
+LEAVE,اخرج,Leave
+RESUME,كمّل لعب,Keep playing
+HOST,صاحب الأوضة,host
+YOU,إنت,you
+POINTS_X,%d نقطة,%d points
+YOU_HIDE,إنت مستخبي,You are hiding
+YOU_HIDE_HINT,بقيت حاجة من حاجات الدكان. دوّر على مكان واقف فيه.,You are one of the things in the shop. Find a good place.
+YOU_HUNT,إنت الصياد,You are the hunter
+YOU_HUNT_HINT,بص كويس قبل ما تضرب. كل ضربة غلط بتفك الزمبلك.,Look before you shoot. Every miss unwinds your spring.
+HIDE_NOW,استخبى,Hide
+HUNT_NOW,البحث,Hunt
+BOX_OPENS_IN,الكرتونة هتتفتح بعد,The box opens in
+HIDERS_LEFT,لسه مستخبي,Still hiding
+ENERGY,الزمبلك,Spring
+NEXT_WHISTLE,الصفارة,Whistle
+CHANGES,تغييرات,Changes
+HITS_LEFT,ضربات,Hits left
+UNLIMITED,براحتك,any
+LOCKED,متثبت,Locked
+WOUND_DOWN,الزمبلك فك! استنى لحد ما يتلف,Your spring ran out! Wait to be wound up
+BACK_IN_X,هترجع روبوت بعد %d,Back as a robot in %d
+WATCHING_X,بتتفرج على %s,Watching %s
+WATCH_NEXT,اللي بعده,Next
+ROBOTS_ARE_OUT,الروبوتات خرجت!,The robots are out!
+GO_FIND_THEM,دوّر عليهم,Go and find them
+WHISTLE_SOON,هتصفّر بعد 3 ثواني,You will whistle in 3 seconds
+WHISTLE_POINT,صفّرت بمزاجك: +1,You whistled on purpose: +1
+YOU_WERE_HIT,اتضربت!,You were hit!
+FOUND_RETURN,اتمسكت! هترجع روبوت,Found! You come back as a robot
+FOUND_WATCH,اتمسكت! اتفرج على الباقي,Found! Now watch the others
+X_WAS_FOUND,%s اتمسك,%s was found
+X_LEFT,%s خرج,%s left
+LAST_HUNTER_LEFT,الصياد خرج، فالدور اتلغى.,"The hunter left, so the round was cancelled."
+LOCK_HIDDEN,محدش هيشوفك هنا، اتحرك شوية,"Nobody could ever see you here, move a little"
+LOCK_INSIDE,إنت داخل في حاجة، اتحرك شوية,"You are inside something, move a little"
+LOCK_AIR,استنى لما تقف,Wait until you stand still
+NO_CHANGES_LEFT,خلصت تغييراتك,No changes left
+NO_ROOM_HERE,المكان ضيق على الحاجة دي,Not enough room here for that
+HIDERS_WIN,المستخبيين كسبوا,The hiders win
+HUNTERS_WIN,الصيادين كسبوا,The hunters win
+NOBODY_WINS,الدور خلص,The round is over
+X_HID_HERE,%s كان هنا,%s was here
+STILL_HIDDEN,ما اتمسكش,never found
+SCORES,النقط,Scores
+PLAY_AGAIN,نلعب تاني,Play again
+TO_LOBBY,ارجع للأوضة,Back to the room
+WAIT_FOR_HOST,مستنيين صاحب الأوضة,Waiting for the host
+SKIP,عدّي,Skip
+PRACTICE_HIDE,اتدرب مستخبي,Practise hiding
+PRACTICE_HIDE_HINT,جرّب كل الحاجات في الدكان براحتك,Try every object in the shop
+PRACTICE_HUNT,اتدرب صياد,Practise hunting
+PRACTICE_HUNT_HINT,عشر حاجات مستخبية، دوّر عليهم,Ten hidden objects to find
+FOUND_ALL,لقيتهم كلهم!,You found them all!
+AGAIN,تاني,Again
+END_PRACTICE,خلاص,Finish
+PAUSE_NOTE,الدور شغال وإنت هنا,The round goes on while you are here
+TAB_GENERAL,عام,General
+TAB_CONTROLS,التحكم,Controls
+TAB_GRAPHICS,الصورة,Graphics
+TAB_SOUND,الصوت,Sound
+TAB_ABOUT,عن اللعبة,About
+LANGUAGE,اللغة,Language
+VIBRATION,الاهتزاز,Vibration
+LEFT_HANDED,للأشول,Left-handed
+SENSITIVITY,سرعة اللفّ,Look sensitivity
+INVERT_LOOK,اعكس فوق وتحت,Invert up and down
+VOLUME,صوت اللعبة,Game volume
+ROOM_VOLUME,صوت الدكان نفسه,Shop sounds
+PRESET,المستوى,Preset
+LOW,قليل,Low
+MEDIUM,وسط,Medium
+HIGH,عالي,High
+ULTRA,أعلى حاجة,Ultra
+CUSTOM,على مزاجك,Custom
+OFF,مقفول,Off
+ON,مفتوح,On
+RESOLUTION,دقة الصورة,Render resolution
+FSR,تكبير FSR,FSR upscaling
+TEXTURES,تفاصيل الخامات,Textures
+TEXTURES_LATER,هتتغير بعد ما تفتح اللعبة من جديد,Changes after you restart the game
+SHADOWS,الضل,Shadows
+REFLECTIONS,الانعكاسات,Reflections
+EFFECTS,أشعة النور والتراب,"Light beams, dust and glow"
+AMBIENT,ضل الأركان,Ambient shading
+EDGES,تنعيم الحواف,Edge smoothing
+FRAME_LIMIT,حد الإطارات,Frame limit
+NO_LIMIT,من غير حد,No limit
+VSYNC,VSync,VSync
+AUTO_RESOLUTION,دقة أوتوماتيك,Automatic resolution
+SHOW_FPS,ورّيني الإطارات,Show FPS
+WINDOW,الشاشة,Window
+WINDOW_FULL,ملء الشاشة,Full screen
+WINDOW_WINDOWED,شباك,Windowed
+WINDOW_SIZE,حجم الشباك,Window size
+MONITOR,أنهي شاشة,Monitor
+MEASURE_AGAIN,قيس تاني,Measure again
+VERSION_X,إصدار %s,Version %s
+CREDITS,"الخامات والموديلات من Poly Haven و ambientCG (CC0). الأصوات من Kenney و Ben Burnes و rubberduck (CC0). الخطوط: Aref Ruqaa و Readex Pro (Open Font License). معمولة بمحرك Godot.","Materials and models from Poly Haven and ambientCG (CC0). Sounds by Kenney, Ben Burnes and rubberduck (CC0). Fonts: Aref Ruqaa and Readex Pro (Open Font License). Made with Godot Engine."
+HOW_1,كل واحد مستخبي شكله حاجة من حاجات الدكان. قدامكم 30 ثانية تختاروا الشكل والمكان وتتثبتوا.,"Every hider looks like something in the shop. You have 30 seconds to choose a shape and a place, then lock."
+HOW_2,الصيادين روبوتات زمبلك بتضرب سهام فوم. اللي يضرب حاجة حقيقية الزمبلك بتاعه يفك.,Hunters are wind-up robots with foam darts. Shooting a real thing unwinds their spring.
+HOW_3,كل 35 ثانية المستخبي بيصفّر غصب عنه. لو صفّرت بمزاجك تكسب نقطة، 3 مرات بالكتير.,"Every 35 seconds a hider whistles, like it or not. Whistle on purpose for a point, up to 3 times."
+HOW_4,الحاجة الصغيرة بتتمسك من ضربة، الوسط من اتنين، والكبيرة من تلاتة. واللي يتمسك يبقى روبوت.,"Small things are found with 1 hit, medium 2, large 3. Whoever is found becomes a robot."
+HOW_5,لو فضلت مستخبي للآخر: +3. كل واحد تمسكه: +1. لو اتمسكوا كلهم: +2 لكل صياد بدأ.,Still hidden at the end: +3. Each find: +1. Everyone found: +2 for each starting hunter.
+KEYS_HIDER,WASD حركة · الماوس لفّ · Space نطّ · E اتحوّل · كليك شمال تثبيت · العجلة لفّ الحاجة · Q صفّر,WASD move · mouse look · Space jump · E become · left click lock · wheel turn · Q whistle
+KEYS_HUNTER,WASD حركة · الماوس لفّ · Space نطّ · كليك شمال ضرب · Esc القايمة,WASD move · mouse look · Space jump · left click shoot · Esc menu
+BECOME_X,اتحوّل: %s,Become: %s
+NET_NO_WIFI,الجهاز مش على واي فاي. ادخل نفس الواي فاي مع صحابك، أو افتح هوتسبوت من موبايل.,"This device isn't on a Wi-Fi network. Join the same Wi-Fi as your friends, or open a hotspot on one phone."
+NET_PORT_TAKEN,في أوضة مفتوحة على الجهاز ده خلاص. اقفل اللعبة التانية وجرّب.,This device already has a room open. Close the other copy of the game and try again.
+NET_NOT_REACHED,معرفناش نوصل للأوضة. جرّب بالترتيب:,We couldn't reach the room. Try these in order:
+NET_HELP_1,اتأكد إنكم على نفس الواي فاي بالظبط، مش شبكة ضيوف (Guest).,"Check that you are all on exactly the same Wi-Fi, not a guest network."
+NET_HELP_2,لو الراوتر بيفصل الأجهزة عن بعض، افتحوا هوتسبوت من موبايل وادخلوا عليه كلكم.,"Some routers keep devices apart. Open a hotspot on one phone and join it, everyone."
+NET_HELP_3,لو الأوضة على كمبيوتر: لما ويندوز يسأل، اسمح للعبة على الشبكات الخاصة (Private networks).,"If a PC hosts: when Windows asks, allow the game on private networks."
+NET_VERSION,الإصدارات مختلفة. نزّلوا نفس الإصدار عندكم كلكم.,The versions are different. Everyone needs the same one.
+NET_VERSIONS_X,عندك %s وعند صاحب الأوضة %s,You have %s and the host has %s
+NET_FULL,الأوضة مليانة، 8 لاعبين.,The room is full with 8 players.
+NET_HOST_LEFT,صاحب الأوضة خرج، فالأوضة اتقفلت.,"The host left, so the room is closed."
+NET_LOST,الاتصال بالأوضة ضاع. قرّب من الراوتر وجرّب تاني.,The connection to the room was lost. Move closer to the router and try again.
+SORRY,معلش,Sorry
+KIND_can,علبة ساقع,Drinks can
+KIND_soda_bottle,إزازة ساقع,Soda bottle
+KIND_tuna_tin,علبة تونة,Tuna tin
+KIND_tea_box,باكو شاي,Tea box
+KIND_matchbox,علبة كبريت,Matchbox
+KIND_soap_bar,صابونة,Soap bar
+KIND_tea_glass,كوباية شاي,Tea glass
+KIND_bulb_box,علبة لمبة,Light bulb box
+KIND_tea_tin,علبة شاي صفيح,Tea tin
+KIND_biscuit_tin,علبة بسكوت,Biscuit tin
+KIND_sweets_jar,برطمان ملبس,Sweets jar
+KIND_alarm_clock,منبّه,Alarm clock
+KIND_radio,راديو,Radio
+KIND_kettle,غلاية,Kettle
+KIND_coffee_pot,كنكة,Coffee pot
+KIND_oil_lantern,لمبة جاز,Oil lantern
+KIND_enamel_pot,حلة صاج,Enamel pot
+KIND_detergent_box,مسحوق غسيل,Detergent box
+KIND_bottle_crate,صندوق إزاز,Bottle crate
+KIND_cardboard_box,كرتونة,Cardboard box
+KIND_rice_sack,شوال رز,Rice sack
+KIND_paint_bucket,جردل بوية,Paint bucket
+KIND_oil_tin,صفيحة سمنة,Ghee tin
+KIND_wooden_stool,كرسي خشب,Wooden stool

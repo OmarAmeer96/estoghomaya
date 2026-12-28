@@ -1577,5 +1577,86 @@
     "https://ambientcg.com/get?file=SurfaceImperfections016_2K-JPG.zip"
    ]
   }
+ },
+ {
+  "source": "Kenney",
+  "name": "Impact Sounds",
+  "kind": "sound",
+  "license": "CC0 1.0",
+  "page": "https://github.com/Boyquotes/kenney-impact-sounds-for-godot",
+  "author": "Kenney (kenney.nl)",
+  "sizes": {}
+ },
+ {
+  "source": "Kenney",
+  "name": "RPG Audio",
+  "kind": "sound",
+  "license": "CC0 1.0",
+  "page": "https://github.com/Boyquotes/kenney-rpg-audio-for-godot",
+  "author": "Kenney (kenney.nl)",
+  "sizes": {}
+ },
+ {
+  "source": "free-sfx-library",
+  "name": "bb - Fans and Drones (Jul 2021)",
+  "kind": "sound",
+  "license": "CC0 1.0",
+  "page": "https://github.com/Robj1925/free-sfx-library",
+  "author": "Ben Burnes",
+  "sizes": {}
+ },
+ {
+  "source": "free-sfx-library",
+  "name": "bb - Slide Whistle (Aug 2021)",
+  "kind": "sound",
+  "license": "CC0 1.0",
+  "page": "https://github.com/Robj1925/free-sfx-library",
+  "author": "Ben Burnes",
+  "sizes": {}
+ },
+ {
+  "source": "free-sfx-library",
+  "name": "bb - Smol Mechanisms (May 2021)",
+  "kind": "sound",
+  "license": "CC0 1.0",
+  "page": "https://github.com/Robj1925/free-sfx-library",
+  "author": "Ben Burnes",
+  "sizes": {}
+ },
+ {
+  "source": "free-sfx-library",
+  "name": "bb - Books Paper Writing (Jan 2021)",
+  "kind": "sound",
+  "license": "CC0 1.0",
+  "page": "https://github.com/Robj1925/free-sfx-library",
+  "author": "Ben Burnes",
+  "sizes": {}
+ },
+ {
+  "source": "free-sfx-library",
+  "name": "bb - Bottle Plops (Apr 2021)",
+  "kind": "sound",
+  "license": "CC0 1.0",
+  "page": "https://github.com/Robj1925/free-sfx-library",
+  "author": "Ben Burnes",
+  "sizes": {}
+ },
+ {
+  "source": "free-sfx-library",
+  "name": "Micro Pack - Small Can",
+  "kind": "sound",
+  "license": "CC0 1.0",
+  "page": "https://github.com/Robj1925/free-sfx-library",
+  "author": "Ben Burnes",
+  "sizes": {}
+ },
+ {
+  "source": "free-sfx-library",
+  "name": "100-CC0-SFX",
+  "kind": "sound",
+  "license": "CC0 1.0",
+  "page": "https://github.com/Robj1925/free-sfx-library",
+  "author": "rubberduck (OpenGameArt)",
+  "sizes": {}
  }
 ]

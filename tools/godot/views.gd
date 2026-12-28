@@ -1,4 +1,4 @@
-extends SceneTree
+extends Node
 ## Photographs the shop from the 12 fixed cameras. godot --script tools/godot/views.gd --rendering-method forward_plus|mobile -- pc|phone folder [numbers] [seed]
 const VIEWS := [
 	["corner", Vector3(-5.5, 8.6, 9.0), Vector3(-19.6, 6.8, -0.2), 52],
@@ -20,8 +20,8 @@ var out := ""
 var shop: Shop
 var cam := Camera3D.new()
 var name_ := ""
-func _initialize() -> void:
-	var a := OS.get_cmdline_user_args()
+func _ready() -> void:
+	var a := preload("res://tests/run.gd").words()
 	Mats.quality = a[0]
 	out = a[1]
 	var want: Array = Array(a[2].split(",")).map(func(s): return int(s)) if a.size() > 2 and a[2] != "all" else range(12)
@@ -29,25 +29,26 @@ func _initialize() -> void:
 		shots.append(VIEWS[i])
 	shop = Shop.new()
 	shop.forward = RenderingServer.get_current_rendering_method() == "forward_plus"
-	root.add_child(shop)
+	add_child(shop)
 	shop.build()
 	for t in Arrangement.make(int(a[3]) if a.size() > 3 else 11):
 		var m := Shop.thing(t.kind, t.look)
 		m.transform = t.place
 		shop.add_child(m)
-	root.add_child(cam)
+	add_child(cam)
 	cam.near = 0.1
 	cam.far = 120
 	cam.current = true
 	if shop.forward:
-		root.use_taa = true
+		get_tree().root.use_taa = true
 	else:
-		root.msaa_3d = Viewport.MSAA_4X
-func _process(_d: float) -> bool:
+		get_tree().root.msaa_3d = Viewport.MSAA_4X
+func _process(_d: float) -> void:
 	if frames == 0:
 		if shots.is_empty():
 			OS.kill(OS.get_process_id())      # the software renderer can hang when it closes
-			return true
+			get_tree().quit()
+			return
 		var v: Array = shots.pop_front()
 		name_ = v[0]
 		cam.look_at_from_position(v[1], v[2])
@@ -55,6 +56,6 @@ func _process(_d: float) -> bool:
 	frames += 1
 	if frames >= (int(OS.get_environment("FRAMES")) if OS.has_environment("FRAMES") else (14 if shop.forward else 3)):
 		frames = 0
-		root.get_texture().get_image().save_png("%s/%s.png" % [out, name_])
+		get_tree().root.get_texture().get_image().save_png("%s/%s.png" % [out, name_])
 		print("saved %s  triangles %d  draw calls %d  objects %d" % [name_, RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_PRIMITIVES_IN_FRAME), RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME), RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_OBJECTS_IN_FRAME)])
-	return false
+	return

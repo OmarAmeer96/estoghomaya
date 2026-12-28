@@ -43,7 +43,7 @@ func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	layout_direction = Control.LAYOUT_DIRECTION_LTR
 	for n in ["fire", "jump", "become", "lock", "unlock", "whistle"]:
-		_icons[n] = load("res://assets/icons/%s.svg" % n)
+		_icons[n] = load("res://assets/ui/%s.svg" % n)
 	resized.connect(_arrange)
 	Settings.changed.connect(func(_k): _arrange())
 	_arrange()

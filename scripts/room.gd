@@ -87,7 +87,7 @@ func _over(reason: String, more := "") -> void:
 
 func set_me(name: String, color: int) -> void:
 	if is_host():
-		_set(Net.HOST, name, color)
+		_dress(Net.HOST, name, color)
 	else:
 		Net.send(Net.HOST, [ME, name, color])
 
@@ -100,7 +100,7 @@ func set_rules(new_minutes: int, new_watch: bool) -> void:
 	_changed()
 
 
-func _set(id: int, name: String, color: int) -> void:
+func _dress(id: int, name: String, color: int) -> void:
 	var m: Dictionary = members[id]
 	name = clean(name) if clean(name) else "%s %d" % [tr("PLAYER"), members.size()]
 	var plain := name
@@ -262,14 +262,14 @@ func _from_player(from: int, m: Array) -> void:
 		else:
 			members[from] = {"name": "", "color": 0, "points": 0, "here": true}
 			Net.send(from, [WELCOME, Net.code])
-			_set(from, m[3], m[4])
+			_dress(from, m[3], m[4])
 		return
 	if not members.has(from):
 		return
 	match m[0]:
 		ME:
 			if _good(m, [TYPE_STRING, TYPE_INT]):
-				_set(from, m[1], m[2])
+				_dress(from, m[1], m[2])
 		READY:
 			_is_ready(from)
 		SHOT:

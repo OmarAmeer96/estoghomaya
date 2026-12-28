@@ -36,6 +36,7 @@ var _ear := PacketPeerUDP.new()            ## host: hears the question. Others: 
 var _finding := false
 var _ask_in := 0.0
 var _asked := 0
+var _gone := false                         ## the host closed the room
 var _try: Array = []                       ## addresses still to try
 var _try_until := 0
 
@@ -229,6 +230,7 @@ func leave() -> void:
 	state = State.OFF
 	code = ""
 	patient = false
+	_gone = false
 	_heard.clear()
 	_try.clear()
 
@@ -254,8 +256,7 @@ func _on_disconnected(id: int) -> void:
 		if _heard.erase(id):
 			player_left.emit(id)
 	elif state == State.JOINED:
-		leave()
-		closed.emit("NET_HOST_LEFT")
+		_gone = true                       # the peer is still busy telling us: closed after this
 
 
 # --- Messages --------------------------------------------------------------------
@@ -327,6 +328,10 @@ func _poll() -> void:
 		return
 	_peer.poll()
 	if _peer == null:
+		return
+	if _gone and _peer.get_available_packet_count() == 0:
+		leave()
+		closed.emit("NET_HOST_LEFT")
 		return
 	if state == State.JOINING and _peer.get_connection_status() == MultiplayerPeer.CONNECTION_DISCONNECTED:
 		_next_try()

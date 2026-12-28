@@ -131,6 +131,50 @@ func begin() -> void:
 	changed.emit()
 
 
+func begin_practice() -> void:
+	if practice == "hunter":
+		stage = HUNT
+		rules.stage = Rules.HUNT
+		rules.left = 3600.0
+		left = 3600.0
+		_out_of_the_box(2)
+	else:
+		stage = HIDE
+		rules.left = 1.0e9
+		left = 1.0e9
+		me.active = true
+	changed.emit()
+
+
+## Practice for hunters: ten things that are not what they seem, locked somewhere among the others.
+func hide_ten() -> void:
+	var spare := Arrangement.make(randi() % 1000000)
+	spare.shuffle()
+	for id in _order:
+		if id >= 0:
+			continue
+		var p: Player = players[id]
+		while not spare.is_empty():
+			var t: Dictionary = spare.pop_back()
+			var at: Vector3 = t.place.origin + Vector3.UP * 0.01
+			var yaw: float = t.place.basis.get_euler().y
+			if world.is_free(t.kind, at, yaw, [p.get_rid(), p.target.get_rid()], 0.02) and world.can_be_seen(t.kind, at, yaw, [p.get_rid(), p.target.get_rid()]):
+				p.be_thing(t.kind, t.look)
+				p.place(at, yaw)
+				p.locked = true
+				rules.players[id].kind = t.kind
+				break
+
+
+## At the end: a found hider once more as the thing it was.
+func show_again(h: Dictionary) -> void:
+	var m := Shop.thing(h.kind, h.look)
+	m.position = h.at
+	m.rotation.y = h.yaw
+	add_child(m)
+	effects.puff(h.at + Vector3.UP * 0.8, 0.5)
+
+
 func _begin_hide() -> void:
 	stage = HIDE
 	left = Config.HIDE_SECONDS
@@ -301,7 +345,7 @@ func room_for(kind: String) -> Vector3:
 	for up in [0.0, 0.25]:
 		for out in [0.0, 0.35, 0.7, 1.1, 1.6]:
 			for i in (1 if out == 0.0 else 10):
-				var at := me.global_position + Vector3(cos(i * TAU / 10), 0, sin(i * TAU / 10)) * out + Vector3.UP * up
+				var at: Vector3 = me.global_position + Vector3(cos(i * TAU / 10), 0, sin(i * TAU / 10)) * out + Vector3.UP * up
 				if world.is_free(kind, at, me.facing, skip, 0.04):
 					return at
 	return Vector3.INF
@@ -705,6 +749,11 @@ func hiders_left() -> int:
 
 
 func _finish(e: Dictionary) -> void:
+	if practice != "":
+		notice.emit("FOUND_ALL", "good")
+		Sound.play("win")
+		rules = null
+		return
 	stage = RESULT
 	result = e
 	for p: Player in players.values():

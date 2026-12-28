@@ -16,6 +16,15 @@ run/flush_stdout_on_print=true
 boot_splash/bg_color=Color(0.953, 0.937, 0.89, 1)
 boot_splash/show_image=false
 
+[autoload]
+
+Platform="*res://scripts/platform.gd"
+Settings="*res://scripts/settings.gd"
+Graphics="*res://scripts/graphics.gd"
+Net="*res://scripts/net.gd"
+Sound="*res://scripts/sound.gd"
+Room="*res://scripts/room.gd"
+
 [display]
 
 window/size/viewport_width=1280
@@ -23,6 +32,10 @@ window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/handheld/orientation=4
+
+[gui]
+
+theme/custom_font="res://assets/fonts/ReadexPro.ttf"
 
 [importer_defaults]
 
@@ -33,6 +46,15 @@ texture={
 "detect_3d/compress_to": 0,
 "roughness/mode": 0
 }
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://i18n/strings.ar.translation", "res://i18n/strings.en.translation")
+locale/fallback="ar"
 
 [physics]
 

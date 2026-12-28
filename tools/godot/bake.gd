@@ -1,18 +1,18 @@
-extends SceneTree
+extends Node
 ## Bakes the light that bounces round the shop, and the light every object takes from the air (probes).
 ## Needs an editor build with tools/godot/bake_from_script.patch. godot --script tools/godot/bake.gd --rendering-method forward_plus -- pc|phone [quality 0-3]
 var frames := 0
 var shop: Shop
 var lm: LightmapGI
-func _initialize() -> void:
-	var a := OS.get_cmdline_user_args()
+func _ready() -> void:
+	var a := preload("res://tests/run.gd").words()
 	Mats.quality = a[0]
 	var out := Mats.path("shop", "light.tres")
 	if FileAccess.file_exists(out):
 		DirAccess.remove_absolute(ProjectSettings.globalize_path(out))
 	shop = Shop.new()
 	shop.baking = true
-	root.add_child(shop)
+	add_child(shop)
 	shop.build()
 	lm = LightmapGI.new()
 	lm.quality = int(a[1]) if a.size() > 1 else 1
@@ -35,17 +35,18 @@ func _initialize() -> void:
 				var p := LightmapProbe.new()
 				p.position = Vector3(x, y, z)
 				lm.add_child(p)
-func _process(_d: float) -> bool:
+func _process(_d: float) -> void:
 	frames += 1
 	if frames < 3:
-		return false
+		return
 	for n in shop.find_children("*", "", true, false):
 		n.owner = shop                  # the baker skips nodes without one
 	var t := Time.get_ticks_msec()
 	var err: int = lm.bake_now(shop, Mats.path("shop", "light.tres"))
 	_fix(Mats.path("shop", "light.tres"))
 	print("baked: ", err, "  ", (Time.get_ticks_msec() - t) / 1000, " s")
-	return true
+	get_tree().quit()
+	return
 
 
 

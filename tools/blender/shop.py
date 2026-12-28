@@ -278,8 +278,8 @@ def furnish():
     shelving(left, 28, 4); shelving(back, 23, 4, 3.8); shelving(right, 19.4, 3)
     # the three ways up in the front room
     for y in (9.2, 14.8, 20.3): bracket(-W + 1.35, y, 13.2, 2.7, 2.9, "left"); bracket(6.5, y, B + 1.4, 2.7, 2.8, "back")
-    bracket(W - 1.35, 14.8, 4.1, 2.7, 2.3, "right")
-    scan("wooden_crate_02", -19.9, 0, 14.4, .06, .62, None, 1500); scan("wooden_crate_01", -20.1, 2.82, 14.7, 1.62, .72, None, 1500, hit=2.35); ladder(1.2, -9.7, math.pi / 2 - .12)
+    for y in (3.3, 9.6, 14.8, 20.3): bracket(W - 1.35, y, 4.1, 2.7, 2.3, "right")
+    scan("wooden_crate_02", -19.9, 0, 14.4, .06, .62, None, 1500); scan("wooden_crate_01", -20.1, 2.82, 14.7, 1.62, .72, None, 1500, hit=2.35); solid(-21.95, 1.45, 14.4, 1.1, 2.9, 7.2); ladder(1.2, -9.7, math.pi / 2 - .12)
     counter(); fridge(); lamp_and_fan(); window_bars(); robots_box()
     open_sack(-14.6, -10.9, 1.75, 3.1, (.80, .33, .10), .085); open_sack(-10.9, -11.4, 1.6, 2.8, (.33, .16, .08), .15); open_sack(-7.4, -10.6, 1.65, 2.9, (.86, .80, .66), .08)
     scan("wicker_basket_01", 8.0, 0, 9.5, .3, 1.1, 9000, 1600); scan("wooden_bucket_02", -8.2, 0, 13.6, .3, .72, None, 1500); scan("wooden_broom", 7.2, 0, B + .75, 0, 1, None, 1200, hit=False)

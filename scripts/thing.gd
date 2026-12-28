@@ -21,6 +21,7 @@ func setup(kind_: String, look_: int, number_: int) -> void:
 		add_child(body)
 		add_child(_shape)
 	body.mesh = Kinds.mesh(kind, look)
+	Shop.fit_patch(body, kind)
 	body.basis = Basis.IDENTITY
 	body.transparency = 0.0
 	_shape.shape = Kinds.shape(kind)

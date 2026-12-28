@@ -24,4 +24,5 @@ for name, sizes in PH_TEXTURES.items():
 out.append({"source": "Poly Haven", "kind": "hdri", "name": "urban_alley_01", "page": "https://polyhaven.com/a/urban_alley_01", "licence": "CC0", "sizes": {"8k": ["https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/urban_alley_01.jpg"]}})
 for name in ACG:
     out.append({"source": "ambientCG", "kind": "texture", "name": name, "page": "https://ambientcg.com/a/" + name, "licence": "CC0", "sizes": {("2k"): ["https://ambientcg.com/get?file=%s_%s-JPG.zip" % (name, "2K")]}})
+_p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets.json"); out += [x for x in json.load(open(_p)) if x.get("kind") == "sound"]      # the sounds are listed by hand
 json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets.json"), "w"), indent=1); print(len(out), "assets")
