@@ -1,0 +1,194 @@
+12-28 21:08:13.163  4768  4796 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:13.390  2956  2973 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:08:13.390  2956  2973 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:08:13.822  2034  4862 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:13.847  2034  4862 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:13.884   434   447 V installd: DexInv: --- END '/data/app/~~XMJ2NddTKRWHIoSCJbKgOw==/com.omar.estoghomaya-AM0MTO9NUSGirEnzw35RcA==/base.apk' (success) ---
+12-28 21:08:13.922  1678  1678 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.omar.estoghomaya. Reason: package android.intent.action.PACKAGE_ADDED
+12-28 21:08:13.926  1710  1710 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) }
+12-28 21:08:13.928   707   707 D AvrcpMediaPlayerList: Name of package changed: com.omar.estoghomaya
+12-28 21:08:13.945  1184  2676 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (ha
+12-28 21:08:13.947  1184  2378 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (ha
+12-28 21:08:13.999  4768  4839 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:08:13.999  4768  4839 I FA      : To enable faster debug mode event logging run:
+12-28 21:08:13.999  4768  4839 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.maps
+12-28 21:08:14.046  1394  2323 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperat
+12-28 21:08:14.086  1394  2323 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://35_cJXk8GBf_YfEDr9OyOuu8EDjpq0-pxjZBRA00c4ipntRe4OKl1t8shHRwiyyO3MuYHzEN9rELyaFIW94MEg==@com.omar.estoghomaya/ w
+12-28 21:08:14.896     0     0 I apexd   : Found "/apex/com.android.art@1" backed by file /system/apex/com.android.art.debug.apex
+12-28 21:08:14.847  2842  4924 I CarrierServices: [102] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:08:14.857  2842  3964 I CarrierServices: [100] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:08:15.838  2842  2864 I CarrierServices: [51] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:08:15.861   507  4550 I ActivityManager: Force stopping com.omar.estoghomaya appid=10167 user=0: from pid 4986
+12-28 21:08:16.100   726  1617 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:16.107  4987  4987 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:16.108  4987  4987 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:16.241   507   538 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:16.779  4987  5039 I GAv4    : Google Analytics 202.3.00 is starting up. To enable debug logging on a device run:
+12-28 21:08:16.779  4987  5039 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-28 21:08:17.007   507  1450 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} from uid 0
+12-28 21:08:17.352   507   550 I ActivityManager: Start proc 5082:com.omar.estoghomaya/u0a167 for pre-top-activity {com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:08:18.027   507  4550 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{b0458a4 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x7385
+12-28 21:08:18.253  5082  5082 D GodotActivity: Launch intent Intent { flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher } with parameters []
+12-28 21:08:18.293  5082  5082 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-28 21:08:18.403  5082  5082 W linker  : Warning: "/data/app/~~XMJ2NddTKRWHIoSCJbKgOw==/com.omar.estoghomaya-AM0MTO9NUSGirEnzw35RcA==/lib/arm64/libc++_shared.so" unused DT entry: unknown processor-specific (type 0x70000001 arg 0x0) (ignor
+12-28 21:08:19.165   507   543 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{b0458a4 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x7385
+12-28 21:08:19.202   507   544 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{b0458a4 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x7385
+12-28 21:08:20.618  1184  3422 I ChmraDebugLogger: [53] +vision.ocr:-1
+12-28 21:08:20.638   507   653 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.packageinstall
+12-28 21:08:20.638   507   549 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.gms/.games.chi
+12-28 21:08:20.638   507   549 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chim
+12-28 21:08:20.638   507   549 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.G
+12-28 21:08:20.638   507   549 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.googlequicksea
+12-28 21:08:20.638   507   549 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.ims/.receivers
+12-28 21:08:21.151  5082  5082 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:21.153  5082  5082 D vulkan  : searching for layers in '/data/app/~~XMJ2NddTKRWHIoSCJbKgOw==/com.omar.estoghomaya-AM0MTO9NUSGirEnzw35RcA==/lib/arm64'
+12-28 21:08:21.153  5082  5082 D vulkan  : searching for layers in '/data/app/~~XMJ2NddTKRWHIoSCJbKgOw==/com.omar.estoghomaya-AM0MTO9NUSGirEnzw35RcA==/base.apk!/lib/arm64-v8a'
+12-28 21:08:21.180  5082  5082 D Godot   : renderingDevice: vulkan (ProjectSettings)
+12-28 21:08:21.259  5082  5127 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:21.318  5082  5127 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:21.403   507   548 W system_server: Failed to determine oat file name for dex location /data/app/~~XMJ2NddTKRWHIoSCJbKgOw==/com.omar.estoghomaya-AM0MTO9NUSGirEnzw35RcA==/base.apk: Dalvik cache directory does not exist
+12-28 21:08:21.404   507   548 D ArtManagerInternalImpl: /data/misc/iorapd/com.omar.estoghomaya/10000/com.godot.game.GodotAppLauncher/compiled_traces/compiled_trace.pb doesn't exist
+12-28 21:08:21.409   507   548 I ActivityTaskManager: Displayed com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +4s397ms
+12-28 21:08:22.123   426   426 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-28 21:08:22.948  5082  5300 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:08:22.949  5082  5300 I chatty  : uid=10167(com.omar.estoghomaya) identical 2 lines
+12-28 21:08:22.949  5082  5300 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:08:22.958  5082  5300 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:08:22.958  5082  5300 I chatty  : uid=10167(com.omar.estoghomaya) identical 4 lines
+12-28 21:08:22.958  5082  5300 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:08:22.961  5082  5300 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:22.968  5082  5300 I godot   : Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+12-28 21:08:23.222  2842  3964 I CarrierServices: [100] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:08:25.913  1184  5379 I PTCommittedOperation: Receive new configuration for com.google.android.gms.chimera_debug
+12-28 21:08:36.877  5082  5300 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 5300 (VkThread), pid 5082 (mar.estoghomaya)
+12-28 21:08:36.916  5470  5470 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstone
+12-28 21:08:36.922  5470  5470 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-28 21:08:36.922  5470  5470 F DEBUG   : Build fingerprint: 'google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys'
+12-28 21:08:36.922  5470  5470 F DEBUG   : Revision: '0'
+12-28 21:08:36.922  5470  5470 F DEBUG   : ABI: 'x86_64'
+12-28 21:08:36.922  5470  5470 F DEBUG   : Timestamp: 2026-12-28 21:08:36+0000
+12-28 21:08:36.922  5470  5470 F DEBUG   : pid: 5082, tid: 5300, name: VkThread  >>> com.omar.estoghomaya <<<
+12-28 21:08:36.922  5470  5470 F DEBUG   : uid: 10167
+12-28 21:08:36.922  5470  5470 F DEBUG   : signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-28 21:08:36.922  5470  5470 F DEBUG   :     rax 0000000000000000  rbx 0000749ecdddafe8  rcx 000074a5c9073c77  rdx 0000000000000004
+12-28 21:08:36.922  5470  5470 F DEBUG   :     r8  0000000000000001  r9  0000000000000001  r10 00007ffd15bbd0a8  r11 0000000000000202
+12-28 21:08:36.922  5470  5470 F DEBUG   :     r12 000000005ea1b842  r13 0000000000749ed8  r14 0000000000000002  r15 0000000000000004
+12-28 21:08:36.922  5470  5470 F DEBUG   :     rdi 00000000000013da  rsi 00000000000014b4
+12-28 21:08:36.922  5470  5470 F DEBUG   :     rbp 0000749ecddda600  rsp 0000749ecddda3a8  rip 000074a5c9073c77
+12-28 21:08:36.926  5470  5470 F DEBUG   : backtrace:
+12-28 21:08:36.926  5470  5470 F DEBUG   :       #00 pc 00000000000b1c77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: edf0af8d613e7bdf6a416ec8f4edeb0d)
+12-28 21:08:36.926  5470  5470 F DEBUG   :       #01 pc 00000000001473a2  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::DecodeSimdScala
+12-28 21:08:36.926  5470  5470 F DEBUG   :       #02 pc 000000000013f066  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::DecodeDataProce
+12-28 21:08:36.926  5470  5470 F DEBUG   :       #03 pc 000000000013b2ca  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::Decode(unsigned
+12-28 21:08:36.926  5470  5470 F DEBUG   :       #04 pc 000000000013ae26  /system/lib64/libndk_translation.so (ndk_translation::InterpretInsn(ndk_translation::ProcessState*)+118) (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-28 21:08:36.926  5470  5470 F DEBUG   :       #05 pc 0000000000170d3e  /system/lib64/libndk_translation.so (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-28 21:08:37.123   507  5477 W ActivityTaskManager:   Force finishing activity com.omar.estoghomaya/com.godot.game.GodotAppLauncher
+12-28 21:08:37.169   507  5479 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:37.192   507  1213 I ActivityManager: Process com.omar.estoghomaya (pid 5082) has died: prcp TOP 
+12-28 21:08:37.211   507  1773 I WindowManager: WIN DEATH: Window{3dd5879 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:08:37.211   507  1773 W InputDispatcher: Attempted to unregister already unregistered input channel '3dd5879 com.omar.estoghomaya/com.godot.game.GodotAppLauncher (server)'
+12-28 21:08:37.369  1988  2628 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:37.718   726  1617 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:38.749  2034  5495 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:38.753  2034  5495 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:42.594  5505  5505 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:08:48.044  5530  5530 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-bloc
+12-28 21:08:48.513  2034  5551 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:48.513  2034  5551 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:50.929  2034  5588 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:50.930  2034  5588 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:57.836  5613  5613 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:57.836  5613  5613 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:08:57.898  5613  5658 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-28 21:08:58.112  5613  5648 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:08:58.112  5613  5648 I FA      : To enable faster debug mode event logging run:
+12-28 21:08:58.112  5613  5648 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.youtube.music
+12-28 21:09:01.618  5751  5751 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:09:01.619  5751  5751 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:09:01.729  5751  5770 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:09:01.729  5751  5770 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:09:02.037  1394  5140 I ChmraDebugLogger: [79] COMMIT_TIMEOUT
+12-28 21:09:02.042  1394  5140 I ChmraDebugLogger: [52] null
+12-28 21:09:02.332  5793  5793 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:09:02.525  5795  5795 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:09:02.527  5795  5795 I AndroidRuntime: Using default boot image
+12-28 21:09:02.527  5795  5795 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:09:02.591  5795  5795 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 21:09:02.595  5795  5795 D AndroidRuntime: Shutting down VM
+12-28 21:09:08.712  2034  5929 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:09:08.712  2034  5929 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:09:13.174  5985  5985 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:09:21.488  5995  5995 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:02.989  6018  6018 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:03.195  6025  6025 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:10:03.197  6025  6025 I AndroidRuntime: Using default boot image
+12-28 21:10:03.197  6025  6025 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:10:03.262  6025  6025 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 21:10:06.848  6025  6025 D AndroidRuntime: Shutting down VM
+12-28 21:10:10.361  6043  6043 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:10.586  6045  6045 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:10:10.588  6045  6045 I AndroidRuntime: Using default boot image
+12-28 21:10:10.588  6045  6045 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:10:10.661  6045  6045 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 21:10:11.262  6045  6045 D AndroidRuntime: Shutting down VM
+12-28 21:10:12.404  1394  2928 I ChmraDebugLogger: [52] null
+12-28 21:10:12.490  5751  5923 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:10:12.490  5751  5923 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:10:14.743  6068  6068 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:14.937  6070  6070 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:10:14.938  6070  6070 I AndroidRuntime: Using default boot image
+12-28 21:10:14.938  6070  6070 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:10:15.003  6070  6070 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 21:10:15.005  6070  6070 D AndroidRuntime: Shutting down VM
+12-28 21:10:20.011   426   426 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-28 21:10:21.439   507   797 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} from uid 0
+12-28 21:10:21.475   507   550 I ActivityManager: Start proc 6100:com.omar.estoghomaya/u0a167 for pre-top-activity {com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:10:21.871  6100  6100 D GodotActivity: Launch intent Intent { flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher } with parameters []
+12-28 21:10:21.993  6100  6100 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-28 21:10:22.035  6100  6100 W linker  : Warning: "/data/app/~~XMJ2NddTKRWHIoSCJbKgOw==/com.omar.estoghomaya-AM0MTO9NUSGirEnzw35RcA==/lib/arm64/libc++_shared.so" unused DT entry: unknown processor-specific (type 0x70000001 arg 0x0) (ignor
+12-28 21:10:22.293   726  1617 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:23.644  6100  6100 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:23.645  6100  6100 D vulkan  : searching for layers in '/data/app/~~XMJ2NddTKRWHIoSCJbKgOw==/com.omar.estoghomaya-AM0MTO9NUSGirEnzw35RcA==/lib/arm64'
+12-28 21:10:23.645  6100  6100 D vulkan  : searching for layers in '/data/app/~~XMJ2NddTKRWHIoSCJbKgOw==/com.omar.estoghomaya-AM0MTO9NUSGirEnzw35RcA==/base.apk!/lib/arm64-v8a'
+12-28 21:10:23.666  6100  6100 D Godot   : renderingDevice: vulkan (ProjectSettings)
+12-28 21:10:23.751  6100  6122 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:23.836  6100  6122 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:23.925   507   548 W system_server: Failed to determine oat file name for dex location /data/app/~~XMJ2NddTKRWHIoSCJbKgOw==/com.omar.estoghomaya-AM0MTO9NUSGirEnzw35RcA==/base.apk: Dalvik cache directory does not exist
+12-28 21:10:23.925   507   548 D ArtManagerInternalImpl: /data/misc/iorapd/com.omar.estoghomaya/10000/com.godot.game.GodotAppLauncher/compiled_traces/compiled_trace.pb doesn't exist
+12-28 21:10:23.926   507   548 I ActivityTaskManager: Displayed com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +2s481ms
+12-28 21:10:24.903  6100  6136 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:10:24.910  6100  6136 I chatty  : uid=10167(com.omar.estoghomaya) identical 8 lines
+12-28 21:10:24.910  6100  6136 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:10:24.912  6100  6136 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:24.917  6100  6136 I godot   : Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+12-28 21:10:26.445   426   426 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-28 21:10:26.445   435  6096 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.omar.estoghomaya/10000/com.godot.game.GodotAppLauncher/raw_traces/1798492226445601625.perfetto_trace.pb
+12-28 21:10:36.001  6148  6148 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:36.083  6100  6136 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 6136 (VkThread), pid 6100 (mar.estoghomaya)
+12-28 21:10:36.121  6153  6153 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstone
+12-28 21:10:36.126  6153  6153 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-28 21:10:36.126  6153  6153 F DEBUG   : Build fingerprint: 'google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys'
+12-28 21:10:36.126  6153  6153 F DEBUG   : Revision: '0'
+12-28 21:10:36.126  6153  6153 F DEBUG   : ABI: 'x86_64'
+12-28 21:10:36.127  6153  6153 F DEBUG   : Timestamp: 2026-12-28 21:10:36+0000
+12-28 21:10:36.127  6153  6153 F DEBUG   : pid: 6100, tid: 6136, name: VkThread  >>> com.omar.estoghomaya <<<
+12-28 21:10:36.127  6153  6153 F DEBUG   : uid: 10167
+12-28 21:10:36.127  6153  6153 F DEBUG   : signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-28 21:10:36.127  6153  6153 F DEBUG   :     rax 0000000000000000  rbx 0000749ecdf27fe8  rcx 000074a5c9073c77  rdx 0000000000000004
+12-28 21:10:36.127  6153  6153 F DEBUG   :     r8  0000000000000001  r9  0000000000000001  r10 00007ffd15bbd0a8  r11 0000000000000202
+12-28 21:10:36.127  6153  6153 F DEBUG   :     r12 000000005ea1b842  r13 0000000000749ed8  r14 000000000000000b  r15 0000000000000004
+12-28 21:10:36.127  6153  6153 F DEBUG   :     rdi 00000000000017d4  rsi 00000000000017f8
+12-28 21:10:36.127  6153  6153 F DEBUG   :     rbp 0000749ecdf27600  rsp 0000749ecdf273a8  rip 000074a5c9073c77
+12-28 21:10:36.129  6153  6153 F DEBUG   : backtrace:
+12-28 21:10:36.129  6153  6153 F DEBUG   :       #00 pc 00000000000b1c77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: edf0af8d613e7bdf6a416ec8f4edeb0d)
+12-28 21:10:36.129  6153  6153 F DEBUG   :       #01 pc 00000000001473a2  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::DecodeSimdScala
+12-28 21:10:36.129  6153  6153 F DEBUG   :       #02 pc 000000000013f066  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::DecodeDataProce
+12-28 21:10:36.129  6153  6153 F DEBUG   :       #03 pc 000000000013b2ca  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::Decode(unsigned
+12-28 21:10:36.129  6153  6153 F DEBUG   :       #04 pc 000000000013ae26  /system/lib64/libndk_translation.so (ndk_translation::InterpretInsn(ndk_translation::ProcessState*)+118) (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-28 21:10:36.129  6153  6153 F DEBUG   :       #05 pc 0000000000170d3e  /system/lib64/libndk_translation.so (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-28 21:10:36.287   507  6160 W ActivityTaskManager:   Force finishing activity com.omar.estoghomaya/com.godot.game.GodotAppLauncher
+12-28 21:10:36.316   507  5479 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:10:36.344   507   801 I WindowManager: WIN DEATH: Window{e5183f4 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:10:36.344   507   801 W InputDispatcher: Attempted to unregister already unregistered input channel 'e5183f4 com.omar.estoghomaya/com.godot.game.GodotAppLauncher (server)'
+12-28 21:10:36.345   507  1716 I ActivityManager: Process com.omar.estoghomaya (pid 6100) has died: prcp TOP 
+12-28 21:10:36.806   726  1617 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
