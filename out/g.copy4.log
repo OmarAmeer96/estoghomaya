@@ -1,0 +1,84 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.8 s
+[net] trying 10.1.0.64
+BOT Youssef 3.3 joined
+BOT Youssef 3.3 code 486334 at 10.1.0.64
+BOT Youssef 41.7 role hider seed 597518 first (19.11, 12.0, -11.95)
+BOT Youssef 50.5 event {"changes":2,"hits_left":2,"id":269501990,"kind":"kettle","look":0,"what":"become"}
+BOT Youssef 50.5 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"oil_tin","look":0,"what":"become"}
+BOT Youssef 50.5 event {"changes":2,"hits_left":1,"id":93884628,"kind":"matchbox","look":0,"what":"become"}
+BOT Youssef 50.5 event {"changes":2,"hits_left":2,"id":1133649012,"kind":"kettle","look":0,"what":"become"}
+BOT Youssef 50.5 event {"changes":2,"hits_left":3,"id":269501990,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 50.5 event {"changes":2,"hits_left":3,"id":93884628,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 50.5 event {"changes":2,"hits_left":3,"id":1583530378,"kind":"oil_tin","look":0,"what":"become"}
+BOT Youssef 68.1 locked as rice_sack at (-10.46, -0.04, 5.84)
+BOT Youssef 75.6 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 109.8 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Youssef 172.3 event {"what":"hunt"}
+BOT Youssef 183.0 event {"id":1963118575,"next":33.5000000000001,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 183.0 event {"id":1963118575,"next":33.5000000000001,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 183.0 event {"id":1963118575,"next":33.5000000000001,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 183.0 event {"id":269501990,"next":33.4998333333334,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 183.0 event {"id":93884628,"next":33.4996666666668,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 183.0 event {"id":269501990,"next":33.4996666666668,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 191.0 event {"id":269501990,"next":33.4986666666668,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 191.0 event {"id":93884628,"next":33.4983333333334,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 191.0 event {"id":93884628,"next":33.4981666666668,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 212.2 event {"id":1583530378,"next":33.4941666666668,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 237.7 event {"id":1607040142,"next":32.6751666666669,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 237.7 event {"id":1607040142,"next":32.6751666666669,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 237.7 event {"id":1133649012,"next":32.6750000000002,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 237.7 event {"id":1583530378,"next":32.6750000000002,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 237.7 event {"id":1133649012,"next":32.6750000000002,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 237.7 event {"id":1133649012,"next":32.6750000000002,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 244.2 event {"id":1583530378,"next":32.6738333333336,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 263.2 event {"places":{"1":{"at":"(-6.0, -0.045948, 9.0)","found":false,"kind":"oil_tin","look":0,"yaw":1.06622431835115},"93884628":{"at":"(-10.46, -0.036, 5.842)","found":false,"kind":"rice_sack","look":0,"yaw":2.37314070136584},"269501990":{"at":"(-4.936, -0.036, 2.648)","found":false,"kind":"rice_sack","look":0,"yaw":1.11811436891275},"1133649012":{"at":"(-2.326, 3.634, 0.228)","found":false,"kind":"kettle","look":0,"yaw":2.99010742782387},"1583530378":{"at":"(-3.348, 3.556, 4.548)","found":false,"kind":"oil_tin","look":0,"yaw":-0.532211701409251},"1607040142":{"at":"(-12.412, -0.012, 4.754)","found":false,"kind":"matchbox","look":0,"yaw":-1.86441879762283},"1963118575":{"at":"(-8.374, -0.03, 0.608)","found":false,"kind":"rice_sack","look":0,"yaw":-0.652728744945809}},"points":{"1":3,"93884628":6,"269501990":6,"758678974":0,"1133649012":6,"1583530378":6,"1607040142":5,"1963118575":6},"what":"over","winner":"hiders"}
+BOT Youssef 263.2 round 1 done, winner hiders
+BOT Youssef 342.6 role hider seed 800110 first (-13.0, 0.0, -35.8)
+BOT Youssef 358.7 event {"changes":2,"hits_left":3,"id":1607040142,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Youssef 358.8 event {"changes":2,"hits_left":3,"id":758678974,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 359.8 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 364.5 event {"changes":2,"hits_left":3,"id":93884628,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Youssef 364.5 event {"changes":2,"hits_left":3,"id":93884628,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 365.7 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Youssef 366.9 event {"changes":2,"hits_left":3,"id":1583530378,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 368.1 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Youssef 368.1 event {"changes":2,"hits_left":3,"id":1583530378,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Youssef 369.3 event {"changes":2,"hits_left":3,"id":758678974,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Youssef 369.6 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Youssef 373.2 event {"changes":2,"hits_left":3,"id":1607040142,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 373.6 event {"changes":2,"hits_left":3,"id":1133649012,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 374.8 event {"changes":2,"hits_left":3,"id":758678974,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 376.6 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 381.8 event {"changes":2,"hits_left":3,"id":1133649012,"kind":"oil_tin","look":0,"what":"become"}
+BOT Youssef 385.3 event {"changes":2,"hits_left":3,"id":269501990,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 385.7 event {"changes":2,"hits_left":3,"id":1133649012,"kind":"rice_sack","look":0,"what":"become"}
+BOT Youssef 396.0 locked as rice_sack at (2.46, 1.34, 7.3)
+BOT Youssef 396.6 event {"what":"hunt"}
+BOT Youssef 405.4 event {"id":1963118575,"next":32.0833333333335,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 405.4 event {"id":1963118575,"next":32.0830000000002,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 405.4 event {"id":1583530378,"next":32.0830000000002,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 405.4 event {"id":93884628,"next":32.0828333333335,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 405.4 event {"id":758678974,"next":32.0826666666668,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 411.2 event {"id":269501990,"next":32.0820000000002,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 411.2 event {"id":1963118575,"next":32.0820000000002,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 411.2 event {"id":269501990,"next":32.0816666666668,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 422.5 event {"id":93884628,"next":32.0793333333335,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 422.5 event {"id":1607040142,"next":32.0791666666669,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 428.2 event {"id":1583530378,"next":32.0778333333336,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 428.2 event {"id":1607040142,"next":32.0778333333336,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 428.2 event {"id":1607040142,"next":32.0776666666669,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 428.2 event {"id":758678974,"next":32.0776666666669,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 433.9 event {"by":1,"hits_left":2,"id":93884628,"what":"hit"}
+BOT Youssef 433.9 event {"id":269501990,"next":32.0266666666669,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 434.1 event {"by":1,"hits_left":1,"id":93884628,"what":"hit"}
+BOT Youssef 439.7 event {"id":1583530378,"next":31.5766666666669,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 439.7 event {"id":758678974,"next":31.5765000000003,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 445.2 event {"id":93884628,"next":31.5753333333336,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 466.4 event {"id":1133649012,"next":31.536666666667,"own":true,"what":"whistle","whistles":2}
+BOT Youssef 466.4 event {"by":1,"id":93884628,"watch":false,"what":"found"}
+BOT Youssef 468.6 event {"id":1133649012,"next":29.2866666666671,"own":true,"what":"whistle","whistles":1}
+BOT Youssef 468.6 event {"id":1133649012,"next":29.2866666666671,"own":true,"what":"whistle","whistles":0}
+BOT Youssef 469.5 event {"id":93884628,"what":"back"}
+BOT Youssef 470.9 event {"id":1,"what":"wound_down"}

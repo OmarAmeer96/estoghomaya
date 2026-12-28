@@ -1,0 +1,83 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.4 s
+[net] trying 10.1.0.64
+BOT Mariam 3.1 joined
+BOT Mariam 3.2 code 486334 at 10.1.0.64
+BOT Mariam 41.6 role hider seed 597518 first (19.11, 12.0, -11.95)
+BOT Mariam 50.2 event {"changes":2,"hits_left":2,"id":269501990,"kind":"kettle","look":0,"what":"become"}
+BOT Mariam 50.2 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"oil_tin","look":0,"what":"become"}
+BOT Mariam 50.2 event {"changes":2,"hits_left":1,"id":93884628,"kind":"matchbox","look":0,"what":"become"}
+BOT Mariam 50.2 event {"changes":2,"hits_left":2,"id":1133649012,"kind":"kettle","look":0,"what":"become"}
+BOT Mariam 50.2 event {"changes":2,"hits_left":3,"id":269501990,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 50.2 event {"changes":2,"hits_left":3,"id":93884628,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 50.2 event {"changes":2,"hits_left":3,"id":1583530378,"kind":"oil_tin","look":0,"what":"become"}
+BOT Mariam 63.9 locked as rice_sack at (-7.01, -0.04, 1.4)
+BOT Mariam 75.3 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 77.0 locked as rice_sack at (-4.94, -0.04, 2.65)
+BOT Mariam 109.5 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Mariam 172.0 event {"what":"hunt"}
+BOT Mariam 182.7 event {"id":1963118575,"next":33.5000000000001,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 182.7 event {"id":1963118575,"next":33.5000000000001,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 182.7 event {"id":1963118575,"next":33.5000000000001,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 182.7 event {"id":269501990,"next":33.4998333333334,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 182.7 event {"id":93884628,"next":33.4996666666668,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 182.7 event {"id":269501990,"next":33.4996666666668,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 190.7 event {"id":269501990,"next":33.4986666666668,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 190.7 event {"id":93884628,"next":33.4983333333334,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 190.7 event {"id":93884628,"next":33.4981666666668,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 211.9 event {"id":1583530378,"next":33.4941666666668,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 237.4 event {"id":1607040142,"next":32.6751666666669,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 237.4 event {"id":1607040142,"next":32.6751666666669,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 237.4 event {"id":1133649012,"next":32.6750000000002,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 237.4 event {"id":1583530378,"next":32.6750000000002,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 237.4 event {"id":1133649012,"next":32.6750000000002,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 237.4 event {"id":1133649012,"next":32.6750000000002,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 243.9 event {"id":1583530378,"next":32.6738333333336,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 262.9 event {"places":{"1":{"at":"(-6.0, -0.045948, 9.0)","found":false,"kind":"oil_tin","look":0,"yaw":1.06622431835115},"93884628":{"at":"(-10.46, -0.036, 5.842)","found":false,"kind":"rice_sack","look":0,"yaw":2.37314070136584},"269501990":{"at":"(-4.936, -0.036, 2.648)","found":false,"kind":"rice_sack","look":0,"yaw":1.11811436891275},"1133649012":{"at":"(-2.326, 3.634, 0.228)","found":false,"kind":"kettle","look":0,"yaw":2.99010742782387},"1583530378":{"at":"(-3.348, 3.556, 4.548)","found":false,"kind":"oil_tin","look":0,"yaw":-0.532211701409251},"1607040142":{"at":"(-12.412, -0.012, 4.754)","found":false,"kind":"matchbox","look":0,"yaw":-1.86441879762283},"1963118575":{"at":"(-8.374, -0.03, 0.608)","found":false,"kind":"rice_sack","look":0,"yaw":-0.652728744945809}},"points":{"1":3,"93884628":6,"269501990":6,"758678974":0,"1133649012":6,"1583530378":6,"1607040142":5,"1963118575":6},"what":"over","winner":"hiders"}
+BOT Mariam 262.9 round 1 done, winner hiders
+BOT Mariam 342.6 role hider seed 800110 first (-13.0, 0.0, -35.8)
+BOT Mariam 358.4 event {"changes":2,"hits_left":3,"id":1607040142,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Mariam 358.5 event {"changes":2,"hits_left":3,"id":758678974,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 359.5 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 364.2 event {"changes":2,"hits_left":3,"id":93884628,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Mariam 364.2 event {"changes":2,"hits_left":3,"id":93884628,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 365.4 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Mariam 366.6 event {"changes":2,"hits_left":3,"id":1583530378,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 367.8 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Mariam 367.8 event {"changes":2,"hits_left":3,"id":1583530378,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Mariam 369.0 event {"changes":2,"hits_left":3,"id":758678974,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Mariam 369.3 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Mariam 373.0 event {"changes":2,"hits_left":3,"id":1607040142,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 373.4 event {"changes":2,"hits_left":3,"id":1133649012,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 374.5 event {"changes":2,"hits_left":3,"id":758678974,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 376.3 event {"changes":2,"hits_left":3,"id":1963118575,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 381.5 event {"changes":2,"hits_left":3,"id":1133649012,"kind":"oil_tin","look":0,"what":"become"}
+BOT Mariam 385.1 event {"changes":2,"hits_left":3,"id":269501990,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 385.5 event {"changes":2,"hits_left":3,"id":1133649012,"kind":"rice_sack","look":0,"what":"become"}
+BOT Mariam 394.0 locked as rice_sack at (5.79, 2.91, 1.2)
+BOT Mariam 396.3 event {"what":"hunt"}
+BOT Mariam 405.1 event {"id":1963118575,"next":32.0833333333335,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 405.1 event {"id":1963118575,"next":32.0830000000002,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 405.1 event {"id":1583530378,"next":32.0830000000002,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 405.1 event {"id":93884628,"next":32.0828333333335,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 405.1 event {"id":758678974,"next":32.0826666666668,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 410.9 event {"id":269501990,"next":32.0820000000002,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 410.9 event {"id":1963118575,"next":32.0820000000002,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 410.9 event {"id":269501990,"next":32.0816666666668,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 422.3 event {"id":93884628,"next":32.0793333333335,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 422.3 event {"id":1607040142,"next":32.0791666666669,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 427.9 event {"id":1583530378,"next":32.0778333333336,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 427.9 event {"id":1607040142,"next":32.0778333333336,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 427.9 event {"id":1607040142,"next":32.0776666666669,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 427.9 event {"id":758678974,"next":32.0776666666669,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 433.6 event {"id":269501990,"next":32.0266666666669,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 439.4 event {"id":1583530378,"next":31.5766666666669,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 439.4 event {"id":758678974,"next":31.5765000000003,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 444.9 event {"id":93884628,"next":31.5753333333336,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 466.1 event {"id":1133649012,"next":31.536666666667,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 466.1 event {"by":1,"id":93884628,"watch":false,"what":"found"}
+BOT Mariam 468.3 event {"id":1133649012,"next":29.2866666666671,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 468.3 event {"id":1133649012,"next":29.2866666666671,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 469.2 event {"id":93884628,"what":"back"}
+BOT Mariam 470.6 event {"id":1,"what":"wound_down"}
