@@ -45,8 +45,8 @@ for m in $MODES; do rm -f out/copy*.log; case $m in
     start --bot=tell --tell --language=ar; wait_for "tell .*home" ${FIRST:-1500}; ok $? "open: it starts and shows the first page after $((SECONDS-T0)) s"; sleep 3; picture open_1_home
     log | grep -iE "vulkan|opengl|device|measure|preset" | head -5 | tee -a out/result.txt
     press "افتح"; wait_for "tell .*lobby" 180; ok $? "open: a thumb on Create room opens one"; sleep 3; picture open_2_room
-    adb shell input keyevent 4; on_screen home; ok $? "open: the phone's Back leaves the room"; sleep 3; picture open_3_back
-    press "ادخل"; on_screen join; ok $? "open: Join room opens"; sleep 5; picture open_4_join; press "رجوع"; on_screen home; press "تدريب"; on_screen practice; press "مستخبي"; on_screen game; ok $? "open: practice begins"; sleep 25; picture open_5_practice
+    press "اخرج"; on_screen home; ok $? "open: Leave room goes home"
+    press "ادخل"; on_screen join; ok $? "open: Join room opens"; sleep 5; picture open_4_join; adb shell input keyevent 4; on_screen home; ok $? "open: the phone's Back goes home from there";  press "تدريب"; on_screen practice; press "مستخبي"; on_screen game; ok $? "open: practice begins"; sleep 25; picture open_5_practice
     W=$(adb shell wm size | tail -1 | grep -oE '[0-9]+x[0-9]+'); B=${W%x*}; A=${W#*x}
     adb shell input swipe $((A*2/10)) $((B*7/10)) $((A*2/10)) $((B*4/10)) 3500; sleep 3; picture open_6_walked; adb shell input swipe $((A*7/10)) $((B*3/10)) $((A*5/10)) $((B*3/10)) 600; sleep 3; picture open_7_looked
     adb shell input keyevent 3; sleep 6; adb shell am start -W -n $P/com.godot.game.GodotAppLauncher > /dev/null; sleep 12; picture open_8_back_from_home_screen; finish open ;;
