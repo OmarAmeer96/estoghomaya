@@ -23,10 +23,11 @@ redir $1 udp:47770${2:+:47770}
 quit" | timeout 10 nc localhost 5554 >> out/redir.txt; }
 start() { # words for the test, or nothing for a start like anybody's
   adb shell am force-stop $P; adb logcat -c; adb logcat -b crash -c
-  adb shell "mkdir -p /data/data/$P/files; echo '$*' > /data/data/$P/files/test_args.txt; chown -R \$(stat -c %u:%g /data/data/$P) /data/data/$P/files; restorecon -R /data/data/$P/files"
+  adb shell "mkdir -p /data/data/$P/files; printf %s '$*' > /data/data/$P/files/test_args.txt; chown -R \$(stat -c %u:%g /data/data/$P) /data/data/$P/files; restorecon -R /data/data/$P/files"
   adb shell am start -W -n $P/com.godot.game.GodotAppLauncher | tee -a out/start.txt | grep -q ok; T0=$SECONDS; }
 log() { adb logcat -d -s godot | sed 's/^.*godot *: //'; }
 wait_for() { for i in $(seq $(($2/2))); do log | grep -qE "$1" && return 0; [ -z "$(adb shell pidof $P)" ] && [ $i -gt 8 ] && { echo "the app is gone"; return 1; }; sleep 2; done; return 1; }
+on_screen() { for i in $(seq 90); do log | grep ' tell ' | tail -1 | grep -q "\"screen\":\"$1\"" && return 0; sleep 2; done; return 1; }
 picture() { adb exec-out screencap -p > out/$1.png; }
 press() { # the button with this text, where the game says it is
   local at=$(log | grep ' tell ' | tail -1 | python3 -c "import json,re,sys; b=json.loads(re.search(r'tell (\{.*\})', sys.stdin.read()).group(1))['buttons']; print(*next((v for k,v in b.items() if '$1' in k), []))")
@@ -44,8 +45,8 @@ for m in $MODES; do rm -f out/copy*.log; case $m in
     start --bot=tell --tell --language=ar; wait_for "tell .*home" ${FIRST:-1500}; ok $? "open: it starts and shows the first page after $((SECONDS-T0)) s"; sleep 3; picture open_1_home
     log | grep -iE "vulkan|opengl|device|measure|preset" | head -5 | tee -a out/result.txt
     press "افتح"; wait_for "tell .*lobby" 180; ok $? "open: a thumb on Create room opens one"; sleep 3; picture open_2_room
-    adb shell input keyevent 4; sleep 6; wait_for "tell .*home" 5; picture open_3_back
-    press "ادخل"; sleep 8; picture open_4_join; press "رجوع"; sleep 5; press "تدريب"; sleep 6; press "مستخبي"; sleep 30; picture open_5_practice
+    adb shell input keyevent 4; on_screen home; ok $? "open: the phone's Back leaves the room"; sleep 3; picture open_3_back
+    press "ادخل"; on_screen join; ok $? "open: Join room opens"; sleep 5; picture open_4_join; press "رجوع"; on_screen home; press "تدريب"; on_screen practice; press "مستخبي"; on_screen game; ok $? "open: practice begins"; sleep 25; picture open_5_practice
     W=$(adb shell wm size | tail -1 | grep -oE '[0-9]+x[0-9]+'); B=${W%x*}; A=${W#*x}
     adb shell input swipe $((A*2/10)) $((B*7/10)) $((A*2/10)) $((B*4/10)) 3500; sleep 3; picture open_6_walked; adb shell input swipe $((A*7/10)) $((B*3/10)) $((A*5/10)) $((B*3/10)) 600; sleep 3; picture open_7_looked
     adb shell input keyevent 3; sleep 6; adb shell am start -W -n $P/com.godot.game.GodotAppLauncher > /dev/null; sleep 12; picture open_8_back_from_home_screen; finish open ;;

@@ -14,7 +14,7 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	var words := Array(OS.get_cmdline_user_args())
 	if is_android and FileAccess.file_exists("user://test_args.txt"):     # the emulator test puts it there; an app has no command line
-		words.append_array(FileAccess.get_file_as_string("user://test_args.txt").split(" ", false))
+		words.append_array(FileAccess.get_file_as_string("user://test_args.txt").strip_edges().split(" ", false))
 	for a: String in words:
 		var parts := a.trim_prefix("--").split("=", true, 1)
 		_args[parts[0]] = parts[1] if parts.size() > 1 else "1"
