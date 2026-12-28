@@ -22,4 +22,4 @@ jobs:
             echo "::notice title=$p::$(cut -c1-230 out/$p.txt | head -c 3500 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
           done; exit $BAD
       - if: always()
-        run: rm -rf out/unzipped && .github/keep.sh windows
+        run: rm -rf out/unzipped && .github/keep.sh windows-${{ github.run_id }}
