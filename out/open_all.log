@@ -1,0 +1,292 @@
+12-28 21:14:57.414   794  1290 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:14:57.676   532  1899 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} from uid 0
+12-28 21:14:57.791   532   579 I ActivityManager: Start proc 3708:com.omar.estoghomaya/u0a145 for pre-top-activity {com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:14:58.104  3708  3708 V GraphicsEnvironment: ANGLE Developer option for 'com.omar.estoghomaya' set to: 'default'
+12-28 21:14:58.224  3708  3708 D GodotActivity: Launch intent Intent { flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher } with parameters []
+12-28 21:14:58.360  3708  3708 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-28 21:14:59.647  3708  3708 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:14:59.675  3708  3708 D vulkan  : searching for layers in '/data/app/~~uS9YKRLPLuZYnIL4zsxscA==/com.omar.estoghomaya-9Ix4cWPYQgekPeM57z9MWA==/lib/arm64'
+12-28 21:14:59.675  3708  3708 D vulkan  : searching for layers in '/data/app/~~uS9YKRLPLuZYnIL4zsxscA==/com.omar.estoghomaya-9Ix4cWPYQgekPeM57z9MWA==/base.apk!/lib/arm64-v8a'
+12-28 21:14:59.714  3708  3708 D Godot   : renderingDevice: vulkan (ProjectSettings)
+12-28 21:14:59.806  3708  3732 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:14:59.900  3708  3708 W VkThread: type=1400 audit(0.0:19): avc: denied { getattr } for path="/dev/pmsg0" dev="tmpfs" ino=455 scontext=u:r:untrusted_app:s0:c145,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permi
+12-28 21:14:59.993  3708  3732 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:00.177   532   567 W system_server: Failed to determine oat file name for dex location /data/app/~~uS9YKRLPLuZYnIL4zsxscA==/com.omar.estoghomaya-9Ix4cWPYQgekPeM57z9MWA==/base.apk: Dalvik cache directory does not exist
+12-28 21:15:00.179   532   567 I ActivityTaskManager: Displayed com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +2s521ms
+12-28 21:15:00.326   532   571 I WindowManager: Screen frozen for +4s12ms due to Window{6415f8f u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:15:01.092   532   940 I WindowManager: finishDrawing of orientation change: Window{6415f8f u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher} 182ms
+12-28 21:15:01.109   532   571 I WindowManager: Screen frozen for +527ms due to Window{6415f8f u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:15:01.204  2589  2606 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:01.204  2589  2606 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:01.382  3708  3752 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:01.384  3708  3752 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:15:01.396  3708  3752 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:15:01.398  3708  3752 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:15:01.398  3708  3752 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:15:01.423  3708  3752 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:15:01.423  3708  3752 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:15:01.428  3708  3752 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:15:01.439  3708  3752 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:15:01.439  3708  3752 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:15:01.439  3708  3752 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:15:01.467  3708  3752 I godot   : Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+12-28 21:15:02.649  2589  2606 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:02.649  2589  2606 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:03.016  3708  3741 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:03.024  3708  3742 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:03.030  3708  3743 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:04.494  3882  3929 I BugleRcsEngine: [57] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:04.513  3882  3936 I BugleRcsEngine: [64] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:04.520  3882  3929 I BugleRcsEngine: [57] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:04.584  3882  3928 I BugleRcsEngine: [56] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:04.601  3882  3935 I BugleRcsEngine: [63] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:04.606  3882  3935 I BugleRcsEngine: [63] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:04.627  3882  3929 I BugleRcsEngine: [57] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:04.640  2589  3905 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:04.676  3778  3899 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:15:04.676  3778  3899 I FA      : To enable faster debug mode event logging run:
+12-28 21:15:04.676  3778  3899 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.messaging
+12-28 21:15:04.819  2589  3905 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:04.822  2589  3905 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:05.379  2589  3870 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:05.379  2589  3870 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:05.604  2589  3870 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:06.347  2589  3870 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:06.347  2589  3870 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:06.734  3882  3990 I BugleRcsEngine: [73] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:06.751  3882  3937 I BugleRcsEngine: [65] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:06.755  3882  3993 I BugleRcsEngine: [75] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:06.789  3882  3990 I BugleRcsEngine: [73] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:06.792  3882  3935 I BugleRcsEngine: [63] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:06.798  3882  3935 I BugleRcsEngine: [63] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:06.846  3882  3990 I BugleRcsEngine: [73] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:07.687  2589  3870 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:07.687  2589  3870 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:08.444  1760  4005 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:08.445  1760  4005 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:08.476  1760  4016 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:08.476  1760  4016 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:08.552  2589  3870 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:08.552  2589  3870 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:16.263  3708  4158 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:16.518  3882  3928 I BugleRcsEngine: [56] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:16.528  3882  4182 I BugleRcsEngine: [83] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:16.545  3882  4185 I BugleRcsEngine: [86] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:16.551  3882  3895 I BugleRcsEngine: [36] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:16.556  3882  4182 I BugleRcsEngine: [83] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:16.633  3882  3895 I BugleRcsEngine: [36] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:16.668  3882  4182 I BugleRcsEngine: [83] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:16.968  3882  4201 I BugleRcsEngine: [91] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:16.976  3882  3937 I BugleRcsEngine: [65] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:16.977  3882  4207 I BugleRcsEngine: [94] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:16.992  3882  3896 I BugleRcsEngine: [37] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:17.011  3882  4201 I BugleRcsEngine: [91] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:17.051  3882  4201 I BugleRcsEngine: [91] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:15:17.525  4230  4230 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:17.525  4230  4230 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:17.687  4230  4273 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:15:17.687  4230  4273 I FA      : To enable faster debug mode event logging run:
+12-28 21:15:17.687  4230  4273 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.youtube.music
+12-28 21:15:17.705  4230  4313 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-28 21:15:18.049  2589  3804 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:18.050  2589  3804 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:18.840  4550  4567 I GAv4    : Google Analytics 19.6.77 is starting up. To enable debug logging on a device run:
+12-28 21:15:18.840  4550  4567 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-28 21:15:19.172  2589  3804 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:19.199  4579  4579 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:19.200  4579  4579 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:19.757   532  1882 W system_server: Failed to determine oat file name for dex location /data/app/~~uS9YKRLPLuZYnIL4zsxscA==/com.omar.estoghomaya-9Ix4cWPYQgekPeM57z9MWA==/base.apk: Dalvik cache directory does not exist
+12-28 21:15:19.758   532   567 I ActivityTaskManager: Fully drawn com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +22s107ms
+12-28 21:15:19.931  4689  4689 D NetworkSecurityConfig: Using Network Security Config from resource 0_resource_name_obfuscated debugBuild: false
+12-28 21:15:19.932  4689  4689 D NetworkSecurityConfig: Using Network Security Config from resource 0_resource_name_obfuscated debugBuild: false
+12-28 21:15:20.232  3708  4736 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:29.407  2589  4892 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:30.655  1256  4605 W libc    : Access denied finding property "ro.hardware.chipname"
+12-28 21:15:30.669  1256  4605 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:32.188  1256  4604 I PeopleInitIntentOp: Not initializing debuggability [CONTEXT service_id=5 ]
+12-28 21:15:32.222  4972  4972 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:32.224  4972  4972 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:32.397  2589  4892 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:32.398  2589  4892 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:32.906  4972  5020 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-28 21:15:33.596  5085  5107 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:34.330  2589  3804 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:34.330  2589  3804 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:34.663  4972  5127 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:15:34.663  4972  5127 I FA      : To enable faster debug mode event logging run:
+12-28 21:15:34.663  4972  5127 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.youtube
+12-28 21:15:34.830  5199  5228 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:15:35.484  2589  3804 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:35.484  2589  3804 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:35.551  5255  5273 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-28 21:15:36.452  5085  5107 V SettingsSearchProvider: com.android.settings.development.WirelessDebuggingFragment$2@34055de tried to add an empty non-indexable key
+12-28 21:15:36.633   532   939 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.packageinstall
+12-28 21:15:36.641   532   578 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.gms/.games.chi
+12-28 21:15:36.641   532   578 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chim
+12-28 21:15:36.641   532   578 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.G
+12-28 21:15:36.641   532   578 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.omar.estoghomaya flg=0x4000010 (has extras) } to com.google.android.googlequicksea
+12-28 21:15:37.400  5085  5107 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:37.402  5085  5107 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:37.437  1256  4786 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-28 21:15:37.437  1256  4786 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-28 21:15:37.437  1256  4786 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-28 21:15:37.561  5085  5107 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:37.563  5085  5107 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:37.563  5085  5107 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:37.575  5085  5107 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:37.719  1256  3251 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-28 21:15:37.719  1256  3251 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-28 21:15:37.719  1256  3251 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-28 21:15:39.105  5366  5366 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:39.106  5366  5366 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:42.572  5085  5396 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:42.573  5085  5396 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:42.600  5085  5396 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:44.111  1256  2705 I GmsDebugLogger: [79] COMMIT_TIMEOUT
+12-28 21:15:44.127  1256  2705 I GmsDebugLogger: [52] 
+12-28 21:15:44.266  1256  2705 I GmsDebugLogger: [83] 1 []
+12-28 21:15:44.360  5460  5479 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-28 21:15:47.816  5503  5503 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:47.817  5503  5503 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:15:48.315  5503  5578 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-28 21:15:49.323  5503  5558 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:15:49.323  5503  5558 I FA      : To enable faster debug mode event logging run:
+12-28 21:15:49.323  5503  5558 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.youtube.music
+12-28 21:16:05.717     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-28 21:16:05.743     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-28 21:16:05.751     0     0 I init    : starting service 'exec 20 (/system/bin/lmkd --reinit)'...
+12-28 21:16:05.599   180   180 I lowmemorykiller: lmkd data connection established
+12-28 21:16:05.650   180   180 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-28 21:16:05.650   180   180 I lowmemorykiller: Properties reinitilized
+12-28 21:16:05.651  5791  5791 I lowmemorykiller: lmkd updated properties successfully
+12-28 21:16:05.651   180   180 I lowmemorykiller: lmkd data connection dropped
+12-28 21:16:05.651   180   180 I lowmemorykiller: closing lmkd data connection
+12-28 21:16:05.877     0     0 I init    : Service 'exec 20 (/system/bin/lmkd --reinit)' (pid 5791) exited with status 0 oneshot service took 0.111000 seconds in background
+12-28 21:16:05.898     0     0 I init    : Sending signal 9 to service 'exec 20 (/system/bin/lmkd --reinit)' (pid 5791) process group...
+12-28 21:16:08.660  5850  5850 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:16:08.660  5850  5850 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:16:08.981  5850  5874 I GAv4    : Google Analytics 212.4.12 is starting up. To enable debug logging on a device run:
+12-28 21:16:08.981  5850  5874 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-28 21:16:10.551  1256  2629 I GmsDebugLogger: [78] 
+12-28 21:16:11.205  1256  2629 I GmsDebugLogger: [73] 1801
+12-28 21:16:11.213  1256  2629 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:224312102100800]
+12-28 21:16:12.388  1256  2629 I GmsDebugLogger: [46] container:2250149190800
+12-28 21:16:12.540  1256  2629 I GmsDebugLogger: [83] 1 [maps_core]
+12-28 21:16:12.709  1256  5935 I GmsDebugLogger: [73] 1801
+12-28 21:16:12.711  1256  5935 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:224312102100800]
+12-28 21:16:12.720  1256  5935 I GmsDebugLogger: [83] 1 [maps_core]
+12-28 21:16:13.823   532  1883 I RescueParty: Starting to observe: [android], updated namespace: lmkd_native
+12-28 21:16:14.099     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-28 21:16:14.106     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-28 21:16:14.114     0     0 I init    : starting service 'exec 21 (/system/bin/lmkd --reinit)'...
+12-28 21:16:13.910   180   180 I lowmemorykiller: lmkd data connection established
+12-28 21:16:13.942   180   180 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-28 21:16:13.942   180   180 I lowmemorykiller: Properties reinitilized
+12-28 21:16:13.946  5986  5986 I lowmemorykiller: lmkd updated properties successfully
+12-28 21:16:13.949   180   180 I lowmemorykiller: lmkd data connection dropped
+12-28 21:16:13.949   180   180 I lowmemorykiller: closing lmkd data connection
+12-28 21:16:14.173     0     0 I init    : Service 'exec 21 (/system/bin/lmkd --reinit)' (pid 5986) exited with status 0 oneshot service took 0.052000 seconds in background
+12-28 21:16:14.196     0     0 I init    : Sending signal 9 to service 'exec 21 (/system/bin/lmkd --reinit)' (pid 5986) process group...
+12-28 21:16:19.695  1256  2629 I GmsDebugLogger: [53] +vision.ocr:-1
+12-28 21:16:20.101  1256  2629 I GmsDebugLogger: [73] 1801
+12-28 21:16:20.160  1256  2629 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:16:20.550  1256  2629 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:16:26.721  5439  6155 I BugleRcsEngine: [69] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:16:26.988  6001  6164 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:16:26.988  6001  6164 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:16:28.206  6179  6179 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:16:28.206  6179  6179 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:16:28.996  6179  6222 E GEL_DELAYED_EVENT_DEBUG: Failed delayed event dispatch, no dispatchers.
+12-28 21:16:30.685  6179  6276 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:16:30.686  6179  6276 I FA      : To enable faster debug mode event logging run:
+12-28 21:16:30.686  6179  6276 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.youtube
+12-28 21:16:37.191  5439  6148 I BugleRcsEngine: [64] alsz.d: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:16:40.276  1113  5995 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.chimera_debug [CONTEXT service_id=204 ]
+12-28 21:16:40.276  1113  5995 W PhenotypeConfigurationU: bqxl: No package exists for config package: com.google.android.gms.chimera_debug
+12-28 21:16:41.424  1256  5937 I GmsDebugLogger: [46] container:2250149190800
+12-28 21:16:42.181   532   940 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 280799ms for start-requested
+12-28 21:16:42.450  6424  6424 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:16:42.454  6424  6424 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:16:42.486  6439  6439 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:16:42.487  6439  6439 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:16:44.543  6439  6512 I GmsDebugLogger: [73] 1801
+12-28 21:16:44.638  6439  6512 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:16:44.650  6439  6512 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:16:44.822  6439  6511 I GmsDebugLogger: [73] 1801
+12-28 21:16:44.826  6439  6511 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:16:44.832  6439  6511 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:16:49.686  6439  6510 I GmsDebugLogger: [73] 1801
+12-28 21:16:49.700  6439  6510 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:16:49.713  6439  6510 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:16:50.116  6439  6518 I GmsDebugLogger: [76] 
+12-28 21:16:50.161  6439  6641 I GmsDebugLogger: [101] +mlkit.ocr.common:1
+12-28 21:16:50.777  6439  6508 I GmsDebugLogger: [73] 1801
+12-28 21:16:50.788  6439  6508 I GmsDebugLogger: [30] [MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:16:51.293  6439  6508 I GmsDebugLogger: [83] 1 [mlkit.ocr.common]
+12-28 21:16:51.843  6439  6641 I GmsDebugLogger: [73] 1801
+12-28 21:16:51.860  6439  6641 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:16:51.861  6439  6641 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:16:53.641  2589  3901 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:16:53.641  2589  3901 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:16:57.848  6439  6663 I GmsDebugLogger: [53] +tflite_dynamite:-1
+12-28 21:16:58.011  6439  6663 I GmsDebugLogger: [73] 1801
+12-28 21:16:58.013  6439  6663 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:16:58.158  6439  6663 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-28 21:17:02.041  6439  6663 I GmsDebugLogger: [73] 1801
+12-28 21:17:02.056  6439  6663 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:17:02.058  6439  6663 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:17:20.313  6439  6656 I GmsDebugLogger: [73] 1801
+12-28 21:17:20.329  6439  6656 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[MapsCoreDynamite.integ:224312102100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:17:25.027  6439  6839 I GmsDebugLogger: [73] 1801
+12-28 21:17:25.035  6439  6839 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:17:25.043  6439  6839 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:17:27.890  6439  6909 I GmsDebugLogger: [73] 1801
+12-28 21:17:27.915  6439  6909 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:17:27.945  6439  6909 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:17:27.979  6439  6539 I GmsDebugLogger: [76] 
+12-28 21:17:28.253  6439  6909 I GmsDebugLogger: [73] 1801
+12-28 21:17:28.263  6439  6909 I GmsDebugLogger: [30] [MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:17:28.270  6439  6909 I GmsDebugLogger: [83] 1 [mlkit.ocr.common]
+12-28 21:17:38.034  6439  6976 I GmsDebugLogger: [73] 1801
+12-28 21:17:38.043  6439  6976 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:17:38.072  6439  6976 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:18:13.231  6439  7055 I GmsDebugLogger: [73] 1801
+12-28 21:18:13.232  6439  7055 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:18:13.234  6439  7055 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:18:34.697  2589  2606 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:18:34.697  2589  2606 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:19:23.364  6439  7226 I GmsDebugLogger: [73] 1801
+12-28 21:19:23.368  6439  7226 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:19:23.370  6439  7226 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:19:24.733   532   565 I RescueParty: Starting to observe: [android], updated namespace: lmkd_native
+12-28 21:19:24.991     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-28 21:19:25.006     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-28 21:19:25.015     0     0 I init    : starting service 'exec 22 (/system/bin/lmkd --reinit)'...
+12-28 21:19:24.814   180   180 I lowmemorykiller: lmkd data connection established
+12-28 21:19:24.847   180   180 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-28 21:19:24.847   180   180 I lowmemorykiller: Properties reinitilized
+12-28 21:19:24.847  7238  7238 I lowmemorykiller: lmkd updated properties successfully
+12-28 21:19:24.847   180   180 I lowmemorykiller: lmkd data connection dropped
+12-28 21:19:24.847   180   180 I lowmemorykiller: closing lmkd data connection
+12-28 21:19:25.073     0     0 I init    : Service 'exec 22 (/system/bin/lmkd --reinit)' (pid 7238) exited with status 0 oneshot service took 0.045000 seconds in background
+12-28 21:19:25.089     0     0 I init    : Sending signal 9 to service 'exec 22 (/system/bin/lmkd --reinit)' (pid 7238) process group...
+12-28 21:19:53.931  7297  7298 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:21:11.712  7486  7487 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:21:23.484  7505  7506 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:21:33.089  7515  7516 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:21:43.740  6439  7544 I GmsDebugLogger: [73] 1801
+12-28 21:21:43.748  6439  7544 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:21:43.757  6439  7544 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:21:43.935  2589  2606 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:21:43.936  2589  2606 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:21:45.378  7561  7561 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:21:45.378  7561  7561 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:22:16.794  7606  7607 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:22:24.079  7620  7621 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:22:28.415  7629  7630 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:22:31.600   532  7644 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:22:31.887   794  1290 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:22:34.924   532   635 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} from uid 0
+12-28 21:22:35.340   532   567 W system_server: Failed to determine oat file name for dex location /data/app/~~uS9YKRLPLuZYnIL4zsxscA==/com.omar.estoghomaya-9Ix4cWPYQgekPeM57z9MWA==/base.apk: Dalvik cache directory does not exist
+12-28 21:22:47.664  7660  7661 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:22:48.060  3708  7666 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
