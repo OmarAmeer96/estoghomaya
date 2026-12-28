@@ -18,7 +18,7 @@ Read this first when starting again. Then GAME.md (what to build) and DECISIONS.
    - Android 14 emulator: the untouched APK opens, room, join page, Back, practice, home button. Whole rounds with Windows and computer copies, hosting and joining, ran with the same APK whose engine file was swapped for Godot's x86 one, because ARM code is too slow there.
 
 ## Next
-- Nothing open. A new version: raise `version/name` and `version/code` in `export_presets.cfg` and `config/version`, then Build, both tests, `tools/make_signature.sh`, Release.
+- Nothing open. A new version: raise `config/version` in `project.godot` and `version/code` in `export_presets.cfg`, then Build, both tests, `tools/make_signature.sh`, Release.
 
 ## Known to be weaker than GAME.md asks
 - Never run on a real phone or a real graphics card: frame rates, heat, touch feel, vibration and Wi-Fi reach are untested.
