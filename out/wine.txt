@@ -1,0 +1,18 @@
+Unable to find image 'debian:trixie' locally
+trixie: Pulling from library/debian
+b0a8c25fcc4a: Pulling fs layer
+b0a8c25fcc4a: Verifying Checksum
+b0a8c25fcc4a: Download complete
+b0a8c25fcc4a: Pull complete
+Digest: sha256:db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c
+Status: Downloaded newer image for debian:trixie
+it looks like wine32 is missing, you should install it.
+multiarch needs to be enabled first.  as root, please
+execute "dpkg --add-architecture i386 && apt-get update &&
+apt-get install wine32:i386"
+wine-10.0 (Debian 10.0~repack-6)
+booted
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.9 s
+BOT  3.3 tell {"buttons":{"@Button@675":[4,29],"@Button@676":[7,29],"@Button@677":[10,29],"@Button@678":[12,29],"@Button@679":[15,29],"@Button@680":[17,29],"@Button@681":[20,29],"@Button@682":[22,29],"Create room":[13,33],"How to play":[15,44],"Join room":[13,37],"Practice":[14,41],"Quit":[21,44],"Settings":[7,44]},"screen":"home"}
