@@ -1,0 +1,16 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1018096856}
+  ok      it opens, first page after 76 s
+         ERROR: Required Vulkan instance extension VK_KHR_surface not found.
+         D3D12 12_0 - Forward+ - Using Device #0: Microsoft - Microsoft Basic Render Driver
+         WARNING: Your video card drivers seem not to support Vulkan, switching to Direct3D 12.
+  ok      it fills the 1024 x 768 screen
+  ok      there is a button افتح
+  ok      a click on Create room opens a room
+  ok      a second player gets in by the code
+  ok      there is a button ابدأ
+  ok      a click on Start begins the round
+  ok      F11 makes a window (-8, -31, 1032, 728)
+  ok      it still runs
+  ok      no errors in open.log
+  ok      no errors in open_guest.log
+0 failed
