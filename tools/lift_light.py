@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """A little cool light everywhere after a bake, so that the darkest corner stays readable: the same for the light map and for the
-probes that light objects and players. Once after every bake: lift_light.py assets/shop/pc/light 0.012     (needs OpenEXR, numpy)"""
+probes that light objects and players. Once after every bake: lift_light.py assets/shop/pc/light 0.026     (needs OpenEXR, numpy)"""
 import re, sys
 import numpy as np, OpenEXR
 name, much = sys.argv[1], float(sys.argv[2]) * np.array([.92, .97, 1.08])

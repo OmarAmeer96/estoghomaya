@@ -13,7 +13,7 @@ def flour(a):
 def sugar(a):
     a.rect(-a.w / 2, 0, a.w, 1, "#f4f1ea"); a.rect(-a.w / 2, .2, a.w, .5, "#2b6cb0"); a.rays(0, .45, .24, 16, "#3f86cd", .02); a.text(0, .38, "سكر", "Lalezar", .17, "#fff"); a.text(0, .56, "الغيطان", "Rakkas", .13, "#ffd84d"); a.text(0, .8, "SUGAR 1 KG", "Oswald", .055, "#2b6cb0")
 def coffee(a):
-    a.rect(-a.w / 2, 0, a.w, 1, "#4a2417"); a.border(.04, .06, "#c79a4b", "#4a2417"); a.border(.9, .06, "#c79a4b", "#4a2417"); a.oval(0, .42, .19, .19, "#c79a4b"); a.oval(0, .42, .175, .175, "#f1e2c3"); a.oval(0, .43, .08, .06, "#4a2417"); a.line([(-.03, .33), (.02, .29), (-.02, .25)], "#4a2417", .01); a.text(0, .7, "بن الفجر", "ArefRuqaa-Bold", .12, "#f1e2c3", maxw=a.w * .85); a.text(0, .82, "EL-FAGR COFFEE", "AbrilFatface", .035, "#c79a4b")
+    a.rect(-a.w / 2, 0, a.w, 1, "#4a2417"); a.border(.04, .06, "#c79a4b", "#4a2417"); a.border(.9, .06, "#c79a4b", "#4a2417"); a.oval(0, .42, .19, .19, "#c79a4b"); a.oval(0, .42, .175, .175, "#f1e2c3"); a.oval(0, .43, .08, .06, "#4a2417"); [a.line([(x + .012 * math.sin(t * .9), .355 - .011 * t) for t in range(9)], "#4a2417", .008) for x in (-.04, 0, .04)]; a.text(0, .7, "بن الفجر", "ArefRuqaa-Bold", .12, "#f1e2c3", maxw=a.w * .85); a.text(0, .82, "EL-FAGR COFFEE", "AbrilFatface", .035, "#c79a4b")
 def oil(a):
     a.rect(-a.w / 2, 0, a.w, 1, "#d8a21e"); a.rect(-a.w / 2, .3, a.w, .5, "#f7f2df"); a.band(.3, .02, "#1f7a3a"); a.band(.78, .02, "#1f7a3a"); a.oval(0, .43, .1, .1, "#f0b91f"); a.rays(0, .43, .14, 14, "#f0b91f", .09); a.oval(0, .43, .055, .055, "#6b3b12"); a.text(0, .61, "زيت دوّار", "Lalezar", .1, "#1f7a3a", maxw=a.w * .8); a.text(0, .71, "DAWWAR OIL", "Oswald", .04, "#a8322b"); a.rect(-a.w / 2, 0, a.w, .12, "#a8322b")
 def jam(a):

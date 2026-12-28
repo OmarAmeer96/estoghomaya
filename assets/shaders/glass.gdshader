@@ -9,8 +9,8 @@ void fragment() {
 	vec3 g = texture(grunge, UV * 1.7).rgb;
 	float mark = smoothstep(0.16, 0.5, g.b) * 0.10 + smoothstep(0.35, 0.7, g.r) * 0.05;
 	ALBEDO = tint * mix(0.35, 0.9, mark * 4.0);
-	ALPHA = clamp(body + f * 0.55 + mark, 0.0, 0.9);
-	ROUGHNESS = 0.04 + mark * 2.0;
-	SPECULAR = 0.7;
+	ALPHA = clamp(body + f * 0.7 + mark, 0.0, 0.9);
+	ROUGHNESS = 0.04 + mark * 1.4;
+	SPECULAR = 0.95;
 	METALLIC = 0.0;
 }

@@ -50,7 +50,7 @@ def one(n):
             g = Image.open(r).convert("L") if r else Image.new("L", (256, 256), 190); im = Image.merge("RGB", (Image.new("L", g.size, 255), g, Image.new("L", g.size, 0)))
         elif not src: im = Image.new("RGB", (64, 64), (128, 128, 255))
         else: im = Image.open(src).convert("RGB")
-        if n == "CashRegister_01" and k == "diff": im = our_register(im)
+        if n == "CashRegister_01" and k == "diff": im = our_register(im).point(lambda v: int(v * .8))      # its white side burnt out in the evening sun
         for q, s in (("pc", pc), ("phone", arm if k == "arm" else phone)):
             out = f"{ROOT}/assets/{folder}/{q}/{n}_{k}.jpg"; os.makedirs(os.path.dirname(out), exist_ok=True); s = min(s, im.width)
             (im if im.width == s else im.resize((s, s), Image.LANCZOS)).save(out, quality=(88 if s > 2048 else 93), subsampling=0 if k != "diff" else 2)

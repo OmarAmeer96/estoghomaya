@@ -234,18 +234,21 @@ def fridge():
     solid(cx - .1, h / 2, cz, w + .5, h, d, kind="metal"); plank("furniture", 20.2, h, 10.6, 3.6, 2.3, 3.2, "pine", .08, .1); spot(18.7, h, 7.3, -1.5, SMALL, 5); spot(20.8, h, 7.4, -1.4, MEDIUM, 5); PLAN["marks"]["fridge"] = [x0 + .5, 9.2, cz]
 def open_sack(x, z, r, h, colour, bean):
     """An open burlap sack, its rim rolled down, full of beans, lentils or rice."""
-    n, k = (40, 14) if Q == "pc" else (18, 6); V, Fa, U = [], [], []; sd = R.random() * 90; prof = [(r * .86, 0), (r * 1.02, h * .12), (r * 1.06, h * .4), (r * 1.0, h * .75), (r * .99, h * .93), (r * 1.02, h), (r * 1.10, h * .97), (r * 1.13, h * .88), (r * 1.09, h * .80)]
+    n, k = (40, 14) if Q == "pc" else (32, 6); V, Fa, U = [], [], []; sd = R.random() * 90; prof = [(r * .86, 0), (r * 1.02, h * .12), (r * 1.06, h * .4), (r * 1.0, h * .75), (r * .99, h * .93), (r * 1.02, h), (r * 1.10, h * .97), (r * 1.13, h * .88), (r * 1.09, h * .80)]
     for j, (q, y) in enumerate(prof):
         for i in range(n + 1): a = i % n / n * math.tau; w = 1 + .05 * noise.noise(Vector((math.cos(a) * 2 + sd, math.sin(a) * 2, y * .9))) + .025 * math.sin(a * 9 + sd) * (y / h); V.append((q * w * math.cos(a), q * w * math.sin(a), y + .06 * noise.noise(Vector((a * 2, sd, y))) * (y > 0)))
     for j in range(len(prof) - 1):
         for i in range(n): t = [(j, i), (j, i + 1), (j + 1, i + 1), (j + 1, i)]; Fa.append([a * (n + 1) + b for a, b in t]); U += [(b / n * r * math.tau / 2.74, a * h / 8 / 2.74) for a, b in t]
-    o = obj("sack", V, Fa, U, ["hessian_380"], None, 180); weld(o); shade(o, 80); part(at(o, x, 0, z), "furniture"); V, Fa, C, U = [], [], [], []; N = 2600 if Q == "pc" else 760; big = bean if Q == "pc" else bean * 1.75; rr = random.Random(int(sd * 9))
+    o = obj("sack", V, Fa, U, ["hessian_380"], None, 180); weld(o); shade(o, 80); part(at(o, x, 0, z), "furniture"); V, Fa, C, U = [], [], [], []; N = 2600 if Q == "pc" else 1500; big = bean if Q == "pc" else bean * 1.45; rr = random.Random(int(sd * 9))
     top = lambda q: h * .90 + .24 * r * (1 - (q / r) ** 2) + .02
     m = 24; V += [(0, 0, top(0) - big * .4)] + [(r * .94 * math.cos(i / m * math.tau), r * .94 * math.sin(i / m * math.tau), h * .90 - big * .4) for i in range(m)]
     for i in range(m): Fa.append([0, 1 + i, 1 + (i + 1) % m]); C += [(*[c * .5 for c in colour], 1)] * 3; U += [(0, 0)] * 3
     ico = [Vector(v) for v in ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1))]; fc = [(0, 2, 4), (2, 1, 4), (1, 3, 4), (3, 0, 4), (2, 0, 5), (1, 2, 5), (3, 1, 5), (0, 3, 5)]
     for i in range(N):
-        q = r * .91 * math.sqrt((i + .5) / N); a = i * 2.39996; rot = Matrix.Rotation(rr.random() * 6, 3, Vector((rr.random() - .5, rr.random() - .5, rr.random()))); b = len(V); s = big * rr.uniform(.8, 1.2); c = [min(1, v * rr.uniform(.72, 1.22)) for v in colour]
+        q = r * (.91 if Q == "pc" else .87) * math.sqrt((i + .5) / N); a = i * 2.39996
+        # On the phone a bean is only its upper half, so it may lean a little but never show its open side.
+        rot = Matrix.Rotation(rr.random() * 6, 3, Vector((rr.random() - .5, rr.random() - .5, rr.random()))) if Q == "pc" else Matrix.Rotation(rr.uniform(-.3, .3), 3, "X") @ Matrix.Rotation(rr.random() * 6.3, 3, "Z")
+        b = len(V); s = big * rr.uniform(.8, 1.2); w = [rr.uniform(.72, 1.22) for _ in range(3)]; c = [min(1, v * w[0] * (1 + .15 * (t - 1))) for v, t in zip(colour, w)]
         V += [rot @ Vector((v.x * s, v.y * s * .72, v.z * s * .55)) + Vector((q * math.cos(a), q * math.sin(a), top(q) + rr.uniform(-.02, .03))) for v in ico]
         for f in fc[:4] + (fc[4:] if Q == "pc" else []): Fa.append([b + g for g in f]); C += [(*c, 1)] * 3; U += [(0, 0)] * 3
     bo = obj("beans", V, Fa, U, ["beans"], None, 180, C); weld(bo, 1e-4); shade(bo, 180); part(at(bo, x, 0, z), "beans_%d" % int(abs(x))); solid(x, h / 2, z, r * 1.8, h, r * 1.8, kind="sack")
@@ -282,7 +285,7 @@ def furnish():
     for y in (3.3, 9.6, 14.8, 20.3): bracket(W - 1.35, y, 4.1, 2.7, 2.3, "right")
     scan("wooden_crate_02", -19.9, 0, 14.4, .06, .62, None, 1500); scan("wooden_crate_01", -20.1, 2.82, 14.7, 1.62, .72, None, 1500, hit=2.35); solid(-21.95, 1.45, 14.4, 1.1, 2.9, 7.2); ladder(1.2, -9.7, math.pi / 2 - .12)
     counter(); fridge(); lamp_and_fan(); window_bars(); robots_box()
-    open_sack(-14.6, -10.9, 1.75, 3.1, (.80, .33, .10), .085); open_sack(-10.9, -11.4, 1.6, 2.8, (.33, .16, .08), .15); open_sack(-7.4, -10.6, 1.65, 2.9, (.86, .80, .66), .08)
+    open_sack(-14.6, -10.9, 1.75, 3.1, (.84, .47, .25), .085); open_sack(-10.9, -11.4, 1.6, 2.8, (.50, .29, .19), .15); open_sack(-7.4, -10.6, 1.65, 2.9, (.86, .80, .66), .08)
     scan("wicker_basket_01", 8.0, 0, 9.5, .3, 1.1, 9000, 1600); scan("wooden_bucket_02", -8.2, 0, 13.6, .3, .72, None, 1500); scan("wooden_broom", 7.2, 0, B + .75, 0, 1, None, 1200, hit=False)
     scan("metal_jug", 15.6, 0, 8.6, .5, 1.6, None, 1000, kind="metal"); scan("plastic_crate_02", -13.4, 0, 14.6, .2, .95, None, 1700)
     # the store
