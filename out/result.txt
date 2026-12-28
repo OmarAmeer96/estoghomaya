@@ -1,0 +1,1 @@
+RESULT same android medium: OK   (20 places, largest difference beyond the usual noise 0.008 of 255)
