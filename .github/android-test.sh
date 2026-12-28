@@ -17,9 +17,10 @@ for i in 1 2 3 4 5; do adb install $APK 2>&1 | tail -1 | tee out/install.txt; gr
 adb shell settings put secure immersive_mode_confirmations confirmed
 adb shell settings put system accelerometer_rotation 0
 adb shell wm size ${SIZE:-720x1600}; adb shell wm density 280
-echo "auth $(cat ~/.emulator_console_auth_token)
-redir add udp:47770:47770
-quit" | timeout 10 nc localhost 5554 > out/redir.txt      # so computers outside the emulator reach a room inside it
+inside() { # add: computers outside the emulator reach a room inside it. del: the same port is free for a room on this computer
+  echo "auth $(cat ~/.emulator_console_auth_token)
+redir $1 udp:47770${2:+:47770}
+quit" | timeout 10 nc localhost 5554 >> out/redir.txt; }
 start() { # words for the test, or nothing for a start like anybody's
   adb shell am force-stop $P; adb logcat -c; adb logcat -b crash -c
   adb shell "mkdir -p /data/data/$P/files; echo '$*' > /data/data/$P/files/test_args.txt; chown -R \$(stat -c %u:%g /data/data/$P) /data/data/$P/files; restorecon -R /data/data/$P/files"
@@ -49,16 +50,16 @@ for m in $MODES; do rm -f out/copy*.log; case $m in
     adb shell input swipe $((A*2/10)) $((B*7/10)) $((A*2/10)) $((B*4/10)) 3500; sleep 3; picture open_6_walked; adb shell input swipe $((A*7/10)) $((B*3/10)) $((A*5/10)) $((B*3/10)) 600; sleep 3; picture open_7_looked
     adb shell input keyevent 3; sleep 6; adb shell am start -W -n $P/com.godot.game.GodotAppLauncher > /dev/null; sleep 12; picture open_8_back_from_home_screen; finish open ;;
   hosts)
-    start --bot=play --host --players=4 --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; wait_for " code " ${FIRST:-1500}; ok $? "hosts: the phone opens a room"
+    inside add 1; start --bot=play --host --players=4 --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; wait_for " code " ${FIRST:-1500}; ok $? "hosts: the phone opens a room"
     copies 3 --join=127.0.0.1 --rounds=2; for i in $(seq 120); do sleep 10; [ $i = 8 ] && picture hosts_playing; log | grep -q "round 2 done" && break; done; sleep 5; picture hosts_end; log > out/hosts.log; rounds hosts 2 4; pkill -f "headless --main-pack"; pkill -f Estoghomaya.exe; finish hosts ended ;;
   joins)
-    copies 1 --host --players=4 --rounds=2 --address=10.0.2.2 --start_after=5; mv out/copy1.log out/copy0.log 2>/dev/null; sleep 6; copies 2 --join=127.0.0.1 --rounds=2
+    inside del; copies 1 --host --players=4 --rounds=2 --address=10.0.2.2 --start_after=5; mv out/copy1.log out/copy0.log 2>/dev/null; sleep 6; copies 2 --join=127.0.0.1 --rounds=2
     start --bot=play --join=10.0.2.2 --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; for i in $(seq 180); do sleep 10; [ $i = 14 ] && picture joins_playing; log | grep -q "round 2 done" && break; done; sleep 4; picture joins_end; log > out/joins.log; rounds joins 2 4; pkill -f "headless --main-pack"; pkill -f Estoghomaya.exe; finish joins ended ;;
   winhosts)  # Windows opens the room; the phone and two computers join it
-    windows --host --players=4 --rounds=2 --linger=9 --address=10.0.2.2; for i in $(seq 40); do grep -q " code " out/copy9.log 2>/dev/null && break; sleep 1; done; grep -q " code " out/copy9.log; ok $? "winhosts: the Windows program opens a room"; copies 2 --join=127.0.0.1 --rounds=2
+    inside del; windows --host --players=4 --rounds=2 --linger=9 --address=10.0.2.2; for i in $(seq 40); do grep -q " code " out/copy9.log 2>/dev/null && break; sleep 1; done; grep -q " code " out/copy9.log; ok $? "winhosts: the Windows program opens a room"; copies 2 --join=127.0.0.1 --rounds=2
     start --bot=play --join=10.0.2.2 --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; for i in $(seq 250); do sleep 8; log | grep -q "round 2 done" && break; done; sleep 4; log > out/winhosts.log; rounds winhosts 2 4; pkill -f "headless --main-pack"; pkill -f Estoghomaya.exe; finish winhosts ended ;;
   winjoins)  # the phone opens the room; Windows and two computers join it
-    start --bot=play --host --players=4 --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; wait_for " code " ${FIRST:-1500}; ok $? "winjoins: the phone opens a room"
+    inside add 1; start --bot=play --host --players=4 --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; wait_for " code " ${FIRST:-1500}; ok $? "winjoins: the phone opens a room"
     windows --join=127.0.0.1 --rounds=2; copies 2 --join=127.0.0.1 --rounds=2; for i in $(seq 250); do sleep 8; [ $i = 7 ] && picture winjoins_playing; log | grep -q "round 2 done" && break; done; sleep 4; picture winjoins_end; log > out/winjoins.log; rounds winjoins 2 4; pkill -f "headless --main-pack"; pkill -f Estoghomaya.exe; finish winjoins ended ;;
 esac; done
 adb emu kill; rm -f out/emulator.log; for f in out/*.png; do python3 -c "import sys;from PIL import Image;i=Image.open(sys.argv[1]).convert('RGB');i.save(sys.argv[1][:-3]+'jpg',quality=88)" $f; rm -f $f; done
