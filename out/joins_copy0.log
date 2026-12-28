@@ -1,0 +1,45 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.2 s
+[net] hosting at 10.1.0.17, code 455363
+BOT Copy0 1.7 code 455363 at 10.1.0.17
+BOT Copy0 47.1 starts with 4
+BOT Copy0 54.0 role hider seed 315494 first (18.85, 17.5, -7.94)
+BOT Copy0 54.4 event {"changes":2,"hits_left":3,"id":1,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy0 57.6 event {"changes":2,"hits_left":3,"id":683947542,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Copy0 61.4 event {"changes":2,"hits_left":3,"id":683947542,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 62.9 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 68.3 event {"changes":2,"hits_left":3,"id":1931365941,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy0 71.0 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy0 76.6 locked as oil_tin at (-8.51, 2.67, 2.23)
+BOT Copy0 83.7 event {"what":"hunt"}
+BOT Copy0 86.5 event {"id":683947542,"next":32.4000000000001,"own":true,"what":"whistle","whistles":2}
+BOT Copy0 88.1 event {"id":683947542,"next":30.7666666666669,"own":true,"what":"whistle","whistles":1}
+BOT Copy0 91.3 event {"id":1,"next":27.7333333333337,"own":true,"what":"whistle","whistles":2}
+BOT Copy0 92.4 event {"by":69965456,"id":1931365941,"watch":false,"what":"found"}
+BOT Copy0 93.5 event {"id":1,"next":25.4666666666672,"own":true,"what":"whistle","whistles":1}
+BOT Copy0 95.0 event {"id":683947542,"next":24.1833333333339,"own":true,"what":"whistle","whistles":0}
+BOT Copy0 95.6 event {"id":1931365941,"what":"back"}
+BOT Copy0 96.5 event {"by":69965456,"id":683947542,"watch":false,"what":"found"}
+BOT Copy0 96.5 event {"by":1931365941,"hits_left":2,"id":1,"what":"hit"}
+BOT Copy0 97.0 event {"by":1931365941,"hits_left":1,"id":1,"what":"hit"}
+BOT Copy0 97.4 event {"by":1931365941,"id":1,"watch":false,"what":"found"}
+BOT Copy0 97.4 event {"places":{"1":{"at":"(-8.509438, 2.672271, 2.234314)","found":true,"kind":"oil_tin","look":0,"yaw":2.41600568021921},"683947542":{"at":"(-6.672, 2.662, 4.89)","found":true,"kind":"wooden_stool","look":0,"yaw":-1.44112305600477},"1931365941":{"at":"(-6.46, -0.046, 8.04)","found":true,"kind":"oil_tin","look":0,"yaw":1.60353822843987}},"points":{"1":2,"69965456":4,"683947542":3,"1931365941":1},"what":"over","winner":"hunters"}
+BOT Copy0 97.4 round 1 done, winner hunters
+BOT Copy0 97.5 starts with 4
+BOT Copy0 104.1 role hunter seed 602115 first (-0.58, 6.5, -14.95)
+BOT Copy0 106.6 event {"changes":2,"hits_left":3,"id":683947542,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Copy0 115.1 event {"changes":2,"hits_left":3,"id":683947542,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 120.6 event {"changes":2,"hits_left":3,"id":69965456,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Copy0 136.7 event {"what":"hunt"}
+BOT Copy0 136.9 event {"by":1,"hits_left":2,"id":683947542,"what":"hit"}
+BOT Copy0 137.2 event {"by":1,"hits_left":1,"id":683947542,"what":"hit"}
+BOT Copy0 137.5 event {"by":1,"id":683947542,"watch":false,"what":"found"}
+BOT Copy0 138.8 event {"by":1,"hits_left":2,"id":69965456,"what":"hit"}
+BOT Copy0 139.3 event {"by":1,"hits_left":1,"id":69965456,"what":"hit"}
+BOT Copy0 139.7 event {"by":1,"id":69965456,"watch":false,"what":"found"}
+BOT Copy0 140.5 event {"by":1,"id":1931365941,"watch":false,"what":"found"}
+BOT Copy0 140.5 event {"places":{"69965456":{"at":"(-4.424, -0.018, 1.098)","found":true,"kind":"bottle_crate","look":0,"yaw":1.356943291307},"683947542":{"at":"(0.474, -0.034, 8.514)","found":true,"kind":"wooden_stool","look":0,"yaw":-0.994145763270137},"1931365941":{"at":"(4.502, -0.002, -2.214)","found":true,"kind":"tea_glass","look":0,"yaw":1.8372856844002}},"points":{"1":5,"69965456":0,"683947542":0,"1931365941":0},"what":"over","winner":"hunters"}
+BOT Copy0 140.5 round 2 done, winner hunters
+BOT Copy0 140.7 places {"1":[2.72,-0.02,4.14,"",false,true],"69965456":[-4.42,-0.02,1.1,"bottle_crate",false,false],"683947542":[0.47,-0.03,8.51,"wooden_stool",false,false],"1931365941":[4.5,0.0,-2.21,"tea_glass",false,false]}
+BOT Copy0 140.7 points {"1":{"color":2,"here":true,"name":"Copy0","points":7},"69965456":{"color":0,"here":true,"name":"Windows","points":4},"683947542":{"color":5,"here":true,"name":"Copy1","points":3},"1931365941":{"color":7,"here":true,"name":"Copy2","points":1}}
