@@ -1,0 +1,24 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 998.8 s
+[graphics] measured 3500.0 ms a picture (3500.0 ms between pictures): low
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+BOT  1036.6 tell {"buttons":{"@Button@683":[1414,328],"@Button@684":[1363,328],"@Button@685":[1312,327],"@Button@686":[1261,327],"@Button@687":[1210,327],"@Button@688":[1159,326],"@Button@689":[1108,326],"@Button@690":[1057,325],"إزاي تلعب":[1171,620],"ادخل أوضة":[1235,485],"افتح أوضة":[1235,405],"الإعدادات":[1300,621],"تدريب":[1234,558]},"screen":"home"}
+[net] hosting at 10.0.2.16, code 331939
+BOT  1043.9 code 331939 at 10.0.2.16,10.0.2.15
+BOT  1046.0 tell {"buttons":{"3 دقايق":[1176,366],"4 دقايق":[1084,365],"5 دقايق":[992,364],"اخرج من الأوضة":[1189,572],"مفتوح":[987,413],"مقفول":[1076,414]},"screen":"lobby"}
+BOT  1056.2 tell {"buttons":{"@Button@743":[1414,328],"@Button@744":[1363,328],"@Button@745":[1313,327],"@Button@746":[1262,327],"@Button@747":[1211,327],"@Button@748":[1160,326],"@Button@749":[1109,326],"@Button@750":[1058,325],"إزاي تلعب":[1171,620],"ادخل أوضة":[1235,485],"افتح أوضة":[1235,405],"الإعدادات":[1300,621],"تدريب":[1234,558]},"screen":"home"}
+BOT  1066.9 tell {"buttons":{"ادخل":[1035,496],"رجوع":[1014,178]},"screen":"join"}
+BOT  1078.5 tell {"buttons":{"@Button@786":[1414,328],"@Button@787":[1363,328],"@Button@788":[1312,327],"@Button@789":[1262,327],"@Button@790":[1211,327],"@Button@791":[1160,326],"@Button@792":[1109,326],"@Button@793":[1058,325],"إزاي تلعب":[1171,620],"ادخل أوضة":[1235,485],"افتح أوضة":[1235,405],"الإعدادات":[1300,621],"تدريب":[1234,558]},"screen":"home"}
+BOT  1086.5 tell {"buttons":{"اتدرب صياد":[1230,443],"اتدرب مستخبي":[1231,307],"رجوع":[1053,231]},"screen":"practice"}
+BOT  1091.2 tell {"buttons":{"@BaseButton@820":[124,37]},"screen":"game"}
+BOT  1091.2 role hider seed 745097 first (18.85, 6.5, -1.48)
