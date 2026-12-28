@@ -1,0 +1,75 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.9 s
+[net] trying 10.1.0.141
+BOT كريم 2.8 joined
+BOT كريم 2.9 code 216368 at 10.1.0.141
+BOT كريم 42.2 role hider seed 958385 first (-19.15, 6.5, -15.27)
+BOT كريم 45.3 event {"changes":2,"hits_left":3,"id":2137913657,"kind":"bottle_crate","look":0,"what":"become"}
+BOT كريم 45.3 event {"changes":2,"hits_left":3,"id":817137086,"kind":"bottle_crate","look":0,"what":"become"}
+BOT كريم 45.3 event {"changes":2,"hits_left":3,"id":11330641,"kind":"cardboard_box","look":0,"what":"become"}
+BOT كريم 58.7 event {"changes":2,"hits_left":3,"id":2006005886,"kind":"paint_bucket","look":0,"what":"become"}
+BOT كريم 65.0 locked as paint_bucket at (-6.91, -0.02, 3.41)
+BOT كريم 69.5 event {"changes":2,"hits_left":3,"id":110552287,"kind":"bottle_crate","look":0,"what":"become"}
+BOT كريم 90.2 event {"changes":2,"hits_left":3,"id":2137913657,"kind":"rice_sack","look":0,"what":"become"}
+BOT كريم 111.9 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT كريم 172.9 event {"what":"hunt"}
+BOT كريم 174.0 event {"id":755942358,"next":33.9333333333334,"own":true,"what":"whistle","whistles":2}
+BOT كريم 188.6 event {"id":11330641,"next":33.4986666666668,"own":true,"what":"whistle","whistles":2}
+BOT كريم 188.6 event {"id":110552287,"next":33.4986666666668,"own":true,"what":"whistle","whistles":2}
+BOT كريم 188.6 event {"id":11330641,"next":33.4985000000001,"own":true,"what":"whistle","whistles":1}
+BOT كريم 188.6 event {"id":11330641,"next":33.4981666666668,"own":true,"what":"whistle","whistles":0}
+BOT كريم 188.6 event {"id":2006005886,"next":33.4980000000001,"own":true,"what":"whistle","whistles":2}
+BOT كريم 216.5 event {"id":2006005886,"next":33.4766666666668,"own":true,"what":"whistle","whistles":1}
+BOT كريم 216.5 event {"id":2137913657,"next":33.4766666666668,"own":true,"what":"whistle","whistles":2}
+BOT كريم 216.5 event {"id":2137913657,"next":33.4766666666668,"own":true,"what":"whistle","whistles":1}
+BOT كريم 216.5 event {"id":2137913657,"next":33.4766666666668,"own":true,"what":"whistle","whistles":0}
+BOT كريم 216.5 event {"id":110552287,"next":33.4766666666668,"own":true,"what":"whistle","whistles":1}
+BOT كريم 216.5 event {"id":110552287,"next":33.4600000000002,"own":true,"what":"whistle","whistles":0}
+BOT كريم 216.6 event {"id":755942358,"next":33.4600000000002,"own":true,"what":"whistle","whistles":1}
+BOT كريم 216.6 event {"id":755942358,"next":33.4600000000002,"own":true,"what":"whistle","whistles":0}
+BOT كريم 239.0 event {"id":2006005886,"next":32.6573333333336,"own":true,"what":"whistle","whistles":0}
+BOT كريم 259.6 event {"places":{"1":{"at":"(3.0, -0.020167, -3.0)","found":false,"kind":"bottle_crate","look":0,"yaw":3.00745696929442},"11330641":{"at":"(-7.718, -0.02, 5.132)","found":false,"kind":"cardboard_box","look":0,"yaw":2.79020445584796},"110552287":{"at":"(-10.41, -0.024, -0.092)","found":false,"kind":"bottle_crate","look":0,"yaw":-0.169989433723402},"755942358":{"at":"(-12.874, -0.012, 6.634)","found":false,"kind":"tuna_tin","look":0,"yaw":3.03229318689793},"817137086":{"at":"(0.326, -0.018, 0.146)","found":false,"kind":"bottle_crate","look":0,"yaw":-0.901049463131714},"2006005886":{"at":"(-6.91, -0.022, 3.408)","found":false,"kind":"paint_bucket","look":0,"yaw":1.78810092438886},"2137913657":{"at":"(-4.0, -0.036, 1.388)","found":false,"kind":"rice_sack","look":0,"yaw":2.07553934644343}},"points":{"1":3,"11330641":6,"110552287":6,"755942358":6,"817137086":3,"1200882913":0,"2006005886":6,"2137913657":6},"what":"over","winner":"hiders"}
+BOT كريم 259.6 round 1 done, winner hiders
+BOT كريم 360.4 role hider seed 411429 first (-16.09, 17.5, -14.11)
+BOT كريم 375.9 event {"changes":2,"hits_left":3,"id":1200882913,"kind":"oil_tin","look":0,"what":"become"}
+BOT كريم 376.7 event {"changes":2,"hits_left":3,"id":2006005886,"kind":"oil_tin","look":0,"what":"become"}
+BOT كريم 376.8 event {"changes":2,"hits_left":3,"id":110552287,"kind":"wooden_stool","look":0,"what":"become"}
+BOT كريم 378.5 event {"changes":2,"hits_left":3,"id":755942358,"kind":"wooden_stool","look":0,"what":"become"}
+BOT كريم 379.7 event {"changes":2,"hits_left":2,"id":2137913657,"kind":"sweets_jar","look":0,"what":"become"}
+BOT كريم 380.9 event {"changes":2,"hits_left":3,"id":817137086,"kind":"bottle_crate","look":0,"what":"become"}
+BOT كريم 380.9 event {"changes":2,"hits_left":3,"id":11330641,"kind":"wooden_stool","look":0,"what":"become"}
+BOT كريم 383.3 event {"changes":2,"hits_left":3,"id":1200882913,"kind":"wooden_stool","look":0,"what":"become"}
+BOT كريم 387.0 event {"changes":2,"hits_left":3,"id":817137086,"kind":"wooden_stool","look":0,"what":"become"}
+BOT كريم 389.0 event {"changes":2,"hits_left":3,"id":2137913657,"kind":"rice_sack","look":0,"what":"become"}
+BOT كريم 390.7 event {"changes":2,"hits_left":3,"id":2137913657,"kind":"wooden_stool","look":0,"what":"become"}
+BOT كريم 391.9 event {"changes":2,"hits_left":1,"id":755942358,"kind":"tea_box","look":0,"what":"become"}
+BOT كريم 395.8 event {"changes":2,"hits_left":3,"id":755942358,"kind":"oil_tin","look":0,"what":"become"}
+BOT كريم 398.4 event {"changes":2,"hits_left":3,"id":755942358,"kind":"wooden_stool","look":0,"what":"become"}
+BOT كريم 399.1 event {"changes":2,"hits_left":1,"id":2137913657,"kind":"tea_box","look":0,"what":"become"}
+BOT كريم 399.8 event {"changes":2,"hits_left":3,"id":2137913657,"kind":"wooden_stool","look":0,"what":"become"}
+BOT كريم 402.7 event {"changes":2,"hits_left":3,"id":1200882913,"kind":"oil_tin","look":0,"what":"become"}
+BOT كريم 408.4 locked as oil_tin at (3.62, 6.91, 8.58)
+BOT كريم 414.4 event {"what":"hunt"}
+BOT كريم 416.0 event {"id":11330641,"next":33.4166666666668,"own":true,"what":"whistle","whistles":2}
+BOT كريم 423.0 event {"id":11330641,"next":32.0665000000002,"own":true,"what":"whistle","whistles":1}
+BOT كريم 423.0 event {"id":1200882913,"next":32.0660000000002,"own":true,"what":"whistle","whistles":2}
+BOT كريم 428.8 event {"id":1200882913,"next":32.0653333333335,"own":true,"what":"whistle","whistles":1}
+BOT كريم 428.9 event {"id":755942358,"next":32.0651666666668,"own":true,"what":"whistle","whistles":2}
+BOT كريم 428.9 event {"id":2137913657,"next":32.0650000000002,"own":true,"what":"whistle","whistles":2}
+BOT كريم 428.9 event {"id":755942358,"next":32.0648333333335,"own":true,"what":"whistle","whistles":1}
+BOT كريم 434.6 event {"id":1200882913,"next":32.0636666666669,"own":true,"what":"whistle","whistles":0}
+BOT كريم 440.4 event {"id":2137913657,"next":32.0625000000002,"own":true,"what":"whistle","whistles":1}
+BOT كريم 440.4 event {"id":11330641,"next":32.0625000000002,"own":true,"what":"whistle","whistles":0}
+BOT كريم 440.4 event {"id":2006005886,"next":32.0623333333335,"own":true,"what":"whistle","whistles":2}
+BOT كريم 446.2 event {"id":2137913657,"next":32.0611666666669,"own":true,"what":"whistle","whistles":0}
+BOT كريم 446.2 event {"id":2006005886,"next":32.0611666666669,"own":true,"what":"whistle","whistles":1}
+BOT كريم 446.2 event {"id":110552287,"next":32.0611666666669,"own":true,"what":"whistle","whistles":2}
+BOT كريم 446.2 event {"id":110552287,"next":32.0610000000002,"own":true,"what":"whistle","whistles":1}
+BOT كريم 446.2 event {"id":110552287,"next":32.0610000000002,"own":true,"what":"whistle","whistles":0}
+BOT كريم 446.2 event {"id":2006005886,"next":32.0610000000002,"own":true,"what":"whistle","whistles":0}
+BOT كريم 446.2 event {"id":817137086,"next":32.0610000000002,"own":true,"what":"whistle","whistles":2}
+BOT كريم 446.2 event {"id":817137086,"next":32.0610000000002,"own":true,"what":"whistle","whistles":1}
+BOT كريم 446.2 event {"id":817137086,"next":32.0610000000002,"own":true,"what":"whistle","whistles":0}
+BOT كريم 458.2 event {"id":755942358,"next":31.5431666666669,"own":true,"what":"whistle","whistles":0}
+BOT كريم 490.1 event {"id":1,"what":"wound_down"}

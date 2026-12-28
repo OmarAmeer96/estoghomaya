@@ -1,0 +1,75 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.6 s
+[net] trying 10.1.0.141
+BOT مريم 2.7 joined
+BOT مريم 2.8 code 216368 at 10.1.0.141
+BOT مريم 41.2 role hider seed 958385 first (-19.15, 6.5, -15.27)
+BOT مريم 44.4 event {"changes":2,"hits_left":3,"id":2137913657,"kind":"bottle_crate","look":0,"what":"become"}
+BOT مريم 44.4 event {"changes":2,"hits_left":3,"id":817137086,"kind":"bottle_crate","look":0,"what":"become"}
+BOT مريم 44.4 event {"changes":2,"hits_left":3,"id":11330641,"kind":"cardboard_box","look":0,"what":"become"}
+BOT مريم 57.8 event {"changes":2,"hits_left":3,"id":2006005886,"kind":"paint_bucket","look":0,"what":"become"}
+BOT مريم 66.7 locked as cardboard_box at (-7.72, -0.02, 5.13)
+BOT مريم 68.6 event {"changes":2,"hits_left":3,"id":110552287,"kind":"bottle_crate","look":0,"what":"become"}
+BOT مريم 89.3 event {"changes":2,"hits_left":3,"id":2137913657,"kind":"rice_sack","look":0,"what":"become"}
+BOT مريم 111.0 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT مريم 172.0 event {"what":"hunt"}
+BOT مريم 173.1 event {"id":755942358,"next":33.9333333333334,"own":true,"what":"whistle","whistles":2}
+BOT مريم 187.7 event {"id":11330641,"next":33.4986666666668,"own":true,"what":"whistle","whistles":2}
+BOT مريم 187.7 event {"id":110552287,"next":33.4986666666668,"own":true,"what":"whistle","whistles":2}
+BOT مريم 187.7 event {"id":11330641,"next":33.4985000000001,"own":true,"what":"whistle","whistles":1}
+BOT مريم 187.7 event {"id":11330641,"next":33.4981666666668,"own":true,"what":"whistle","whistles":0}
+BOT مريم 187.7 event {"id":2006005886,"next":33.4980000000001,"own":true,"what":"whistle","whistles":2}
+BOT مريم 215.6 event {"id":2006005886,"next":33.4766666666668,"own":true,"what":"whistle","whistles":1}
+BOT مريم 215.6 event {"id":2137913657,"next":33.4766666666668,"own":true,"what":"whistle","whistles":2}
+BOT مريم 215.6 event {"id":2137913657,"next":33.4766666666668,"own":true,"what":"whistle","whistles":1}
+BOT مريم 215.6 event {"id":2137913657,"next":33.4766666666668,"own":true,"what":"whistle","whistles":0}
+BOT مريم 215.6 event {"id":110552287,"next":33.4766666666668,"own":true,"what":"whistle","whistles":1}
+BOT مريم 215.6 event {"id":110552287,"next":33.4600000000002,"own":true,"what":"whistle","whistles":0}
+BOT مريم 215.6 event {"id":755942358,"next":33.4600000000002,"own":true,"what":"whistle","whistles":1}
+BOT مريم 215.6 event {"id":755942358,"next":33.4600000000002,"own":true,"what":"whistle","whistles":0}
+BOT مريم 238.1 event {"id":2006005886,"next":32.6573333333336,"own":true,"what":"whistle","whistles":0}
+BOT مريم 258.6 event {"places":{"1":{"at":"(3.0, -0.020167, -3.0)","found":false,"kind":"bottle_crate","look":0,"yaw":3.00745696929442},"11330641":{"at":"(-7.718, -0.02, 5.132)","found":false,"kind":"cardboard_box","look":0,"yaw":2.79020445584796},"110552287":{"at":"(-10.41, -0.024, -0.092)","found":false,"kind":"bottle_crate","look":0,"yaw":-0.169989433723402},"755942358":{"at":"(-12.874, -0.012, 6.634)","found":false,"kind":"tuna_tin","look":0,"yaw":3.03229318689793},"817137086":{"at":"(0.326, -0.018, 0.146)","found":false,"kind":"bottle_crate","look":0,"yaw":-0.901049463131714},"2006005886":{"at":"(-6.91, -0.022, 3.408)","found":false,"kind":"paint_bucket","look":0,"yaw":1.78810092438886},"2137913657":{"at":"(-4.0, -0.036, 1.388)","found":false,"kind":"rice_sack","look":0,"yaw":2.07553934644343}},"points":{"1":3,"11330641":6,"110552287":6,"755942358":6,"817137086":3,"1200882913":0,"2006005886":6,"2137913657":6},"what":"over","winner":"hiders"}
+BOT مريم 258.6 round 1 done, winner hiders
+BOT مريم 359.4 role hider seed 411429 first (-16.09, 17.5, -14.11)
+BOT مريم 374.9 event {"changes":2,"hits_left":3,"id":1200882913,"kind":"oil_tin","look":0,"what":"become"}
+BOT مريم 375.8 event {"changes":2,"hits_left":3,"id":2006005886,"kind":"oil_tin","look":0,"what":"become"}
+BOT مريم 375.9 event {"changes":2,"hits_left":3,"id":110552287,"kind":"wooden_stool","look":0,"what":"become"}
+BOT مريم 377.6 event {"changes":2,"hits_left":3,"id":755942358,"kind":"wooden_stool","look":0,"what":"become"}
+BOT مريم 378.8 event {"changes":2,"hits_left":2,"id":2137913657,"kind":"sweets_jar","look":0,"what":"become"}
+BOT مريم 380.0 event {"changes":2,"hits_left":3,"id":817137086,"kind":"bottle_crate","look":0,"what":"become"}
+BOT مريم 380.0 event {"changes":2,"hits_left":3,"id":11330641,"kind":"wooden_stool","look":0,"what":"become"}
+BOT مريم 382.4 event {"changes":2,"hits_left":3,"id":1200882913,"kind":"wooden_stool","look":0,"what":"become"}
+BOT مريم 386.1 event {"changes":2,"hits_left":3,"id":817137086,"kind":"wooden_stool","look":0,"what":"become"}
+BOT مريم 388.0 event {"changes":2,"hits_left":3,"id":2137913657,"kind":"rice_sack","look":0,"what":"become"}
+BOT مريم 389.8 event {"changes":2,"hits_left":3,"id":2137913657,"kind":"wooden_stool","look":0,"what":"become"}
+BOT مريم 391.0 event {"changes":2,"hits_left":1,"id":755942358,"kind":"tea_box","look":0,"what":"become"}
+BOT مريم 394.9 event {"changes":2,"hits_left":3,"id":755942358,"kind":"oil_tin","look":0,"what":"become"}
+BOT مريم 397.5 event {"changes":2,"hits_left":3,"id":755942358,"kind":"wooden_stool","look":0,"what":"become"}
+BOT مريم 398.1 event {"changes":2,"hits_left":1,"id":2137913657,"kind":"tea_box","look":0,"what":"become"}
+BOT مريم 398.9 event {"changes":2,"hits_left":3,"id":2137913657,"kind":"wooden_stool","look":0,"what":"become"}
+BOT مريم 401.8 event {"changes":2,"hits_left":3,"id":1200882913,"kind":"oil_tin","look":0,"what":"become"}
+BOT مريم 410.6 locked as wooden_stool at (-12.38, 2.65, -4.55)
+BOT مريم 413.4 event {"what":"hunt"}
+BOT مريم 415.1 event {"id":11330641,"next":33.4166666666668,"own":true,"what":"whistle","whistles":2}
+BOT مريم 422.1 event {"id":11330641,"next":32.0665000000002,"own":true,"what":"whistle","whistles":1}
+BOT مريم 422.1 event {"id":1200882913,"next":32.0660000000002,"own":true,"what":"whistle","whistles":2}
+BOT مريم 427.9 event {"id":1200882913,"next":32.0653333333335,"own":true,"what":"whistle","whistles":1}
+BOT مريم 427.9 event {"id":755942358,"next":32.0651666666668,"own":true,"what":"whistle","whistles":2}
+BOT مريم 427.9 event {"id":2137913657,"next":32.0650000000002,"own":true,"what":"whistle","whistles":2}
+BOT مريم 427.9 event {"id":755942358,"next":32.0648333333335,"own":true,"what":"whistle","whistles":1}
+BOT مريم 433.7 event {"id":1200882913,"next":32.0636666666669,"own":true,"what":"whistle","whistles":0}
+BOT مريم 439.4 event {"id":2137913657,"next":32.0625000000002,"own":true,"what":"whistle","whistles":1}
+BOT مريم 439.4 event {"id":11330641,"next":32.0625000000002,"own":true,"what":"whistle","whistles":0}
+BOT مريم 439.5 event {"id":2006005886,"next":32.0623333333335,"own":true,"what":"whistle","whistles":2}
+BOT مريم 445.3 event {"id":2137913657,"next":32.0611666666669,"own":true,"what":"whistle","whistles":0}
+BOT مريم 445.3 event {"id":2006005886,"next":32.0611666666669,"own":true,"what":"whistle","whistles":1}
+BOT مريم 445.3 event {"id":110552287,"next":32.0611666666669,"own":true,"what":"whistle","whistles":2}
+BOT مريم 445.3 event {"id":110552287,"next":32.0610000000002,"own":true,"what":"whistle","whistles":1}
+BOT مريم 445.3 event {"id":110552287,"next":32.0610000000002,"own":true,"what":"whistle","whistles":0}
+BOT مريم 445.3 event {"id":2006005886,"next":32.0610000000002,"own":true,"what":"whistle","whistles":0}
+BOT مريم 445.3 event {"id":817137086,"next":32.0610000000002,"own":true,"what":"whistle","whistles":2}
+BOT مريم 445.3 event {"id":817137086,"next":32.0610000000002,"own":true,"what":"whistle","whistles":1}
+BOT مريم 445.3 event {"id":817137086,"next":32.0610000000002,"own":true,"what":"whistle","whistles":0}
+BOT مريم 457.3 event {"id":755942358,"next":31.5431666666669,"own":true,"what":"whistle","whistles":0}
+BOT مريم 489.2 event {"id":1,"what":"wound_down"}
