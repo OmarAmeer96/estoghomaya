@@ -99,16 +99,23 @@ func _street() -> void:
 	var q := MeshInstance3D.new()
 	q.name = "street"
 	q.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
-	var plane := QuadMesh.new()
-	plane.size = Vector2(80, 53)
-	q.mesh = plane
+	# a picture bent round the door, so that nobody can look past its edge; mirrored where it runs out
+	var st := SurfaceTool.new()
+	st.begin(Mesh.PRIMITIVE_TRIANGLE_STRIP)
+	for i in range(-19, 20):
+		var a := deg_to_rad(5.3 * i)
+		var u := pingpong(0.5 - i / 20.0, 1.0)
+		for up in [1.0, -1.0]:
+			st.set_uv(Vector2(u, 0.5 - 0.5 * up))
+			st.add_vertex(Vector3(sin(a) * 34.0, up * 26.5, cos(a) * 34.0))
+	q.mesh = st.commit()
 	var m := StandardMaterial3D.new()
 	m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	m.albedo_texture = load("res://assets/shop/both/street.jpg")
 	m.albedo_color = Color(1.75, 1.6, 1.42)
 	q.material_override = m
-	q.position = Vector3(-4, 17, 48)
-	q.rotation.y = PI
+	m.cull_mode = BaseMaterial3D.CULL_DISABLED
+	q.position = Vector3(-4, 17, 14)
 	q.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	add_child(q)
 
