@@ -94,7 +94,9 @@ static func _make(name: String) -> Material:
 		m.shader = GLASS
 		m.set_shader_parameter("grunge", grunge)
 		return m
-	var o := ORMMaterial3D.new()
+	# An ORM material without its texture counts as bare metal, so plain colours need the other kind.
+	var plain: bool = name in ["candy", "beans", "bulb_glow", "tea"] or name.begins_with("robot_eye")
+	var o: BaseMaterial3D = StandardMaterial3D.new() if plain else ORMMaterial3D.new()
 	o.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
 	if name == "candy":
 		o.vertex_color_use_as_albedo = true

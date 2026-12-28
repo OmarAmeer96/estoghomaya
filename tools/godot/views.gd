@@ -17,6 +17,7 @@ const VIEWS := [
 ]
 var shots := []
 var frames := 0
+var first := true
 var out := ""
 var shop: Shop
 var cam := Camera3D.new()
@@ -64,7 +65,8 @@ func _process(_d: float) -> void:
 		cam.look_at_from_position(v[1], v[2])
 		cam.fov = v[3]
 	frames += 1
-	if frames >= (int(OS.get_environment("FRAMES")) if OS.has_environment("FRAMES") else (14 if shop.forward else 4)):
+	if frames >= (int(OS.get_environment("FRAMES")) if OS.has_environment("FRAMES") else (14 if shop.forward else 4)) + (24 if first else 0):       # reflections take a while to arrive
+		first = false
 		frames = 0
 		get_tree().root.get_texture().get_image().save_png("%s/%s.png" % [out, name_])
 		var view := get_tree().root.get_viewport_rid()

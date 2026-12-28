@@ -32,7 +32,8 @@ func _ready() -> void:
 
 
 func _shot() -> Image:
-	for i in (32 if get_tree().root.use_taa or Graphics.forward else 6):
+	# TAA and FSR shake the camera a little in a fixed rhythm (16 frames, or 17 at this size). Pictures are taken at the same beat.
+	for i in (51 if get_tree().root.scaling_3d_mode == Viewport.SCALING_3D_MODE_FSR2 else 32 if Graphics.forward else 6):
 		await get_tree().process_frame
 	await RenderingServer.frame_post_draw
 	var im := get_viewport().get_texture().get_image()

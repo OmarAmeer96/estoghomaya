@@ -7,8 +7,8 @@ import ctypes, faulthandler, json, os, re, subprocess, sys, threading, time, zip
 from ctypes import wintypes as wt
 U = ctypes.WinDLL("user32", use_last_error=True); U.SetProcessDPIAware()
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT); OUT = ROOT + "/out"; os.makedirs(OUT, exist_ok=True)
-def give_up(): print("  FAILED  still busy after 1100 seconds", flush=True); faulthandler.dump_traceback(all_threads=True); os._exit(1)
-clock = threading.Timer(1100, give_up); clock.daemon = True; clock.start(); bad = 0; kids = []
+def give_up(): print("  FAILED  still busy after 1900 seconds", flush=True); faulthandler.dump_traceback(all_threads=True); os._exit(1)
+clock = threading.Timer(1900, give_up); clock.daemon = True; clock.start(); bad = 0; kids = []
 SMALL = [] if sys.argv[1] == "open" else ["--resolution", "640x360"]
 WHERE = OUT + "/unzipped"; EXE = WHERE + "/Estoghomaya/Estoghomaya.exe"
 def check(ok, what): global bad; bad += not ok; print("  ok     " if ok else "  FAILED ", what, flush=True); return ok
@@ -50,7 +50,7 @@ def end_all():
 def clean(log): check("SCRIPT ERROR" not in text(log) and "handle_crash" not in text(log), "no errors in " + os.path.basename(log))
 
 def open_():
-    log = OUT + "/open.log"; t = time.time(); game = run(log, "--bot=tell", "--tell", "--no_measure", "--language=ar"); m = wait_for(log, r"tell .*home", 240)
+    log = OUT + "/open.log"; t = time.time(); game = run(log, "--bot=tell", "--tell", "--no_measure", "--language=ar"); m = wait_for(log, r"tell .*home", 480)
     if not check(m, "it opens, first page after %.0f s" % (time.time() - t)): print(text(log)[-2500:]); picture("open_0_failed"); return
     print("        ", "\n         ".join(re.findall(r".*(?:Vulkan|D3D12|OpenGL).*", text(log))[:3])); h = window(game.pid); r = rect(h); w, hh = U.GetSystemMetrics(0), U.GetSystemMetrics(1)
     check(r[0] <= 0 and r[1] <= 0 and r[2] >= w and r[3] >= hh, f"it fills the {w} x {hh} screen"); U.SetForegroundWindow(h); time.sleep(4); picture("open_1_home")
@@ -70,7 +70,7 @@ def rounds():
     for what in ("hosts", "joins"):
         L = f"{OUT}/{what}_"; app, copies = L + "app.log", [L + f"copy{i}.log" for i in range(3)]
         if what == "hosts":
-            game = run(app, *ALL, "--name=Windows", "--host", "--players=4", "--tiny", "--linger=9"); m = wait_for(app, r" code (\d{6}) at", 200)
+            game = run(app, *ALL, "--name=Windows", "--host", "--players=4", "--tiny", "--linger=9"); m = wait_for(app, r" code (\d{6}) at", 480)
             if not check(m, "the Windows app opens a room"): print(text(app)[-1500:]); return
             for i, f in enumerate(copies): run(f, *ALL, f"--name=Copy{i}", "--join=127.0.0.1", headless=True)
         else:

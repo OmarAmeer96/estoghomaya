@@ -126,7 +126,7 @@ func apply() -> void:
 		contact = s == 0
 		sun = [1024, 1024, 2048][clampi(s, 0, 2)]
 		small = [0, 512, 1024][clampi(s, 0, 2)]
-		var soft := [RenderingServer.SHADOW_QUALITY_HARD, RenderingServer.SHADOW_QUALITY_SOFT_VERY_LOW, RenderingServer.SHADOW_QUALITY_SOFT_LOW][clampi(s, 0, 2)] as RenderingServer.ShadowQuality
+		var soft := [RenderingServer.SHADOW_QUALITY_HARD, RenderingServer.SHADOW_QUALITY_SOFT_VERY_LOW, RenderingServer.SHADOW_QUALITY_SOFT_MEDIUM][clampi(s, 0, 2)] as RenderingServer.ShadowQuality
 		RenderingServer.directional_soft_shadow_filter_set_quality(soft)
 		RenderingServer.positional_soft_shadow_filter_set_quality(soft)
 	else:
@@ -169,6 +169,7 @@ func _light() -> void:
 	shop.bulb.shadow_enabled = real
 	shop.back_bulb.shadow_enabled = real and (kind == "pc" or s > 1)
 	shop.use_sun_map(not real)
+	shop.sun.shadow_blur = 1.0 if forward else 0.6           # few samples: a narrower edge shows no dots
 	shop.sun.light_angular_distance = [0.0, 0.25, 0.35, 0.4][clampi(s, 0, 3)] if forward else 0.0
 	var big: float = [0.0, 0.0, 0.3, 0.4][clampi(s, 0, 3)] if forward else 0.0
 	shop.bulb.light_size = big

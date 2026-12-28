@@ -168,7 +168,7 @@ func _light() -> void:
 	back_bulb.name = "back_bulb"
 	back_bulb.position = bulb.position + BACK_LAMP
 	back_bulb.light_color = Color(1.0, 0.76, 0.48)
-	back_bulb.light_energy = 6.0
+	back_bulb.light_energy = 8.5
 	back_bulb.omni_range = 30.0
 	back_bulb.omni_attenuation = 1.1
 	back_bulb.light_size = 0.35
