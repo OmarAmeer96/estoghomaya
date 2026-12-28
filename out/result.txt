@@ -1,0 +1,9 @@
+  ok      hosts: the phone opens a room
+      4 round 1 done, winner hunters
+      4 round 2 done, winner hunters
+  ok      hosts: round 1 ended the same for all 4
+  ok      hosts: round 2 ended the same for all 4
+  ok      hosts: everybody had the same shop
+  ok      hosts: the app is still running
+  ok      hosts: no crash
+  ok      hosts: no errors in its log
