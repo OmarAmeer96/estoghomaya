@@ -23,5 +23,5 @@ for name, sizes in PH_TEXTURES.items():
     for size in sizes.split(): files[size] = [j[k][size]["jpg"]["url"] for k in keys]
     out.append({"source": "Poly Haven", "kind": "texture", "name": name, "page": "https://polyhaven.com/a/" + name, "licence": "CC0", "sizes": files})
 for name in ACG:
-    out.append({"source": "ambientCG", "kind": "texture", "name": name, "page": "https://ambientcg.com/a/" + name, "licence": "CC0", "sizes": {"2k": ["https://ambientcg.com/get?file=%s_2K-JPG.zip" % name]}})
+    out.append({"source": "ambientCG", "kind": "texture", "name": name, "page": "https://ambientcg.com/a/" + name, "licence": "CC0", "sizes": {("4k" if name == "Tiles110" else "2k"): ["https://ambientcg.com/get?file=%s_%s-JPG.zip" % (name, "4K" if name == "Tiles110" else "2K")]}})
 json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets.json"), "w"), indent=1); print(len(out), "assets")

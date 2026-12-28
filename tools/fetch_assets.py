@@ -35,7 +35,7 @@ if "ambientcg" in want:
     out = os.path.join(ROOT, "tools/materials"); os.makedirs(out, exist_ok=True)
     for a in json.load(open(os.path.join(ROOT, "tools/assets.json"))):
         if a["source"] != "ambientCG" or os.path.exists(f"{out}/{a['name']}_arm.jpg"): continue
-        try: z = zipfile.ZipFile(io.BytesIO(get(a["sizes"]["2k"][0])))
+        try: z = zipfile.ZipFile(io.BytesIO(get([*a["sizes"].values()][0][0])))
         except Exception as e: print("MISSING", a["name"], e); continue
         def m(end, mode):
             n = [x for x in z.namelist() if x.endswith(end + ".jpg")]
