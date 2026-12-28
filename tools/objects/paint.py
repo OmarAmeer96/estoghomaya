@@ -104,8 +104,18 @@ def make(name, look=0):
     elif name == "detergent_box": box_art(s, art.detergent(L)); card(s, .5, (.7, .62, .5), .45); s.dust(.1); s.grime(.35)
     elif name == "oil_tin": box_art(s, art.ghee(L), 24); printed_tin(s, .7, .65, "Metal021", .38); s.dust(.15); s.grime(.6)
     elif name == "rice_sack": sack(s)
+    elif name == "robot": robot(s)
     if look: s.name = f"{name}_{look}"
     s.save()
+def robot(s):
+    """Lithographed tin, played with for years. Some parts are bare steel, brass, rubber or foam."""
+    L = s.L; pics = art.robot(L)
+    for k, im in pics.items(): s.put(L[k], im)
+    s.edges([L[k] for k in ("front", "back", "right", "face", "nape", "cheek", "top", "chest", "gun")], 16); keep = s.col.copy()
+    printed_tin(s, .62, .42, "Metal009", .24); s.dust(.10); s.grime(.45)
+    x, y, w, h = L["brass"]; q = (slice(y - 8, y + h + 8), slice(x - 8, min(T, x + w + 8))); b = tile(scan("Metal007", "diff"))[q] * np.float32([1.02, .90, .66]); s.col[q] = b; s.metal[q] = 1; s.rough[q] = .28 + .25 * tile(scan("Metal007", "arm"))[q][..., 1]
+    for k, c, r in (("dark", (.035, .032, .030), .55), ("foam", (.20, .36, .62), .93), ("tip", (.86, .33, .05), .7)):
+        x, y, w, h = L[k]; q = (slice(y - 4, min(T, y + h + 4)), slice(x - 4, min(T, x + w + 4))); g = tile(scan("Paper005", "arm", 512))[q][..., 1:2]; s.col[q] = np.float32(c) * (.8 + .4 * g); s.metal[q] = 0; s.rough[q] = r; s.n[q] = add_normal(np.dstack([np.zeros((*g.shape[:2], 2), np.float32), np.ones(g.shape[:2], np.float32)]), tile(scan("Paper005", "nor", 512))[q], .8)
 def art_lid(d):
     a = art.Art(d, d, "#c9a64a"); a.oval(0, .5, .33, .33, "#17477f"); a.text(0, .44, "البحّار", "Rakkas", .18, "#f5edd7"); a.text(0, .6, "تونة", "Lalezar", .1, "#e8c04a"); return a.done()
 def drips(s):
@@ -139,7 +149,7 @@ def sack(s):
         s.col[Y:Y + H, X:X + W] = mix(s.col[Y:Y + H, X:X + W], ink * .75, np.clip(cover * 1.6, 0, 1) * worn * .86)
     s.n = n * 2 - 1; s.dust(.12); s.grime(.55)
 if __name__ == "__main__":
-    want = sys.argv[1:] or list(spec.SIZE)
+    want = sys.argv[1:] or list(spec.SIZE) + ["robot"]
     for n in want:
         if n == "tea_glass": continue
         for i in range(len(variants().get(n, [0]))): make(n, i)

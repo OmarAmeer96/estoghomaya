@@ -5,11 +5,14 @@ extends Node3D
 ## Lit by the light map. Everything else that stands still takes its light from the probes, as the objects do.
 const GROUPS := ["floor", "ceiling", "walls", "trim", "shutter", "shelves", "furniture", "store", "fridge", "papers"]
 const SUN := Vector3(-0.50, -0.44, -0.78)       ## the way the low sun looks in through the door
+const BACK_LAMP := Vector3(-15.0, 0.0, -26.5)   ## from the lamp over the counter to the one in the store room
 const LAYER_FIXED := 1
 const LAYER_THINGS := 2
+const LAYER_HIDEOUT := 8                    ## inside the robots' closed box, where the shop's light does not reach
 
 var sun: DirectionalLight3D
 var bulb: OmniLight3D
+var back_bulb: OmniLight3D
 var world: WorldEnvironment
 var light_map: LightmapGI
 var fan: MeshInstance3D
@@ -38,6 +41,12 @@ func build() -> void:
 				fan = m
 			elif g == "lamp" or g == "fridge_glass":
 				m.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+				if g == "lamp":
+					var second := _piece(g)
+					second.name = "back_lamp"
+					second.position = BACK_LAMP
+					second.gi_mode = GeometryInstance3D.GI_MODE_DYNAMIC
+					second.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	_street()
 	_keep_light_out()
 	_light()
@@ -91,9 +100,13 @@ func _keep_light_out() -> void:
 		box.size = b[1]
 		m.mesh = box
 		m.position = b[0]
+		m.name = "dark_%d" % get_child_count()
+		box.add_uv2 = true
+		box.uv2_padding = 4.0
 		m.layers = LAYER_FIXED
-		m.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
-		m.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_SHADOWS_ONLY
+		m.gi_mode = GeometryInstance3D.GI_MODE_STATIC
+		m.gi_lightmap_texel_scale = 0.1
+		m.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON if baking else GeometryInstance3D.SHADOW_CASTING_SETTING_SHADOWS_ONLY
 		add_child(m)
 
 
@@ -113,6 +126,7 @@ func _light() -> void:
 	sun.shadow_opacity = 1.0
 	sun.light_bake_mode = Light3D.BAKE_DYNAMIC
 	sun.light_volumetric_fog_energy = 1.0
+	sun.light_cull_mask = LAYER_FIXED | LAYER_THINGS | Robot.LAYER_OWN
 	add_child(sun)
 	bulb = OmniLight3D.new()
 	bulb.name = "bulb"
@@ -127,6 +141,19 @@ func _light() -> void:
 	bulb.shadow_normal_bias = 1.0
 	bulb.light_bake_mode = Light3D.BAKE_DYNAMIC
 	add_child(bulb)
+	back_bulb = OmniLight3D.new()                  # a weak one in the store room
+	back_bulb.name = "back_bulb"
+	back_bulb.position = bulb.position + BACK_LAMP
+	back_bulb.light_color = Color(1.0, 0.76, 0.48)
+	back_bulb.light_energy = 6.0
+	back_bulb.omni_range = 30.0
+	back_bulb.omni_attenuation = 1.1
+	back_bulb.light_size = 0.35
+	back_bulb.shadow_enabled = true
+	back_bulb.shadow_bias = 0.06
+	back_bulb.shadow_normal_bias = 1.0
+	back_bulb.light_bake_mode = Light3D.BAKE_DYNAMIC
+	add_child(back_bulb)
 	var cold := AreaLight3D.new()                  # inside the drinks fridge
 	cold.name = "cold"
 	cold.area_size = Vector2(5.4, 13.0)

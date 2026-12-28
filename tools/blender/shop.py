@@ -101,7 +101,7 @@ def fill_shelf(put, ln, y, tall, level, goods=True):
     u = -ln / 2 + .25; pattern = R.choice([[LARGE], [MEDIUM, MEDIUM], [MEDIUM, SMALL, SMALL]] if level == 0 else [[SMALL] * 4, [MEDIUM, SMALL, SMALL], [SMALL, MEDIUM, SMALL], [MEDIUM, MEDIUM]]); free = ln - .5 - sum(NEED[p] for p in pattern); gaps = [R.random() for _ in range(len(pattern) + 1)]; k = max(0, free) / sum(gaps)
     for i, p in enumerate(pattern):
         u += gaps[i] * k + NEED[p] / 2; x, z, yaw = put(u, 2.75 if p != LARGE else 2.2); spot(x, y, z, yaw + R.uniform(-.25, .25), p, tall); u += NEED[p] / 2
-    if goods and pattern != [LARGE] and R.random() < .86: row_of_goods(put, ln, y, tall)
+    if goods and pattern != [LARGE] and R.random() < .97: row_of_goods(put, ln, y, tall)
 def shelving(place, ln, bays, depth=4., name="shelves", levels=LEVELS, top=TOP, ends=(True, True), skip=()):
     """Tall timber shelves along a wall: open at the sides, so one can walk from bay to bay. place(along, out) -> x, z, yaw"""
     _, _, yaw = place(0, 0); post = .46; sideways = abs(math.sin(yaw)) > .5
@@ -165,7 +165,7 @@ def row_of_goods(put, ln, y, tall, out=.85):
             if u + w > ln / 2: break
             for s in range(stack if R.random() < .85 else 1): x, z, yaw = put(u + w / 2, out + R.uniform(-.07, .07)); part(at(GOODS[n](), x, y + s * HIGH[n] * .985, z, yaw + R.uniform(-.09, .09)), "goods_%02d" % ROW[0]); hi = max(hi, (s + 1) * HIGH[n])
             u += w * R.uniform(1., 1.07)
-        u += R.uniform(.15, .9)
+        u += R.uniform(.08, .5)
     ROW[0] += 1
     if hi: x, z, yaw = put(0, .8); sideways = abs(math.sin(yaw)) > .5; solid(x, y + hi / 2, z, *((1.2, hi, ln) if sideways else (ln, hi, 1.2)), kind="cardboard")
 
@@ -256,6 +256,17 @@ def lamp_and_fan():
     for i in range(3):
         a = i / 3 * math.tau; bl = box("blade", 5.2, 1.25, .06, None, .02, 1, "white_metal", 3, uv_scale=10, inset=.12); move(bl, 3.9, 0, 0, rx=.16); arm = box("arm", 1.2, .25, .06, None, .02, 1, "white_metal", uv_scale=10); move(arm, 1.2, 0, .02); f += [move(bl, rz=a), move(arm, rz=a)]
     part(join(f, "fan"), "fan"); PLAN["marks"]["fan"] = [-4.0, 24.6, 1.0]
+def robots_box(x=3.4, z=14.8, w=6.6, d=5.0, h=5.4):
+    """The big cardboard box the robots come out of. Its front, towards the shop, stands open."""
+    t = .13; f = z - d / 2; c = "cardboard"; sub = 8 if Q == "pc" else 2
+    def wall(cx, y, cz, ww, hh, dd, yaw=0., seed=1): part(at(box("cb", ww, dd, hh, None, .03, 1, c, sub, 0, .12, seed, UNITS.get(c, 10)), cx, y, cz, yaw), "furniture")
+    wall(x, .0, z, w, .1, d, 0, 1); wall(x, 0, z + d / 2, w, h, t, 0, 2); wall(x - w / 2, 0, z, d, h, t, math.pi / 2, 3); wall(x + w / 2, 0, z, d, h, t, math.pi / 2, 4); wall(x, h - .02, z, w + .1, t, d + .1, 0, 5)
+    for s, a in ((-1, .62), (1, .85)): l = 3.0; wall(x + s * (w / 2 + math.sin(a) * l / 2), 0.02, f - math.cos(a) * l / 2, l, h - .1, t, s * (math.pi / 2 - a) + (0 if s < 0 else 0), 6 + s)
+    for y in (1.9,): plank("furniture", x, h + .06, z, w * .98, .035, .62, "paper", .01, hit=False)
+    solid(x, h / 2, z + d / 2, w, h, .3, kind=c); solid(x, h, z, w + .1, .3, d + .1, kind=c)
+    for s in (-1, 1): solid(x + s * w / 2, h / 2, z, .3, h, d, kind=c)
+    for s, a in ((-1, .62), (1, .85)): solid(x + s * (w / 2 + math.sin(a) * 1.5), h / 2, f - math.cos(a) * 1.5, 3.0, h, .3, s * (math.pi / 2 - a), kind=c)
+    PLAN["marks"]["box"] = [x, 0, z]; spot(x - 1.6, h + .16, z, .3, MEDIUM, 8); spot(x + 1.7, h + .16, z - .4, 1.0, SMALL, 8)
 def window_bars():
     z0, z1, y0, y1 = E2 + 6, E2 + 13, 18, 24; x = -W - .5
     for i in range(6): z = z0 + (z1 - z0) * (i + .5) / 6; part(tube("bar", [(x, -z, y0), (x, -z, y1)], .11, 8 if Q == "pc" else 5, "rust_metal"), "trim")
@@ -269,7 +280,7 @@ def furnish():
     for y in (9.2, 14.8, 20.3): bracket(-W + 1.35, y, 13.2, 2.7, 2.9, "left"); bracket(6.5, y, B + 1.4, 2.7, 2.8, "back")
     bracket(W - 1.35, 14.8, 4.1, 2.7, 2.3, "right")
     scan("wooden_crate_02", -19.9, 0, 14.4, .06, .62, None, 1500); scan("wooden_crate_01", -20.1, 2.82, 14.7, 1.62, .72, None, 1500, hit=2.35); ladder(1.2, -9.7, math.pi / 2 - .12)
-    counter(); fridge(); lamp_and_fan(); window_bars()
+    counter(); fridge(); lamp_and_fan(); window_bars(); robots_box()
     open_sack(-14.6, -10.9, 1.75, 3.1, (.80, .33, .10), .085); open_sack(-10.9, -11.4, 1.6, 2.8, (.33, .16, .08), .15); open_sack(-7.4, -10.6, 1.65, 2.9, (.86, .80, .66), .08)
     scan("wicker_basket_01", 8.0, 0, 9.5, .3, 1.1, 9000, 1600); scan("wooden_bucket_02", -8.2, 0, 13.6, .3, .72, None, 1500); scan("wooden_broom", 7.2, 0, B + .75, 0, 1, None, 1200, hit=False)
     scan("metal_jug", 15.6, 0, 8.6, .5, 1.6, None, 1000, kind="metal"); scan("plastic_crate_02", -13.4, 0, 14.6, .2, .95, None, 1700)
@@ -291,7 +302,7 @@ def furnish():
     scan("vintage_wooden_drawer_01", -19.4, 0, -25.0, math.pi / 2, .66, None, 2200); scan("hand_truck", 6.4, 0, -21.4, .5, 1, None, 1800, hit=False); scan("wicker_basket_02", -10.5, 0, -22.0, .4, 1.5, None, 1700); scan("power_box_01", W - .5, 13, -24, 0, 1, 9000, 1200, hit=False) if False else None
     scan("plastic_crate_02", -20.0, 0, -33.4, 1.2, .95, None, 1500); scan("metal_jug", 9.6, 0, -37.6, .5, 1.6, None, 900, kind="metal")
     # places on the floor, on furniture and on the way
-    for x, z, yaw, s in ((-15.6, 2.0, 1.4, LARGE), (-15.4, 7.6, 1.7, LARGE), (-15.8, -4.0, 1.5, LARGE), (-6.0, -4.6, .4, LARGE), (-3.6, 6.4, 2.2, LARGE), (4.6, 12.0, 3.0, LARGE), (6.8, 2.6, -1.4, LARGE), (6.9, -5.6, -1.7, LARGE), (-1.6, 13.6, 2.8, LARGE), (16.6, 14.6, 3.6, LARGE), (-3.2, -11.0, .1, LARGE), (16.2, -14.4, .4, LARGE), (1.6, -26.6, .6, LARGE), (-6.6, -27.0, 1.0, LARGE), (-14.6, -29.6, 2.0, LARGE), (-12.0, -23.0, .2, LARGE), (12.0, -30.6, 1.2, LARGE), (15.4, -22.6, .7, LARGE), (1.0, -21.6, 3.0, LARGE), (-19.6, -37.4, 1.4, LARGE), (7.4, -29.4, 2.4, LARGE), (17.0, -31.2, .3, LARGE), (9.2, 14.8, 3.1, LARGE), (4.4, -14.6, .2, LARGE), (-10.6, 2.6, .8, LARGE), (1.6, 1.6, .5, LARGE),
+    for x, z, yaw, s in ((-15.6, 2.0, 1.4, LARGE), (-15.4, 7.6, 1.7, LARGE), (-15.8, -4.0, 1.5, LARGE), (-6.0, -4.6, .4, LARGE), (-3.6, 6.4, 2.2, LARGE), (12.4, 13.2, 3.0, LARGE), (6.8, 2.6, -1.4, LARGE), (6.9, -5.6, -1.7, LARGE), (-3.2, 14.4, 2.8, LARGE), (16.6, 14.6, 3.6, LARGE), (-3.2, -11.0, .1, LARGE), (16.2, -14.4, .4, LARGE), (1.6, -26.6, .6, LARGE), (-6.6, -27.0, 1.0, LARGE), (-14.6, -29.6, 2.0, LARGE), (-12.0, -23.0, .2, LARGE), (12.0, -30.6, 1.2, LARGE), (15.4, -22.6, .7, LARGE), (1.0, -21.6, 3.0, LARGE), (-19.6, -37.4, 1.4, LARGE), (7.4, -29.4, 2.4, LARGE), (17.0, -31.2, .3, LARGE), (9.2, 14.8, 3.1, LARGE), (4.4, -14.6, .2, LARGE), (-10.6, 2.6, .8, LARGE), (1.6, 1.6, .5, LARGE),
       (-12.0, 9.6, 1.0, MEDIUM), (8.6, -12.2, .4, MEDIUM), (-7.8, 9.4, 2.0, MEDIUM), (16.2, 4.6, -1.0, MEDIUM), (-1.6, -23.6, .3, MEDIUM), (14.0, -27.2, .6, MEDIUM), (-17.6, -20.9, 2.8, MEDIUM), (8.2, 6.4, -1.2, MEDIUM), (-10.4, -7.8, .3, MEDIUM), (16.4, -1.0, 1.4, SMALL), (-9.8, -30.8, 1.4, SMALL), (9.0, -23.4, 2.4, SMALL), (3.4, 6.6, 1.3, SMALL), (-14.2, 11.8, 2.2, SMALL), (7.8, -1.6, -1.5, SMALL), (16.0, -7.6, 1.6, SMALL)): spot(x, 0, z, yaw, s, 9)
     for x, y, z, yaw, s, t in ((-19.9, 5.2, 13.4, 1.6, SMALL, 3), (-20.1, 5.2, 16.0, 2.2, SMALL, 3), (10.6, 11.8, -36.0, .2, MEDIUM, 9), (13.4, 11.8, -35.6, -.2, SMALL, 9), (16.2, 11.8, -36.2, .1, MEDIUM, 9), (20.5, 2.85, -23.4, -1.5, LARGE, 9), (20.4, 5.66, -30.6, -1.6, MEDIUM, 9), (20.4, 5.66, -28.0, -1.3, SMALL, 9), (20.4, 8.46, -36.4, -1.4, SMALL, 9), (-19.4, 7.2, -27.6, 1.5, MEDIUM, 9), (-19.2, 7.2, -24.4, 1.6, SMALL, 9), (-19.6, 7.2, -22.0, 1.4, MEDIUM, 9), (.5, 13.3, -9.7, 0, SMALL, 6)): spot(x, y, z, yaw, s, t)
     # paper on the walls

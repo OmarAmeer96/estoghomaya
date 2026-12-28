@@ -6,6 +6,7 @@ var kind := ""
 var look := 0
 var number := 0                            ## its place in this round's arrangement, the same on every device
 var body: MeshInstance3D
+var _shape := CollisionShape3D.new()
 var _wobble: Tween
 
 
@@ -15,12 +16,15 @@ func setup(kind_: String, look_: int, number_: int) -> void:
 	number = number_
 	collision_layer = Layers.THINGS
 	collision_mask = 0
-	body = Shop.thing(kind, look)
-	add_child(body)
-	var c := CollisionShape3D.new()
-	c.shape = Kinds.shape(kind)
-	c.position.y = Kinds.bounds(kind).y / 2
-	add_child(c)
+	if body == null:
+		body = Shop.thing(kind, look)
+		add_child(body)
+		add_child(_shape)
+	body.mesh = Kinds.mesh(kind, look)
+	body.basis = Basis.IDENTITY
+	body.transparency = 0.0
+	_shape.shape = Kinds.shape(kind)
+	_shape.position.y = Kinds.bounds(kind).y / 2
 
 
 func wobble(from: Vector3) -> void:

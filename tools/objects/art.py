@@ -202,3 +202,46 @@ def rice(w, h):
     a.text(0, .74, "EL-GHEIT RICE", "Oswald", .065, r); a.text(0, .86, "٢٥ كجم · 25 KG", "ReadexPro", .06, g); a.band(.02, .02, r); a.band(.96, .02, r); return a.done()
 def _mix(a, b, t):
     q = lambda c: [int(c[i:i + 2], 16) for i in (1, 3, 5)]; return "#%02x%02x%02x" % tuple(int(u + (v - u) * t) for u, v in zip(q(a), q(b)))
+
+# ---- the tin robot ----
+RB = {"body": "#7f9aa0", "deep": "#33505c", "cream": "#e9dfc6", "gold": "#d9a33a", "red": "#b23a2a", "ink": "#1d2b33"}
+def rivets(a, x0, y0, x1, y1, n, r=.012):
+    for i in range(n):
+        x, y = x0 + (x1 - x0) * i / (n - 1), y0 + (y1 - y0) * i / (n - 1); a.oval(x + r * .3, y + r * .35, r * 1.15, r * 1.15, RB["deep"]); a.oval(x, y, r, r, RB["cream"]); a.oval(x - r * .25, y - r * .3, r * .45, r * .45, "#ffffff")
+def frame(a, m=.035):
+    a.rect(-a.w / 2 + m, m, a.w - 2 * m, 1 - 2 * m, None, .04, RB["deep"], .012); a.rect(-a.w / 2 + m + .018, m + .018, a.w - 2 * m - .036, 1 - 2 * m - .036, None, .03, RB["cream"], .005)
+def dial(a, x, y, r, needle, labels="0 25 50 75 100"):
+    a.oval(x, y, r * 1.14, r * 1.14, RB["ink"]); a.oval(x, y, r * 1.06, r * 1.06, RB["gold"]); a.oval(x, y, r * .95, r * .95, RB["cream"])
+    for i in range(21):
+        t = math.radians(150 + i * 12); k = .74 if i % 5 == 0 else .82; a.line([(x + r * k * math.cos(t), y + r * k * math.sin(t)), (x + r * .9 * math.cos(t), y + r * .9 * math.sin(t))], RB["red"] if i > 15 else RB["ink"], .028 * r if i % 5 else .05 * r)
+    for i, q in enumerate(labels.split()): t = math.radians(150 + i * 60); a.text(x + r * .56 * math.cos(t), y + r * .56 * math.sin(t), q, "Oswald", r * .2, RB["ink"])
+    t = math.radians(needle); a.line([(x - r * .16 * math.cos(t), y - r * .16 * math.sin(t)), (x + r * .72 * math.cos(t), y + r * .72 * math.sin(t))], RB["red"], r * .055); a.oval(x, y, r * .1, r * .1, RB["ink"])
+def robot(L):
+    W = lambda k: L[k][2:]; out = {}
+    a = Art(*W("front"), RB["body"]); frame(a); a.band(.80, .10, RB["gold"]); a.band(.795, .006, RB["ink"]); a.band(.90, .006, RB["ink"])
+    for i in range(26): x = -a.w / 2 + (i + .1) * a.w / 25; a.poly([(x, .806), (x + .022, .806), (x - .010, .896), (x - .032, .896)], RB["ink"])
+    rivets(a, -a.w / 2 + .07, .085, a.w / 2 - .07, .085, 9); rivets(a, -a.w / 2 + .07, .745, a.w / 2 - .07, .745, 9); out["front"] = a.done()
+    a = Art(*W("back"), RB["body"]); frame(a); rivets(a, -a.w / 2 + .07, .085, a.w / 2 - .07, .085, 9); a.oval(0, .42, .25, .25, RB["deep"]); a.oval(0, .42, .235, .235, RB["cream"])
+    for i in range(3):      # which way to wind it
+        t0 = math.radians(i * 120 - 80); pts = [(.18 * math.cos(t0 + j * .11), .42 + .18 * math.sin(t0 + j * .11)) for j in range(13)]; a.line(pts, RB["red"], .026); e = t0 + 13.4 * .11; a.poly([(.18 * math.cos(e + .16), .42 + .18 * math.sin(e + .16)), (.135 * math.cos(e - .12), .42 + .135 * math.sin(e - .12)), (.225 * math.cos(e - .12), .42 + .225 * math.sin(e - .12))], RB["red"])
+    a.text(0, .75, "دوّر المفتاح", "Lalezar", .11, RB["cream"], RB["ink"], .008); a.text(0, .87, "صُنع في مصر  ·  MADE IN EGYPT", "Oswald", .05, RB["ink"]); out["back"] = a.done()
+    a = Art(*W("right"), RB["body"]); frame(a)
+    for i in range(6): a.rect(-.24, .18 + i * .062, .48, .030, RB["ink"], .014); a.rect(-.24, .186 + i * .062, .48, .010, RB["deep"], .005)
+    a.oval(0, .72, .09, .09, RB["ink"]); a.oval(0, .72, .078, .078, RB["gold"]); a.text(0, .72, "٧", "Lalezar", .12, RB["ink"]); rivets(a, -.29, .085, .29, .085, 6); rivets(a, -.29, .90, .29, .90, 6); out["right"] = a.done()
+    a = Art(*W("face"), RB["body"]); frame(a, .05); a.rect(-.50, .16, 1.0, .40, RB["deep"], .16, RB["ink"], .014)
+    a.rect(-.34, .70, .68, .15, RB["ink"], .03)
+    for i in range(9): a.rect(-.315 + i * .0715, .72, .052, .11, RB["cream"], .008); a.rect(-.315 + i * .0715, .77, .052, .008, RB["ink"])
+    rivets(a, -a.w / 2 + .09, .10, a.w / 2 - .09, .10, 7, .016); out["face"] = a.done()
+    a = Art(*W("nape"), RB["body"]); frame(a, .05); a.text(0, .45, "أبو زمبلك", "Lalezar", .24, RB["cream"], RB["ink"], .012); a.text(0, .70, "ABU ZOMBOLOK", "Oswald", .10, RB["ink"]); rivets(a, -a.w / 2 + .09, .10, a.w / 2 - .09, .10, 7, .016); out["nape"] = a.done()
+    a = Art(*W("cheek"), RB["body"]); frame(a, .05); a.oval(0, .5, .26, .26, RB["ink"]); a.oval(0, .5, .24, .24, RB["gold"]); a.rays(0, .5, .22, 12, RB["red"], .07); out["cheek"] = a.done()
+    a = Art(*W("top"), RB["body"]); frame(a, .05); rivets(a, -a.w / 2 + .1, .1, a.w / 2 - .1, .1, 9, .014); rivets(a, -a.w / 2 + .1, .9, a.w / 2 - .1, .9, 9, .014); out["top"] = a.done()
+    a = Art(*W("limb"), RB["body"])
+    for y, h, c in ((0, .08, "deep"), (.08, .02, "cream"), (.34, .05, "gold"), (.39, .012, "ink"), (.62, .05, "gold"), (.67, .012, "ink"), (.9, .02, "cream"), (.92, .08, "deep")): a.band(y, h, RB[c])
+    rivets(a, -a.w / 2 + .06, .21, a.w / 2 - .06, .21, 11, .022); rivets(a, -a.w / 2 + .06, .8, a.w / 2 - .06, .8, 11, .022); out["limb"] = a.done()
+    a = Art(*W("gun"), "#8c2a20"); a.band(0, .05, RB["gold"]); a.band(.95, .05, RB["gold"]); a.text(0, .3, "نبلة", "Lalezar", .16, RB["cream"], RB["ink"], .008); a.star(0, .55, .13, RB["gold"], 8, .55); a.text(0, .76, "No. 7", "Lobster", .1, RB["cream"]); out["gun"] = a.done()
+    a = Art(*W("plain"), "#f4f1ea"); out["plain"] = a.done()
+    a = Art(*W("chest"), "#f4f1ea"); a.rect(-a.w / 2 + .03, .03, a.w - .06, .94, None, .05, "#8d8a86", .016); dial(a, -.30, .40, .235, 262); dial(a, .32, .33, .16, 205, "0 1 2 3 4")
+    for i in range(4): a.oval(.14 + i * .125, .64, .042, .042, "#403d3a"); a.oval(.14 + i * .125, .64, .031, .031, ["#c8b06a", "#a33a2c", "#5d7f55", "#c8b06a"][i])
+    a.rect(-.58, .76, 1.16, .13, "#403d3a", .03)
+    for i in range(23): a.line([(-.545 + i * .0495, .78), (-.545 + i * .0495, .87)], "#d8d3c8", .007)
+    out["chest"] = a.done(); return out

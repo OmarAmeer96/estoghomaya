@@ -100,9 +100,21 @@ static func _make(name: String) -> Material:
 		o.albedo_color = Color(0.42, 0.10, 0.02)
 		o.roughness = 0.08
 		return o
+	if name.begins_with("robot_eye"):
+		var lit := name == "robot_eye"
+		o.albedo_color = Color(1.0, 0.74, 0.38) if lit else Color(0.23, 0.15, 0.08)
+		o.roughness = 0.12
+		o.emission_enabled = lit
+		o.emission = Color(1.0, 0.62, 0.26)
+		o.emission_energy_multiplier = 5.0
+		return o
+	if name.begins_with("robot_color"):        # robot_color_3: the same printed tin in a player's colour
+		var i := int(name.trim_prefix("robot_color_")) if name != "robot_color" else 0
+		o.albedo_color = Color(Config.PLAYER_COLORS[i % Config.PLAYER_COLORS.size()])
+		name = "robot"
 	if name == "rope":
 		name = "hessian_380"
-	var folder := "objects" if texture("objects", name, "diff") else "shop"
+	var folder := "robot" if name == "robot" else ("objects" if texture("objects", name, "diff") else "shop")
 	o.albedo_texture = texture(folder, name, "diff")
 	o.orm_texture = texture(folder, name, "arm")
 	var n := texture(folder, name, "nor")

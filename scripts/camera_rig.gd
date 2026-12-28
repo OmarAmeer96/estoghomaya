@@ -10,27 +10,36 @@ var _hold := 0.0
 var _probe := SphereShape3D.new()
 var _anchor := Vector3.ZERO
 var _fresh := true
+var _hands: Wish
 
 
 func _init() -> void:
-	near = 0.08
+	near = 0.05
 	far = 120.0
 	_probe.radius = Config.CAMERA_BALL
 	physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 
 
-func follow(who: Player) -> void:
+## hands: who turns the camera, when it is not the player itself (somebody who only watches).
+func follow(who: Player, hands: Wish = null) -> void:
 	_uncover([])
 	player = who
+	_hands = hands
 	_fresh = true
+	cull_mask = 0xFFFFF
 	fov = Config.HUNTER_VIEW if who and who.hunter else Config.HIDER_VIEW
 
 
+func changed_size() -> void:
+	_hold = 0.0
+
+
 func _process(delta: float) -> void:
-	if player == null or not is_instance_valid(player) or not player.is_inside_tree():
+	if not is_instance_valid(player) or not player.is_inside_tree():
 		return
-	var turn := Basis.from_euler(Vector3(player.wish.pitch, player.wish.yaw, 0))
-	if player.hunter:
+	var hands := _hands if _hands else player.wish
+	var turn := Basis.from_euler(Vector3(hands.pitch, hands.yaw, 0))
+	if player.hunter and _hands == null:
 		fov = Config.HUNTER_VIEW
 		kick = move_toward(kick, 0.0, delta * 7.0)
 		global_transform = Transform3D(turn, player.eyes())
@@ -49,7 +58,7 @@ func _process(delta: float) -> void:
 		_anchor.y = head.y + signf(_anchor.y - head.y) * 1.5
 	if _blocked(_anchor):
 		_anchor = head
-	var full: float = Config.CAMERA_DISTANCE[Kinds.size_of(player.kind)]
+	var full: float = Config.CAMERA_DISTANCE[Kinds.size_of(player.kind) if player.kind else 1]
 	var free := _travel(_anchor, turn.z * full).length()
 	if _fresh:
 		_distance = free

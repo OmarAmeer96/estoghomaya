@@ -123,6 +123,23 @@ func vanish() -> void:
 	target.collision_layer = 0
 
 
+func active_or_seen() -> bool:
+	return visible
+
+
+## For others: their steps are worked out from how far they were moved.
+func follow_steps(delta: float) -> void:
+	var flat := Vector2(velocity.x, velocity.z).length()
+	if not visible or locked or flat < 1.0 or not bool(get_meta("floor", true)):
+		return
+	_walked += flat * delta
+	if _walked > (1.9 if hunter else 2.6):
+		_walked = 0.0
+		var m := get_parent() as Match
+		if m:
+			m.step_of(self)
+
+
 func appear() -> void:
 	active = true
 	visible = true
@@ -215,7 +232,7 @@ func _step_up(flat: Vector3, delta: float) -> void:
 		if not test_move(up, ahead):
 			var hit := KinematicCollision3D.new()
 			if test_move(up.translated(ahead), Vector3.DOWN * h, hit) and hit.get_normal().y > 0.6:
-				global_position.y += h - hit.get_travel().length() * -1.0 * -1.0 + 0.01
+				global_position.y += h - hit.get_travel().length() + 0.01
 			return
 
 

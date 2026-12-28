@@ -21,7 +21,7 @@ func _initialize() -> void:
 	lm.directional = false
 	lm.interior = false
 	lm.use_denoiser = true
-	lm.denoiser_strength = 0.12
+	lm.denoiser_strength = 0.35
 	lm.texel_scale = float(a[2]) if a.size() > 2 else 1.0
 	lm.max_texture_size = 4096
 	lm.environment_mode = LightmapGI.ENVIRONMENT_MODE_CUSTOM_COLOR

@@ -10,8 +10,10 @@ def can(q):
 def bottle_parts(k): 
     r, h = S["soda_bottle"]; c = .135
     return [("bottom", [(0, .06), (r * .6, .03), (r * .8, 0)]), ("wrap", [(r * .8, 0)] + arc(r - .06, .06, .06, -80, 0, k) + [(r, .55), (r * .955, .8), (r * .955, 1.15), (r, 1.4)] + [(r * .97, 1.52), (r * .84, 1.68), (r * .62, 1.86), (r * .47, 2.02), (r * .42, 2.2)] + [(c, h - .13)]), ("strip", [(c, h - .13), (c + .035, h - .125), (c + .036, h - .1), (c + .02, h - .03)] + arc(c - .01, h - .03, .03, 0, 90, 2)), ("top", [(c - .01, h), (c * .6, h + .002), (0, h + .002)])]
+def few_parts():
+    r, h = S["soda_bottle"]; c = .135; return [("wrap", [(r * .85, 0), (r, .4), (r, 1.4), (r * .62, 1.86), (c, h - .13)]), ("strip", [(c + .035, h - .125), (c + .02, h - .01)]), ("top", [(c + .02, h - .01), (0, h)])]
 def soda_bottle(q, n=None, m="soda_bottle"):
-    h = S["soda_bottle"][1]; o = lathe("soda_bottle", bottle_parts(seg(q, 4, 2)), L["soda_bottle"], n or seg(q, 48, 16), m, 0, h, cap=.31, smooth=60)
+    h = S["soda_bottle"][1]; o = lathe("soda_bottle", few_parts() if n and q != "pc" else bottle_parts(seg(q, 4, 2)), L["soda_bottle"], n or seg(q, 48, 16), m, 0, h, cap=.31, smooth=60)
     if not n and q == "pc":       # the crimped edge of the crown cap
         for v in o.data.vertices:
             x, y, z = v.co; r = math.hypot(x, y)

@@ -33,8 +33,8 @@ void fragment() {
 	c = mix(c, wear_color * (0.7 + 0.6 * fine), rub);
 	float r = mix(a.g * rough_mul + rough_add, wear_rough, rub);
 	float m = mix(a.b, wear_metal, rub);
-	float dirt = clamp(smoothstep(0.30, 0.75, g.g) * grime + COLOR.g * (0.35 + g.g), 0.0, 1.0);
-	c = mix(c, c * vec3(0.42, 0.36, 0.30), dirt);
+	float dirt = clamp(smoothstep(0.25, 0.85, g.g * 0.7 + fine * 0.3) * grime + COLOR.g * (0.35 + g.g), 0.0, 1.0);
+	c = mix(c, c * vec3(0.60, 0.54, 0.47), dirt);
 	r = mix(r, 0.88, dirt * 0.6);
 	float d = smoothstep(0.55, 0.95, normalize(up).y) * dust * smoothstep(0.10, 0.62, g.r + fine * 0.35);
 	c = mix(c, dust_color, d);

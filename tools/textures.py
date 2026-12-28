@@ -12,6 +12,7 @@ M = {}
 for n in spec.SIZE:
     if n != "tea_glass": M[n] = ("objects", "build", 2048, 1024 if n not in ("matchbox", "soap_bar", "bulb_box", "tuna_tin") else 512, 512)
 for n in ("goods", "papers"): M[n] = ("shop", "build", 2048, 1024, 512)
+M["robot"] = ("robot", "build", 2048, 1024, 1024)
 for n in ("can_1", "can_2", "soda_bottle_1"): M[n] = ("objects", "build", 2048, 1024, 512)
 for n, s in {"alarm_clock_01": "", "boombox": "boombox", "boombox_speakers": "boombox", "vintage_electric_kettle": "", "Lantern_01_brass": "Lantern_01", "pot_enamel_01": "", "cardboard_box_01": "", "wooden_stool_01": "", "plastic_crate_03": ""}.items(): M[n] = ("objects", "model:" + (s or n), 2048, 1024, 512)
 for n in "worn_metal_rack CashRegister_01 power_box_01 wicker_basket_01 wicker_basket_02 wooden_broom wooden_broom_bristles wooden_crate_01 wooden_crate_02 wooden_ladder vintage_wooden_drawer_01 painted_wooden_cabinet lightbulb_01 metal_jug hand_truck plastic_crate_02 wooden_bucket_02 can_rusted".split(): M[n] = ("shop", "model:" + {"wooden_broom_bristles": "wooden_broom"}.get(n, n), 2048, 1024 if n in ("worn_metal_rack", "wooden_ladder", "painted_wooden_cabinet", "vintage_wooden_drawer_01") else 512, 512)

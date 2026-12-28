@@ -40,6 +40,7 @@ func _init(ids: Array, hunters: Array, minutes: int, found_watch := false) -> vo
 	for id in ids:
 		var p := One.new()
 		p.id = id
+		p.next_whistle = Config.WHISTLE_EVERY
 		p.hunter = id in hunters
 		p.starter = p.hunter
 		players[id] = p
