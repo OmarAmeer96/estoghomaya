@@ -1,0 +1,2 @@
+saved from_the_floor seen:  589330 triangles  150 draw calls   shadows:  506579 triangles  112 draw calls   memory: 1973 MB pictures
+saved shutter        seen:  299367 triangles   72 draw calls   shadows:  283669 triangles   71 draw calls   memory: 1973 MB pictures
