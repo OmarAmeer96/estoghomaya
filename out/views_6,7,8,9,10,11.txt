@@ -1,0 +1,6 @@
+saved fridge         seen:   68531 triangles   40 draw calls   shadows:   65915 triangles   18 draw calls   memory: 546 MB pictures
+saved sacks          seen:  102327 triangles   29 draw calls   shadows:  157417 triangles   84 draw calls   memory: 546 MB pictures
+saved store          seen:  141510 triangles   64 draw calls   shadows:  155535 triangles   84 draw calls   memory: 546 MB pictures
+saved store_racks    seen:   66592 triangles   21 draw calls   shadows:   85382 triangles   33 draw calls   memory: 546 MB pictures
+saved close_shelf    seen:   53938 triangles   22 draw calls   shadows:   83736 triangles   44 draw calls   memory: 546 MB pictures
+saved from_the_top   seen:  212702 triangles  134 draw calls   shadows:  139305 triangles   59 draw calls   memory: 546 MB pictures
