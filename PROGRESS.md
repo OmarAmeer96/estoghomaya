@@ -13,11 +13,17 @@ Read this first when starting again. Then GAME.md (what to build) and DECISIONS.
 7. **Graphics settings and speed**: the first start measures and picks a preset; triangles, draw calls and file sizes are inside the limits of section 6 (numbers in `docs/checks.md`).
 8. **Picture rounds**: three, in `docs/picture_rounds.md`. The 12 views from both sets are in `docs/photos`.
 
-## Now
-- 9. Release: workflow Build publishes the pre-release "test"; workflows Android test and Windows test open those files; `tools/make_signature.sh` signs; workflow Release publishes the very same files.
+9. **Release**: v1.0.0 is published. Its files are the tested pre-release "test", the APK with the real signature added.
+   - Windows machine: opens, room by mouse, hosts and joins whole rounds (`tests/windows_test.py`).
+   - Android 14 emulator: the untouched APK opens, room, join page, Back, practice, home button. Whole rounds with Windows and computer copies, hosting and joining, ran with the same APK whose engine file was swapped for Godot's x86 one, because ARM code is too slow there.
+
+## Next
+- Nothing open. A new version: raise `version/name` and `version/code` in `export_presets.cfg` and `config/version`, then Build, both tests, `tools/make_signature.sh`, Release.
 
 ## Known to be weaker than GAME.md asks
 - Never run on a real phone or a real graphics card: frame rates, heat, touch feel, vibration and Wi-Fi reach are untested.
+- The Windows machine used for tests has no Vulkan, so there the game ran on its Direct3D 12 fallback. Vulkan was only seen with a software driver on Linux.
+- Loading takes 15 to 20 minutes in the emulator, because every material is drawn once by the processor. How long a real phone needs is unknown.
 - Sounds were chosen by name and by looking at their waves, not by ear.
 - The radio has a cassette player and the kettle is electric (see DECISIONS.md).
 
