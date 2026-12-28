@@ -1,0 +1,300 @@
+12-28 21:15:28.923  3154  4752 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:28.923  3154  4752 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:29.740  1526  3603 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-28 21:15:29.740  1526  3603 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-28 21:15:29.740  1526  3603 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-28 21:15:29.883  1526  4110 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-28 21:15:29.883  1526  4110 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-28 21:15:29.883  1526  4110 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-28 21:15:30.614  3154  4752 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:30.618  3154  4752 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:34.824  4122  4756 W AllowlistedPackageIdentifiers: Is debuggable: false
+12-28 21:15:35.192  1094  3055 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:35.202  1094  3055 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:35.230  1094  3055 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:15:35.352  4624  4710 D mar.estoghomaya: PlayerBase::PlayerBase()
+12-28 21:15:35.352  4624  4710 D mar.estoghomaya: TrackPlayerBase::TrackPlayerBase()
+12-28 21:15:35.625  4892  4892 E s.messaging:rcs: Not starting debugger since process cannot load the jdwp agent.
+12-28 21:15:35.691  4892  4892 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.andro
+12-28 21:15:36.302  4892  4892 E BugleRcsEngine: [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptions
+12-28 21:15:36.302  4892  4892 E BugleRcsEngine: 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+12-28 21:15:36.304  4892  4892 E ActivityThread: Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@5b81a52 that was originally registered here. Are you miss
+12-28 21:15:36.304  4892  4892 E ActivityThread: android.app.IntentReceiverLeaked: Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@5b81a52 that was origin
+12-28 21:15:36.304  4892  4892 E ActivityThread: 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.a(PG:2)
+12-28 21:15:37.075  3154  3605 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:15:37.075  3154  3605 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:15:37.629  4624  4710 D goldfish_vulkan: ensureSyncDeviceFd: created sync device for current Vulkan process: 142
+12-28 21:15:39.108   531   550 I ActivityTaskManager: Fully drawn com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +15s703ms
+12-28 21:15:39.108   531   550 W system_server: Failed to determine oat file name for dex location /data/app/~~kgXgrYnAoBSFy96-nv7MjQ==/com.omar.estoghomaya-pLNZ5CeFRD48JZUH6xkF6A==/base.apk: Dalvik cache directory does not exist
+12-28 21:15:39.109   531   550 W ziparchive: Unable to open '/data/app/~~kgXgrYnAoBSFy96-nv7MjQ==/com.omar.estoghomaya-pLNZ5CeFRD48JZUH6xkF6A==/base.dm': No such file or directory
+12-28 21:15:44.318  4892  4892 E BugleRcsEngine: [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptions
+12-28 21:15:44.318  4892  4892 E BugleRcsEngine: 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+12-28 21:15:45.758  4892  4892 E BugleRcsEngine: [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptions
+12-28 21:15:45.758  4892  4892 E BugleRcsEngine: 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+12-28 21:15:52.028  5183  5183 E equicksearchbox: Not starting debugger since process cannot load the jdwp agent.
+12-28 21:15:52.120  5183  5183 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.andro
+12-28 21:15:53.602  5205  5205 E gs.intelligence: Not starting debugger since process cannot load the jdwp agent.
+12-28 21:15:54.349  5205  5205 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.andro
+12-28 21:15:54.359   531   791 W LastMileLogger: Failed to read event trace: /sys/kernel/debug/tracing/instances/wifi/trace
+12-28 21:15:58.340   531   791 W LastMileLogger: Failed to open free_buffer pseudo-file: /sys/kernel/debug/tracing/instances/wifi/free_buffer: open failed: ENOENT (No such file or directory)
+12-28 21:16:00.086   531   791 W LastMileLogger: Failed to stop event tracing: /sys/kernel/debug/tracing/instances/wifi/tracing_on: open failed: ENOENT (No such file or directory)
+12-28 21:16:05.377  3154  5377 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:16:05.377  3154  5377 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:16:06.947  1133  1133 I ContentCaptureHelper: Setting logging level to DEBUG
+12-28 21:16:11.015  3154  3509 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:16:11.031  3154  3509 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:16:11.583  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:16:11.583  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:16:11.584  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:16:11.584  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:16:14.930     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-28 21:16:14.936     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-28 21:16:14.953     0     0 I init    : starting service 'exec 23 (/system/bin/lmkd --reinit)'...
+12-28 21:16:14.978     0     0 I init    : ... started service 'exec 23 (/system/bin/lmkd --reinit)' has pid 5547
+12-28 21:16:14.734   142   142 I lowmemorykiller: lmkd data connection established
+12-28 21:16:14.766   142   142 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-28 21:16:14.766   142   142 I lowmemorykiller: Properties reinitilized
+12-28 21:16:14.768  5547  5547 I lowmemorykiller: lmkd updated properties successfully
+12-28 21:16:14.771   142   142 I lowmemorykiller: lmkd data connection dropped
+12-28 21:16:14.771   142   142 I lowmemorykiller: closing lmkd data connection
+12-28 21:16:15.049     0     0 I init    : Service 'exec 23 (/system/bin/lmkd --reinit)' (pid 5547) exited with status 0 oneshot service took 0.071000 seconds in background
+12-28 21:16:15.055     0     0 I init    : Sending signal 9 to service 'exec 23 (/system/bin/lmkd --reinit)' (pid 5547) process group...
+12-28 21:16:16.125  1690  1690 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=false
+12-28 21:16:17.077  1526  2812 I GmsDebugLogger: [79] COMMIT_TIMEOUT
+12-28 21:16:17.092  1526  2812 I GmsDebugLogger: [52] 
+12-28 21:16:17.156  1526  2812 I GmsDebugLogger: [83] 1 []
+12-28 21:16:18.127  1526  3770 I GmsDebugLogger: [78] 
+12-28 21:16:18.530  1526  5352 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-28 21:16:18.532  1526  5352 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-28 21:16:18.532  1526  5352 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-28 21:16:19.372  1526  3770 I GmsDebugLogger: [73] 1801
+12-28 21:16:19.378  1526  3770 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:264320701100800]
+12-28 21:16:19.887  1526  5352 I GmsDebugLogger: [46] container:2318189190800
+12-28 21:16:20.787   531  2017 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 130446ms for start-requested
+12-28 21:16:20.924  5643  5643 E .gms.persistent: Not starting debugger since process cannot load the jdwp agent.
+12-28 21:16:21.049  5643  5643 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.andro
+12-28 21:16:21.404  5675  5675 E gle.android.gms: Not starting debugger since process cannot load the jdwp agent.
+12-28 21:16:21.516  5675  5675 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.andro
+12-28 21:16:22.299  5675  5757 I GmsDebugLogger: [73] 1801
+12-28 21:16:22.347  5675  5757 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:264320701100800]
+12-28 21:16:22.361  5675  5757 I GmsDebugLogger: [83] 1 [maps_core]
+12-28 21:16:22.584  5675  5756 I GmsDebugLogger: [73] 1801
+12-28 21:16:22.659  5675  5756 I GmsDebugLogger: [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-28 21:16:22.685  5675  5756 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+12-28 21:16:22.897  5675  5756 I GmsDebugLogger: [73] 1801
+12-28 21:16:22.900  5675  5756 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:16:22.907  5675  5756 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-28 21:16:23.270  5675  5751 I GmsDebugLogger: [73] 1801
+12-28 21:16:23.271  5675  5751 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 21:16:23.313  5675  5751 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:16:23.474  5675  5751 I GmsDebugLogger: [73] 1801
+12-28 21:16:23.478  5675  5751 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:264320701100800]
+12-28 21:16:23.486  5675  5751 I GmsDebugLogger: [83] 1 [maps_core]
+12-28 21:16:23.585  5675  5751 I GmsDebugLogger: [73] 1801
+12-28 21:16:23.590  5675  5751 I GmsDebugLogger: [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-28 21:16:23.594  5675  5751 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+12-28 21:16:23.638  5801  5801 E .android.gms.ui: Not starting debugger since process cannot load the jdwp agent.
+12-28 21:16:23.792  5675  5751 I GmsDebugLogger: [73] 1801
+12-28 21:16:23.800  5675  5751 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:16:23.820  5801  5801 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.andro
+12-28 21:16:23.835  5675  5751 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-28 21:16:24.056  5675  5751 I GmsDebugLogger: [73] 1801
+12-28 21:16:24.058  5675  5751 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 21:16:24.060  5675  5751 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:16:24.771  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:16:24.771  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:16:24.771  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:16:24.771  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:16:25.760  3154  3509 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:16:25.814  5675  5750 I GmsDebugLogger: [73] 1801
+12-28 21:16:25.831  5675  5750 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:16:25.834  5675  5750 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-28 21:16:32.874  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:16:32.874  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:16:33.876  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:16:33.876  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:16:34.416  5675  5953 I GmsDebugLogger: [73] 1801
+12-28 21:16:34.417  5675  5953 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 21:16:34.425  5675  5953 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:16:42.922  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:16:42.922  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:16:45.925  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:16:45.925  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:16:56.048  5675  6108 I GmsDebugLogger: [73] 1801
+12-28 21:16:56.052  5675  6108 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 21:16:56.123  5675  6108 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:16:57.700  5643  6059 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.chimera_debug [CONTEXT service_id=204 ]
+12-28 21:16:57.700  5643  6059 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.chimera_debug
+12-28 21:17:03.759  6197  6197 E android.webview: Not starting debugger since process cannot load the jdwp agent.
+12-28 21:17:05.963  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:17:05.963  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:17:05.963  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:17:05.963  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:17:06.338  5675  6235 I GmsDebugLogger: [73] 1801
+12-28 21:17:06.346  5675  6235 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 21:17:06.367  5675  6235 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:17:17.981  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:17:17.981  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:17:17.981  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:17:17.981  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:17:22.248  5675  6326 I GmsDebugLogger: [73] 1801
+12-28 21:17:22.261  5675  6326 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 21:17:23.822  5675  6326 I GmsDebugLogger: [46] container:2318189190800
+12-28 21:17:23.964  5675  6326 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:17:24.253  5675  5780 I GmsDebugLogger: [73] 1801
+12-28 21:17:24.262  5675  5780 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.in
+12-28 21:17:34.059  5675  6385 I GmsDebugLogger: [73] 1801
+12-28 21:17:34.070  5675  6385 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 21:17:34.084  5675  6385 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:17:38.037  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:17:38.037  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:17:38.037  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:17:38.037  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:17:58.055  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:17:58.055  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:17:58.055  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:17:58.055  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:03.058  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:03.059  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:03.059  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:03.059  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:09.215  5675  6482 I GmsDebugLogger: [73] 1801
+12-28 21:18:09.217  5675  6482 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 21:18:09.221  5675  6482 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:18:09.321  3154  3605 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:18:09.321  3154  3605 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:18:14.112  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:14.113  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:14.113  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:14.113  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:21.120  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:21.120  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:21.120  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:21.120  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:29.133  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:29.133  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:32.135  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:32.136  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:37.178  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:37.178  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:37.178  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:37.178  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:48.223  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:48.223  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:18:48.224  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:18:48.224  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:19:05.246  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:19:05.249  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:19:05.250  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:19:05.250  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:19:19.374  5675  6665 I GmsDebugLogger: [73] 1801
+12-28 21:19:19.376  5675  6665 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 21:19:19.381  5675  6665 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:19:33.295  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:19:33.295  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:19:33.295  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:19:33.295  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:19:49.318  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:19:49.320  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:19:49.320  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:19:49.320  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:20:05.344  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:20:05.344  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:20:06.345  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:20:06.345  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:20:12.682  3154  4752 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:20:12.683  3154  4752 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:20:13.422   531   628 I RescueParty: Starting to observe: [android], updated namespace: lmkd_native
+12-28 21:20:13.723     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-28 21:20:13.730     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-28 21:20:13.735     0     0 I init    : starting service 'exec 24 (/system/bin/lmkd --reinit)'...
+12-28 21:20:13.759     0     0 I init    : ... started service 'exec 24 (/system/bin/lmkd --reinit)' has pid 6822
+12-28 21:20:13.508   142   142 I lowmemorykiller: lmkd data connection established
+12-28 21:20:13.543   142   142 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-28 21:20:13.543   142   142 I lowmemorykiller: Properties reinitilized
+12-28 21:20:13.546  6822  6822 I lowmemorykiller: lmkd updated properties successfully
+12-28 21:20:13.547   142   142 I lowmemorykiller: lmkd data connection dropped
+12-28 21:20:13.547   142   142 I lowmemorykiller: closing lmkd data connection
+12-28 21:20:13.817     0     0 I init    : Service 'exec 24 (/system/bin/lmkd --reinit)' (pid 6822) exited with status 0 oneshot service took 0.078000 seconds in background
+12-28 21:20:13.824     0     0 I init    : Sending signal 9 to service 'exec 24 (/system/bin/lmkd --reinit)' (pid 6822) process group...
+12-28 21:20:13.711  1690  1690 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=false
+12-28 21:20:14.325  1133  1133 I ContentCaptureHelper: Setting logging level to DEBUG
+12-28 21:20:23.367  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:20:23.367  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:20:23.367  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:20:23.367  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:20:43.399  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:20:43.399  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:20:43.402  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:20:43.402  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:20:56.409  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:20:56.409  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:20:56.409  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:20:56.409  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:21:07.431  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:21:07.431  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:21:07.431  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:21:07.431  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:21:10.435  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:21:10.435  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:21:11.955  5675  6961 I GmsDebugLogger: [73] 1801
+12-28 21:21:11.961  5675  6961 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 21:21:11.965  5675  6961 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:21:16.536  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:21:16.536  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:21:50.612  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:21:50.612  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:21:50.613  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:21:50.613  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:21:54.622  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:21:54.622  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:21:54.622  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:21:54.622  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:05.647  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:05.648  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:05.648  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:05.649  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:18.687  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:18.688  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:18.688  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:18.688  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:29.718  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:29.719  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:29.719  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:29.719  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:31.722  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:31.722  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:31.722  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:31.722  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:43.745  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:43.745  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:43.746  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:43.747  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:52.989   531   550 V WindowManager:     info={id=10 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{196bfbe Task{b8e12c7 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xd6e99dc sb=R
+12-28 21:22:52.995   874   912 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home ind
+12-28 21:22:52.996   874   912 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.go
+12-28 21:22:52.996   874   912 D RemoteTransitionHandler: Found filterPair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.go
+12-28 21:22:52.996   874   912 V WindowManagerShell:  Delegate animation for #10 to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@24161a3, appThread = android.app.IApplicationThread$Stub$Proxy@8a86ca0, de
+12-28 21:22:57.199  4624  4710 D mar.estoghomaya: PlayerBase::pause() from IPlayer
+12-28 21:22:57.309   531   941 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} with LAUNCH_SINGLE_INSTANCE_PER_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=2
+12-28 21:22:57.309   874   912 V WindowManagerShell: Transition requested: android.os.BinderProxy@d660505 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x100
+12-28 21:22:57.314   874   912 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.omar.estoghomaya/com.godot.game.GodotApp}
+12-28 21:22:57.499   531   550 V WindowManager: Sent Transition #12 createdAt=12-28 21:22:57.289 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x
+12-28 21:22:57.500   531   550 V WindowManager:     info={id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{ebbb740 Task{f2beea8 #8 type=standard A=10192:com.omar.estoghomaya}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=
+12-28 21:22:57.536   874   912 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home ind
+12-28 21:22:57.536   874   912 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.go
+12-28 21:22:57.562   531   550 W system_server: Failed to determine oat file name for dex location /data/app/~~kgXgrYnAoBSFy96-nv7MjQ==/com.omar.estoghomaya-pLNZ5CeFRD48JZUH6xkF6A==/base.apk: Dalvik cache directory does not exist
+12-28 21:22:57.562   531   550 W ziparchive: Unable to open '/data/app/~~kgXgrYnAoBSFy96-nv7MjQ==/com.omar.estoghomaya-pLNZ5CeFRD48JZUH6xkF6A==/base.dm': No such file or directory
+12-28 21:22:57.778   531   941 I ImeTracker: com.omar.estoghomaya:140a11ae: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-28 21:22:57.778   531   941 I ImeTracker: com.omar.estoghomaya:140a11ae: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-28 21:22:57.822  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:57.822  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:57.822  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:22:57.822  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:22:57.844  1616  1616 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 ini
+12-28 21:22:58.057  1616  1616 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 ini
+12-28 21:22:58.369   531   550 V WindowManager:     info={id=13 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{ebbb740 Task{f2beea8 #8 type=standard A=10192:com.omar.estoghomaya}}} m=CHANGE f=NONE p=WCT{RemoteToken{342b679 Defau
+12-28 21:23:02.828  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:23:02.828  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
+12-28 21:23:10.841  4624  4709 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-28 21:23:10.841  4624  4709 E androidemu: 	 process name: com.omar.estoghomaya
