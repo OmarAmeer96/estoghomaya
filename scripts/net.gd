@@ -46,7 +46,7 @@ func _ready() -> void:
 
 
 func version() -> String:
-	return str(ProjectSettings.get_setting("application/config/version"))
+	return Platform.arg("version", str(ProjectSettings.get_setting("application/config/version")))
 
 
 func is_host() -> bool:

@@ -1,0 +1,41 @@
+name: Build
+# Exports the signed APK and the Windows zip with the official Godot. With a release name it also publishes them.
+on:
+  workflow_dispatch:
+    inputs:
+      release: { description: "tag to publish: test, or such as v1.0.0", default: test }
+permissions: { contents: write }
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: .github/setup-godot.sh templates/android_debug.apk templates/android_release.apk templates/windows_release_x86_64.exe templates/windows_release_x86_64_console.exe templates/windows_debug_x86_64.exe templates/windows_debug_x86_64_console.exe
+      - uses: actions/cache@v4
+        with: { path: .godot/imported, key: "imported-${{ hashFiles('assets/**', 'i18n/*.csv') }}", restore-keys: imported- }
+      - run: |
+          SM=$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager; yes | $SM --licenses > /dev/null || true
+          $SM "build-tools;36.1.0" "platforms;android-36" "platform-tools" > /dev/null
+          tools/setup_godot_android.sh $ANDROID_HOME $JAVA_HOME_17_X64
+      - name: Read the assets
+        run: mkdir -p build && touch build/.gdignore && for i in 1 2; do time godot --headless --import > build/import$i.log 2>&1 || true; done; grep -E "ERROR|WARN" build/import2.log | sort | uniq -c | head -20; du -sh .godot/imported
+      - run: tools/export.sh 2>&1 | tee build/export.log | grep -vE "^\s*$|savepack|%" | tail -40; test -f build/estoghomaya.apk && test -f build/estoghomaya-windows.zip
+      - name: Limits
+        run: |
+          A=$(stat -c %s build/estoghomaya.apk); W=$(stat -c %s build/estoghomaya-windows.zip)
+          echo "::notice title=sizes::APK $((A/1048576)) MB, Windows zip $((W/1048576)) MB"
+          test $A -lt $((300*1048576)) && test $W -lt $((1200*1048576))
+          cd build && sha256sum estoghomaya.apk estoghomaya-windows.zip | tee SHA256SUMS.txt
+          unzip -l estoghomaya.apk | awk '{print $1, $4}' | sort -rn | head -12
+      - name: Publish
+        # Finished files are kept as releases, because they are too big for the free artifact storage. "test" is replaced every time.
+        env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ inputs.release }}" }
+        run: |
+          F="build/estoghomaya.apk build/estoghomaya-windows.zip build/SHA256SUMS.txt"
+          if [ "$TAG" = test ]; then
+            gh release delete test --cleanup-tag -y || true
+            gh release create test --prerelease --title "Test build" --notes "Only for the automatic tests." --target "$GITHUB_SHA" $F
+          else
+            gh release create "$TAG" --title "استغماية ${TAG#v}" --notes-file docs/release.md --target "$GITHUB_SHA" $F
+          fi

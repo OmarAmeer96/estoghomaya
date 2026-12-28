@@ -1,19 +1,26 @@
 extends Node
 ## Bakes the light that bounces round the shop, and the light every object takes from the air (probes).
-## Needs an editor build with tools/godot/bake_from_script.patch. godot --script tools/godot/bake.gd --rendering-method forward_plus -- pc|phone [quality 0-3]
+## Needs an editor build with tools/godot/bake_from_script.patch. godot --script tools/godot/bake.gd pc|phone [quality 0-3] [texel scale] [sun]
 var frames := 0
 var shop: Shop
 var lm: LightmapGI
+var file := "light.tres"
 func _ready() -> void:
 	var a := preload("res://tests/run.gd").words()
 	Mats.quality = a[0]
-	var out := Mats.path("shop", "light.tres")
+	if a.size() > 3:
+		file = "light_sun.tres"
+	var out := Mats.path("shop", file)
 	if FileAccess.file_exists(out):
 		DirAccess.remove_absolute(ProjectSettings.globalize_path(out))
 	shop = Shop.new()
 	shop.baking = true
 	add_child(shop)
 	shop.build()
+	if a.size() > 3:                # "sun": all light in the map, for phones with shadows switched off
+		file = "light_sun.tres"
+		for l: Light3D in [shop.sun, shop.bulb, shop.back_bulb]:
+			l.light_bake_mode = Light3D.BAKE_STATIC
 	lm = LightmapGI.new()
 	lm.quality = int(a[1]) if a.size() > 1 else 1
 	lm.bounces = 4
@@ -42,8 +49,8 @@ func _process(_d: float) -> void:
 	for n in shop.find_children("*", "", true, false):
 		n.owner = shop                  # the baker skips nodes without one
 	var t := Time.get_ticks_msec()
-	var err: int = lm.bake_now(shop, Mats.path("shop", "light.tres"))
-	_fix(Mats.path("shop", "light.tres"))
+	var err: int = lm.bake_now(shop, Mats.path("shop", file))
+	_fix(Mats.path("shop", file))
 	print("baked: ", err, "  ", (Time.get_ticks_msec() - t) / 1000, " s")
 	get_tree().quit()
 	return

@@ -799,7 +799,12 @@ func _auto() -> void:
 		_create()
 	elif Platform.arg("join") != "":
 		var to := Platform.arg("join")
-		if to.contains("."):
+		if to == "list":                   # the first room that shows itself
+			show_join()
+			while Net.rooms.is_empty():
+				await get_tree().create_timer(0.2).timeout
+			Net.join(Net.rooms.keys()[0])
+		elif to.contains("."):
 			Net.join(to)
 		else:
 			Net.join_code(to)

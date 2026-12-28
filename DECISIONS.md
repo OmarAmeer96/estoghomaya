@@ -7,3 +7,34 @@ Things GAME.md leaves open, and what was chosen.
 - ambientCG's download server could not be reached from the cloud machine, so the workflow "Fetch assets" fetched those textures and committed them to `tools/materials`.
 - The "transistor radio" is a small radio with a cassette player, and the kettle an old electric one, because those free models are much better than anything made by script.
 - Computers use BC1/BC5 textures at 2K to 4K rather than BC7: they take half the space and import many times faster. Very smooth surfaces can show slightly rougher colour steps than BC7 would. Phones use ASTC for colour.
+- Sounds are recordings under CC0, by Kenney, Ben Burnes and rubberduck, taken from public GitHub copies because their own sites could not be reached. `tools/make_sounds.py` cuts and mixes them. The whistle is a slide whistle.
+- One second light map for phones: with "Shadows: Off" all light is in it, because sun without shadows would shine through the walls.
+
+## Rules
+- Robots wait inside a closed cardboard box (a small room of its own) and come out of a big box near the street door.
+- Every hider begins as some small or medium object on the floor of the front room.
+- Hits stay when somebody changes: a rice sack hit twice that becomes a can has one hit left.
+- A hider can lock only while standing on something.
+- Robots do not bump into each other, and darts fly through robots.
+- If the last hunter leaves while a found player is about to come back as a robot, the round goes on.
+- If everybody hides and leaves during the 30 seconds, nobody wins.
+- Found players who only watch see the round over the shoulder of the others and can switch between them.
+- The whistle comes every 35 s; the last one before the final 30 s comes a little earlier, so that the 10 s rhythm starts on time.
+- Where a hider can lock is checked twice: on their own device at once, and again by the host, who has the last word.
+
+## Controls and screens
+- The phone has no camera joystick: the right half is swiped, as in Mesh Hamama's favourite layout.
+- Numbers are written 0 to 9 in both languages, because phone keypads and room codes use them. A code typed in Arabic digits works too.
+- Hunters' darts bounce off objects and hiders in exactly the same way and stay for a moment on walls and furniture.
+
+## Network
+- No Godot RPCs: small messages over ENet, so two different versions can still say "different version" to each other.
+- Besides the broadcast question, every address of the same network is asked one by one now and then, for Wi-Fi that swallows broadcasts.
+- The APK targets Android 16 (API 36). The extra permission for the local network belongs to API 37, so nothing has to be asked for yet.
+
+## Graphics
+- Real things and players take their light from the same light probes; only the building and fixed furniture have light maps.
+- Reflections show the building and furniture only, never an object or a player.
+- "Textures" leaves out the finest steps of large pictures when the game starts, for objects and hiders alike.
+- The first start's five seconds also run on a computer. Android never chooses Ultra by itself.
+- Test builds are published as the pre-release "test", because the finished files are too big for the free storage of GitHub Actions.

@@ -204,6 +204,8 @@ func _light() -> void:
 ## Sun without shadows would shine through the walls, so then its light comes from a second light map.
 func use_sun_map(on: bool) -> void:
 	sun.visible = not on
+	bulb.visible = not on
+	back_bulb.visible = not on
 	var file := Mats.path("shop", "light_sun.tres" if on else "light.tres")
 	if light_map and ResourceLoader.exists(file):
 		var data: LightmapGIData = load(file)

@@ -1,5 +1,6 @@
 extends Node
-## Photographs the shop from the 12 fixed cameras. godot --script tools/godot/views.gd --rendering-method forward_plus|mobile -- pc|phone folder [numbers] [seed]
+## Photographs the shop from the 12 fixed cameras.
+## godot --path . --rendering-method forward_plus|mobile res://tests/run.tscn -- --do=tools/godot/views.gd [--preset=ultra] pc|phone folder [numbers|all] [seed]
 const VIEWS := [
 	["corner", Vector3(-5.5, 8.6, 9.0), Vector3(-19.6, 6.8, -0.2), 52],
 	["whole_front", Vector3(9.0, 17.5, 15.6), Vector3(-9.5, 6.0, -11), 68],
@@ -23,6 +24,8 @@ var name_ := ""
 func _ready() -> void:
 	var a := preload("res://tests/run.gd").words()
 	Mats.quality = a[0]
+	Mats.smaller_by = 0
+	Graphics.kind = "android" if a[0] == "phone" else "pc"
 	out = a[1]
 	var want: Array = Array(a[2].split(",")).map(func(s): return int(s)) if a.size() > 2 and a[2] != "all" else range(12)
 	for i in want:
@@ -35,14 +38,21 @@ func _ready() -> void:
 		var m := Shop.thing(t.kind, t.look)
 		m.transform = t.place
 		shop.add_child(m)
+	if Platform.arg("robots") != "":         # to look at the robot: two of them in the way
+		for i in 2:
+			var r := Robot.new()
+			shop.add_child(r)
+			r.setup([0, 3][i])
+			r.position = [Vector3(-6.5, 0, 6.0), Vector3(-10.0, 0, 3.0)][i]
+			r.rotation.y = [PI + 0.6, 0.4][i]
+			r.speed = [0.0, 10.0][i]
 	add_child(cam)
 	cam.near = 0.1
 	cam.far = 120
 	cam.current = true
-	if shop.forward:
-		get_tree().root.use_taa = true
-	else:
-		get_tree().root.msaa_3d = Viewport.MSAA_4X
+	Graphics.shop = shop
+	Graphics.use_preset(Platform.arg("preset", "ultra"))
+	Settings.auto_resolution = false
 func _process(_d: float) -> void:
 	if frames == 0:
 		if shots.is_empty():
@@ -54,7 +64,7 @@ func _process(_d: float) -> void:
 		cam.look_at_from_position(v[1], v[2])
 		cam.fov = v[3]
 	frames += 1
-	if frames >= (int(OS.get_environment("FRAMES")) if OS.has_environment("FRAMES") else (14 if shop.forward else 3)):
+	if frames >= (int(OS.get_environment("FRAMES")) if OS.has_environment("FRAMES") else (14 if shop.forward else 4)):
 		frames = 0
 		get_tree().root.get_texture().get_image().save_png("%s/%s.png" % [out, name_])
 		print("saved %s  triangles %d  draw calls %d  objects %d" % [name_, RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_PRIMITIVES_IN_FRAME), RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME), RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_OBJECTS_IN_FRAME)])
