@@ -14,5 +14,5 @@ void fragment() {
 	float flat_ = smoothstep(0.02, 0.35, abs(dot(n, normalize(CAMERA_POSITION_WORLD - world))));     // never a line seen from its edge
 	float near = smoothstep(0.5, 6.0, distance(CAMERA_POSITION_WORLD, world));
 	ALBEDO = color;
-	ALPHA = side * bands * fade * flat_ * near * strength * 0.045;
+	ALPHA = side * bands * fade * flat_ * near * strength * 0.020;
 }

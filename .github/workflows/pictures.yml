@@ -1,0 +1,27 @@
+name: Pictures
+# Draws the game with a software graphics card, on several machines at once: tests/views.sh, tests/gallery.sh, tests/same.sh or any other command.
+# jobs: a list such as [["views-pc-1","tests/views.sh pc out 0,1,2"]]; the results go to the branch results-NAME.
+on:
+  workflow_dispatch:
+    inputs:
+      jobs: { required: true }
+permissions: { contents: write }
+jobs:
+  draw:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy: { fail-fast: false, matrix: { job: "${{ fromJSON(inputs.jobs) }}" } }
+    name: "${{ matrix.job[0] }}"
+    steps:
+      - uses: actions/checkout@v4
+      - run: .github/setup-godot.sh
+      - uses: actions/cache@v4
+        with: { path: .godot/imported, key: "imported-${{ hashFiles('assets/**', 'i18n/*.csv') }}", restore-keys: imported- }
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq mesa-vulkan-drivers xvfb libxcursor1 libxinerama1 libxi6 libxrandr2 > /dev/null
+          for i in 1 2; do godot --headless --import > import.log 2>&1 || true; done; mkdir -p out
+      - env: { COMMAND: "${{ matrix.job[1] }}" }
+        run: eval "$COMMAND"
+      - if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: .github/keep.sh "${{ matrix.job[0] }}"
