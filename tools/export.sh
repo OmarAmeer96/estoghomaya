@@ -1,8 +1,14 @@
 #!/bin/bash
 # Builds the signed APK and the Windows zip into build/. Usage: tools/export.sh [android] [windows]
 cd "$(dirname "$0")/.." || exit 1
-export GODOT_ANDROID_KEYSTORE_RELEASE_PATH="$PWD/tools/estoghomaya.keystore" GODOT_ANDROID_KEYSTORE_RELEASE_USER=estoghomaya GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD=estoghomaya
-export GODOT_ANDROID_KEYSTORE_DEBUG_PATH=$GODOT_ANDROID_KEYSTORE_RELEASE_PATH GODOT_ANDROID_KEYSTORE_DEBUG_USER=estoghomaya GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD=estoghomaya
+# The game's own key is not in the repository. Without KEYSTORE and KEYSTORE_PASSWORD the APK gets a throwaway key:
+# good for trying it out; tools/sign.sh puts the real signature on it afterwards.
+if [ -z "$KEYSTORE" ]; then
+  KEYSTORE=$PWD/build/throwaway.keystore KEYSTORE_PASSWORD=throwaway; mkdir -p build
+  [ -f "$KEYSTORE" ] || keytool -genkeypair -keystore "$KEYSTORE" -storepass throwaway -keypass throwaway -alias estoghomaya -keyalg RSA -keysize 2048 -validity 30 -dname "CN=Test" 2> /dev/null
+fi
+export GODOT_ANDROID_KEYSTORE_RELEASE_PATH="$KEYSTORE" GODOT_ANDROID_KEYSTORE_RELEASE_USER=estoghomaya GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD="$KEYSTORE_PASSWORD"
+export GODOT_ANDROID_KEYSTORE_DEBUG_PATH="$KEYSTORE" GODOT_ANDROID_KEYSTORE_DEBUG_USER=estoghomaya GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD="$KEYSTORE_PASSWORD"
 GODOT=${GODOT:-godot}; mkdir -p build/windows; touch build/.gdignore
 [ -d .godot/imported ] || $GODOT --headless --import > build/import.log 2>&1
 for what in ${@:-android windows}; do

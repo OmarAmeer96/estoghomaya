@@ -1,0 +1,23 @@
+name: Release
+# Publishes the tested files of the pre-release "test" as a real version. The signature is made elsewhere, with a key that is not here:
+# docs/signature.xdelta turns the test APK into the signed one, byte for byte (tools/make_signature.sh).
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { default: v1.0.0 }
+permissions: { contents: write }
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ inputs.tag }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y -qq xdelta3 > /dev/null; mkdir r; gh release download test -p 'estoghomaya*' -D r
+          mv r/estoghomaya.apk unsigned.apk; xdelta3 -d -B 400000000 -s unsigned.apk docs/signature.xdelta r/estoghomaya.apk
+          cd r; sha256sum -c ../docs/SHA256SUMS.txt; cp ../docs/SHA256SUMS.txt .
+          B=$(ls -d $ANDROID_HOME/build-tools/* | tail -1); $B/apksigner verify --print-certs estoghomaya.apk | grep SHA-256; $B/zipalign -c -P 16 4 estoghomaya.apk && echo aligned
+      - run: |
+          gh release delete "$TAG" --cleanup-tag -y 2> /dev/null || true
+          gh release create "$TAG" --latest --title "استغماية ${TAG#v}" --notes-file docs/release.md --target "$GITHUB_SHA" r/estoghomaya.apk r/estoghomaya-windows.zip r/SHA256SUMS.txt

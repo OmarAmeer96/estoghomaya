@@ -35,8 +35,8 @@ godot --headless --import
 tools/export.sh            # build/estoghomaya.apk and build/estoghomaya-windows.zip
 ```
 
-Or run the workflow **Build** on GitHub; it publishes the files as a release.
-The signing key `tools/estoghomaya.keystore` (password `estoghomaya`) is only for sharing the APK with friends. A Play Store release needs a new key that is kept out of the repository.
+Or run the workflow **Build** on GitHub; it publishes the files as the pre-release *test*.
+Exported APKs get a throwaway signature. `tools/sign.sh in.apk out.apk KEY PASSWORD-FILE` puts on the game's own one, whose key is not in this repository. A Play Store release needs yet another key.
 
 ### Remaking the assets
 Only needed to change them; the finished ones are in `assets/`. The order is in `PROGRESS.md`. Every downloaded asset with its source and licence is in `tools/assets.json`, everything is CC0 or (fonts) Open Font License.

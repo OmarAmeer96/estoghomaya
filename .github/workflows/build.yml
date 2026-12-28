@@ -1,9 +1,7 @@
 name: Build
-# Exports the signed APK and the Windows zip with the official Godot. With a release name it also publishes them.
+# Exports the APK (signed with a throwaway key) and the Windows zip with the official Godot, as the pre-release "test".
 on:
   workflow_dispatch:
-    inputs:
-      release: { description: "tag to publish: test, or such as v1.0.0", default: test }
 permissions: { contents: write }
 jobs:
   build:
@@ -30,12 +28,8 @@ jobs:
           unzip -l estoghomaya.apk | awk '{print $1, $4}' | sort -rn | head -12
       - name: Publish
         # Finished files are kept as releases, because they are too big for the free artifact storage. "test" is replaced every time.
-        env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ inputs.release }}" }
+        env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           F="build/estoghomaya.apk build/estoghomaya-windows.zip build/SHA256SUMS.txt"
-          if [ "$TAG" = test ]; then
-            gh release delete test --cleanup-tag -y || true
-            gh release create test --prerelease --title "Test build" --notes "Only for the automatic tests." --target "$GITHUB_SHA" $F
-          else
-            gh release create "$TAG" --title "استغماية ${TAG#v}" --notes-file docs/release.md --target "$GITHUB_SHA" $F
-          fi
+          gh release delete test --cleanup-tag -y || true
+          gh release create test --prerelease --title "Test build" --notes "Only for the automatic tests. Not signed with the game's own key." --target "$GITHUB_SHA" $F

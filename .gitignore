@@ -8,3 +8,4 @@ __pycache__/
 *.blend1
 override.cfg
 __pycache__/
+*.keystore

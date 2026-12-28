@@ -1,12 +1,12 @@
 #!/bin/bash
 # Opens the released APK (ARM code and all) in an Android emulator, presses its buttons, and plays rounds with computer copies.
-# android-test.sh file.apk "open hosts joins look"
+# android-test.sh file.apk "open hosts joins winhosts winjoins"; the last two need the Windows zip unpacked in win/ and Wine
 mkdir -p out; APK=$1; MODES=${2:-open hosts joins}; P=com.omar.estoghomaya; BAD=0
 PATH=$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH
 export ANDROID_AVD_HOME=$HOME/.android/avd; mkdir -p $ANDROID_AVD_HOME
 echo no | avdmanager create avd -n t -k "$IMAGE" -d pixel_6 > /dev/null
 sed -i "/disk.dataPartition.size/d" $ANDROID_AVD_HOME/t.avd/config.ini; echo "disk.dataPartition.size=6000M" >> $ANDROID_AVD_HOME/t.avd/config.ini
-emulator -avd t -no-window -no-audio -no-boot-anim -no-snapshot -gpu ${GPU:-swiftshader_indirect} -memory 5000 -cores 4 -partition-size 6000 > out/emulator.log 2>&1 &
+emulator -avd t -no-window -no-audio -no-boot-anim -no-snapshot -gpu ${GPU:-swiftshader_indirect} -memory 5000 -cores 3 -partition-size 6000 > out/emulator.log 2>&1 &
 note() { echo "::notice title=$1::$(head -c 3600 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"; }
 ok() { if [ $1 = 0 ]; then echo "  ok      $2"; else echo "  FAILED  $2"; BAD=1; fi | tee -a out/result.txt; [ $1 = 0 ] || BAD=1; }
 timeout 180 adb wait-for-device || { tail -15 out/emulator.log | note emulator; exit 1; }
@@ -30,13 +30,15 @@ picture() { adb exec-out screencap -p > out/$1.png; }
 press() { # the button with this text, where the game says it is
   local at=$(log | grep ' tell ' | tail -1 | python3 -c "import json,re,sys; b=json.loads(re.search(r'tell (\{.*\})', sys.stdin.read()).group(1))['buttons']; print(*next((v for k,v in b.items() if '$1' in k), []))")
   [ -n "$at" ] || { echo "no button $1"; return 1; }; adb shell input swipe $at $at 200; }
-finish() { log > out/$1.log; adb logcat -b crash -d | grep -v "^---" > out/$1_crash.log; adb logcat -d | grep -iE "estoghomaya|lmkd|lowmemory|AndroidRuntime|libc  |DEBUG|vulkan" | cut -c1-240 | tail -300 > out/$1_all.log
-  [ -n "$(adb shell pidof $P)" ] || [ "$2" = ended ]; ok $? "$1: the app is still running"; ! [ -s out/$1_crash.log ]; ok $? "$1: no crash"; ! grep -q "SCRIPT ERROR" out/$1.log; ok $? "$1: no errors in its log"; }
-HERE="--set=phone --no_save --no_measure --window --free_mouse --bot=play"
-copies() { for i in $(seq $1); do godot --headless --path . -- $HERE --name=Computer$i "${@:2}" > out/copy$i.log 2>&1 & done; }
+finish() { sleep 1; rm -f out/$1_*.tmp; log > out/$1.log; adb logcat -b crash -d | grep -v "^---" > out/$1_crash.log; adb logcat -d | grep -iE "estoghomaya|lmkd|lowmemory|AndroidRuntime|libc  |DEBUG|vulkan" | cut -c1-240 | tail -300 > out/$1_all.log
+  mkdir -p out/$1_copies; cp out/copy*.log out/$1_copies/ 2>/dev/null; [ -n "$(adb shell pidof $P)" ] || [ "$2" = ended ]; ok $? "$1: the app is still running"; ! [ -s out/$1_crash.log ]; ok $? "$1: no crash"; ! grep -q "SCRIPT ERROR" out/$1.log; ok $? "$1: no errors in its log"; }
+HERE="--set=pc --no_save --no_measure --window --free_mouse --bot=play"
+copies() { for i in $(seq $1); do godot --headless --main-pack win/Estoghomaya/Estoghomaya.pck -- $HERE --name=Computer$i "${@:2}" > out/copy$i.log 2>&1 & done; }
+windows() { # the released Windows program itself, run by Wine next to the emulator, without a picture
+  timeout ${LIMIT:-330} xvfb-run -a wine win/Estoghomaya/Estoghomaya.exe --headless --log-file "Z:$(pwd | tr / '\\')\\out\\copy9.log" -- --set=pc --no_save --no_measure --window --free_mouse --bot=play --name=Windows "$@" > out/wine.txt 2>&1 & }
 rounds() { cat out/$1.log out/copy*.log | grep -oE "round [0-9]+ done, winner [a-z]+" | sort | uniq -c | tee -a out/result.txt; for r in $(seq $2); do [ $(cat out/$1.log out/copy*.log | grep -oE "round $r done, winner [a-z]+" | sort | uniq -c | awk '{print $1}' | head -1) = $3 ]; ok $? "$1: round $r ended the same for all $3"; done
   [ $(cat out/$1.log out/copy*.log | grep -oE "role [a-z]+ seed [0-9]+ first .*" | cut -d' ' -f3- | sort | uniq -c | wc -l) = $2 ]; ok $? "$1: everybody had the same shop"; }
-for m in $MODES; do case $m in
+for m in $MODES; do rm -f out/copy*.log; case $m in
   open)
     start --bot=tell --tell --language=ar; wait_for "tell .*home" 240; ok $? "open: it starts and shows the first page after $((SECONDS-T0)) s"; sleep 3; picture open_1_home
     log | grep -iE "vulkan|opengl|device|measure|preset" | head -5 | tee -a out/result.txt
@@ -48,12 +50,16 @@ for m in $MODES; do case $m in
     adb shell input keyevent 3; sleep 6; adb shell am start -W -n $P/com.godot.game.GodotAppLauncher > /dev/null; sleep 12; picture open_8_back_from_home_screen; finish open ;;
   hosts)
     start --bot=play --host --players=4 --rounds=2 --name=Phone --no_measure ${LIGHT:---tiny} --linger=9; wait_for " code " 240; ok $? "hosts: the phone opens a room"
-    copies 3 --join=127.0.0.1 --rounds=2; for i in $(seq 26); do sleep 10; [ $i = 8 ] && picture hosts_playing; log | grep -q "round 2 done" && break; done; sleep 5; picture hosts_end; log > out/hosts.log; rounds hosts 2 4; pkill -f "headless --path"; finish hosts ended ;;
+    copies 3 --join=127.0.0.1 --rounds=2; for i in $(seq 26); do sleep 10; [ $i = 8 ] && picture hosts_playing; log | grep -q "round 2 done" && break; done; sleep 5; picture hosts_end; log > out/hosts.log; rounds hosts 2 4; pkill -f "headless --main-pack"; pkill -f Estoghomaya.exe; finish hosts ended ;;
   joins)
     copies 1 --host --players=4 --rounds=2 --address=10.0.2.2 --start_after=5; mv out/copy1.log out/copy0.log 2>/dev/null; sleep 6; copies 2 --join=127.0.0.1 --rounds=2
-    start --bot=play --join=10.0.2.2 --rounds=2 --name=Phone --no_measure ${LIGHT:---tiny} --linger=9; for i in $(seq 40); do sleep 10; [ $i = 14 ] && picture joins_playing; log | grep -q "round 2 done" && break; done; sleep 4; picture joins_end; log > out/joins.log; rounds joins 2 4; pkill -f "headless --path"; finish joins ended ;;
-  look)      # pictures of the real app, as sharp as a phone shows them
-    for v in "${LOOKS[@]:-home}"; do :; done ;;
+    start --bot=play --join=10.0.2.2 --rounds=2 --name=Phone --no_measure ${LIGHT:---tiny} --linger=9; for i in $(seq 40); do sleep 10; [ $i = 14 ] && picture joins_playing; log | grep -q "round 2 done" && break; done; sleep 4; picture joins_end; log > out/joins.log; rounds joins 2 4; pkill -f "headless --main-pack"; pkill -f Estoghomaya.exe; finish joins ended ;;
+  winhosts)  # Windows opens the room; the phone and two computers join it
+    windows --host --players=4 --rounds=2 --linger=9 --address=10.0.2.2; for i in $(seq 40); do grep -q " code " out/copy9.log 2>/dev/null && break; sleep 1; done; grep -q " code " out/copy9.log; ok $? "winhosts: the Windows program opens a room"; copies 2 --join=127.0.0.1 --rounds=2
+    start --bot=play --join=10.0.2.2 --rounds=2 --name=Phone --no_measure ${LIGHT:---tiny} --linger=9; for i in $(seq 34); do sleep 8; log | grep -q "round 2 done" && break; done; sleep 4; log > out/winhosts.log; rounds winhosts 2 4; pkill -f "headless --main-pack"; pkill -f Estoghomaya.exe; finish winhosts ended ;;
+  winjoins)  # the phone opens the room; Windows and two computers join it
+    start --bot=play --host --players=4 --rounds=2 --name=Phone --no_measure ${LIGHT:---tiny} --linger=9; wait_for " code " 240; ok $? "winjoins: the phone opens a room"
+    windows --join=127.0.0.1 --rounds=2; copies 2 --join=127.0.0.1 --rounds=2; for i in $(seq 34); do sleep 8; [ $i = 7 ] && picture winjoins_playing; log | grep -q "round 2 done" && break; done; sleep 4; picture winjoins_end; log > out/winjoins.log; rounds winjoins 2 4; pkill -f "headless --main-pack"; pkill -f Estoghomaya.exe; finish winjoins ended ;;
 esac; done
 adb emu kill; rm -f out/emulator.log; for f in out/*.png; do python3 -c "import sys;from PIL import Image;i=Image.open(sys.argv[1]).convert('RGB');i.save(sys.argv[1][:-3]+'jpg',quality=88)" $f; rm -f $f; done
 cat out/result.txt | note result; exit $BAD

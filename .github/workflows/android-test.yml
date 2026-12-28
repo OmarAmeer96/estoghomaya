@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       release: { default: test }
-      modes: { default: "open hosts joins" }
+      modes: { default: "open winhosts winjoins" }
       image: { default: system-images;android-33;google_apis;x86_64 }
       gpu: { default: swiftshader_indirect }
       light: { default: "--tiny" }
@@ -16,16 +16,17 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - run: gh release download ${{ inputs.release }} -p estoghomaya.apk -D dl && .github/setup-godot.sh
+      - run: |
+          gh release download ${{ inputs.release }} -p estoghomaya.apk -p estoghomaya-windows.zip -D dl; unzip -q dl/estoghomaya-windows.zip -d win; touch win/.gdignore dl/.gdignore
+          (sudo apt-get update -qq; sudo apt-get install -y -qq --no-install-recommends wine wine64 xvfb > /dev/null 2>&1; WINEDEBUG=-all timeout 60 wineboot -i > /dev/null 2>&1; wine --version) || true
+          .github/setup-godot.sh
       - run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
           sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift
           SM=$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager; yes | $SM --licenses > /dev/null || true
           $SM "platform-tools" emulator "$IMAGE" > /dev/null
-      - uses: actions/cache@v4
-        with: { path: .godot/imported, key: "imported-${{ hashFiles('assets/**', 'i18n/*.csv') }}", restore-keys: imported- }
-      - run: for i in 1 2; do godot --headless --import > import.log 2>&1 || true; done; pip install -q pillow --break-system-packages
+      - run: pip install -q pillow --break-system-packages
       - run: .github/android-test.sh dl/estoghomaya.apk "${{ inputs.modes }}"
       - if: always()
         run: .github/keep.sh android
