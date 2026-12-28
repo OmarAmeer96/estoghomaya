@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           gh release download ${{ inputs.release }} -p estoghomaya.apk -p estoghomaya-windows.zip -D dl; unzip -q dl/estoghomaya-windows.zip -d win; touch win/.gdignore dl/.gdignore
-          (sudo apt-get update -qq; sudo apt-get install -y -qq --no-install-recommends wine wine64 xvfb > /dev/null 2>&1; WINEDEBUG=-all timeout 60 wineboot -i > /dev/null 2>&1; wine --version) || true
+          printf 'FROM debian:trixie\nRUN apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends wine wine64 xvfb xauth && WINEDEBUG=-all timeout 120 wineboot -i; sleep 3\n' | docker build -q -t wine -      # Ubuntu's Wine 9 is too old for Godot 4.8
           .github/setup-godot.sh templates/android_release.apk
       - run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules

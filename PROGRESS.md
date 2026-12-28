@@ -10,10 +10,16 @@ Read this first when starting again. Then GAME.md (what to build) and DECISIONS.
 5. **Rules**: `tests/test_rules.gd` covers every row of section 2.
 6. **Screens, sound, vibration, languages**: all in.
 
+7. **Graphics settings and speed**: the first start measures and picks a preset; triangles, draw calls and file sizes are inside the limits of section 6 (numbers in `docs/checks.md`).
+8. **Picture rounds**: three, in `docs/picture_rounds.md`. The 12 views from both sets are in `docs/photos`.
+
 ## Now
-- 7. Graphics settings and speed: written; every preset still to be tried on both sets, limits to be met.
-- 8. Picture rounds: notes in `docs/picture_rounds.md`.
-- 9. Release: workflows Build, Android test, Windows test. The pre-release "test" holds the newest test build.
+- 9. Release: workflow Build publishes the pre-release "test"; workflows Android test and Windows test open those files; `tools/make_signature.sh` signs; workflow Release publishes the very same files.
+
+## Known to be weaker than GAME.md asks
+- Never run on a real phone or a real graphics card: frame rates, heat, touch feel, vibration and Wi-Fi reach are untested.
+- Sounds were chosen by name and by looking at their waves, not by ear.
+- The radio has a cassette player and the kettle is electric (see DECISIONS.md).
 
 ## How the cloud machine is set up (nothing of this is needed on a normal PC)
 - `pip install bpy numpy scipy pillow requests` in a virtual environment, `apt install mesa-vulkan-drivers` for software Vulkan.
