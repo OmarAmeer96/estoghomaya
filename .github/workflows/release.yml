@@ -20,4 +20,4 @@ jobs:
           B=$(ls -d $ANDROID_HOME/build-tools/* | tail -1); $B/apksigner verify --print-certs estoghomaya.apk | grep SHA-256; $B/zipalign -c -P 16 4 estoghomaya.apk && echo aligned
       - run: |
           gh release delete "$TAG" --cleanup-tag -y 2> /dev/null || true
-          gh release create "$TAG" --latest --title "استغماية ${TAG#v}" --notes-file docs/release.md --target "$GITHUB_SHA" r/estoghomaya.apk r/estoghomaya-windows.zip r/SHA256SUMS.txt
+          gh release create "$TAG" --latest --title "استغماية ${TAG#v}" --notes-file docs/release.md --target main r/estoghomaya.apk r/estoghomaya-windows.zip r/SHA256SUMS.txt

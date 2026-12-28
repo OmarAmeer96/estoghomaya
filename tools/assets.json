@@ -282,29 +282,6 @@
  {
   "source": "Poly Haven",
   "kind": "model",
-  "name": "can_rusted",
-  "page": "https://polyhaven.com/a/can_rusted",
-  "licence": "CC0",
-  "sizes": {
-   "1k": [
-    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/can_rusted/can_rusted_1k.gltf",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/can_rusted/can_rusted_diff_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/can_rusted/can_rusted_nor_gl_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/can_rusted/can_rusted.bin",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/can_rusted/can_rusted_arm_1k.jpg"
-   ],
-   "2k": [
-    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/can_rusted/can_rusted_2k.gltf",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/can_rusted/can_rusted_arm_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/can_rusted/can_rusted.bin",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/can_rusted/can_rusted_nor_gl_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/can_rusted/can_rusted_diff_2k.jpg"
-   ]
-  }
- },
- {
-  "source": "Poly Haven",
-  "kind": "model",
   "name": "wooden_ladder",
   "page": "https://polyhaven.com/a/wooden_ladder",
   "licence": "CC0",
@@ -374,29 +351,6 @@
     "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/CashRegister_01/CashRegister_01_arm_2k.jpg",
     "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/CashRegister_01/CashRegister_01_glass_nor_gl_2k.jpg",
     "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/CashRegister_01/CashRegister_01_glass_diff_2k.jpg"
-   ]
-  }
- },
- {
-  "source": "Poly Haven",
-  "kind": "model",
-  "name": "power_box_01",
-  "page": "https://polyhaven.com/a/power_box_01",
-  "licence": "CC0",
-  "sizes": {
-   "1k": [
-    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/power_box_01/power_box_01_1k.gltf",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/power_box_01/power_box_01_arm_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/power_box_01/power_box_01_nor_gl_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/power_box_01/power_box_01.bin",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/power_box_01/power_box_01_diff_1k.jpg"
-   ],
-   "2k": [
-    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/power_box_01/power_box_01_2k.gltf",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/power_box_01/power_box_01_nor_gl_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/power_box_01/power_box_01_arm_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/power_box_01/power_box_01.bin",
-    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/power_box_01/power_box_01_diff_2k.jpg"
    ]
   }
  },
@@ -828,30 +782,6 @@
  {
   "source": "Poly Haven",
   "kind": "texture",
-  "name": "yellow_plaster",
-  "page": "https://polyhaven.com/a/yellow_plaster",
-  "licence": "CC0",
-  "sizes": {
-   "1k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/yellow_plaster/yellow_plaster_diff_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/yellow_plaster/yellow_plaster_nor_gl_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/yellow_plaster/yellow_plaster_arm_1k.jpg"
-   ],
-   "2k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_plaster/yellow_plaster_diff_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_plaster/yellow_plaster_nor_gl_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_plaster/yellow_plaster_arm_2k.jpg"
-   ],
-   "4k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/yellow_plaster/yellow_plaster_diff_4k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/yellow_plaster/yellow_plaster_nor_gl_4k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/yellow_plaster/yellow_plaster_arm_4k.jpg"
-   ]
-  }
- },
- {
-  "source": "Poly Haven",
-  "kind": "texture",
   "name": "blue_plaster_weathered",
   "page": "https://polyhaven.com/a/blue_plaster_weathered",
   "licence": "CC0",
@@ -943,30 +873,6 @@
  {
   "source": "Poly Haven",
   "kind": "texture",
-  "name": "wood_table_worn",
-  "page": "https://polyhaven.com/a/wood_table_worn",
-  "licence": "CC0",
-  "sizes": {
-   "1k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_diff_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_nor_gl_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_arm_1k.jpg"
-   ],
-   "2k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_worn/wood_table_worn_diff_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_worn/wood_table_worn_nor_gl_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_worn/wood_table_worn_arm_2k.jpg"
-   ],
-   "4k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table_worn/wood_table_worn_diff_4k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table_worn/wood_table_worn_nor_gl_4k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table_worn/wood_table_worn_arm_4k.jpg"
-   ]
-  }
- },
- {
-  "source": "Poly Haven",
-  "kind": "texture",
   "name": "wood_table_001",
   "page": "https://polyhaven.com/a/wood_table_001",
   "licence": "CC0",
@@ -1029,44 +935,6 @@
  {
   "source": "Poly Haven",
   "kind": "texture",
-  "name": "fine_grained_wood",
-  "page": "https://polyhaven.com/a/fine_grained_wood",
-  "licence": "CC0",
-  "sizes": {
-   "1k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_col_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_nor_gl_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_arm_1k.jpg"
-   ],
-   "2k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fine_grained_wood/fine_grained_wood_col_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fine_grained_wood/fine_grained_wood_nor_gl_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fine_grained_wood/fine_grained_wood_arm_2k.jpg"
-   ]
-  }
- },
- {
-  "source": "Poly Haven",
-  "kind": "texture",
-  "name": "plywood",
-  "page": "https://polyhaven.com/a/plywood",
-  "licence": "CC0",
-  "sizes": {
-   "1k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_diff_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_nor_gl_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_arm_1k.jpg"
-   ],
-   "2k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plywood/plywood_diff_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plywood/plywood_nor_gl_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plywood/plywood_arm_2k.jpg"
-   ]
-  }
- },
- {
-  "source": "Poly Haven",
-  "kind": "texture",
   "name": "weathered_brown_planks",
   "page": "https://polyhaven.com/a/weathered_brown_planks",
   "licence": "CC0",
@@ -1080,25 +948,6 @@
     "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_diff_2k.jpg",
     "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_nor_gl_2k.jpg",
     "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_arm_2k.jpg"
-   ]
-  }
- },
- {
-  "source": "Poly Haven",
-  "kind": "texture",
-  "name": "painted_metal_shutter",
-  "page": "https://polyhaven.com/a/painted_metal_shutter",
-  "licence": "CC0",
-  "sizes": {
-   "1k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_metal_shutter/painted_metal_shutter_diff_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_metal_shutter/painted_metal_shutter_nor_gl_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_metal_shutter/painted_metal_shutter_arm_1k.jpg"
-   ],
-   "2k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_metal_shutter/painted_metal_shutter_diff_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_metal_shutter/painted_metal_shutter_nor_gl_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_metal_shutter/painted_metal_shutter_arm_2k.jpg"
    ]
   }
  },
@@ -1251,30 +1100,6 @@
     "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/distressed_painted_planks/distressed_painted_planks_diff_2k.jpg",
     "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/distressed_painted_planks/distressed_painted_planks_nor_gl_2k.jpg",
     "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/distressed_painted_planks/distressed_painted_planks_arm_2k.jpg"
-   ]
-  }
- },
- {
-  "source": "Poly Haven",
-  "kind": "texture",
-  "name": "oak_wood_planks",
-  "page": "https://polyhaven.com/a/oak_wood_planks",
-  "licence": "CC0",
-  "sizes": {
-   "1k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_diff_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_nor_gl_1k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_arm_1k.jpg"
-   ],
-   "2k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_wood_planks/oak_wood_planks_diff_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_wood_planks/oak_wood_planks_nor_gl_2k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_wood_planks/oak_wood_planks_arm_2k.jpg"
-   ],
-   "4k": [
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/oak_wood_planks/oak_wood_planks_diff_4k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/oak_wood_planks/oak_wood_planks_nor_gl_4k.jpg",
-    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/oak_wood_planks/oak_wood_planks_arm_4k.jpg"
    ]
   }
  },

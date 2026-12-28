@@ -764,7 +764,7 @@ func _show_scores() -> void:
 		r.add_child(n)
 		var got: int = game.result.points.get(id, 0)
 		if got > 0:
-			r.add_child(Look.label("+%d" % got, 20, Look.STAMP, false, 600))
+			r.add_child(Look.label("\u200e+%d" % got, 20, Look.STAMP, false, 600))
 		var all := Look.label(str(m.points), 26, Look.PEN, false, 700)
 		all.custom_minimum_size.x = 54
 		all.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER

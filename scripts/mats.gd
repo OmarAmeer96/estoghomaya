@@ -17,7 +17,6 @@ const SHOP := {
 	"green_metal": ["PaintedMetal006", {"tint": Color(0.80, 0.9, 0.85), "wear": 0.6, "wear_color": Color(0.35, 0.22, 0.14), "wear_rough": 0.85, "grime": 0.6}],
 	"rust_metal": ["rusty_metal_02", {"tint": Color(0.6, 0.55, 0.5), "wear": 0.5, "wear_color": Color(0.4, 0.36, 0.33), "wear_metal": 0.8, "wear_rough": 0.5}],
 	"green_paint": ["distressed_painted_planks", {"tint": Color(0.36, 0.56, 0.50), "wear": 0.7, "grime": 0.5, "dust": 0.25}],
-	"plywood": ["plywood", {"wear": 0.3, "dust": 0.3}],
 	"pine": ["stained_pine", {"wear": 0.6, "dust": 0.35}],
 	"steel": ["Metal009", {"wear": 0.0, "dust": 0.2, "grime": 0.4}],
 	"brass": ["Metal007", {"wear": 0.0, "dust": 0.12, "grime": 0.45, "rough_mul": 0.7}],

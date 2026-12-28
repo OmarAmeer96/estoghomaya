@@ -35,4 +35,4 @@ jobs:
         run: |
           F="build/estoghomaya.apk build/estoghomaya-windows.zip build/SHA256SUMS.txt"
           gh release delete test --cleanup-tag -y || true
-          gh release create test --prerelease --title "Test build" --notes "Only for the automatic tests. Not signed with the game's own key." --target "$GITHUB_SHA" $F
+          gh release create test --prerelease --title "Test build" --notes "Only for the automatic tests. Not signed with the game's own key." --target main $F

@@ -62,7 +62,7 @@ WATCH_NEXT,اللي بعده,Next
 ROBOTS_ARE_OUT,الروبوتات خرجت!,The robots are out!
 GO_FIND_THEM,دوّر عليهم,Go and find them
 WHISTLE_SOON,هتصفّر بعد 3 ثواني,You will whistle in 3 seconds
-WHISTLE_POINT,صفّرت بمزاجك: +1,You whistled on purpose: +1
+WHISTLE_POINT,صفّرت بمزاجك: ‎+1,You whistled on purpose: +1
 YOU_WERE_HIT,اتضربت!,You were hit!
 FOUND_RETURN,اتمسكت! هترجع روبوت,Found! You come back as a robot
 FOUND_WATCH,اتمسكت! اتفرج على الباقي,Found! Now watch the others
@@ -138,7 +138,7 @@ HOW_1,كل واحد مستخبي شكله حاجة من حاجات الدكان.
 HOW_2,الصيادين روبوتات زمبلك بتضرب سهام فوم. اللي يضرب حاجة حقيقية الزمبلك بتاعه يفك.,Hunters are wind-up robots with foam darts. Shooting a real thing unwinds their spring.
 HOW_3,كل 35 ثانية المستخبي بيصفّر غصب عنه. لو صفّرت بمزاجك تكسب نقطة، 3 مرات بالكتير.,"Every 35 seconds a hider whistles, like it or not. Whistle on purpose for a point, up to 3 times."
 HOW_4,الحاجة الصغيرة بتتمسك من ضربة، الوسط من اتنين، والكبيرة من تلاتة. واللي يتمسك يبقى روبوت.,"Small things are found with 1 hit, medium 2, large 3. Whoever is found becomes a robot."
-HOW_5,لو فضلت مستخبي للآخر: +3. كل واحد تمسكه: +1. لو اتمسكوا كلهم: +2 لكل صياد بدأ.,Still hidden at the end: +3. Each find: +1. Everyone found: +2 for each starting hunter.
+HOW_5,لو فضلت مستخبي للآخر: ‎+3. كل واحد تمسكه: ‎+1. لو اتمسكوا كلهم: ‎+2 لكل صياد بدأ.,Still hidden at the end: +3. Each find: +1. Everyone found: +2 for each starting hunter.
 KEYS_HIDER,المستخبي: WASD حركة · الماوس لفّ · Space نطّ · E اتحوّل · كليك شمال تثبيت · العجلة لفّ الحاجة · Q صفّر,Hider: WASD move · mouse look · Space jump · E become · left click lock · wheel turn · Q whistle
 KEYS_HUNTER,الصياد: WASD حركة · الماوس لفّ · Space نطّ · كليك شمال ضرب · Esc القايمة,Hunter: WASD move · mouse look · Space jump · left click shoot · Esc menu
 BECOME_X,اتحوّل: %s,Become: %s
