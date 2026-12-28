@@ -4,7 +4,7 @@ extends Node
 ## and from everywhere there is a way back to the floor (nobody is ever stuck).
 ## godot --headless --fixed-fps 60 --path . --script tests/test_reach.gd -- robot|can|detergent_box|rice_sack [seed]
 const CREW := 500
-const TICKS := 62
+const TICKS := 84                       ## long enough to fall from a top shelf to the floor
 const CELL := 1.5
 var world: World
 var who := "robot"
