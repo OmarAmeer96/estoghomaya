@@ -17,3 +17,12 @@ Smaller: spices in the open sacks looked like paper scraps on Android, now round
 3. **Android's sacks are visibly many-sided.** Nearly twice the corners round the rim.
 4. **The white side of the cash register burns out in the sun.** Its paint is a fifth darker.
 5. **The back shelves on Windows are duller than on Android.** A little more even light in the dark parts.
+
+## Round 3
+1. **Beans, tea, candies and the robot's eyes look like dark metal.** An engine material without its texture counts as bare metal. They are painted surfaces now, so rice is white and lentils are orange in the shade too.
+2. **On Android the edge of every sun stripe is a row of dots.** Twice the samples and a narrower edge on High and Ultra.
+3. **The store room on Windows is nearly black away from its lamp.** A stronger lamp and more even light.
+4. **The coffee label has a stray ">" over the cup.** It was meant to be steam; now it looks like steam.
+5. **The fridge glass hardly shines.** Stronger reflections, clearer between the finger marks.
+
+Also seen: black paint lids and bells in the first pictures were only reflections that had not arrived yet; the cameras now wait for them.

@@ -245,7 +245,7 @@ func _on_connected(id: int) -> void:
 	_heard[id] = now()
 	var link := _peer.get_peer(id)
 	if link:
-		link.set_timeout(64, 20000, 30000)      # silence is judged here, not there: loading may take a while
+		link.set_timeout(64, 20000 * _calm(), 30000 * _calm())      # silence is judged here, not there: loading may take a while
 	if state == State.JOINING:
 		state = State.JOINED
 		joined.emit()
@@ -314,6 +314,7 @@ func _process(delta: float) -> void:
 	for id in _heard.keys():
 		send(id, [0])
 		var limit := Config.SILENCE_TIMEOUT_SECONDS if not patient else Config.LOAD_WAIT_SECONDS + 5.0
+		limit *= _calm()
 		if now() - _heard.get(id, now()) > limit * 1000.0:
 			print("[net] %d is silent" % id)
 			if state == State.HOSTING:
@@ -426,3 +427,8 @@ func _find(delta: float) -> void:
 func _ask(ip: String) -> void:
 	_ear.set_dest_address(ip, Config.PORT_FIND)
 	_ear.put_packet(QUESTION.to_utf8_buffer())
+
+
+## Tests on machines that draw one picture in seconds: --patient waits longer for a silent device.
+func _calm() -> int:
+	return 20 if Platform.arg("patient") != "" else 1
