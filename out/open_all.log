@@ -1,0 +1,300 @@
+12-28 21:17:13.453  4632  6498 W libc    : Access denied finding property "ro.hardware.chipname"
+12-28 21:17:13.470  4632  6498 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:17:13.868  4632  6428 I GmsDebugLogger: [73] 1801
+12-28 21:17:13.883  4632  6428 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:224312102100800]
+12-28 21:17:13.906  4632  6428 I GmsDebugLogger: [83] 1 [maps_core]
+12-28 21:17:15.150  5274  6347 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:17:15.404  6584  6628 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:17:16.705  4632  6489 I GmsDebugLogger: [73] 1801
+12-28 21:17:16.788  4632  6489 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:17:16.800  4632  6489 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:17:16.854  4632  6427 I PeopleInitIntentOp: Not initializing debuggability [CONTEXT service_id=5 ]
+12-28 21:17:17.246  5274  5286 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:17:17.246  5274  5286 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:17:18.287  5274  6347 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:17:18.287  5274  6347 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:17:20.132  4632  6433 I GmsDebugLogger: [73] 1801
+12-28 21:17:20.174  4632  6433 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:17:20.184  4632  6433 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:17:24.120  5274  5329 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:17:24.960  5274  5329 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:17:24.960  5274  5329 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: Volley request failed for type amcb
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: dxk: java.lang.IllegalStateException: DefaultAccountIdResolver could not resolve pseudonymous, pseudonymous
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at van.a(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at van.d(PG:17)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at uta.run(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ageq.run(PG:3)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ugr.run(PG:89)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at java.lang.Thread.run(Thread.java:920)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: Caused by: java.lang.IllegalStateException: DefaultAccountIdResolver could not resolve pseudonymous, pseudonymous
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at tdd.a(PG:18)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at wbj.v(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at xem.N(PG:26)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at xem.L(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at xem.rZ(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at xem.f(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at van.b(PG:17)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at van.d(PG:16)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	... 6 more
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: Caused by: java.util.concurrent.ExecutionException: afuk: account of type pseudonymous is not enabled
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.n(PG:4)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.get(PG:27)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfq.get(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at tdd.a(PG:14)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	... 13 more
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: Caused by: afuk: account of type pseudonymous is not enabled
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at zup.apply(PG:10)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at aget.apply(PG:3)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfy.c(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfz.run(PG:9)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahhn.run(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfx.d(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfz.run(PG:13)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at afwc.setFuture(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at afwb.run(PG:4)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.set(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgr.c(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgs.e(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahhw.run(PG:8)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgs.f(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgt.m(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgc.f(PG:6)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahga.run(PG:4)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfx.d(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfz.run(PG:13)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahhn.run(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfx.d(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfz.run(PG:13)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgq.c(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahgs.e(PG:2)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ahhw.run(PG:8)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at pfu.run(PG:1)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at ohd.run(PG:3)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at java.lang.Thread.run(Thread.java:920)
+12-28 21:17:38.260  6173  6173 E GEL_DELAYED_EVENT_DEBUG: 	at pgd.run(PG:5)
+12-28 21:17:51.211  4632  4789 I GmsDebugLogger: [73] 1801
+12-28 21:17:51.225  4632  4789 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[MapsCoreDynamite.integ:224312102100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:17:57.434  6661  6987 I BugleRcsEngine: [78] atjy.j: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:17:57.439  6661  6987 I BugleRcsEngine: [78] atjy.j: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:17:57.458  6661  6984 I BugleRcsEngine: [75] atjy.j: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:17:57.476  6661  6988 I BugleRcsEngine: [79] atjy.j: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:17:57.507  6661  6987 I BugleRcsEngine: [78] atjy.j: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:17:57.542  6661  6984 I BugleRcsEngine: [75] atjy.j: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:17:57.543  6661  6861 I BugleRcsEngine: [63] atjy.j: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:17:57.579  6661  6984 I BugleRcsEngine: [75] atjy.j: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-28 21:18:00.397  5274  6943 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:18:00.397  5274  6943 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:18:08.024  7067  7067 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:18:08.024  7067  7067 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:18:09.027  7128  7128 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:18:09.027  7128  7128 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:18:09.717  7167  7167 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:18:09.717  7167  7167 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:18:11.534  7296  7309 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:18:11.827  7296  7309 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:18:11.955  4632  7160 I GmsDebugLogger: [73] 1801
+12-28 21:18:11.960  4632  7160 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:18:12.133  7296  7309 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-28 21:18:12.204  4632  7160 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:18:13.124  7350  7350 D NetworkSecurityConfig: Using Network Security Config from resource 0_resource_name_obfuscated debugBuild: false
+12-28 21:18:13.125  7350  7350 D NetworkSecurityConfig: Using Network Security Config from resource 0_resource_name_obfuscated debugBuild: false
+12-28 21:18:14.758  7167  7365 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:18:14.759  7167  7365 I FA      : To enable faster debug mode event logging run:
+12-28 21:18:14.759  7167  7365 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.youtube
+12-28 21:18:22.245  4632  7463 I GmsDebugLogger: [73] 1801
+12-28 21:18:22.268  4632  7463 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:18:22.754  4632  7463 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:18:29.995  4632  7626 I GmsDebugLogger: [73] 1801
+12-28 21:18:30.074  4632  7626 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:18:30.088  4632  7626 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:18:30.514  4632  7013 I GmsDebugLogger: [101] +mlkit.ocr.common:1
+12-28 21:18:30.543  4632  7665 I GmsDebugLogger: [76] 
+12-28 21:18:30.880  4632  7623 I GmsDebugLogger: [73] 1801
+12-28 21:18:30.905  4632  7623 I GmsDebugLogger: [30] [MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:18:31.204  4632  7623 I GmsDebugLogger: [83] 1 [mlkit.ocr.common]
+12-28 21:18:31.763  4632  7623 I GmsDebugLogger: [73] 1801
+12-28 21:18:31.774  4632  7623 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:18:31.788  4632  7623 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:18:39.852  4592  7697 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.chimera_debug [CONTEXT service_id=204 ]
+12-28 21:18:39.852  4592  7697 W PhenotypeConfigurationU: bqxl: No package exists for config package: com.google.android.gms.chimera_debug
+12-28 21:18:42.013  4632  7721 I GmsDebugLogger: [73] 1801
+12-28 21:18:42.040  4632  7721 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:18:42.042  4632  7721 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:18:56.157  4632  7802 I GmsDebugLogger: [73] 1801
+12-28 21:18:56.158  4632  7802 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:18:56.160  4632  7802 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:18:56.167  4632  4854 I GmsDebugLogger: [76] 
+12-28 21:18:56.432  4632  7723 I GmsDebugLogger: [73] 1801
+12-28 21:18:56.439  4632  7723 I GmsDebugLogger: [30] [MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:18:56.441  4632  7723 I GmsDebugLogger: [83] 1 [mlkit.ocr.common]
+12-28 21:19:02.541  7855  7855 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:19:02.541  7855  7855 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:19:03.089  7855  7872 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:19:03.089  7855  7872 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:19:06.359  4632  7902 I GmsDebugLogger: [73] 1801
+12-28 21:19:06.373  4632  7902 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:19:06.376  4632  7902 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: Volley request failed for type amcb
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: dxk: java.lang.IllegalStateException: DefaultAccountIdResolver could not resolve pseudonymous, pseudonymous
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at van.a(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at van.d(PG:17)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at uta.run(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ageq.run(PG:3)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ugr.run(PG:89)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at java.lang.Thread.run(Thread.java:920)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: Caused by: java.lang.IllegalStateException: DefaultAccountIdResolver could not resolve pseudonymous, pseudonymous
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at tdd.a(PG:18)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at wbj.v(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at xem.N(PG:26)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at xem.L(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at xem.rZ(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at xem.f(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at van.b(PG:17)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at van.d(PG:16)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	... 6 more
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: Caused by: java.util.concurrent.ExecutionException: afuk: account of type pseudonymous is not enabled
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.n(PG:4)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.get(PG:27)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfq.get(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at tdd.a(PG:14)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	... 13 more
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: Caused by: afuk: account of type pseudonymous is not enabled
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at zup.apply(PG:10)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at aget.apply(PG:3)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfy.c(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfz.run(PG:9)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahhn.run(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfx.d(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfz.run(PG:13)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at afwc.setFuture(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at afwb.run(PG:4)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.set(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgr.c(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgs.e(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahhw.run(PG:8)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgs.f(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgt.m(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgc.f(PG:6)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahga.run(PG:4)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfx.d(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfz.run(PG:13)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahhn.run(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfx.d(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfz.run(PG:13)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgu.execute(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.f(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.i(PG:12)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahfv.setFuture(PG:5)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgq.c(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahgs.e(PG:2)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ahhw.run(PG:8)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at pfu.run(PG:1)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at ohd.run(PG:3)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at java.lang.Thread.run(Thread.java:920)
+12-28 21:19:12.506  7167  7167 E GEL_DELAYED_EVENT_DEBUG: 	at pgd.run(PG:5)
+12-28 21:19:41.554  4632  8000 I GmsDebugLogger: [73] 1801
+12-28 21:19:41.572  4632  8000 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:19:41.589  4632  8000 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:19:42.265   557   876 I RescueParty: Starting to observe: [android], updated namespace: lmkd_native
+12-28 21:19:42.484     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-28 21:19:42.498     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-28 21:19:42.510     0     0 I init    : starting service 'exec 22 (/system/bin/lmkd --reinit)'...
+12-28 21:19:42.340   204   204 I lowmemorykiller: lmkd data connection established
+12-28 21:19:42.386   204   204 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-28 21:19:42.387   204   204 I lowmemorykiller: Properties reinitilized
+12-28 21:19:42.387  8010  8010 I lowmemorykiller: lmkd updated properties successfully
+12-28 21:19:42.387   204   204 I lowmemorykiller: lmkd data connection dropped
+12-28 21:19:42.387   204   204 I lowmemorykiller: closing lmkd data connection
+12-28 21:19:42.576     0     0 I init    : Service 'exec 22 (/system/bin/lmkd --reinit)' (pid 8010) exited with status 0 oneshot service took 0.056000 seconds in background
+12-28 21:19:42.589     0     0 I init    : Sending signal 9 to service 'exec 22 (/system/bin/lmkd --reinit)' (pid 8010) process group...
+12-28 21:20:16.506  8077  8078 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:51.777  4632  8158 I GmsDebugLogger: [73] 1801
+12-28 21:20:51.786  4632  8158 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:20:51.803  4632  8158 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:21:36.354  8261  8262 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:21:41.487  7855  7867 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:21:41.487  7855  7867 W libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:21:48.019  8303  8304 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:21:57.560  8310  8311 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:22:41.823  8323  8324 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:22:49.161  8337  8338 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:22:53.734  8346  8347 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:22:57.063  3403  3458 E vulkan  : queueBuffer failed: Invalid argument (-22)
+12-28 21:22:57.188  3403  3458 E godot   : ERROR: Couldn't present to Vulkan queue (VkResult error -1000000000).
+12-28 21:22:57.189  3403  3458 E godot   :    at: command_queue_execute_and_present (drivers/vulkan/rendering_device_driver_vulkan.cpp:3433)
+12-28 21:23:00.495   557  2193 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} from uid 0
+12-28 21:23:01.025   557   592 W system_server: Failed to determine oat file name for dex location /data/app/~~XAdAwUKRYzwulM1H6_5tTw==/com.omar.estoghomaya-JtWd9bGLTy-SeArUgZfGcw==/base.apk: Dalvik cache directory does not exist
+12-28 21:23:08.474  4632  8389 I GmsDebugLogger: [73] 1801
+12-28 21:23:08.479  4632  8389 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[MlkitOcrCommon.optional:225014100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 21:23:08.486  4632  8389 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-28 21:23:10.524  3403  8414 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:23:13.578  8417  8418 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
