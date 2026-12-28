@@ -1,0 +1,4 @@
+saved shutter        seen:  299293 triangles   72 draw calls   shadows:  283669 triangles   71 draw calls   memory: 1973 MB pictures
+saved back_shelves   seen:  333934 triangles   83 draw calls   shadows:  558605 triangles  129 draw calls   memory: 1973 MB pictures
+saved fridge         seen:  233203 triangles   63 draw calls   shadows:  225921 triangles   53 draw calls   memory: 1973 MB pictures
+saved sacks          seen:  356922 triangles   54 draw calls   shadows:  644689 triangles  145 draw calls   memory: 1973 MB pictures
