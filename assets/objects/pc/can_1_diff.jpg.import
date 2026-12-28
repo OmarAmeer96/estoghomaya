@@ -18,7 +18,7 @@ dest_files=["res://.godot/imported/can_1_diff.jpg-2fa37cb6724db2bf4ac6da50fd2c83
 [params]
 
 compress/mode=2
-compress/high_quality=false
+compress/high_quality=true
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -20,6 +20,7 @@ for n in "white_plaster_02 yellow_plaster blue_plaster_weathered scuffed_cement 
 for n in "wood_table_worn fine_grained_wood painted_metal_shutter green_metal_rust rusty_metal_02 plywood hessian_380 distressed_painted_planks stained_pine".split(): M[n] = ("shop", "texture", 2048, 1024, 512)
 for n in ("Tiles110",): M[n] = ("shop", "acg", 2048, 2048, 1024)
 for n in "PaintedMetal006 PaintedMetal012 Metal007 Metal009 Cardboard004 Paper005".split(): M[n] = ("shop", "acg", 2048, 1024, 512)
+FONT = ROOT + "/tools/fonts/Lalezar.ttf"
 KEYS = {"diff": ("_diff_", "_col_"), "nor": ("_nor_gl_",), "arm": ("_arm_",)}
 def source(n, k, want):
     w = M[n][1]
@@ -32,6 +33,14 @@ def source(n, k, want):
         c = sorted(f for f in os.listdir(d) if any(x in f for x in KEYS[k]) and f.lower().startswith(n.lower() + "_"))
         c = [f for f in c if f[len(n):].startswith(KEYS[k])] or c
         if c: return f"{d}/{c[0]}"
+def our_register(im):
+    """The scanned cash register carries somebody's jokes: other names, city badges and a foreign banknote. Here it is Uncle Shawky's."""
+    from PIL import ImageDraw, ImageFont
+    k = im.width / 1100; d = ImageDraw.Draw(im); box = lambda *b: tuple(int(v * k) for v in b)
+    d.rectangle(box(826, 462, 866, 580), fill=(49, 49, 50)); f = ImageFont.truetype(FONT, int(30 * k)); t = Image.new("L", box(130, 44)); ImageDraw.Draw(t).text((t.width / 2, t.height / 2), "عم شوقي", 235, f, "mm", direction="rtl", language="ar"); t = t.rotate(90, expand=True)
+    im.paste((232, 222, 196), box(827, 456), t)
+    for x, y in ((231, 385), (262, 548), (300, 548)): d.ellipse(box(x - 18, y - 18, x + 18, y + 18), fill=(150, 44, 36)); d.ellipse(box(x - 11, y - 11, x + 11, y + 11), fill=(222, 208, 176))
+    d.rectangle(box(977, 347, 1009, 411), fill=(222, 218, 206)); d.rectangle(box(925, 611, 979, 642), fill=(206, 191, 189)); note = im.crop(box(396, 95, 484, 195)); im.paste(note.resize((3, 3), Image.BOX).resize(note.size, Image.BICUBIC), box(396, 95)); return im
 def one(n):
     folder, w, pc, phone, arm = M[n]; done = []
     for k in KEYS:
@@ -41,11 +50,12 @@ def one(n):
             g = Image.open(r).convert("L") if r else Image.new("L", (256, 256), 190); im = Image.merge("RGB", (Image.new("L", g.size, 255), g, Image.new("L", g.size, 0)))
         elif not src: im = Image.new("RGB", (64, 64), (128, 128, 255))
         else: im = Image.open(src).convert("RGB")
+        if n == "CashRegister_01" and k == "diff": im = our_register(im)
         for q, s in (("pc", pc), ("phone", arm if k == "arm" else phone)):
             out = f"{ROOT}/assets/{folder}/{q}/{n}_{k}.jpg"; os.makedirs(os.path.dirname(out), exist_ok=True); s = min(s, im.width)
             (im if im.width == s else im.resize((s, s), Image.LANCZOS)).save(out, quality=(88 if s > 2048 else 93), subsampling=0 if k != "diff" else 2)
             imp = out + ".import"
-            if not os.path.exists(imp): open(imp, "w").write('[remap]\n\nimporter="texture"\ntype="CompressedTexture2D"\n\n[deps]\n\nsource_file="res://%s"\n\n[params]\n\ncompress/mode=2\ncompress/high_quality=%s\ncompress/normal_map=%d\nmipmaps/generate=true\nroughness/mode=0\ndetect_3d/compress_to=0\n' % (os.path.relpath(out, ROOT), "true" if k == "diff" and q == "phone" else "false", 1 if k == "nor" else 2))
+            if not os.path.exists(imp): open(imp, "w").write('[remap]\n\nimporter="texture"\ntype="CompressedTexture2D"\n\n[deps]\n\nsource_file="res://%s"\n\n[params]\n\ncompress/mode=2\ncompress/high_quality=%s\ncompress/normal_map=%d\nmipmaps/generate=true\nroughness/mode=0\ndetect_3d/compress_to=0\n' % (os.path.relpath(out, ROOT), "true" if k == "diff" else "false", 1 if k == "nor" else 2))
     return n
 def shared():
     """The street outside (a CC0 panorama, out of focus) and the dust, stains and fingerprints every surface uses."""

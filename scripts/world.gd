@@ -154,10 +154,14 @@ func free_places(count: int, r: RandomNumberGenerator) -> Array:
 	room.radius = 1.7
 	room.height = 4.0
 	var out := []
-	for apart in [5.0, 3.5, 0.0]:
+	for apart in [5.0, 3.5, 0.0, 0.1]:
+		if apart == 0.1:                 # a very full floor: closer to the things, too
+			room.radius = 1.0
 		for p: Vector3 in all:
 			if out.size() < count and not touches(room, Transform3D(Basis.IDENTITY, p + Vector3.UP * 2.1)) and out.all(func(o): return o.distance_to(p) >= maxf(apart, 0.1)):
 				out.append(p)
+	while out.size() < count:            # never too few; whoever stands inside another simply walks out
+		out.append(out[out.size() % maxi(1, out.size() / 2)] if out.size() else Vector3(-4, 0.05, 2))
 	return out
 
 

@@ -96,7 +96,8 @@ func _make_top() -> void:
 		_menu_button = Look.sticker("", func(): open_menu(true), Look.PAPER, 24).icon(preload("res://assets/ui/menu.svg"))
 		_menu_button.modulate.a = 0.85
 		_menu_button.set_anchors_preset(Control.PRESET_TOP_LEFT)
-		_menu_button.position = Vector2(m.x + 14, m.y + 12)
+		_menu_button.offset_left = m.x + 14
+		_menu_button.offset_top = m.y + 12
 		_menu_button.layout_direction = Control.LAYOUT_DIRECTION_LTR
 		add_child(_menu_button)
 		controls.covers.append(_menu_button)
@@ -226,6 +227,7 @@ func _refresh() -> void:
 	controls.may_become = not game.pointing.is_empty()
 	controls.may_whistle = game.stage == Match.HUNT and game.whistles > 0
 	controls.playing = game.stage in [Match.HIDE, Match.HUNT]
+	controls.only_look = not alive or (me.hunter and game.stage == Match.HIDE and game.practice == "")
 	controls.visible = not (game.watching and not Platform.mouse and game.stage == Match.RESULT)
 	_stage.text = tr("PRACTICE") if game.practice else tr("HUNT_NOW" if game.stage == Match.HUNT else "HIDE_NOW")
 	_timer.visible = game.practice == ""
@@ -318,15 +320,10 @@ func open_menu(on: bool) -> void:
 		_menu.queue_free()
 		_menu = null
 		return
-	_menu = CenterContainer.new()
-	_menu.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	var shade := ColorRect.new()
-	shade.color = Color(0.03, 0.02, 0.01, 0.35)
-	shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	_menu.add_child(shade)
+	_menu = Look.middle(0.4)
 	var p := Look.page(Vector2(480, 0), 0)
 	p.layout_direction = Control.LAYOUT_DIRECTION_APPLICATION_LOCALE
-	_menu.add_child(p)
+	_menu.get_node("middle").add_child(p)
 	add_child(_menu)
 	var col := p.inside
 	var note_ := Look.words(tr("PAUSE_NOTE") if game.practice == "" else tr("PRACTICE"), 20)

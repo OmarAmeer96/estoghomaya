@@ -18,7 +18,7 @@ static func font(title := false, weight := 400) -> Font:
 		else:
 			var f := FontVariation.new()
 			f.base_font = load("res://assets/fonts/ReadexPro.ttf")
-			f.variation_opentype = {"wght": weight}
+			f.variation_opentype = {TextServerManager.get_primary_interface().name_to_tag("wght"): weight}
 			_fonts[key] = f
 	return _fonts[key]
 
@@ -70,7 +70,6 @@ static func sticker(text: String, pressed: Callable, color := STICKER, size := 2
 static func link(text: String, pressed: Callable, size := 22, color := PEN) -> Button:
 	var b := Button.new()
 	b.text = text
-	b.flat = true
 	b.focus_mode = Control.FOCUS_NONE
 	b.add_theme_font_override("font", font(false, 500))
 	b.add_theme_font_size_override("font_size", size)
@@ -163,6 +162,22 @@ static func dot(d: int, color: Color) -> Texture2D:
 		im.resize(d, d, Image.INTERPOLATE_LANCZOS)
 		_dots[key] = ImageTexture.create_from_image(im)
 	return _dots[key]
+
+
+## Something in the middle of the screen, with the shop darkened behind it.
+static func middle(darkness: float) -> Control:
+	var all := Control.new()
+	all.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	var shade := ColorRect.new()
+	shade.color = Color(0.03, 0.02, 0.01, darkness)
+	shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	all.add_child(shade)
+	var c := CenterContainer.new()
+	c.name = "middle"
+	c.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	c.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	all.add_child(c)
+	return all
 
 
 ## A page to put things on. Returns its column.
@@ -341,6 +356,11 @@ class Choice:
 				picked.emit(i))
 			add_child(b)
 		choose(now)
+		if names.size() <= 3:                     # few enough to stay beside each other
+			var w := -6.0
+			for n: String in names:
+				w += maxf(54.0, Look.font(false, 500).get_string_size(n, HORIZONTAL_ALIGNMENT_LEFT, -1, size_).x + 26.0) + 6.0
+			custom_minimum_size.x = ceilf(w) + 2.0
 
 	func choose(i: int) -> void:
 		chosen = i
@@ -370,6 +390,11 @@ class Stamp:
 	extends Control
 	var text := ""
 	var ink := 0.0
+	var _big := 1.0: set = _set_big          ## its own size and tilt: a container straightens whatever is in it
+
+	func _set_big(v: float) -> void:
+		_big = v
+		queue_redraw()
 
 	func setup(t: String, big := 150.0) -> void:
 		text = t
@@ -377,23 +402,22 @@ class Stamp:
 		mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 	func land(after := 0.0) -> void:
-		pivot_offset = size / 2
-		rotation = -0.10
-		scale = Vector2.ONE * 1.9
+		_big = 1.9
 		ink = 0.0
 		var t := create_tween()
 		t.tween_interval(after)
 		t.tween_callback(func(): ink = 1.0; queue_redraw())
-		t.tween_property(self, "scale", Vector2.ONE, 0.13).set_ease(Tween.EASE_IN).set_trans(Tween.TRANS_QUAD)
+		t.tween_property(self, "_big", 1.0, 0.13).set_ease(Tween.EASE_IN).set_trans(Tween.TRANS_QUAD)
 		t.tween_callback(func():
 			Sound.play("stamp")
 			Platform.vibrate(45, 0.9))
-		t.tween_property(self, "scale", Vector2.ONE * 1.03, 0.05)
-		t.tween_property(self, "scale", Vector2.ONE, 0.08)
+		t.tween_property(self, "_big", 1.03, 0.05)
+		t.tween_property(self, "_big", 1.0, 0.08)
 
 	func _draw() -> void:
 		if ink <= 0.0:
 			return
+		draw_set_transform_matrix(Transform2D(0.0, size / 2) * Transform2D(-0.07, Vector2.ONE * _big, 0.0, Vector2.ZERO) * Transform2D(0.0, -size / 2))
 		var c := Color(Look.STAMP, 0.86 * ink)
 		var r := Rect2(Vector2(4, 4), size - Vector2(8, 8))
 		for k in [[0.0, 5.0], [9.0, 1.8]]:

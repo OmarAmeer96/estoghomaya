@@ -534,14 +534,9 @@ func show_help() -> void:
 
 ## Bad news, or something to know: a page in the middle.
 func _message(text: String, more: Array = []) -> void:
-	var c := CenterContainer.new()
-	c.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	var shade := ColorRect.new()
-	shade.color = Color(0.03, 0.02, 0.01, 0.4)
-	shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	c.add_child(shade)
+	var c := Look.middle(0.45)
 	var p := Look.page(Vector2(620, 0), 0)
-	c.add_child(p)
+	c.get_node("middle").add_child(p)
 	p.inside.add_child(Look.words(text, 25))
 	for i in more.size():
 		var r := Look.row(12)
@@ -684,6 +679,7 @@ func _on_finished() -> void:
 	says.grow_horizontal = Control.GROW_DIRECTION_BOTH
 	says.grow_vertical = Control.GROW_DIRECTION_BEGIN
 	says.offset_bottom = -70
+	says.name = "says"
 	_result_ui.add_child(says)
 	var skip := Look.sticker("SKIP", func():
 		if _fly:
@@ -739,6 +735,7 @@ func _show_scores() -> void:
 	if game == null or _result_ui == null or _result_ui.has_node("scores"):
 		return
 	_result_ui.get_node("skip").queue_free()
+	_result_ui.get_node("says").queue_free()
 	var p := _side_page(560)
 	p.name = "scores"
 	_result_ui.add_child(p)

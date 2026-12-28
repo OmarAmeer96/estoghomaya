@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bdc4bio5yrar5"
-path.s3tc="res://.godot/imported/plastic_crate_02_diff.jpg-9da86663bf55ae6ad7cf83d9d144f0b0.s3tc.ctex"
-path.etc2="res://.godot/imported/plastic_crate_02_diff.jpg-9da86663bf55ae6ad7cf83d9d144f0b0.etc2.ctex"
+path.bptc="res://.godot/imported/plastic_crate_02_diff.jpg-9da86663bf55ae6ad7cf83d9d144f0b0.bptc.ctex"
+path.astc="res://.godot/imported/plastic_crate_02_diff.jpg-9da86663bf55ae6ad7cf83d9d144f0b0.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,12 +13,12 @@ metadata={
 [deps]
 
 source_file="res://assets/shop/pc/plastic_crate_02_diff.jpg"
-dest_files=["res://.godot/imported/plastic_crate_02_diff.jpg-9da86663bf55ae6ad7cf83d9d144f0b0.s3tc.ctex", "res://.godot/imported/plastic_crate_02_diff.jpg-9da86663bf55ae6ad7cf83d9d144f0b0.etc2.ctex"]
+dest_files=["res://.godot/imported/plastic_crate_02_diff.jpg-9da86663bf55ae6ad7cf83d9d144f0b0.bptc.ctex", "res://.godot/imported/plastic_crate_02_diff.jpg-9da86663bf55ae6ad7cf83d9d144f0b0.astc.ctex"]
 
 [params]
 
 compress/mode=2
-compress/high_quality=false
+compress/high_quality=true
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0

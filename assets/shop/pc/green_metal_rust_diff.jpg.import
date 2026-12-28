@@ -18,7 +18,7 @@ dest_files=["res://.godot/imported/green_metal_rust_diff.jpg-e0641842cfae4c6f81b
 [params]
 
 compress/mode=2
-compress/high_quality=false
+compress/high_quality=true
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0

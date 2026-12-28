@@ -22,6 +22,7 @@ class Finger:
 var wish: Wish
 var hunter := false: set = _set_hunter
 var locked := false
+var only_look := false: set = _set_only_look      ## found, watching or waiting: no buttons, but the thumb still turns the camera
 var may_become := false                  ## something in the middle can be become
 var may_whistle := false
 var playing := false                     ## the mouse belongs to the game
@@ -56,6 +57,13 @@ func _set_hunter(on: bool) -> void:
 		_arrange()
 
 
+func _set_only_look(on: bool) -> void:
+	if only_look != on:
+		only_look = on
+		release()
+		_arrange()
+
+
 func _arrange() -> void:
 	var m := Platform.safe_margins()
 	var h := size.y - maxf(m.w, 10.0)
@@ -65,6 +73,8 @@ func _arrange() -> void:
 		_buttons = {"fire": [place.call(150.0, 150.0), 92.0], "jump": [place.call(330.0, 104.0), 64.0]}
 	else:
 		_buttons = {"lock": [place.call(142.0, 142.0), 84.0], "jump": [place.call(310.0, 100.0), 62.0], "become": [place.call(292.0, 256.0), 62.0], "whistle": [place.call(120.0, 306.0), 46.0]}
+	if only_look:
+		_buttons = {}
 	queue_redraw()
 
 
@@ -183,7 +193,7 @@ func _touch(number: int, p: Vector2) -> void:
 	f.role = _button_at(p)
 	if f.role == "":
 		var stick_side := p.x > size.x / 2 if Settings.left_handed else p.x < size.x / 2
-		f.role = "stick" if stick_side and _finger_with("stick") == null else "look"
+		f.role = "stick" if stick_side and not only_look and _finger_with("stick") == null else "look"
 	_fingers[number] = f
 	f.sliding = f.role == "look"
 	match f.role:

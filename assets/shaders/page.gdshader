@@ -26,6 +26,6 @@ void fragment() {
 	c *= mix(0.90, 1.0, smoothstep(0.0, 16.0, edge));
 	c = mix(c, c * vec3(0.97, 0.94, 0.88), smoothstep(size.y * 0.55, size.y, at.y));
 	vec2 q = max(vec2(radius) - e, 0.0);
-	float a = 1.0 - smoothstep(radius - 1.0, radius, length(q));
+	float a = radius < 1.0 ? 1.0 : 1.0 - smoothstep(radius - 1.0, radius, length(q));
 	COLOR = vec4(c, a * COLOR.a);
 }

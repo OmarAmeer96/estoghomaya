@@ -5,7 +5,7 @@ on:
     inputs:
       release: { default: test }
       modes: { default: "open winhosts winjoins" }
-      image: { default: system-images;android-33;google_apis;x86_64 }
+      image: { default: system-images;android-30;google_apis;x86_64 }
       gpu: { default: swiftshader_indirect }
       light: { default: "--tiny" }
 permissions: { contents: write }

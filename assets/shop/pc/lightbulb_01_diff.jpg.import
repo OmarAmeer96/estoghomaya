@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b83l3qqb4kstq"
-path.s3tc="res://.godot/imported/lightbulb_01_diff.jpg-c9b8324b6ef982bfe68ab070bc8b7d5d.s3tc.ctex"
-path.etc2="res://.godot/imported/lightbulb_01_diff.jpg-c9b8324b6ef982bfe68ab070bc8b7d5d.etc2.ctex"
+path.bptc="res://.godot/imported/lightbulb_01_diff.jpg-c9b8324b6ef982bfe68ab070bc8b7d5d.bptc.ctex"
+path.astc="res://.godot/imported/lightbulb_01_diff.jpg-c9b8324b6ef982bfe68ab070bc8b7d5d.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,12 +13,12 @@ metadata={
 [deps]
 
 source_file="res://assets/shop/pc/lightbulb_01_diff.jpg"
-dest_files=["res://.godot/imported/lightbulb_01_diff.jpg-c9b8324b6ef982bfe68ab070bc8b7d5d.s3tc.ctex", "res://.godot/imported/lightbulb_01_diff.jpg-c9b8324b6ef982bfe68ab070bc8b7d5d.etc2.ctex"]
+dest_files=["res://.godot/imported/lightbulb_01_diff.jpg-c9b8324b6ef982bfe68ab070bc8b7d5d.bptc.ctex", "res://.godot/imported/lightbulb_01_diff.jpg-c9b8324b6ef982bfe68ab070bc8b7d5d.astc.ctex"]
 
 [params]
 
 compress/mode=2
-compress/high_quality=false
+compress/high_quality=true
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0

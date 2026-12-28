@@ -24,13 +24,15 @@ func _ready() -> void:
 	cam.fov = 40
 	cam.near = 0.05
 	cam.current = true
+	for i in 40:                                 # until reflections and textures have settled
+		await get_tree().process_frame
 	await _run()
 	print("RESULT same %s %s: %s   (%d places, largest difference beyond the usual noise %.3f of 255)" % [Graphics.kind, Settings.preset, "OK" if bad.is_empty() else "FAILED " + str(bad), SPOTS, worst])
 	OS.kill(OS.get_process_id())
 
 
 func _shot() -> Image:
-	for i in (10 if get_tree().root.use_taa or Graphics.forward else 3):
+	for i in (32 if get_tree().root.use_taa or Graphics.forward else 6):
 		await get_tree().process_frame
 	await RenderingServer.frame_post_draw
 	var im := get_viewport().get_texture().get_image()

@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dd2767o23hfry"
-path.s3tc="res://.godot/imported/Metal007_diff.jpg-029cc815096cbe4e6349c457d1044ead.s3tc.ctex"
-path.etc2="res://.godot/imported/Metal007_diff.jpg-029cc815096cbe4e6349c457d1044ead.etc2.ctex"
+path.bptc="res://.godot/imported/Metal007_diff.jpg-029cc815096cbe4e6349c457d1044ead.bptc.ctex"
+path.astc="res://.godot/imported/Metal007_diff.jpg-029cc815096cbe4e6349c457d1044ead.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,12 +13,12 @@ metadata={
 [deps]
 
 source_file="res://assets/shop/pc/Metal007_diff.jpg"
-dest_files=["res://.godot/imported/Metal007_diff.jpg-029cc815096cbe4e6349c457d1044ead.s3tc.ctex", "res://.godot/imported/Metal007_diff.jpg-029cc815096cbe4e6349c457d1044ead.etc2.ctex"]
+dest_files=["res://.godot/imported/Metal007_diff.jpg-029cc815096cbe4e6349c457d1044ead.bptc.ctex", "res://.godot/imported/Metal007_diff.jpg-029cc815096cbe4e6349c457d1044ead.astc.ctex"]
 
 [params]
 
 compress/mode=2
-compress/high_quality=false
+compress/high_quality=true
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0

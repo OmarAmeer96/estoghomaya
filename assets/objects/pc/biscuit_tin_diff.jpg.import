@@ -18,7 +18,7 @@ dest_files=["res://.godot/imported/biscuit_tin_diff.jpg-62137b56d3948919d09ead8c
 [params]
 
 compress/mode=2
-compress/high_quality=false
+compress/high_quality=true
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0

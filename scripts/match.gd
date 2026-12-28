@@ -108,7 +108,7 @@ func setup(data: Dictionary, my: int, world_: World, camera_: CameraRig, effects
 
 ## Every hider begins as some medium or small thing on the floor: [kind, look, place, yaw]
 func _starts(r: RandomNumberGenerator) -> Array:
-	var spots := world.free_places(Config.MAX_PLAYERS, r)
+	var spots := world.free_places(maxi(Config.MAX_PLAYERS, _order.size()), r)
 	var kinds: Array = Kinds.names().filter(func(k): return Kinds.size_of(k) < Kinds.LARGE)
 	return spots.map(func(at): return [kinds[r.randi() % kinds.size()], 0, at, r.randf() * TAU])
 
