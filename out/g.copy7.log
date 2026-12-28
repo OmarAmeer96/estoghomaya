@@ -1,0 +1,61 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.4 s
+[net] trying 10.1.0.196
+BOT Nour 2.8 joined
+BOT Nour 2.9 code 210777 at 10.1.0.196
+BOT Nour 42.3 role hider seed 305194 first (-19.9, 5.2, 13.4)
+BOT Nour 44.7 event {"changes":2,"hits_left":3,"id":1316400626,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Nour 44.7 event {"changes":2,"hits_left":3,"id":627373921,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Nour 50.2 event {"changes":2,"hits_left":3,"id":1736512440,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Nour 50.2 event {"changes":2,"hits_left":3,"id":1951284391,"kind":"oil_tin","look":0,"what":"become"}
+BOT Nour 58.4 event {"changes":2,"hits_left":3,"id":1547846794,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Nour 64.2 locked as oil_tin at (-3.76, -0.03, -1.77)
+BOT Nour 83.3 event {"changes":2,"hits_left":3,"id":1316400626,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Nour 109.2 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Nour 166.6 event {"changes":2,"hits_left":2,"id":1316400626,"kind":"detergent_box","look":0,"what":"become"}
+BOT Nour 172.6 event {"what":"hunt"}
+BOT Nour 174.0 event {"id":1547846794,"next":33.6500000000001,"own":true,"what":"whistle","whistles":2}
+BOT Nour 183.1 event {"id":1547846794,"next":33.5000000000001,"own":true,"what":"whistle","whistles":1}
+BOT Nour 183.1 event {"id":1812149425,"next":33.5000000000001,"own":true,"what":"whistle","whistles":2}
+BOT Nour 183.1 event {"id":1547846794,"next":33.5000000000001,"own":true,"what":"whistle","whistles":0}
+BOT Nour 183.1 event {"id":627373921,"next":33.4996666666668,"own":true,"what":"whistle","whistles":2}
+BOT Nour 183.1 event {"id":627373921,"next":33.4995000000001,"own":true,"what":"whistle","whistles":1}
+BOT Nour 183.1 event {"id":1316400626,"next":33.4995000000001,"own":true,"what":"whistle","whistles":2}
+BOT Nour 183.1 event {"id":627373921,"next":33.4993333333334,"own":true,"what":"whistle","whistles":0}
+BOT Nour 209.9 event {"id":1736512440,"next":33.4941666666668,"own":true,"what":"whistle","whistles":2}
+BOT Nour 232.9 event {"id":1951284391,"next":32.6750000000002,"own":true,"what":"whistle","whistles":2}
+BOT Nour 232.9 event {"id":1951284391,"next":32.6750000000002,"own":true,"what":"whistle","whistles":1}
+BOT Nour 246.4 event {"id":1951284391,"next":32.6726666666669,"own":true,"what":"whistle","whistles":0}
+BOT Nour 257.7 event {"places":{"1":{"at":"(1.836204, -0.03647, 1.21456)","found":false,"kind":"bottle_crate","look":0,"yaw":-0.0309428941986027},"627373921":{"at":"(1.47, -0.034, 5.972)","found":false,"kind":"wooden_stool","look":0,"yaw":-1.50210065321181},"1316400626":{"at":"(-6.218, -0.04, 2.854)","found":false,"kind":"detergent_box","look":0,"yaw":1.28120067842404},"1547846794":{"at":"(-8.25, 4.326, 1.408)","found":false,"kind":"wooden_stool","look":0,"yaw":0.611309999673102},"1736512440":{"at":"(-2.294, 2.664, 3.392)","found":false,"kind":"wooden_stool","look":0,"yaw":-2.76403010987701},"1812149425":{"at":"(-2.294, -0.02, 5.348)","found":false,"kind":"bulb_box","look":0,"yaw":-1.25186240052254},"1951284391":{"at":"(-3.758, -0.028, -1.774)","found":false,"kind":"oil_tin","look":0,"yaw":-2.10449411744426}},"points":{"1":3,"627373921":6,"1235665248":0,"1316400626":4,"1547846794":6,"1736512440":4,"1812149425":4,"1951284391":6},"what":"over","winner":"hiders"}
+BOT Nour 257.7 round 1 done, winner hiders
+BOT Nour 368.1 event {"id":1736512440,"what":"left"}
+BOT Nour 368.1 event {"id":1316400626,"what":"left"}
+BOT Nour 368.1 event {"id":627373921,"what":"left"}
+BOT Nour 371.7 role hider seed 8708 first (19.11, 12.0, -13.5)
+BOT Nour 379.3 event {"changes":2,"hits_left":3,"id":1951284391,"kind":"rice_sack","look":0,"what":"become"}
+BOT Nour 379.3 event {"changes":2,"hits_left":3,"id":1951284391,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Nour 386.1 event {"changes":2,"hits_left":3,"id":1547846794,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Nour 386.1 event {"changes":2,"hits_left":3,"id":1235665248,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Nour 394.2 event {"changes":2,"hits_left":3,"id":1547846794,"kind":"oil_tin","look":0,"what":"become"}
+BOT Nour 399.0 event {"changes":2,"hits_left":3,"id":1812149425,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Nour 403.6 event {"changes":2,"hits_left":3,"id":1547846794,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Nour 407.6 event {"changes":2,"hits_left":3,"id":1547846794,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Nour 408.0 event {"changes":2,"hits_left":3,"id":1951284391,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Nour 413.1 event {"changes":2,"hits_left":3,"id":1235665248,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Nour 418.1 event {"changes":2,"hits_left":3,"id":1235665248,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Nour 426.2 event {"what":"hunt"}
+BOT Nour 429.2 locked as wooden_stool at (5.91, 1.25, 8.99)
+BOT Nour 434.5 event {"id":1547846794,"next":32.0831666666668,"own":true,"what":"whistle","whistles":2}
+BOT Nour 434.5 event {"id":1951284391,"next":32.0831666666668,"own":true,"what":"whistle","whistles":2}
+BOT Nour 434.5 event {"id":1235665248,"next":32.0831666666668,"own":true,"what":"whistle","whistles":2}
+BOT Nour 434.5 event {"id":1547846794,"next":32.0830000000002,"own":true,"what":"whistle","whistles":1}
+BOT Nour 434.5 event {"id":1235665248,"next":32.0830000000002,"own":true,"what":"whistle","whistles":1}
+BOT Nour 440.2 event {"id":1547846794,"next":32.0820000000002,"own":true,"what":"whistle","whistles":0}
+BOT Nour 445.8 event {"id":1235665248,"next":32.0805000000002,"own":true,"what":"whistle","whistles":0}
+BOT Nour 445.8 event {"id":1812149425,"next":32.0803333333335,"own":true,"what":"whistle","whistles":2}
+BOT Nour 451.5 event {"id":1951284391,"next":32.0793333333335,"own":true,"what":"whistle","whistles":1}
+BOT Nour 457.1 event {"id":1951284391,"next":32.0776666666669,"own":true,"what":"whistle","whistles":0}
+BOT Nour 462.8 event {"id":1812149425,"next":32.0433333333336,"own":true,"what":"whistle","whistles":1}
+BOT Nour 468.9 event {"id":1812149425,"next":31.5763333333336,"own":true,"what":"whistle","whistles":0}
+BOT Nour 501.1 event {"id":1,"what":"wound_down"}

@@ -1,0 +1,61 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.4 s
+[net] trying 10.1.0.196
+BOT Sara 2.3 joined
+BOT Sara 2.4 code 210777 at 10.1.0.196
+BOT Sara 44.7 role hunter seed 305194 first (-19.9, 5.2, 13.4)
+BOT Sara 46.6 event {"changes":2,"hits_left":3,"id":1316400626,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Sara 46.6 event {"changes":2,"hits_left":3,"id":627373921,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Sara 52.1 event {"changes":2,"hits_left":3,"id":1736512440,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Sara 52.1 event {"changes":2,"hits_left":3,"id":1951284391,"kind":"oil_tin","look":0,"what":"become"}
+BOT Sara 60.3 event {"changes":2,"hits_left":3,"id":1547846794,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Sara 85.2 event {"changes":2,"hits_left":3,"id":1316400626,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Sara 111.1 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Sara 168.5 event {"changes":2,"hits_left":2,"id":1316400626,"kind":"detergent_box","look":0,"what":"become"}
+BOT Sara 174.4 event {"what":"hunt"}
+BOT Sara 175.8 event {"id":1547846794,"next":33.6500000000001,"own":true,"what":"whistle","whistles":2}
+BOT Sara 184.9 event {"id":1547846794,"next":33.5000000000001,"own":true,"what":"whistle","whistles":1}
+BOT Sara 184.9 event {"id":1812149425,"next":33.5000000000001,"own":true,"what":"whistle","whistles":2}
+BOT Sara 184.9 event {"id":1547846794,"next":33.5000000000001,"own":true,"what":"whistle","whistles":0}
+BOT Sara 185.0 event {"id":627373921,"next":33.4996666666668,"own":true,"what":"whistle","whistles":2}
+BOT Sara 185.0 event {"id":627373921,"next":33.4995000000001,"own":true,"what":"whistle","whistles":1}
+BOT Sara 185.0 event {"id":1316400626,"next":33.4995000000001,"own":true,"what":"whistle","whistles":2}
+BOT Sara 185.0 event {"id":627373921,"next":33.4993333333334,"own":true,"what":"whistle","whistles":0}
+BOT Sara 211.8 event {"id":1736512440,"next":33.4941666666668,"own":true,"what":"whistle","whistles":2}
+BOT Sara 234.8 event {"id":1951284391,"next":32.6750000000002,"own":true,"what":"whistle","whistles":2}
+BOT Sara 234.8 event {"id":1951284391,"next":32.6750000000002,"own":true,"what":"whistle","whistles":1}
+BOT Sara 248.2 event {"id":1951284391,"next":32.6726666666669,"own":true,"what":"whistle","whistles":0}
+BOT Sara 259.6 event {"places":{"1":{"at":"(1.836204, -0.03647, 1.21456)","found":false,"kind":"bottle_crate","look":0,"yaw":-0.0309428941986027},"627373921":{"at":"(1.47, -0.034, 5.972)","found":false,"kind":"wooden_stool","look":0,"yaw":-1.50210065321181},"1316400626":{"at":"(-6.218, -0.04, 2.854)","found":false,"kind":"detergent_box","look":0,"yaw":1.28120067842404},"1547846794":{"at":"(-8.25, 4.326, 1.408)","found":false,"kind":"wooden_stool","look":0,"yaw":0.611309999673102},"1736512440":{"at":"(-2.294, 2.664, 3.392)","found":false,"kind":"wooden_stool","look":0,"yaw":-2.76403010987701},"1812149425":{"at":"(-2.294, -0.02, 5.348)","found":false,"kind":"bulb_box","look":0,"yaw":-1.25186240052254},"1951284391":{"at":"(-3.758, -0.028, -1.774)","found":false,"kind":"oil_tin","look":0,"yaw":-2.10449411744426}},"points":{"1":3,"627373921":6,"1235665248":0,"1316400626":4,"1547846794":6,"1736512440":4,"1812149425":4,"1951284391":6},"what":"over","winner":"hiders"}
+BOT Sara 259.6 round 1 done, winner hiders
+BOT Sara 370.0 event {"id":1736512440,"what":"left"}
+BOT Sara 370.0 event {"id":1316400626,"what":"left"}
+BOT Sara 370.0 event {"id":627373921,"what":"left"}
+BOT Sara 373.1 role hider seed 8708 first (19.11, 12.0, -13.5)
+BOT Sara 381.2 event {"changes":2,"hits_left":3,"id":1951284391,"kind":"rice_sack","look":0,"what":"become"}
+BOT Sara 381.2 event {"changes":2,"hits_left":3,"id":1951284391,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Sara 388.0 event {"changes":2,"hits_left":3,"id":1547846794,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Sara 388.0 event {"changes":2,"hits_left":3,"id":1235665248,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Sara 396.0 event {"changes":2,"hits_left":3,"id":1547846794,"kind":"oil_tin","look":0,"what":"become"}
+BOT Sara 400.8 event {"changes":2,"hits_left":3,"id":1812149425,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Sara 405.5 event {"changes":2,"hits_left":3,"id":1547846794,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Sara 409.5 event {"changes":2,"hits_left":3,"id":1547846794,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Sara 409.8 event {"changes":2,"hits_left":3,"id":1951284391,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Sara 415.0 event {"changes":2,"hits_left":3,"id":1235665248,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Sara 420.0 event {"changes":2,"hits_left":3,"id":1235665248,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Sara 422.2 locked as wooden_stool at (2.74, -0.04, 1.75)
+BOT Sara 428.0 event {"what":"hunt"}
+BOT Sara 436.4 event {"id":1547846794,"next":32.0831666666668,"own":true,"what":"whistle","whistles":2}
+BOT Sara 436.4 event {"id":1951284391,"next":32.0831666666668,"own":true,"what":"whistle","whistles":2}
+BOT Sara 436.4 event {"id":1235665248,"next":32.0831666666668,"own":true,"what":"whistle","whistles":2}
+BOT Sara 436.4 event {"id":1547846794,"next":32.0830000000002,"own":true,"what":"whistle","whistles":1}
+BOT Sara 436.4 event {"id":1235665248,"next":32.0830000000002,"own":true,"what":"whistle","whistles":1}
+BOT Sara 442.1 event {"id":1547846794,"next":32.0820000000002,"own":true,"what":"whistle","whistles":0}
+BOT Sara 447.7 event {"id":1235665248,"next":32.0805000000002,"own":true,"what":"whistle","whistles":0}
+BOT Sara 447.7 event {"id":1812149425,"next":32.0803333333335,"own":true,"what":"whistle","whistles":2}
+BOT Sara 453.4 event {"id":1951284391,"next":32.0793333333335,"own":true,"what":"whistle","whistles":1}
+BOT Sara 459.0 event {"id":1951284391,"next":32.0776666666669,"own":true,"what":"whistle","whistles":0}
+BOT Sara 464.6 event {"by":1,"hits_left":2,"id":1235665248,"what":"hit"}
+BOT Sara 464.6 event {"id":1812149425,"next":32.0433333333336,"own":true,"what":"whistle","whistles":1}
+BOT Sara 470.8 event {"id":1812149425,"next":31.5763333333336,"own":true,"what":"whistle","whistles":0}
+BOT Sara 502.9 event {"id":1,"what":"wound_down"}

@@ -1,0 +1,33 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.5 s
+[net] trying 10.1.0.196
+BOT Mariam 3.1 joined
+BOT Mariam 3.1 code 210777 at 10.1.0.196
+BOT Mariam 43.6 role hider seed 305194 first (-19.9, 5.2, 13.4)
+BOT Mariam 45.4 event {"changes":2,"hits_left":3,"id":1316400626,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Mariam 45.4 event {"changes":2,"hits_left":3,"id":627373921,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Mariam 50.9 event {"changes":2,"hits_left":3,"id":1736512440,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Mariam 50.9 event {"changes":2,"hits_left":3,"id":1951284391,"kind":"oil_tin","look":0,"what":"become"}
+BOT Mariam 59.0 event {"changes":2,"hits_left":3,"id":1547846794,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Mariam 64.8 locked as wooden_stool at (-2.17, 2.66, 7.91)
+BOT Mariam 74.8 locked as wooden_stool at (1.47, -0.03, 5.97)
+BOT Mariam 84.0 event {"changes":2,"hits_left":3,"id":1316400626,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Mariam 109.9 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Mariam 167.2 event {"changes":2,"hits_left":2,"id":1316400626,"kind":"detergent_box","look":0,"what":"become"}
+BOT Mariam 173.2 event {"what":"hunt"}
+BOT Mariam 174.6 event {"id":1547846794,"next":33.6500000000001,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 183.7 event {"id":1547846794,"next":33.5000000000001,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 183.7 event {"id":1812149425,"next":33.5000000000001,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 183.7 event {"id":1547846794,"next":33.5000000000001,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 183.7 event {"id":627373921,"next":33.4996666666668,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 183.7 event {"id":627373921,"next":33.4995000000001,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 183.7 event {"id":1316400626,"next":33.4995000000001,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 183.7 event {"id":627373921,"next":33.4993333333334,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 210.6 event {"id":1736512440,"next":33.4941666666668,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 233.6 event {"id":1951284391,"next":32.6750000000002,"own":true,"what":"whistle","whistles":2}
+BOT Mariam 233.6 event {"id":1951284391,"next":32.6750000000002,"own":true,"what":"whistle","whistles":1}
+BOT Mariam 247.0 event {"id":1951284391,"next":32.6726666666669,"own":true,"what":"whistle","whistles":0}
+BOT Mariam 258.3 event {"places":{"1":{"at":"(1.836204, -0.03647, 1.21456)","found":false,"kind":"bottle_crate","look":0,"yaw":-0.0309428941986027},"627373921":{"at":"(1.47, -0.034, 5.972)","found":false,"kind":"wooden_stool","look":0,"yaw":-1.50210065321181},"1316400626":{"at":"(-6.218, -0.04, 2.854)","found":false,"kind":"detergent_box","look":0,"yaw":1.28120067842404},"1547846794":{"at":"(-8.25, 4.326, 1.408)","found":false,"kind":"wooden_stool","look":0,"yaw":0.611309999673102},"1736512440":{"at":"(-2.294, 2.664, 3.392)","found":false,"kind":"wooden_stool","look":0,"yaw":-2.76403010987701},"1812149425":{"at":"(-2.294, -0.02, 5.348)","found":false,"kind":"bulb_box","look":0,"yaw":-1.25186240052254},"1951284391":{"at":"(-3.758, -0.028, -1.774)","found":false,"kind":"oil_tin","look":0,"yaw":-2.10449411744426}},"points":{"1":3,"627373921":6,"1235665248":0,"1316400626":4,"1547846794":6,"1736512440":4,"1812149425":4,"1951284391":6},"what":"over","winner":"hiders"}
+BOT Mariam 258.3 round 1 done, winner hiders
+BOT Mariam 368.8 ended NET_HOST_LEFT 
