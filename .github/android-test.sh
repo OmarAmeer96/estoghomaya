@@ -17,11 +17,10 @@ for i in 1 2 3 4 5; do adb install $APK 2>&1 | tail -1 | tee out/install.txt; gr
 adb shell settings put secure immersive_mode_confirmations confirmed
 adb shell settings put system accelerometer_rotation 0
 adb shell wm size ${SIZE:-720x1600}; adb shell wm density 280
-inside() { # add: computers outside the emulator reach a room inside it, through its mobile network, so without its Wi-Fi. del: the same port is free for a room on this computer
-  echo "auth $(cat ~/.emulator_console_auth_token)
-redir $1 udp:47770${2:+:47770}
-quit" | timeout 10 nc localhost 5554 >> out/redir.txt; }
-[[ "$WORDS" = *headless* ]] && FIRST=${FIRST:-240} || FIRST=${FIRST:-2400}      # without a picture it is there in seconds
+inside() { # add: computers outside the emulator reach a room inside it, which its own network doesn't allow (tests/udp_relay.c). del: that port is free again for a room on this computer
+  pkill -x udp_relay; adb shell pkill udp_relay; sleep 1; [ $1 = add ] || return 0; gcc -static -O2 -o udp_relay tests/udp_relay.c; adb push udp_relay /data/local/tmp/ > /dev/null; adb shell chmod 755 /data/local/tmp/udp_relay
+  adb shell /data/local/tmp/udp_relay in 5600 47770 > out/relay_in.txt 2>&1 & sleep 2; adb forward tcp:5600 tcp:5600; ./udp_relay out 47770 5600 > out/relay_out.txt 2>&1 & sleep 2; }
+FIRST=${FIRST:-3000}      # loading with every picture drawn by the processor
 start() { # words for the test, or nothing for a start like anybody's
   adb shell am force-stop $P; adb logcat -c; adb logcat -b crash -c
   adb shell "mkdir -p /data/data/$P/files; printf %s '$*' > /data/data/$P/files/test_args.txt; chown -R \$(stat -c %u:%g /data/data/$P) /data/data/$P/files; restorecon -R /data/data/$P/files"
@@ -52,7 +51,7 @@ for m in $MODES; do rm -f out/copy*.log; case $m in
     adb shell input swipe $((A*2/10)) $((B*7/10)) $((A*2/10)) $((B*4/10)) 3500; sleep 3; picture open_6_walked; adb shell input swipe $((A*7/10)) $((B*3/10)) $((A*5/10)) $((B*3/10)) 600; sleep 3; picture open_7_looked
     adb shell input keyevent 3; sleep 6; adb shell am start -W -n $P/com.godot.game.GodotAppLauncher > /dev/null; sleep 12; picture open_8_back_from_home_screen; finish open ;;
   hosts)
-    inside add 1; adb shell svc wifi disable; sleep 4; start --bot=play --host --players=4 --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; wait_for " code " $FIRST; ok $? "hosts: the phone opens a room" || { log | tail -30 > out/hosts_failed.log; adb logcat -d | grep -iE "godot|AndroidRuntime|DEBUG" | tail -150 > out/hosts_why.log; finish hosts; continue; }
+    adb shell svc wifi enable; inside add; start --bot=play --host --players=4 --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; wait_for " code " $FIRST; ok $? "hosts: the phone opens a room" || { log | tail -30 > out/hosts_failed.log; adb logcat -d | grep -iE "godot|AndroidRuntime|DEBUG" | tail -150 > out/hosts_why.log; finish hosts; continue; }
     copies 3 --join=127.0.0.1 --rounds=2; for i in $(seq 120); do sleep 10; [ $i = 8 ] && picture hosts_playing; log | grep -q "round 2 done" && break; done; sleep 5; picture hosts_end; log > out/hosts.log; rounds hosts 2 4; pkill -f "headless --main-pack"; docker rm -f win > /dev/null 2>&1; sudo chmod -R a+rw out; finish hosts ended ;;
   joins)
     inside del; adb shell svc wifi enable; sleep 4; copies 1 --host --players=4 --rounds=2 --address=10.0.2.2 --start_after=5; mv out/copy1.log out/copy0.log 2>/dev/null; sleep 6; copies 2 --join=127.0.0.1 --rounds=2
@@ -61,7 +60,7 @@ for m in $MODES; do rm -f out/copy*.log; case $m in
     inside del; adb shell svc wifi enable; sleep 4; windows --host --players=4 --rounds=2 --linger=9 --address=10.0.2.2; for i in $(seq 90); do grep -q " code " out/copy9.log 2>/dev/null && break; sleep 1; done; grep -q " code " out/copy9.log; ok $? "winhosts: the Windows program opens a room"; copies 2 --join=127.0.0.1 --rounds=2
     start --bot=play --join=10.0.2.2 --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; for i in $(seq 250); do sleep 8; log | grep -q "round 2 done" && break; done; sleep 4; log > out/winhosts.log; rounds winhosts 2 4; pkill -f "headless --main-pack"; docker rm -f win > /dev/null 2>&1; sudo chmod -R a+rw out; finish winhosts ended ;;
   winjoins)  # the phone opens the room; Windows and two computers join it
-    inside add 1; adb shell svc wifi disable; sleep 4; start --bot=play --host --players=4 --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; wait_for " code " $FIRST; ok $? "winjoins: the phone opens a room"
+    adb shell svc wifi enable; inside add; start --bot=play --host --players=4 --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; wait_for " code " $FIRST; ok $? "winjoins: the phone opens a room" || { log | tail -30 > out/winjoins_failed.log; finish winjoins; continue; }
     windows --join=127.0.0.1 --rounds=2; copies 2 --join=127.0.0.1 --rounds=2; for i in $(seq 250); do sleep 8; [ $i = 7 ] && picture winjoins_playing; log | grep -q "round 2 done" && break; done; sleep 4; picture winjoins_end; log > out/winjoins.log; rounds winjoins 2 4; pkill -f "headless --main-pack"; docker rm -f win > /dev/null 2>&1; sudo chmod -R a+rw out; finish winjoins ended ;;
 esac; done
 adb emu kill; rm -f out/emulator.log; for f in out/*.png; do python3 -c "import sys;from PIL import Image;i=Image.open(sys.argv[1]).convert('RGB');i.save(sys.argv[1][:-3]+'jpg',quality=88)" $f; rm -f $f; done
