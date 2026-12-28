@@ -49,3 +49,5 @@ Things GAME.md leaves open, and what was chosen.
 ## Testing
 - The Android emulator on GitHub has an Intel processor. Android 12 and newer images translate the ARM code of the released APK (Android 11 stops at an instruction every phone has), which is very slow. For whole rounds the engine file alone is swapped for the x86 build of the same Godot; the game, its assets and all scripts stay the released ones.
 - Without a graphics card a picture takes seconds, so the screens are photographed while the game's clock nearly stands still.
+- The goods that never move are picked separately for the two sets, so a phone can show flour where a computer shows sugar. Nobody can become or hide in them, and what blocks the way is the same on both.
+
