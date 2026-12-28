@@ -1,0 +1,48 @@
+12-28 21:20:37.760  2085  3302 I CarrierServices: [99] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:20:37.771  5705  5732 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:20:37.771  5705  5732 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:20:38.695   509   646 I ActivityManager: Force stopping com.omar.estoghomaya appid=10167 user=0: from pid 6300
+12-28 21:20:38.800   509  2513 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} from uid 0
+12-28 21:20:38.838   509   552 I ActivityManager: Start proc 6324:com.omar.estoghomaya/u0a167 for pre-top-activity {com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:20:39.324   509  1794 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{513122 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x31656
+12-28 21:20:39.384   509   546 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{513122 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x31656
+12-28 21:20:39.463   731  1553 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:39.751  6324  6324 D GodotActivity: Launch intent Intent { flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher } with parameters []
+12-28 21:20:40.044  6324  6324 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-28 21:20:40.162  6324  6324 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:40.169  6324  6324 D vulkan  : searching for layers in '/data/app/~~CGjcyhXh5VjGTCvDFsmSNA==/com.omar.estoghomaya-T06Vtq88wTKa6B0RRr9bvg==/lib/x86_64'
+12-28 21:20:40.170  6324  6324 D vulkan  : searching for layers in '/data/app/~~CGjcyhXh5VjGTCvDFsmSNA==/com.omar.estoghomaya-T06Vtq88wTKa6B0RRr9bvg==/base.apk!/lib/x86_64'
+12-28 21:20:40.206  6324  6324 D Godot   : renderingDevice: vulkan (ProjectSettings)
+12-28 21:20:40.276   509   545 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{513122 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x31656
+12-28 21:20:40.276   509   545 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{c3125f7 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:40.280   509   545 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{513122 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x31656
+12-28 21:20:40.280   509   545 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{c3125f7 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:40.314  6324  6348 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:40.375  6324  6348 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:40.646   509   550 D ArtManagerInternalImpl: /data/misc/iorapd/com.omar.estoghomaya/10000/com.godot.game.GodotAppLauncher/compiled_traces/compiled_trace.pb doesn't exist
+12-28 21:20:40.646  6324  6360 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:20:40.647  6324  6360 I chatty  : uid=10167(com.omar.estoghomaya) VkThread identical 1 line
+12-28 21:20:40.648  6324  6360 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:20:40.651   509   546 I WindowManager: Screen frozen for +1s720ms due to Window{513122 u0 Splash Screen com.omar.estoghomaya}
+12-28 21:20:40.653  6324  6360 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:20:40.693   509   550 I ActivityTaskManager: Displayed com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +1s844ms
+12-28 21:20:40.766  6324  6360 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:20:40.766  6324  6360 I chatty  : uid=10167(com.omar.estoghomaya) VkThread identical 4 lines
+12-28 21:20:40.766  6324  6360 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:20:40.778  6324  6360 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:40.780  6324  6360 I godot   : Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+12-28 21:20:41.288   509   545 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{c3125f7 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:41.302   509  2513 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{c3125f7 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:43.805   427   427 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-28 21:20:43.954   435  6320 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.omar.estoghomaya/10000/com.godot.game.GodotAppLauncher/raw_traces/1798492843953828400.perfetto_trace.pb
+12-28 21:20:46.122   509   550 I ActivityTaskManager: Fully drawn com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +7s321ms
+12-28 21:22:52.858  5705  6051 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:22:52.858  5705  6051 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:23:53.927  2085  3302 I CarrierServices: [99] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:23:53.943  2085  6270 I CarrierServices: [104] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:23:54.019  2085  3302 I CarrierServices: [99] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:23:56.733  2085  3302 I CarrierServices: [99] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:23:56.736  2085  2707 I CarrierServices: [77] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:23:56.786  2085  3302 I CarrierServices: [99] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:24:53.925  6611  6611 I GAv4    : Google Analytics 201.7.02 is starting up. To enable debug logging on a device run:
+12-28 21:24:53.925  6611  6611 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
