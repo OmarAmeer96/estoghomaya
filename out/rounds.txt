@@ -1,0 +1,11 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 970594460}
+  ok      the Windows app opens a room
+  FAILED  two whole rounds
+  FAILED  hosts: round 1 ended the same for all four: {None}
+  FAILED  hosts: round 2 ended the same for all four: {None}
+  FAILED  hosts: everybody had the same shop []
+        roles: [[], [], [], []]
+  ok      no errors in hosts_app.log
+  ok      no errors in hosts_copy0.log
+  ok      no errors in hosts_copy1.log
+  ok      no errors in hosts_copy2.log
