@@ -1,0 +1,34 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+ERROR: Required Vulkan instance extension VK_KHR_surface not found.
+   at: _initialize_instance_extensions (drivers/vulkan/rendering_context_driver_vulkan.cpp:494)
+ERROR: Condition "err != OK" is true. Returning: err
+   at: initialize (drivers/vulkan/rendering_context_driver_vulkan.cpp:918)
+D3D12 12_0 - Forward+ - Using Device #0: Microsoft - Microsoft Basic Render Driver
+WARNING: Your video card drivers seem not to support Vulkan, switching to Direct3D 12.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8304)
+ERROR: Condition "hr != ((HRESULT)0x00000000)" is true. Returning: ERR_CANT_OPEN
+   at: audio_device_init (drivers/wasapi/audio_driver_wasapi.cpp:275)
+ERROR: WASAPI: init_output_device error.
+   at: init (drivers/wasapi/audio_driver_wasapi.cpp:600)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+   at: initialize (servers/audio/audio_driver.cpp:244)
+
+[main] loaded in 39.7 s
+[net] trying 127.0.0.1
+BOT Windows 42.2 joined
+BOT Windows 43.1 code 053200 at 10.1.0.105
+BOT Windows 60.4 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 68.1 event {"changes":2,"hits_left":3,"id":2038649891,"kind":"oil_tin","look":0,"what":"become"}
+BOT Windows 68.1 role hider seed 549256 first (18.85, 6.5, 0.08)
+BOT Windows 74.1 event {"changes":2,"hits_left":3,"id":2038649891,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 78.3 event {"changes":2,"hits_left":3,"id":742742128,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Windows 82.3 event {"changes":2,"hits_left":3,"id":2038649891,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Windows 96.8 event {"what":"hunt"}
+BOT Windows 98.7 event {"by":1937528175,"id":1,"watch":false,"what":"found"}
+BOT Windows 98.7 locked as cardboard_box at (-10.02, 2.91, -1.26)
+BOT Windows 101.6 event {"by":1937528175,"id":2038649891,"watch":false,"what":"found"}
+BOT Windows 101.6 event {"by":1937528175,"hits_left":2,"id":742742128,"what":"hit"}
+BOT Windows 102.5 event {"by":1937528175,"hits_left":1,"id":742742128,"what":"hit"}
+BOT Windows 102.5 event {"by":1937528175,"id":742742128,"watch":false,"what":"found"}
+BOT Windows 102.5 event {"places":{"1":{"at":"(-7.476149, 2.892671, 0.910846)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.5683443738511},"742742128":{"at":"(-10.018, 2.908, -1.256)","found":true,"kind":"cardboard_box","look":0,"yaw":1.92779331295907},"2038649891":{"at":"(-7.434, -0.022, -0.652)","found":true,"kind":"cardboard_box","look":0,"yaw":-0.782449954098523}},"points":{"1":0,"742742128":0,"1937528175":5,"2038649891":0},"what":"over","winner":"hunters"}
+BOT Windows 102.5 round 1 done, winner hunters

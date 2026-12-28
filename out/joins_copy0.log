@@ -1,0 +1,22 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.1 s
+[net] hosting at 10.1.0.105, code 053200
+BOT Copy0 1.6 code 053200 at 10.1.0.105
+BOT Copy0 48.6 starts with 4
+BOT Copy0 56.5 role hider seed 549256 first (18.85, 6.5, 0.08)
+BOT Copy0 66.1 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 73.8 event {"changes":2,"hits_left":3,"id":2038649891,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy0 79.9 event {"changes":2,"hits_left":3,"id":2038649891,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 83.7 event {"changes":2,"hits_left":3,"id":742742128,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy0 88.1 event {"changes":2,"hits_left":3,"id":2038649891,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy0 94.4 locked as wooden_stool at (-7.48, 2.89, 0.91)
+BOT Copy0 102.4 event {"what":"hunt"}
+BOT Copy0 103.4 event {"by":1937528175,"hits_left":2,"id":1,"what":"hit"}
+BOT Copy0 104.3 event {"by":1937528175,"hits_left":1,"id":1,"what":"hit"}
+BOT Copy0 104.6 event {"by":1937528175,"id":1,"watch":false,"what":"found"}
+BOT Copy0 106.8 event {"by":1937528175,"id":2038649891,"watch":false,"what":"found"}
+BOT Copy0 108.1 event {"by":1937528175,"id":742742128,"watch":false,"what":"found"}
+BOT Copy0 108.1 event {"places":{"1":{"at":"(-7.476149, 2.892671, 0.910846)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.5683443738511},"742742128":{"at":"(-10.018, 2.908, -1.256)","found":true,"kind":"cardboard_box","look":0,"yaw":1.92779331295907},"2038649891":{"at":"(-7.434, -0.022, -0.652)","found":true,"kind":"cardboard_box","look":0,"yaw":-0.782449954098523}},"points":{"1":0,"742742128":0,"1937528175":5,"2038649891":0},"what":"over","winner":"hunters"}
+BOT Copy0 108.1 round 1 done, winner hunters
+BOT Copy0 108.8 starts with 4

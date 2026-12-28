@@ -1,0 +1,25 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 9.3 s
+[net] trying 127.0.0.1
+BOT Copy1 14.2 joined
+BOT Copy1 15.3 code 053200 at 10.1.0.105
+BOT Copy1 24.0 role hider seed 407178 first (-19.47, 6.5, 1.81)
+BOT Copy1 26.8 event {"changes":2,"hits_left":3,"id":1966772327,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy1 32.7 event {"changes":2,"hits_left":3,"id":179841013,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy1 46.4 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Copy1 102.3 event {"changes":2,"hits_left":3,"id":1966772327,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy1 108.7 event {"changes":2,"hits_left":3,"id":1966772327,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Copy1 135.9 event {"changes":2,"hits_left":3,"id":1966772327,"kind":"rice_sack","look":0,"what":"become"}
+BOT Copy1 150.8 locked as rice_sack at (-11.71, -0.04, 6.03)
+BOT Copy1 209.7 event {"what":"hunt"}
+BOT Copy1 212.2 event {"id":1966772327,"next":34.6833333333334,"own":true,"what":"whistle","whistles":2}
+BOT Copy1 214.3 event {"by":519857847,"id":179841013,"watch":false,"what":"found"}
+BOT Copy1 215.1 event {"id":1966772327,"next":34.15,"own":true,"what":"whistle","whistles":1}
+BOT Copy1 216.2 event {"id":1966772327,"next":34.0166666666667,"own":true,"what":"whistle","whistles":0}
+BOT Copy1 221.4 event {"by":519857847,"hits_left":2,"id":1966772327,"what":"hit"}
+BOT Copy1 223.0 event {"by":519857847,"hits_left":1,"id":1966772327,"what":"hit"}
+BOT Copy1 225.4 event {"by":519857847,"id":1966772327,"watch":false,"what":"found"}
+BOT Copy1 234.7 event {"by":519857847,"id":1,"watch":false,"what":"found"}
+BOT Copy1 235.5 event {"places":{"1":{"at":"(2.201364, -0.018246, -2.396046)","found":true,"kind":"bottle_crate","look":0,"yaw":-1.47696342847415},"179841013":{"at":"(2.816, -0.054, 9.59)","found":true,"kind":"wooden_stool","look":0,"yaw":0.406229684538101},"1966772327":{"at":"(-11.714, -0.044, 6.026)","found":true,"kind":"rice_sack","look":0,"yaw":2.70957212998142}},"points":{"1":0,"179841013":0,"519857847":5,"1966772327":3},"what":"over","winner":"hunters"}
+BOT Copy1 235.5 round 1 done, winner hunters

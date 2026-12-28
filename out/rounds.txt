@@ -1,0 +1,22 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1018096088}
+  ok      the Windows app opens a room
+  ok      minimised for 12 seconds while hosting
+  ok      two whole rounds
+  ok      hosts: round 1 ended the same for all four: {'hunters'}
+  FAILED  hosts: round 2 ended the same for all four: {None, 'hunters'}
+  FAILED  hosts: everybody had the same shop ['seed 407178 first (-19.47, 6.5, 1.81)', 'seed 139278 first (5.1, 5.56, 14.4)']
+        roles: [['hider', 'hunter'], ['hunter', 'hider'], ['hider'], ['hider', 'hider']]
+  ok      no errors in hosts_app.log
+  ok      no errors in hosts_copy0.log
+  ok      no errors in hosts_copy1.log
+  ok      no errors in hosts_copy2.log
+  FAILED  two whole rounds
+  ok      joins: round 1 ended the same for all four: {'hunters'}
+  FAILED  joins: round 2 ended the same for all four: {None}
+  FAILED  joins: everybody had the same shop ['seed 549256 first (18.85, 6.5, 0.08)']
+        roles: [['hider'], ['hider'], ['hider', 'hunter'], ['hunter']]
+  ok      no errors in joins_app.log
+  ok      no errors in joins_copy0.log
+  ok      no errors in joins_copy1.log
+  ok      no errors in joins_copy2.log
+5 failed
