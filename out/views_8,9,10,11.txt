@@ -1,0 +1,4 @@
+saved store          seen:  421339 triangles   94 draw calls   shadows:  562031 triangles  145 draw calls   memory: 1973 MB pictures
+saved store_racks    seen:  230842 triangles   44 draw calls   shadows:  297000 triangles   74 draw calls   memory: 1973 MB pictures
+saved close_shelf    seen:  171923 triangles   42 draw calls   shadows:  298734 triangles   78 draw calls   memory: 1973 MB pictures
+saved from_the_top   seen:  654010 triangles  170 draw calls   shadows:  484749 triangles  110 draw calls   memory: 1973 MB pictures
