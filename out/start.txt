@@ -1,0 +1,3 @@
+Starting: Intent { cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher }
+Error type 3
+Error: Activity class {com.omar.estoghomaya/com.godot.game.GodotAppLauncher} does not exist.
