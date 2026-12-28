@@ -24,7 +24,7 @@ quit" | timeout 10 nc localhost 5554 >> out/redir.txt; }
 start() { # words for the test, or nothing for a start like anybody's
   adb shell am force-stop $P; adb logcat -c; adb logcat -b crash -c
   adb shell "mkdir -p /data/data/$P/files; printf %s '$*' > /data/data/$P/files/test_args.txt; chown -R \$(stat -c %u:%g /data/data/$P) /data/data/$P/files; restorecon -R /data/data/$P/files"
-  adb shell am start -W -n $P/com.godot.game.GodotAppLauncher | tee -a out/start.txt | grep -q ok; T0=$SECONDS; }
+  adb shell am start -W -n $P/com.godot.game.GodotAppLauncher ${WORDS:+--esa command_line_params "${WORDS// /,}"} | tee -a out/start.txt | grep -q ok; T0=$SECONDS; }
 log() { adb logcat -d -s godot | sed 's/^.*godot *: //'; }
 wait_for() { for i in $(seq $(($2/2))); do log | grep -qE "$1" && return 0; [ -z "$(adb shell pidof $P)" ] && [ $i -gt 8 ] && { echo "the app is gone"; return 1; }; sleep 2; done; return 1; }
 on_screen() { for i in $(seq 90); do log | grep ' tell ' | tail -1 | grep -q "\"screen\":\"$1\"" && return 0; sleep 2; done; return 1; }
