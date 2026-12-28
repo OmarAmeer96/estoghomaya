@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dngegl5lrcrr2"
-path.s3tc="res://.godot/imported/detergent_box_diff.jpg-c9f1a1e7d29e5b62180e8c06dc6d06a4.s3tc.ctex"
-path.etc2="res://.godot/imported/detergent_box_diff.jpg-c9f1a1e7d29e5b62180e8c06dc6d06a4.etc2.ctex"
+path.bptc="res://.godot/imported/detergent_box_diff.jpg-c9f1a1e7d29e5b62180e8c06dc6d06a4.bptc.ctex"
+path.astc="res://.godot/imported/detergent_box_diff.jpg-c9f1a1e7d29e5b62180e8c06dc6d06a4.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/objects/pc/detergent_box_diff.jpg"
-dest_files=["res://.godot/imported/detergent_box_diff.jpg-c9f1a1e7d29e5b62180e8c06dc6d06a4.s3tc.ctex", "res://.godot/imported/detergent_box_diff.jpg-c9f1a1e7d29e5b62180e8c06dc6d06a4.etc2.ctex"]
+dest_files=["res://.godot/imported/detergent_box_diff.jpg-c9f1a1e7d29e5b62180e8c06dc6d06a4.bptc.ctex", "res://.godot/imported/detergent_box_diff.jpg-c9f1a1e7d29e5b62180e8c06dc6d06a4.astc.ctex"]
 
 [params]
 

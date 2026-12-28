@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cxykhrssbtfkx"
-path.s3tc="res://.godot/imported/Cardboard004_diff.jpg-f0de8de994d017fe3b7330e9e8cec1ac.s3tc.ctex"
-path.etc2="res://.godot/imported/Cardboard004_diff.jpg-f0de8de994d017fe3b7330e9e8cec1ac.etc2.ctex"
+path.bptc="res://.godot/imported/Cardboard004_diff.jpg-f0de8de994d017fe3b7330e9e8cec1ac.bptc.ctex"
+path.astc="res://.godot/imported/Cardboard004_diff.jpg-f0de8de994d017fe3b7330e9e8cec1ac.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/shop/pc/Cardboard004_diff.jpg"
-dest_files=["res://.godot/imported/Cardboard004_diff.jpg-f0de8de994d017fe3b7330e9e8cec1ac.s3tc.ctex", "res://.godot/imported/Cardboard004_diff.jpg-f0de8de994d017fe3b7330e9e8cec1ac.etc2.ctex"]
+dest_files=["res://.godot/imported/Cardboard004_diff.jpg-f0de8de994d017fe3b7330e9e8cec1ac.bptc.ctex", "res://.godot/imported/Cardboard004_diff.jpg-f0de8de994d017fe3b7330e9e8cec1ac.astc.ctex"]
 
 [params]
 

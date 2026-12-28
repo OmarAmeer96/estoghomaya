@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4jc4bikevvc8"
-path.s3tc="res://.godot/imported/blue_plaster_weathered_diff.jpg-376a707b42a2e227422a4cc4b5db8048.s3tc.ctex"
-path.etc2="res://.godot/imported/blue_plaster_weathered_diff.jpg-376a707b42a2e227422a4cc4b5db8048.etc2.ctex"
+path.bptc="res://.godot/imported/blue_plaster_weathered_diff.jpg-376a707b42a2e227422a4cc4b5db8048.bptc.ctex"
+path.astc="res://.godot/imported/blue_plaster_weathered_diff.jpg-376a707b42a2e227422a4cc4b5db8048.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/shop/pc/blue_plaster_weathered_diff.jpg"
-dest_files=["res://.godot/imported/blue_plaster_weathered_diff.jpg-376a707b42a2e227422a4cc4b5db8048.s3tc.ctex", "res://.godot/imported/blue_plaster_weathered_diff.jpg-376a707b42a2e227422a4cc4b5db8048.etc2.ctex"]
+dest_files=["res://.godot/imported/blue_plaster_weathered_diff.jpg-376a707b42a2e227422a4cc4b5db8048.bptc.ctex", "res://.godot/imported/blue_plaster_weathered_diff.jpg-376a707b42a2e227422a4cc4b5db8048.astc.ctex"]
 
 [params]
 

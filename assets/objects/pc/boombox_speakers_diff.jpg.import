@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://hsuytw1xyevl"
-path.s3tc="res://.godot/imported/boombox_speakers_diff.jpg-20acab52e22ac470532d08263f49e3ea.s3tc.ctex"
-path.etc2="res://.godot/imported/boombox_speakers_diff.jpg-20acab52e22ac470532d08263f49e3ea.etc2.ctex"
+path.bptc="res://.godot/imported/boombox_speakers_diff.jpg-20acab52e22ac470532d08263f49e3ea.bptc.ctex"
+path.astc="res://.godot/imported/boombox_speakers_diff.jpg-20acab52e22ac470532d08263f49e3ea.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/objects/pc/boombox_speakers_diff.jpg"
-dest_files=["res://.godot/imported/boombox_speakers_diff.jpg-20acab52e22ac470532d08263f49e3ea.s3tc.ctex", "res://.godot/imported/boombox_speakers_diff.jpg-20acab52e22ac470532d08263f49e3ea.etc2.ctex"]
+dest_files=["res://.godot/imported/boombox_speakers_diff.jpg-20acab52e22ac470532d08263f49e3ea.bptc.ctex", "res://.godot/imported/boombox_speakers_diff.jpg-20acab52e22ac470532d08263f49e3ea.astc.ctex"]
 
 [params]
 

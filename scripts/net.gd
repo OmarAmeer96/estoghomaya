@@ -280,6 +280,9 @@ func send_places(to: int, bytes: PackedByteArray) -> void:
 func _put(to: int, bytes: PackedByteArray, mode: int, channel: int) -> void:
 	if _peer == null or not _heard.has(to):
 		return
+	var link := _peer.get_peer(to)
+	if link == null or link.get_state() != ENetPacketPeer.STATE_CONNECTED:
+		return                         # just gone: the news is on its way
 	_peer.set_target_peer(to)
 	_peer.transfer_mode = mode
 	_peer.transfer_channel = channel

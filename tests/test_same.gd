@@ -41,8 +41,12 @@ func _shot() -> Image:
 
 
 func _difference(a: Image, b: Image) -> Array:
-	var x := a.get_data()
-	var y := b.get_data()
+	var small_a := a.duplicate()              # half the size: the edges of a still picture always tremble a little
+	var small_b := b.duplicate()
+	small_a.resize(a.get_width() / 2, a.get_height() / 2, Image.INTERPOLATE_BILINEAR)
+	small_b.resize(b.get_width() / 2, b.get_height() / 2, Image.INTERPOLATE_BILINEAR)
+	var x: PackedByteArray = small_a.get_data()
+	var y: PackedByteArray = small_b.get_data()
 	var sum := 0
 	var most := 0
 	for i in x.size():

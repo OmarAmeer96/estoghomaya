@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://vgb1kw56uhqi"
-path.s3tc="res://.godot/imported/rice_sack_diff.jpg-6b0230c2df5a18c358172b79e3667760.s3tc.ctex"
-path.etc2="res://.godot/imported/rice_sack_diff.jpg-6b0230c2df5a18c358172b79e3667760.etc2.ctex"
+path.bptc="res://.godot/imported/rice_sack_diff.jpg-6b0230c2df5a18c358172b79e3667760.bptc.ctex"
+path.astc="res://.godot/imported/rice_sack_diff.jpg-6b0230c2df5a18c358172b79e3667760.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/objects/pc/rice_sack_diff.jpg"
-dest_files=["res://.godot/imported/rice_sack_diff.jpg-6b0230c2df5a18c358172b79e3667760.s3tc.ctex", "res://.godot/imported/rice_sack_diff.jpg-6b0230c2df5a18c358172b79e3667760.etc2.ctex"]
+dest_files=["res://.godot/imported/rice_sack_diff.jpg-6b0230c2df5a18c358172b79e3667760.bptc.ctex", "res://.godot/imported/rice_sack_diff.jpg-6b0230c2df5a18c358172b79e3667760.astc.ctex"]
 
 [params]
 

@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dkqwjixwgt47q"
-path.s3tc="res://.godot/imported/alarm_clock_01_diff.jpg-f998c9231928429e17bd6f341a01319e.s3tc.ctex"
-path.etc2="res://.godot/imported/alarm_clock_01_diff.jpg-f998c9231928429e17bd6f341a01319e.etc2.ctex"
+path.bptc="res://.godot/imported/alarm_clock_01_diff.jpg-f998c9231928429e17bd6f341a01319e.bptc.ctex"
+path.astc="res://.godot/imported/alarm_clock_01_diff.jpg-f998c9231928429e17bd6f341a01319e.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/objects/pc/alarm_clock_01_diff.jpg"
-dest_files=["res://.godot/imported/alarm_clock_01_diff.jpg-f998c9231928429e17bd6f341a01319e.s3tc.ctex", "res://.godot/imported/alarm_clock_01_diff.jpg-f998c9231928429e17bd6f341a01319e.etc2.ctex"]
+dest_files=["res://.godot/imported/alarm_clock_01_diff.jpg-f998c9231928429e17bd6f341a01319e.bptc.ctex", "res://.godot/imported/alarm_clock_01_diff.jpg-f998c9231928429e17bd6f341a01319e.astc.ctex"]
 
 [params]
 

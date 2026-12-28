@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bc312wb2gd12a"
-path.s3tc="res://.godot/imported/soda_bottle_1_diff.jpg-6b9df5943af2b83116ddf67db41963b7.s3tc.ctex"
-path.etc2="res://.godot/imported/soda_bottle_1_diff.jpg-6b9df5943af2b83116ddf67db41963b7.etc2.ctex"
+path.bptc="res://.godot/imported/soda_bottle_1_diff.jpg-6b9df5943af2b83116ddf67db41963b7.bptc.ctex"
+path.astc="res://.godot/imported/soda_bottle_1_diff.jpg-6b9df5943af2b83116ddf67db41963b7.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/objects/pc/soda_bottle_1_diff.jpg"
-dest_files=["res://.godot/imported/soda_bottle_1_diff.jpg-6b9df5943af2b83116ddf67db41963b7.s3tc.ctex", "res://.godot/imported/soda_bottle_1_diff.jpg-6b9df5943af2b83116ddf67db41963b7.etc2.ctex"]
+dest_files=["res://.godot/imported/soda_bottle_1_diff.jpg-6b9df5943af2b83116ddf67db41963b7.bptc.ctex", "res://.godot/imported/soda_bottle_1_diff.jpg-6b9df5943af2b83116ddf67db41963b7.astc.ctex"]
 
 [params]
 

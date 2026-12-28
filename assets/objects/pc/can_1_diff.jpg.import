@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://3ljpgpm1s5y5"
-path.s3tc="res://.godot/imported/can_1_diff.jpg-2fa37cb6724db2bf4ac6da50fd2c832c.s3tc.ctex"
-path.etc2="res://.godot/imported/can_1_diff.jpg-2fa37cb6724db2bf4ac6da50fd2c832c.etc2.ctex"
+path.bptc="res://.godot/imported/can_1_diff.jpg-2fa37cb6724db2bf4ac6da50fd2c832c.bptc.ctex"
+path.astc="res://.godot/imported/can_1_diff.jpg-2fa37cb6724db2bf4ac6da50fd2c832c.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/objects/pc/can_1_diff.jpg"
-dest_files=["res://.godot/imported/can_1_diff.jpg-2fa37cb6724db2bf4ac6da50fd2c832c.s3tc.ctex", "res://.godot/imported/can_1_diff.jpg-2fa37cb6724db2bf4ac6da50fd2c832c.etc2.ctex"]
+dest_files=["res://.godot/imported/can_1_diff.jpg-2fa37cb6724db2bf4ac6da50fd2c832c.bptc.ctex", "res://.godot/imported/can_1_diff.jpg-2fa37cb6724db2bf4ac6da50fd2c832c.astc.ctex"]
 
 [params]
 

@@ -39,6 +39,9 @@ Things GAME.md leaves open, and what was chosen.
 - The first start's five seconds also run on a computer. Android never chooses Ultra by itself.
 - Test builds are published as the pre-release "test", because the finished files are too big for the free storage of GitHub Actions.
 
+- Text resources are exported as they are. Converting them while exporting without a screen empties the light probes, and the shop turns black.
+- After every bake `tools/lift_light.py` adds a little even light, so that the darkest corner stays readable.
+
 ## Signing
 - The first signing key was in the repository while it became public for a while, so it counts as leaked and signs nothing. 1.0.0 is signed with a new key that is kept out of the repository, the logs and the releases. It can go into the repository once that is private again.
 - GitHub builds sign with a throwaway key; the released APK is signed afterwards with `tools/make_signature.sh` and the workflow Release and then tested as released.

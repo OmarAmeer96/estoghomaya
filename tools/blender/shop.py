@@ -164,7 +164,7 @@ def row_of_goods(put, ln, y, tall, out=.85):
         n = R.choice(list(GOODS)); c = R.randint(3, 6); w = WIDE[n]; stack = 1 if n in ("oil", "pasta") else max(1, min(2 if n == "sugar" else 3, int((tall - .35) / HIGH[n])) - (R.random() < .35))
         for i in range(c):
             if u + w > ln / 2: break
-            for s in range(stack if R.random() < .85 else max(1, stack - 1)): x, z, yaw = put(u + w / 2, out + R.uniform(-.07, .07)); part(at(GOODS[n](), x, y + s * HIGH[n] * .985, z, yaw + R.uniform(-.09, .09)), "goods_%02d" % (ROW[0] // (1 if Q == "pc" else 4))); hi = max(hi, (s + 1) * HIGH[n])
+            for s in range(stack if R.random() < .85 else max(1, stack - 1)): x, z, yaw = put(u + w / 2, out + R.uniform(-.07, .07)); part(at(GOODS[n](), x, y + s * HIGH[n] * .985, z, yaw + R.uniform(-.09, .09)), "goods_%02d" % (ROW[0] // (1 if Q == "pc" else 2))); hi = max(hi, (s + 1) * HIGH[n])
             u += w * R.uniform(1., 1.07)
         u += R.uniform(.05, .28)
     ROW[0] += 1

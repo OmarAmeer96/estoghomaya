@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://biivjmba07lfp"
-path.s3tc="res://.godot/imported/fine_grained_wood_diff.jpg-1e5854aa854655d3b95a505d458e634c.s3tc.ctex"
-path.etc2="res://.godot/imported/fine_grained_wood_diff.jpg-1e5854aa854655d3b95a505d458e634c.etc2.ctex"
+path.bptc="res://.godot/imported/fine_grained_wood_diff.jpg-1e5854aa854655d3b95a505d458e634c.bptc.ctex"
+path.astc="res://.godot/imported/fine_grained_wood_diff.jpg-1e5854aa854655d3b95a505d458e634c.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/shop/pc/fine_grained_wood_diff.jpg"
-dest_files=["res://.godot/imported/fine_grained_wood_diff.jpg-1e5854aa854655d3b95a505d458e634c.s3tc.ctex", "res://.godot/imported/fine_grained_wood_diff.jpg-1e5854aa854655d3b95a505d458e634c.etc2.ctex"]
+dest_files=["res://.godot/imported/fine_grained_wood_diff.jpg-1e5854aa854655d3b95a505d458e634c.bptc.ctex", "res://.godot/imported/fine_grained_wood_diff.jpg-1e5854aa854655d3b95a505d458e634c.astc.ctex"]
 
 [params]
 

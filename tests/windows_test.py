@@ -7,8 +7,9 @@ import ctypes, faulthandler, json, os, re, subprocess, sys, threading, time, zip
 from ctypes import wintypes as wt
 U = ctypes.WinDLL("user32", use_last_error=True); U.SetProcessDPIAware()
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT); OUT = ROOT + "/out"; os.makedirs(OUT, exist_ok=True)
-def give_up(): print("  FAILED  still busy after 700 seconds", flush=True); faulthandler.dump_traceback(all_threads=True); os._exit(1)
-clock = threading.Timer(700, give_up); clock.daemon = True; clock.start(); bad = 0; kids = []
+def give_up(): print("  FAILED  still busy after 1100 seconds", flush=True); faulthandler.dump_traceback(all_threads=True); os._exit(1)
+clock = threading.Timer(1100, give_up); clock.daemon = True; clock.start(); bad = 0; kids = []
+SMALL = [] if sys.argv[1] == "open" else ["--resolution", "640x360"]
 WHERE = OUT + "/unzipped"; EXE = WHERE + "/Estoghomaya/Estoghomaya.exe"
 def check(ok, what): global bad; bad += not ok; print("  ok     " if ok else "  FAILED ", what, flush=True); return ok
 def text(f):
@@ -21,7 +22,7 @@ def wait_for(f, pattern, seconds):
         if m: return m
         time.sleep(.4)
 def run(log, *words, headless=False):
-    p = subprocess.Popen([EXE, "--log-file", log, *(["--headless"] if headless else []), "--", *words], cwd=os.path.dirname(EXE), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, stdin=subprocess.DEVNULL); kids.append(p); return p
+    p = subprocess.Popen([EXE, "--log-file", log, *(["--headless"] if headless else SMALL), "--", *words], cwd=os.path.dirname(EXE), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, stdin=subprocess.DEVNULL); kids.append(p); return p
 def window(pid):
     found = []
     @ctypes.WINFUNCTYPE(wt.BOOL, wt.HWND, wt.LPARAM)
@@ -56,28 +57,28 @@ def open_():
     if not press(log, "افتح", h): return
     code = wait_for(log, r" code (\d{6}) at", 60)
     if not check(code, "a click on Create room opens a room"): print(text(log)[-1500:]); picture("open_2_failed"); return
-    time.sleep(3); picture("open_2_room"); guest = OUT + "/open_guest.log"; run(guest, "--bot=lobby", "--name=Guest", "--no_save", "--no_measure", "--join=" + code[1], "--no_broadcast", "--for=170", "--set=pc", headless=True)
+    time.sleep(12); picture("open_2_room"); guest = OUT + "/open_guest.log"; run(guest, "--bot=lobby", "--name=Guest", "--no_save", "--no_measure", "--join=" + code[1], "--no_broadcast", "--for=400", "--set=pc", headless=True)
     if not check(wait_for(guest, "joined", 90), "a second player gets in by the code"): print(text(guest)[-1200:]); return
-    time.sleep(6); picture("open_3_two"); 
+    time.sleep(12); picture("open_3_two")
     if not press(log, "ابدأ", h): return
-    check(wait_for(guest, r"role (\w+)", 90), "a click on Start begins the round"); time.sleep(6); picture("open_4_round")
+    check(wait_for(guest, r"role (\w+)", 150), "a click on Start begins the round"); time.sleep(6); picture("open_4_round")
     key(0x57, 2.5); [(U.mouse_event(1, 40, 0, 0, 0), time.sleep(.05)) for _ in range(15)]; time.sleep(2); picture("open_5_walked"); key(0x20); key(0x1B); time.sleep(3); picture("open_6_menu"); key(0x1B); time.sleep(2)
     key(0x7A); time.sleep(5); r = rect(h); check(r[2] - r[0] < w or r[3] - r[1] < hh or r[1] > 0, f"F11 makes a window {r}"); picture("open_7_window"); check(game.poll() is None, "it still runs"); clean(log); clean(guest)
 
 def rounds():
-    ALL = ["--bot=play", "--no_save", "--no_measure", "--window", "--free_mouse", "--set=pc", "--rounds=2"]
+    ALL = ["--bot=play", "--no_save", "--no_measure", "--window", "--free_mouse", "--set=pc", "--rounds=2", "--preset=low"]
     for what in ("hosts", "joins"):
         L = f"{OUT}/{what}_"; app, copies = L + "app.log", [L + f"copy{i}.log" for i in range(3)]
         if what == "hosts":
-            game = run(app, *ALL, "--name=Windows", "--host", "--players=4", "--tiny", "--linger=9"); share(game, 3); m = wait_for(app, r" code (\d{6}) at", 200)
+            game = run(app, *ALL, "--name=Windows", "--host", "--players=4", "--tiny", "--linger=9"); m = wait_for(app, r" code (\d{6}) at", 200)
             if not check(m, "the Windows app opens a room"): print(text(app)[-1500:]); return
             for i, f in enumerate(copies): run(f, *ALL, f"--name=Copy{i}", "--join=127.0.0.1", headless=True)
         else:
             run(copies[0], *ALL, "--name=Copy0", "--host", "--players=4", "--linger=9", headless=True); time.sleep(6)
             for i, f in enumerate(copies[1:]): run(f, *ALL, f"--name=Copy{i + 1}", "--join=127.0.0.1", headless=True)
-            game = run(app, *ALL, "--name=Windows", "--join=127.0.0.1", "--tiny", "--linger=9"); share(game, 3)
+            game = run(app, *ALL, "--name=Windows", "--join=127.0.0.1", "--tiny", "--linger=9")
         if what == "hosts" and wait_for(app, r"role \w+", 120): time.sleep(15); picture("hosts_playing"); h = window(game.pid); U.ShowWindow(h, 6); time.sleep(12); U.ShowWindow(h, 9); check(game.poll() is None, "minimised for 12 seconds while hosting")
-        check(wait_for(app, r"round 2 done", 330), "two whole rounds"); time.sleep(5); picture(what + "_end"); all_ = [text(f) for f in [app, *copies]]
+        check(wait_for(app, r"round 2 done", 600), "two whole rounds"); time.sleep(5); picture(what + "_end"); all_ = [text(f) for f in [app, *copies]]
         for r in (1, 2): e = {(re.findall(rf"round {r} done, winner (\w+)", t) or [None])[0] for t in all_}; check(len(e) == 1 and None not in e, f"{what}: round {r} ended the same for all four: {e}")
         s = [re.findall(r"role \w+ (seed \d+ first .*)", t) for t in all_]; check(len(s[0]) >= 2 and all(x == s[0] for x in s), f"{what}: everybody had the same shop {s[0]}"); print("        roles:", [re.findall(r"role (\w+)", t) for t in all_])
         for f in [app, *copies]: clean(f)

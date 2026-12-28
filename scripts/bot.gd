@@ -102,7 +102,7 @@ func _tell() -> void:
 	var k := get_tree().root.get_screen_transform()
 	for b: BaseButton in get_tree().root.find_children("*", "BaseButton", true, false):
 		if b.is_visible_in_tree() and not b.disabled:
-			var name_ := str(b.get("text")) if b.get("text") else str(b.name)
+			var name_ := tr(str(b.get("text"))) if b.get("text") else str(b.name)
 			var at: Vector2 = k * b.get_global_rect().get_center()
 			out[name_] = [int(at.x), int(at.y)]
 	var line := JSON.stringify({"screen": main.screen, "buttons": out})

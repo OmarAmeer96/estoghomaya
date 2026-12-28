@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://nvewddhv0wl0"
-path.s3tc="res://.godot/imported/distressed_painted_planks_diff.jpg-fe8e027768539b5d58a3d20adead1c77.s3tc.ctex"
-path.etc2="res://.godot/imported/distressed_painted_planks_diff.jpg-fe8e027768539b5d58a3d20adead1c77.etc2.ctex"
+path.bptc="res://.godot/imported/distressed_painted_planks_diff.jpg-fe8e027768539b5d58a3d20adead1c77.bptc.ctex"
+path.astc="res://.godot/imported/distressed_painted_planks_diff.jpg-fe8e027768539b5d58a3d20adead1c77.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/shop/pc/distressed_painted_planks_diff.jpg"
-dest_files=["res://.godot/imported/distressed_painted_planks_diff.jpg-fe8e027768539b5d58a3d20adead1c77.s3tc.ctex", "res://.godot/imported/distressed_painted_planks_diff.jpg-fe8e027768539b5d58a3d20adead1c77.etc2.ctex"]
+dest_files=["res://.godot/imported/distressed_painted_planks_diff.jpg-fe8e027768539b5d58a3d20adead1c77.bptc.ctex", "res://.godot/imported/distressed_painted_planks_diff.jpg-fe8e027768539b5d58a3d20adead1c77.astc.ctex"]
 
 [params]
 

@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cigtr0lwllbiq"
-path.s3tc="res://.godot/imported/green_metal_rust_diff.jpg-e0641842cfae4c6f81b6bc346537e13d.s3tc.ctex"
-path.etc2="res://.godot/imported/green_metal_rust_diff.jpg-e0641842cfae4c6f81b6bc346537e13d.etc2.ctex"
+path.bptc="res://.godot/imported/green_metal_rust_diff.jpg-e0641842cfae4c6f81b6bc346537e13d.bptc.ctex"
+path.astc="res://.godot/imported/green_metal_rust_diff.jpg-e0641842cfae4c6f81b6bc346537e13d.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/shop/pc/green_metal_rust_diff.jpg"
-dest_files=["res://.godot/imported/green_metal_rust_diff.jpg-e0641842cfae4c6f81b6bc346537e13d.s3tc.ctex", "res://.godot/imported/green_metal_rust_diff.jpg-e0641842cfae4c6f81b6bc346537e13d.etc2.ctex"]
+dest_files=["res://.godot/imported/green_metal_rust_diff.jpg-e0641842cfae4c6f81b6bc346537e13d.bptc.ctex", "res://.godot/imported/green_metal_rust_diff.jpg-e0641842cfae4c6f81b6bc346537e13d.astc.ctex"]
 
 [params]
 

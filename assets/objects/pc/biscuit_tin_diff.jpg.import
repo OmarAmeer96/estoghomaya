@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://gblop4k1cw4n"
-path.s3tc="res://.godot/imported/biscuit_tin_diff.jpg-62137b56d3948919d09ead8c144bb6bd.s3tc.ctex"
-path.etc2="res://.godot/imported/biscuit_tin_diff.jpg-62137b56d3948919d09ead8c144bb6bd.etc2.ctex"
+path.bptc="res://.godot/imported/biscuit_tin_diff.jpg-62137b56d3948919d09ead8c144bb6bd.bptc.ctex"
+path.astc="res://.godot/imported/biscuit_tin_diff.jpg-62137b56d3948919d09ead8c144bb6bd.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/objects/pc/biscuit_tin_diff.jpg"
-dest_files=["res://.godot/imported/biscuit_tin_diff.jpg-62137b56d3948919d09ead8c144bb6bd.s3tc.ctex", "res://.godot/imported/biscuit_tin_diff.jpg-62137b56d3948919d09ead8c144bb6bd.etc2.ctex"]
+dest_files=["res://.godot/imported/biscuit_tin_diff.jpg-62137b56d3948919d09ead8c144bb6bd.bptc.ctex", "res://.godot/imported/biscuit_tin_diff.jpg-62137b56d3948919d09ead8c144bb6bd.astc.ctex"]
 
 [params]
 

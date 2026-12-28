@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bl1fwnd58bl3o"
-path.s3tc="res://.godot/imported/paint_bucket_diff.jpg-3202a7d2ee1946ff8f37cbe0eb2b8709.s3tc.ctex"
-path.etc2="res://.godot/imported/paint_bucket_diff.jpg-3202a7d2ee1946ff8f37cbe0eb2b8709.etc2.ctex"
+path.bptc="res://.godot/imported/paint_bucket_diff.jpg-3202a7d2ee1946ff8f37cbe0eb2b8709.bptc.ctex"
+path.astc="res://.godot/imported/paint_bucket_diff.jpg-3202a7d2ee1946ff8f37cbe0eb2b8709.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/objects/pc/paint_bucket_diff.jpg"
-dest_files=["res://.godot/imported/paint_bucket_diff.jpg-3202a7d2ee1946ff8f37cbe0eb2b8709.s3tc.ctex", "res://.godot/imported/paint_bucket_diff.jpg-3202a7d2ee1946ff8f37cbe0eb2b8709.etc2.ctex"]
+dest_files=["res://.godot/imported/paint_bucket_diff.jpg-3202a7d2ee1946ff8f37cbe0eb2b8709.bptc.ctex", "res://.godot/imported/paint_bucket_diff.jpg-3202a7d2ee1946ff8f37cbe0eb2b8709.astc.ctex"]
 
 [params]
 

@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c40wep66wr572"
-path.s3tc="res://.godot/imported/oil_tin_diff.jpg-b9a121905fbf537fd35d5adbe3567d21.s3tc.ctex"
-path.etc2="res://.godot/imported/oil_tin_diff.jpg-b9a121905fbf537fd35d5adbe3567d21.etc2.ctex"
+path.bptc="res://.godot/imported/oil_tin_diff.jpg-b9a121905fbf537fd35d5adbe3567d21.bptc.ctex"
+path.astc="res://.godot/imported/oil_tin_diff.jpg-b9a121905fbf537fd35d5adbe3567d21.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/objects/pc/oil_tin_diff.jpg"
-dest_files=["res://.godot/imported/oil_tin_diff.jpg-b9a121905fbf537fd35d5adbe3567d21.s3tc.ctex", "res://.godot/imported/oil_tin_diff.jpg-b9a121905fbf537fd35d5adbe3567d21.etc2.ctex"]
+dest_files=["res://.godot/imported/oil_tin_diff.jpg-b9a121905fbf537fd35d5adbe3567d21.bptc.ctex", "res://.godot/imported/oil_tin_diff.jpg-b9a121905fbf537fd35d5adbe3567d21.astc.ctex"]
 
 [params]
 

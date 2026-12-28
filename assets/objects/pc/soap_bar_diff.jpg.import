@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://sw1hv80e2plw"
-path.s3tc="res://.godot/imported/soap_bar_diff.jpg-aeffe768de44a27cc97eb0403fc571c9.s3tc.ctex"
-path.etc2="res://.godot/imported/soap_bar_diff.jpg-aeffe768de44a27cc97eb0403fc571c9.etc2.ctex"
+path.bptc="res://.godot/imported/soap_bar_diff.jpg-aeffe768de44a27cc97eb0403fc571c9.bptc.ctex"
+path.astc="res://.godot/imported/soap_bar_diff.jpg-aeffe768de44a27cc97eb0403fc571c9.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,7 +13,7 @@ metadata={
 [deps]
 
 source_file="res://assets/objects/pc/soap_bar_diff.jpg"
-dest_files=["res://.godot/imported/soap_bar_diff.jpg-aeffe768de44a27cc97eb0403fc571c9.s3tc.ctex", "res://.godot/imported/soap_bar_diff.jpg-aeffe768de44a27cc97eb0403fc571c9.etc2.ctex"]
+dest_files=["res://.godot/imported/soap_bar_diff.jpg-aeffe768de44a27cc97eb0403fc571c9.bptc.ctex", "res://.godot/imported/soap_bar_diff.jpg-aeffe768de44a27cc97eb0403fc571c9.astc.ctex"]
 
 [params]
 
