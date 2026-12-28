@@ -1,0 +1,49 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 3.2 s
+[net] trying 127.0.0.1
+BOT Computer2 4.5 joined
+BOT Computer2 4.6 code 331939 at 10.0.130.169
+BOT Computer2 8.3 role hider seed 84320 first (-9.8, 0.0, -30.8)
+BOT Computer2 8.3 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer2 8.9 event {"changes":2,"hits_left":3,"id":1281938621,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer2 16.8 event {"changes":2,"hits_left":3,"id":1281938621,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer2 20.4 event {"changes":2,"hits_left":3,"id":1784670668,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer2 26.9 event {"changes":2,"hits_left":3,"id":1784670668,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer2 31.5 locked as rice_sack at (-11.68, 2.86, 3.11)
+BOT Computer2 38.1 event {"what":"hunt"}
+BOT Computer2 38.9 event {"by":1994322131,"id":1784670668,"watch":false,"what":"found"}
+BOT Computer2 40.2 event {"id":1281938621,"next":32.9333333333335,"own":true,"what":"whistle","whistles":2}
+BOT Computer2 41.3 event {"by":1994322131,"id":1,"watch":false,"what":"found"}
+BOT Computer2 41.9 event {"id":1784670668,"what":"back"}
+BOT Computer2 42.6 event {"by":1994322131,"hits_left":2,"id":1281938621,"what":"hit"}
+BOT Computer2 42.7 event {"by":1784670668,"hits_left":1,"id":1281938621,"what":"hit"}
+BOT Computer2 42.9 event {"by":1994322131,"id":1281938621,"watch":false,"what":"found"}
+BOT Computer2 42.9 event {"places":{"1":{"at":"(-6.495615, -0.034846, 0.137353)","found":true,"kind":"wooden_stool","look":0,"yaw":1.50640210765195},"1281938621":{"at":"(-11.678, 2.864, 3.106)","found":true,"kind":"rice_sack","look":0,"yaw":1.9800461281758},"1784670668":{"at":"(-1.796, -0.052, 3.978)","found":true,"kind":"wooden_stool","look":0,"yaw":1.48177478747613}},"points":{"1":0,"1281938621":1,"1784670668":0,"1994322131":5},"what":"over","winner":"hunters"}
+BOT Computer2 42.9 round 1 done, winner hunters
+BOT Computer2 46.9 role hunter seed 447807 first (-5.22, 6.5, -14.75)
+BOT Computer2 47.1 event {"changes":2,"hits_left":3,"id":1784670668,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer2 49.4 event {"changes":2,"hits_left":3,"id":1994322131,"kind":"oil_tin","look":0,"what":"become"}
+BOT Computer2 52.1 event {"changes":2,"hits_left":3,"id":1784670668,"kind":"oil_tin","look":0,"what":"become"}
+BOT Computer2 58.9 event {"changes":2,"hits_left":2,"id":1,"kind":"biscuit_tin","look":0,"what":"become"}
+BOT Computer2 60.3 event {"changes":2,"hits_left":3,"id":1,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Computer2 76.7 event {"what":"hunt"}
+BOT Computer2 76.8 event {"id":1994322131,"next":34.9666666666667,"own":true,"what":"whistle","whistles":2}
+BOT Computer2 78.0 event {"by":1281938621,"hits_left":2,"id":1994322131,"what":"hit"}
+BOT Computer2 78.3 event {"by":1281938621,"hits_left":1,"id":1994322131,"what":"hit"}
+BOT Computer2 78.6 event {"by":1281938621,"id":1994322131,"watch":false,"what":"found"}
+BOT Computer2 79.0 event {"by":1281938621,"hits_left":2,"id":1784670668,"what":"hit"}
+BOT Computer2 79.3 event {"by":1281938621,"hits_left":1,"id":1784670668,"what":"hit"}
+BOT Computer2 79.7 event {"by":1281938621,"id":1784670668,"watch":false,"what":"found"}
+BOT Computer2 80.1 event {"by":1281938621,"hits_left":2,"id":1,"what":"hit"}
+BOT Computer2 80.5 event {"by":1281938621,"hits_left":1,"id":1,"what":"hit"}
+BOT Computer2 80.8 event {"by":1281938621,"id":1,"watch":false,"what":"found"}
+BOT Computer2 80.8 event {"places":{"1":{"at":"(-9.520348, -0.020746, 1.869922)","found":true,"kind":"cardboard_box","look":0,"yaw":-0.62521171767626},"1784670668":{"at":"(-6.766, 2.672, -2.038)","found":true,"kind":"oil_tin","look":0,"yaw":1.31916786159068},"1994322131":{"at":"(-1.3, -0.028, -0.092)","found":true,"kind":"oil_tin","look":0,"yaw":-0.956562087004162}},"points":{"1":0,"1281938621":5,"1784670668":0,"1994322131":1},"what":"over","winner":"hunters"}
+BOT Computer2 80.8 round 2 done, winner hunters
+BOT Computer2 81.5 places {"1":[-9.52,-0.02,1.87,"cardboard_box",false,false],"1281938621":[-0.78,-0.01,3.8,"",false,true],"1784670668":[-6.77,2.67,-2.04,"oil_tin",false,false],"1994322131":[-1.3,-0.03,-0.09,"oil_tin",false,false]}
+BOT Computer2 81.5 points {"1":{"color":6,"here":true,"name":"Phone","points":0},"1281938621":{"color":5,"here":true,"name":"Computer2","points":6},"1784670668":{"color":7,"here":true,"name":"Windows","points":0},"1994322131":{"color":0,"here":true,"name":"Computer1","points":6}}
+BOT Computer2 82.5 bye
+WARNING: 12 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 6 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
