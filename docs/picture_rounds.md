@@ -1,0 +1,12 @@
+# Picture rounds
+
+The 12 cameras of `tools/godot/views.gd`, drawn by both renderers, judged against section 6 of GAME.md. The five weakest things of each round and what was done.
+
+## Round 1
+1. **Some goods glow orange (Windows) or are black (Android).** 290 of 2,443 light probes stood inside posts and boards. They now step aside, and any that still see almost nothing take the light of their neighbours.
+2. **The shutter looks like clear glass with dots.** Its slats were one-sided and faced the street. They have two sides now, and the street behind is less bright.
+3. **Shelf wood is flat brown.** The oak scan has very little contrast. Changed to the scan of a worn cabinet, turned so that its grain runs along the boards.
+4. **White labels burn out in the sun while lower shelves are nearly black.** Less sun, more light from the sky in the bake, less orange in both.
+5. **Shelves too empty for "very full".** Goods now stand on every shelf, up to three high.
+
+Smaller: spices in the open sacks looked like paper scraps on Android, now rounder and more of them.

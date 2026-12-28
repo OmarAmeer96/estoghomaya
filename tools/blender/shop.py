@@ -84,7 +84,7 @@ def shutter():
             for dz, dy in prof: V.append((xx, -(z + dz), y + dy))
         m = len(prof)
         for i in range(m - 1): q = [i, m + i, m + i + 1, i + 1]; Fa.append(q); U += [(V[c][0] / k, V[c][2] / k * 1.0) for c in q]
-        Fa += [q[::-1] for q in Fa]; U += [u for i in range(0, len(U), 4) for u in U[i:i + 4][::-1]]           # metal has two sides
+        k2 = len(V); V += [(a, b - .012 if False else b + .012, c) for a, b, c in V]; Fa += [[c + k2 for c in q[::-1]] for q in Fa]; U += [u for i in range(0, len(U), 4) for u in U[i:i + 4][::-1]]           # metal has two sides
         part(obj("slat", V, Fa, U, ["shutter"], None, 180, [(0, .1, R.random(), 1)] * (8 * (m - 1))), "shutter")
         step = w / cols
         for c in range(cols + 1): part(at(box("link", .32, .05, pitch - .66, None, .01, 1, "shutter", uv_scale=UNITS["shutter"], seed=n * 20 + c), x0 + c * step, y + .68, z + .01), "shutter")

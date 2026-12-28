@@ -36,7 +36,7 @@ func _save(from: Mesh, q: String, name: String, fixed: bool) -> void:
 			st.generate_tangents()
 			a = st.commit_to_arrays()
 		im.add_surface(Mesh.PRIMITIVE_TRIANGLES, a, [], {}, null, mat.resource_name if mat else "x")
-	if not fixed or name.contains("goods") or name.contains("beans"):
+	if (not fixed and not (q == "phone" and name.contains("crate"))) or name.contains("goods") or name.contains("beans"):
 		im.generate_lods(25.0, 60.0, [])
 	var mesh := im.get_mesh()
 	if fixed and not (name.contains("goods") or name.contains("beans") or name.contains("glass") or name.contains("lamp") or name.contains("fan")):

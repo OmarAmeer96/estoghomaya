@@ -8,6 +8,7 @@ const SUN := Vector3(-0.50, -0.44, -0.78)       ## the way the low sun looks in 
 const BACK_LAMP := Vector3(-15.0, 0.0, -26.5)   ## from the lamp over the counter to the one in the store room
 const LAYER_FIXED := 1
 const LAYER_THINGS := 2
+const LAYER_IN_SUN := 16                    ## things the sun can reach: only these throw a sun shadow
 const LAYER_HIDEOUT := 8                    ## inside the robots' closed box, where the shop's light does not reach
 
 var sun: DirectionalLight3D
@@ -26,6 +27,21 @@ var forward := true                             ## Forward+ rather than the phon
 
 func _init() -> void:
 	name = "Shop"
+
+
+## Walls and the counter hide what is behind them, so it is not drawn. The same for every object, player or not.
+func _hide_behind_walls() -> void:
+	for s in Arrangement.plan().solid:
+		var size := Vector3(s.size[0], s.size[1], s.size[2])
+		if s.kind != "wall" and not (s.kind == "wood" and size.y > 5.0 and size[size.min_axis_index()] > 1.5):
+			continue
+		var o := OccluderInstance3D.new()
+		var box := BoxOccluder3D.new()
+		box.size = size - Vector3.ONE * (0.1 if s.kind == "wall" else 0.6)
+		o.occluder = box
+		o.position = Vector3(s.at[0], s.at[1], s.at[2])
+		o.rotation.y = float(s.yaw)
+		add_child(o)
 
 
 func build() -> void:
@@ -61,6 +77,8 @@ func build() -> void:
 		light_map.light_data = load(baked)
 		add_child(light_map)
 		world.environment.ambient_light_source = Environment.AMBIENT_SOURCE_DISABLED
+	if not baking:
+		_hide_behind_walls()            # last, because the light map knows the pieces by their names
 
 
 func _piece(g: String) -> MeshInstance3D:
@@ -130,6 +148,7 @@ func _light() -> void:
 	sun.shadow_opacity = 1.0
 	sun.light_bake_mode = Light3D.BAKE_DYNAMIC
 	sun.light_volumetric_fog_energy = 1.0
+	sun.shadow_caster_mask = LAYER_FIXED | LAYER_IN_SUN | Robot.LAYER_OWN
 	sun.light_cull_mask = LAYER_FIXED | LAYER_THINGS | Robot.LAYER_OWN
 	add_child(sun)
 	bulb = OmniLight3D.new()
@@ -315,12 +334,18 @@ func use_probes(level: int) -> void:
 		_probes[i].visible = i < (3 if level > 0 else 2)
 
 
+## Whether light through the street door can come near this place (the door is from x -17 to 11, 23 high, at z 17.5).
+static func in_sun(at: Vector3) -> bool:
+	var k := (17.5 - at.z) / -SUN.z
+	var x := at.x - SUN.x * k
+	var y := at.y - SUN.y * k
+	return at.z > -20.0 and x > -21.0 and x < 15.0 and y < 26.0
+
+
 ## One thing: the same node, whether it is a real thing or a player.
 static func thing(kind: String, look := 0) -> MeshInstance3D:
-	var m := MeshInstance3D.new()
+	var m := ThingBody.new()
 	m.mesh = Kinds.mesh(kind, look)
-	m.gi_mode = GeometryInstance3D.GI_MODE_DYNAMIC
-	m.layers = LAYER_THINGS
 	m.add_child(_patch())
 	fit_patch(m, kind)
 	return m

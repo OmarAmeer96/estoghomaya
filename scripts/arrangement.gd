@@ -23,15 +23,16 @@ static func make(seed_: int) -> Array:
 		_shuffle(spots, r)
 		var bag := []
 		var kinds: Array = Kinds.names().filter(func(k): return Kinds.size_of(k) == size)
-		for i in LEAST:
-			bag.append_array(kinds)
+		kinds.sort_custom(func(a, b): return _room_for(a, spots) < _room_for(b, spots) or (_room_for(a, spots) == _room_for(b, spots) and a < b))
+		for k in kinds:                  # first three of each, those that fit in the fewest places before the others
+			for i in LEAST:
+				bag.append(k)
 		while bag.size() < HOW_MANY[size]:
 			bag.append(kinds[r.randi() % kinds.size()])
-		_shuffle(bag, r)
 		for kind: String in bag:
 			var at := -1
 			for i in spots.size():
-				if Kinds.bounds(kind).y < float(spots[i].tall) - 0.05:
+				if _fits(kind, spots[i]):
 					at = i
 					break
 			if at < 0:
@@ -40,6 +41,14 @@ static func make(seed_: int) -> Array:
 			var yaw := float(s.yaw) + r.randf_range(-0.2, 0.2)
 			out.append({"kind": kind, "look": r.randi() % int(Kinds.ALL[kind].get("looks", 1)), "place": Transform3D(Basis(Vector3.UP, yaw), Vector3(s.at[0], s.at[1], s.at[2]))})
 	return out
+
+
+static func _fits(kind: String, s: Dictionary) -> bool:
+	return Kinds.bounds(kind).y < float(s.tall) - 0.05 and kind not in s.get("not", [])
+
+
+static func _room_for(kind: String, spots: Array) -> int:
+	return spots.filter(func(s): return _fits(kind, s)).size()
 
 
 static func _shuffle(a: Array, r: RandomNumberGenerator) -> void:

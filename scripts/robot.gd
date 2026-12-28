@@ -61,7 +61,7 @@ func _part(mesh: String, to: Node3D, at: Vector3, key := "") -> void:
 	m.mesh = Mats.dress(load(Mats.path("robot", "robot_%s.res" % mesh)))
 	m.position = at
 	m.gi_mode = GeometryInstance3D.GI_MODE_DYNAMIC
-	m.layers = Shop.LAYER_THINGS
+	m.layers = Shop.LAYER_THINGS | Shop.LAYER_IN_SUN
 	to.add_child(m)
 	_parts[key if key else mesh] = m
 
@@ -83,7 +83,7 @@ func setup(color: int) -> void:
 ## own: this device looks out of its eyes. camera: where the launcher is held.
 func view(own: bool, camera: Camera3D) -> void:
 	for m: MeshInstance3D in meshes():
-		m.layers = LAYER_OWN if own else Shop.LAYER_THINGS
+		m.layers = LAYER_OWN if own else (Shop.LAYER_THINGS | Shop.LAYER_IN_SUN)
 	if _hand:
 		_hand.queue_free()
 		_hand = null

@@ -105,8 +105,21 @@ def rice_sack(q):
     for i in range(N): F.append([c, i + 1, i]); U += [(.5, .2), (.51, .2), (.5, .21)]; k = M * (N + 1); F.append([k + i, k + i + 1, c + 1]); U += [(.5, .2), (.51, .2), (.5, .21)]
     o = obj("rice_sack", V, F, U, ["rice_sack"], None, 180); weld(o); shade(o, 70); zc = neck * h; rope = [tube("rope", [((.34 * w * .5) * math.cos(a) * .82 + .08, .43 * d * .5 * math.sin(a) + .0, zc + .07 * k + .03 * math.sin(a)) for a in [i / 18 * math.tau for i in range(18)]], .045, seg(q, 6, 4), "rope", None, True) for k in (0, 1)]
     return join([o] + rope, "rice_sack")
+def simple_crate():
+    """The scanned crate once more for phones, out of 60 bars: a thinned-out scan falls to pieces. Same size, same lattice, same plastic."""
+    W, D, H = 2.40, 1.32, 2.66; r = random.Random(3); out = []
+    def bar(w, d, h, x, y, z, ry=0., rz=0.):
+        a = [int(r.uniform(10, 300)), 1690, 320, 60]; o = box("bar", w, d, h, {k: a for k in ("front", "back", "left", "right", "top", "bottom")}, 0, 1, "plastic_crate_03"); o.data.transform(Matrix.Translation((0, 0, -h / 2))); o.data.transform(Matrix.Translation((x, y, z)) @ Matrix.Rotation(rz, 4, "Z") @ Matrix.Rotation(ry, 4, "Y")); out.append(o)
+    for sx in (-1, 1):
+        for sy in (-1, 1): bar(.30, .16, H - .1, sx * (W - .15), sy * (D - .09), H / 2)
+    for s in (-1, 1):
+        bar(2 * W, .16, .30, 0, s * (D - .08), H - .15); bar(2 * W, .14, .42, 0, s * (D - .08), .21); bar(2 * D, .16, .30, s * (W - .08), 0, H - .15, 0, math.pi / 2); bar(2 * D, .14, .42, s * (W - .08), 0, .21, 0, math.pi / 2)
+        for k in (-1, 1):
+            for i in range(6): bar(2.55, .07, .11, -1.6 + i * .64, s * (D - .08), 1.42, k * .92)
+            for i in range(3): bar(2.45, .07, .11, s * (W - .08), -.62 + i * .62, 1.42, k * 1.0, math.pi / 2)
+    bar(2 * W - .1, 2 * D - .1, .08, 0, 0, .06); return join(out, "crate")
 def bottle_crate(q):
-    c = load("plastic_crate_03"); decimate(c, seg(q, 9000, 1500)); bs = []
+    c = load("plastic_crate_03") if q == "pc" else simple_crate(); bs = []
     for i in range(6):
         for j in range(3):
             b = soda_bottle(q, seg(q, 14, 7)); (random.Random(i * 7 + j).random() < .12) and [0]; move(b, -1.78 + i * .71, -.7 + j * .7, .12, rz=random.Random(i + j * 9).random() * 6); bs.append(b)
