@@ -1,0 +1,8 @@
+Android Console: Authentication required
+Android Console: type 'auth <auth_token>' to authenticate
+Android Console: you can find your <auth_token> in 
+'/home/runner/.emulator_console_auth_token'
+OK
+Android Console: type 'help' for a list of commands
+OK
+OK
