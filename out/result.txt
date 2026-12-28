@@ -1,0 +1,1 @@
+  FAILED  winhosts: the Windows program opens a room
