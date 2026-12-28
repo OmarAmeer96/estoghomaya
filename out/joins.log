@@ -1,0 +1,31 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 1229.5 s
+[net] trying 10.0.2.2
+BOT Phone 1237.3 joined
+BOT Phone 1237.6 code 559751 at 10.0.2.16,10.0.2.15
+BOT Phone 1241.4 event {"changes":2,"hits_left":3,"id":494961741,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1241.4 role hider seed 559870 first (18.85, 6.5, 0.08)
+BOT Phone 1242.5 event {"changes":2,"hits_left":1,"id":1,"kind":"can","look":0,"what":"become"}
+BOT Phone 1247.1 event {"changes":2,"hits_left":3,"id":494961741,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Phone 1250.9 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1254.2 event {"changes":2,"hits_left":2,"id":769730088,"kind":"enamel_pot","look":0,"what":"become"}
+BOT Phone 1254.9 event {"changes":2,"hits_left":3,"id":494961741,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1258.6 event {"changes":2,"hits_left":3,"id":769730088,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1270.9 event {"what":"hunt"}
+BOT Phone 1271.1 event {"by":1766787879,"hits_left":2,"id":494961741,"what":"hit"}
+BOT Phone 1271.1 locked as rice_sack at (-2.68, 2.66, 6.94)
+BOT Phone 1271.4 event {"by":1766787879,"hits_left":1,"id":494961741,"what":"hit"}
+BOT Phone 1271.8 event {"by":1766787879,"id":494961741,"watch":false,"what":"found"}
+BOT Phone 1273.0 event {"by":1766787879,"id":769730088,"watch":false,"what":"found"}
+BOT Phone 1273.7 event {"id":1,"next":32.2000000000002,"own":true,"what":"whistle","whistles":2}
+BOT Phone 1274.1 event {"id":1,"next":31.9333333333335,"own":true,"what":"whistle","whistles":1}
+BOT Phone 1274.7 event {"by":1766787879,"id":1,"watch":false,"what":"found"}
+BOT Phone 1274.7 event {"places":{"1":{"at":"(-6.281842, -0.035479, 1.432754)","found":true,"kind":"rice_sack","look":0,"yaw":-2.83073717155953},"494961741":{"at":"(-2.678, 2.662, 6.936)","found":true,"kind":"rice_sack","look":0,"yaw":-2.45204724617936},"769730088":{"at":"(-4.55, 2.664, 3.592)","found":true,"kind":"rice_sack","look":0,"yaw":1.89998906266027}},"points":{"1":2,"494961741":0,"769730088":0,"1766787879":5},"what":"over","winner":"hunters"}
+BOT Phone 1274.7 round 1 done, winner hunters

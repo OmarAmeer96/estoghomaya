@@ -1,0 +1,50 @@
+12-28 22:09:05.383  5958  6003 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x430 in tid 6003 (VkThread), pid 5958 (mar.estoghomaya)
+12-28 22:09:05.719  7010  7010 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-28 22:09:05.719  7010  7010 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-28 22:09:05.719  7010  7010 F DEBUG   : Revision: '0'
+12-28 22:09:05.719  7010  7010 F DEBUG   : ABI: 'x86_64'
+12-28 22:09:05.719  7010  7010 F DEBUG   : Timestamp: 2026-12-28 22:09:05.476739442+0000
+12-28 22:09:05.719  7010  7010 F DEBUG   : Process uptime: 1282s
+12-28 22:09:05.719  7010  7010 F DEBUG   : Cmdline: com.omar.estoghomaya
+12-28 22:09:05.719  7010  7010 F DEBUG   : pid: 5958, tid: 6003, name: VkThread  >>> com.omar.estoghomaya <<<
+12-28 22:09:05.719  7010  7010 F DEBUG   : uid: 10192
+12-28 22:09:05.719  7010  7010 F DEBUG   : signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x0000000000000430
+12-28 22:09:05.719  7010  7010 F DEBUG   : Cause: null pointer dereference
+12-28 22:09:05.719  7010  7010 F DEBUG   :     rax 000071c8e4970800  rbx 000071c8e0889020  rcx 000071c8e0889020  rdx 000071c8e0889110
+12-28 22:09:05.719  7010  7010 F DEBUG   :     r8  000071c8e0889020  r9  000071c8e0888f00  r10 000071c8e0888f00  r11 000071c8e0888f00
+12-28 22:09:05.719  7010  7010 F DEBUG   :     r12 000071c8e0889110  r13 000071c8e6051db0  r14 000071cacc947f60  r15 000071cacc948238
+12-28 22:09:05.719  7010  7010 F DEBUG   :     rdi 0000000000000000  rsi 0000000000000000
+12-28 22:09:05.719  7010  7010 F DEBUG   :     rbp 000071c8e0888ef0  rsp 000071c8e0888ed8  rip 000071c8e4970800
+12-28 22:09:05.719  7010  7010 F DEBUG   : 31 total frames
+12-28 22:09:05.719  7010  7010 F DEBUG   : backtrace:
+12-28 22:09:05.719  7010  7010 F DEBUG   :       #00 pc 0000000002887800  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.719  7010  7010 F DEBUG   :       #01 pc 000000000123c861  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.719  7010  7010 F DEBUG   :       #02 pc 00000000012e2aff  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.719  7010  7010 F DEBUG   :       #03 pc 00000000012cd8b0  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.719  7010  7010 F DEBUG   :       #04 pc 0000000003ba90c8  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.719  7010  7010 F DEBUG   :       #05 pc 00000000038742ae  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.719  7010  7010 F DEBUG   :       #06 pc 00000000012e1724  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #07 pc 00000000012cd8b0  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #08 pc 0000000003ba90c8  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #09 pc 00000000038742ae  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #10 pc 00000000012e1704  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #11 pc 00000000012cd8b0  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #12 pc 0000000002162276  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #13 pc 00000000027be1b0  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #14 pc 0000000003ba96e1  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #15 pc 0000000002196559  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #16 pc 0000000002194622  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #17 pc 0000000002194eba  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #18 pc 0000000000f57b9c  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #19 pc 0000000000ef719c  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #20 pc 0000000000f0cc4a  /data/app/~~SabZpJlVZL7HzMzMO0-SRw==/com.omar.estoghomaya-X0e86foktExlME_LW6-3MA==/lib/x86_64/libgodot_android.so (Java_org_godotengine_godot_GodotLib_step+762) (BuildId: eaa0cd340bb173edcb044d918daf4d58c33d59a6)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #21 pc 0000000000391a4b  /apex/com.android.art/lib64/libart.so (art_quick_generic_jni_trampoline+219) (BuildId: b6dc79e02101ea00827a35a55ab6597a)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #22 pc 000000000036ec95  /apex/com.android.art/lib64/libart.so (nterp_helper+165) (BuildId: b6dc79e02101ea00827a35a55ab6597a)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #23 pc 000000000024dcc4  <anonymous:71c8e9a45000> (org.godotengine.godot.vulkan.VkRenderer.onVkDrawFrame+0)
+12-28 22:09:05.720  7010  7010 F DEBUG   :       #24 pc 000000000036fa88  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: b6dc79e02101ea00827a35a55ab6597a)
+12-28 22:09:05.721  7010  7010 F DEBUG   :       #25 pc 000000000024e702  <anonymous:71c8e9a45000> (org.godotengine.godot.vulkan.VkThread.run+282)
+12-28 22:09:05.721  7010  7010 F DEBUG   :       #26 pc 00000000003784c4  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+756) (BuildId: b6dc79e02101ea00827a35a55ab6597a)
+12-28 22:09:05.721  7010  7010 F DEBUG   :       #27 pc 00000000003c535c  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+204) (BuildId: b6dc79e02101ea00827a35a55ab6597a)
+12-28 22:09:05.721  7010  7010 F DEBUG   :       #28 pc 0000000000853176  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1510) (BuildId: b6dc79e02101ea00827a35a55ab6597a)
+12-28 22:09:05.721  7010  7010 F DEBUG   :       #29 pc 00000000000cd06a  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+58) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 22:09:05.721  7010  7010 F DEBUG   :       #30 pc 0000000000062d88  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+56) (BuildId: fa337969c798946280caa45e2d71a2e7)

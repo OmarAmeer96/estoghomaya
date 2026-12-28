@@ -1,0 +1,8 @@
+      4 round 1 done, winner hunters
+      3 round 2 done, winner hunters
+  ok      joins: round 1 ended the same for all 4
+  FAILED  joins: round 2 ended the same for all 4
+  ok      joins: everybody had the same shop
+  ok      joins: the app is still running
+  FAILED  joins: no crash
+  ok      joins: no errors in its log
