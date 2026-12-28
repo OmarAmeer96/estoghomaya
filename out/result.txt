@@ -1,0 +1,1 @@
+  ok      hosts: the phone opens a room
