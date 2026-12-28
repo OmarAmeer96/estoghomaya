@@ -1,0 +1,43 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 2.8 s
+[net] hosting at 10.0.2.2, code 559751
+BOT Windows 3.4 code 559751 at 10.0.2.2
+BOT Windows 1395.9 starts with 4
+BOT Windows 1399.5 event {"changes":2,"hits_left":3,"id":836225197,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Windows 1400.0 role hider seed 133324 first (18.85, 12.0, -7.94)
+BOT Windows 1400.3 event {"changes":2,"hits_left":3,"id":1071854580,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 1401.0 event {"changes":2,"hits_left":3,"id":836225197,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 1404.0 event {"changes":2,"hits_left":3,"id":1071854580,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 1414.1 event {"changes":2,"hits_left":3,"id":1,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Windows 1419.3 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 1427.2 locked as bottle_crate at (-1.48, 2.66, -1.98)
+BOT Windows 1429.3 event {"what":"hunt"}
+BOT Windows 1430.3 event {"by":1286337827,"id":1071854580,"watch":false,"what":"found"}
+BOT Windows 1430.7 event {"by":1286337827,"hits_left":2,"id":1,"what":"hit"}
+BOT Windows 1431.1 event {"by":1286337827,"hits_left":1,"id":1,"what":"hit"}
+BOT Windows 1431.5 event {"by":1286337827,"id":1,"watch":false,"what":"found"}
+BOT Windows 1433.3 event {"id":1071854580,"what":"back"}
+BOT Windows 1434.3 event {"by":1286337827,"id":836225197,"watch":false,"what":"found"}
+BOT Windows 1434.3 event {"places":{"1":{"at":"(-1.477402, 2.663681, -1.984791)","found":true,"kind":"bottle_crate","look":0,"yaw":-2.48961535293709},"836225197":{"at":"(0.634, -0.038, -8.814)","found":true,"kind":"wooden_stool","look":0,"yaw":0.346786114933753},"1071854580":{"at":"(-2.814, -0.018, -0.91)","found":true,"kind":"bottle_crate","look":0,"yaw":1.45416229062766}},"points":{"1":0,"836225197":0,"1071854580":0,"1286337827":5},"what":"over","winner":"hunters"}
+BOT Windows 1434.3 round 1 done, winner hunters
+BOT Windows 1434.6 starts with 4
+BOT Windows 1438.6 role hunter seed 343799 first (18.85, 17.5, 0.08)
+BOT Windows 1448.3 event {"changes":2,"hits_left":3,"id":1286337827,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 1451.0 event {"changes":2,"hits_left":3,"id":1071854580,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 1455.2 event {"changes":2,"hits_left":3,"id":836225197,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 1467.8 event {"what":"hunt"}
+BOT Windows 1467.8 event {"by":1,"hits_left":2,"id":1071854580,"what":"hit"}
+BOT Windows 1468.2 event {"by":1,"hits_left":2,"id":1286337827,"what":"hit"}
+BOT Windows 1468.5 event {"by":1,"hits_left":1,"id":1286337827,"what":"hit"}
+BOT Windows 1468.9 event {"by":1,"id":1286337827,"watch":false,"what":"found"}
+BOT Windows 1469.2 event {"id":836225197,"next":33.6500000000001,"own":true,"what":"whistle","whistles":2}
+BOT Windows 1469.2 event {"by":1,"hits_left":1,"id":1071854580,"what":"hit"}
+BOT Windows 1469.6 event {"by":1,"id":1071854580,"watch":false,"what":"found"}
+BOT Windows 1470.0 event {"by":1,"hits_left":2,"id":836225197,"what":"hit"}
+BOT Windows 1470.3 event {"by":1,"hits_left":1,"id":836225197,"what":"hit"}
+BOT Windows 1470.6 event {"by":1,"id":836225197,"watch":false,"what":"found"}
+BOT Windows 1470.6 event {"places":{"836225197":{"at":"(-4.18, -0.034, -1.064)","found":true,"kind":"wooden_stool","look":0,"yaw":3.13670294060621},"1071854580":{"at":"(1.896, -0.034, 6.812)","found":true,"kind":"wooden_stool","look":0,"yaw":0.762411718538348},"1286337827":{"at":"(5.916, 1.25, 9.656)","found":true,"kind":"wooden_stool","look":0,"yaw":0.53288283848543}},"points":{"1":5,"836225197":1,"1071854580":0,"1286337827":0},"what":"over","winner":"hunters"}
+BOT Windows 1470.6 round 2 done, winner hunters
+BOT Windows 1471.1 places {"1":[2.09,-0.01,15.35,"",false,true],"836225197":[-4.18,-0.03,-1.06,"wooden_stool",false,false],"1071854580":[1.9,-0.03,6.81,"wooden_stool",false,false],"1286337827":[5.92,1.25,9.66,"wooden_stool",false,false]}
+BOT Windows 1471.1 points {"1":{"color":3,"here":true,"name":"Windows","points":5},"836225197":{"color":2,"here":true,"name":"Computer1","points":1},"1071854580":{"color":5,"here":true,"name":"Computer2","points":0},"1286337827":{"color":1,"here":true,"name":"Phone","points":5}}

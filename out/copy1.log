@@ -1,0 +1,40 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 2.5 s
+[net] trying 127.0.0.1
+BOT Computer1 4.0 joined
+BOT Computer1 4.1 code 559751 at 10.1.0.90
+BOT Computer1 1395.2 event {"changes":2,"hits_left":3,"id":836225197,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 1395.6 role hider seed 133324 first (18.85, 12.0, -7.94)
+BOT Computer1 1396.0 event {"changes":2,"hits_left":3,"id":1071854580,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1396.7 event {"changes":2,"hits_left":3,"id":836225197,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1399.7 event {"changes":2,"hits_left":3,"id":1071854580,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer1 1409.8 event {"changes":2,"hits_left":3,"id":1,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 1415.0 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer1 1417.4 locked as wooden_stool at (0.63, -0.04, -8.809999)
+BOT Computer1 1425.0 event {"what":"hunt"}
+BOT Computer1 1426.0 event {"by":1286337827,"id":1071854580,"watch":false,"what":"found"}
+BOT Computer1 1427.2 event {"by":1286337827,"id":1,"watch":false,"what":"found"}
+BOT Computer1 1429.0 event {"id":1071854580,"what":"back"}
+BOT Computer1 1429.2 event {"by":1286337827,"hits_left":2,"id":836225197,"what":"hit"}
+BOT Computer1 1429.6 event {"by":1286337827,"hits_left":1,"id":836225197,"what":"hit"}
+BOT Computer1 1430.0 event {"by":1286337827,"id":836225197,"watch":false,"what":"found"}
+BOT Computer1 1430.0 event {"places":{"1":{"at":"(-1.477402, 2.663681, -1.984791)","found":true,"kind":"bottle_crate","look":0,"yaw":-2.48961535293709},"836225197":{"at":"(0.634, -0.038, -8.814)","found":true,"kind":"wooden_stool","look":0,"yaw":0.346786114933753},"1071854580":{"at":"(-2.814, -0.018, -0.91)","found":true,"kind":"bottle_crate","look":0,"yaw":1.45416229062766}},"points":{"1":0,"836225197":0,"1071854580":0,"1286337827":5},"what":"over","winner":"hunters"}
+BOT Computer1 1430.0 round 1 done, winner hunters
+BOT Computer1 1434.2 role hider seed 343799 first (18.85, 17.5, 0.08)
+BOT Computer1 1444.0 event {"changes":2,"hits_left":3,"id":1286337827,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1446.7 event {"changes":2,"hits_left":3,"id":1071854580,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1450.9 event {"changes":2,"hits_left":3,"id":836225197,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1458.9 locked as wooden_stool at (-4.18, -0.03, -1.06)
+BOT Computer1 1463.5 event {"what":"hunt"}
+BOT Computer1 1464.6 event {"by":1,"id":1286337827,"watch":false,"what":"found"}
+BOT Computer1 1464.9 event {"id":836225197,"next":33.6500000000001,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 1465.3 event {"by":1,"id":1071854580,"watch":false,"what":"found"}
+BOT Computer1 1465.7 event {"by":1,"hits_left":2,"id":836225197,"what":"hit"}
+BOT Computer1 1466.0 event {"by":1,"hits_left":1,"id":836225197,"what":"hit"}
+BOT Computer1 1466.3 event {"by":1,"id":836225197,"watch":false,"what":"found"}
+BOT Computer1 1466.3 event {"places":{"836225197":{"at":"(-4.18, -0.034, -1.064)","found":true,"kind":"wooden_stool","look":0,"yaw":3.13670294060621},"1071854580":{"at":"(1.896, -0.034, 6.812)","found":true,"kind":"wooden_stool","look":0,"yaw":0.762411718538348},"1286337827":{"at":"(5.916, 1.25, 9.656)","found":true,"kind":"wooden_stool","look":0,"yaw":0.53288283848543}},"points":{"1":5,"836225197":1,"1071854580":0,"1286337827":0},"what":"over","winner":"hunters"}
+BOT Computer1 1466.3 round 2 done, winner hunters
+BOT Computer1 1466.7 places {"1":[2.09,-0.01,15.35,"",false,true],"836225197":[-4.18,-0.03,-1.06,"wooden_stool",false,false],"1071854580":[1.9,-0.03,6.81,"wooden_stool",false,false],"1286337827":[5.92,1.25,9.66,"wooden_stool",false,false]}
+BOT Computer1 1466.7 points {"1":{"color":3,"here":true,"name":"Windows","points":5},"836225197":{"color":2,"here":true,"name":"Computer1","points":1},"1071854580":{"color":5,"here":true,"name":"Computer2","points":0},"1286337827":{"color":1,"here":true,"name":"Phone","points":5}}
+BOT Computer1 1467.7 bye
