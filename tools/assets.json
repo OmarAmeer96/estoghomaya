@@ -1255,6 +1255,42 @@
   }
  },
  {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "oak_wood_planks",
+  "page": "https://polyhaven.com/a/oak_wood_planks",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_wood_planks/oak_wood_planks_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_wood_planks/oak_wood_planks_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_wood_planks/oak_wood_planks_arm_2k.jpg"
+   ],
+   "4k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/oak_wood_planks/oak_wood_planks_diff_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/oak_wood_planks/oak_wood_planks_nor_gl_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/oak_wood_planks/oak_wood_planks_arm_4k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "hdri",
+  "name": "urban_alley_01",
+  "page": "https://polyhaven.com/a/urban_alley_01",
+  "licence": "CC0",
+  "sizes": {
+   "8k": [
+    "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/urban_alley_01.jpg"
+   ]
+  }
+ },
+ {
   "source": "ambientCG",
   "kind": "texture",
   "name": "Tiles040",
@@ -1285,8 +1321,8 @@
   "page": "https://ambientcg.com/a/Tiles110",
   "licence": "CC0",
   "sizes": {
-   "4k": [
-    "https://ambientcg.com/get?file=Tiles110_4K-JPG.zip"
+   "2k": [
+    "https://ambientcg.com/get?file=Tiles110_2K-JPG.zip"
    ]
   }
  },

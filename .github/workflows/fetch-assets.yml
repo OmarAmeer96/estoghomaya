@@ -2,7 +2,6 @@ name: Fetch assets
 # Fetches the CC0 textures of tools/assets.json that a cloud machine may not reach, and commits the packed ones.
 on:
   workflow_dispatch:
-  push: { branches: [main], paths: [tools/assets.json, .github/workflows/fetch-assets.yml] }
 permissions: { contents: write }
 jobs:
   fetch:

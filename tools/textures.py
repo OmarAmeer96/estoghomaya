@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Writes the finished textures of both sets from raw/, tools/materials/ and build/objects/ into assets/{objects,shop}/{pc,phone}/.
+Each material is three pictures: diff (colour), nor (normal), arm (occlusion, roughness, metal). textures.py [names]"""
+import os, sys
+from concurrent.futures import ProcessPoolExecutor
+from PIL import Image
+Image.MAX_IMAGE_PIXELS = None
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT + "/tools/objects"); import spec
+# name: (folder, where it comes from, size on computers, size on phones, size of its arm on phones)
+M = {}
+for n in spec.SIZE:
+    if n != "tea_glass": M[n] = ("objects", "build", 2048, 1024 if n not in ("matchbox", "soap_bar", "bulb_box", "tuna_tin") else 512, 512)
+for n in ("goods", "papers"): M[n] = ("shop", "build", 2048, 1024, 512)
+for n in ("can_1", "can_2", "soda_bottle_1"): M[n] = ("objects", "build", 2048, 1024, 512)
+for n, s in {"alarm_clock_01": "", "boombox": "boombox", "boombox_speakers": "boombox", "vintage_electric_kettle": "", "Lantern_01_brass": "Lantern_01", "pot_enamel_01": "", "cardboard_box_01": "", "wooden_stool_01": "", "plastic_crate_03": ""}.items(): M[n] = ("objects", "model:" + (s or n), 2048, 1024, 512)
+for n in "worn_metal_rack CashRegister_01 power_box_01 wicker_basket_01 wicker_basket_02 wooden_broom wooden_broom_bristles wooden_crate_01 wooden_crate_02 wooden_ladder vintage_wooden_drawer_01 painted_wooden_cabinet lightbulb_01 metal_jug hand_truck plastic_crate_02 wooden_bucket_02 can_rusted".split(): M[n] = ("shop", "model:" + {"wooden_broom_bristles": "wooden_broom"}.get(n, n), 2048, 1024 if n in ("worn_metal_rack", "wooden_ladder", "painted_wooden_cabinet", "vintage_wooden_drawer_01") else 512, 512)
+for n in "white_plaster_02 yellow_plaster blue_plaster_weathered scuffed_cement wood_cabinet_worn_long oak_wood_planks".split(): M[n] = ("shop", "texture", 4096, 2048, 1024)
+for n in "wood_table_worn fine_grained_wood painted_metal_shutter green_metal_rust rusty_metal_02 plywood hessian_380 distressed_painted_planks stained_pine".split(): M[n] = ("shop", "texture", 2048, 1024, 512)
+for n in ("Tiles110",): M[n] = ("shop", "acg", 2048, 2048, 1024)
+for n in "PaintedMetal006 PaintedMetal012 Metal007 Metal009 Cardboard004 Paper005".split(): M[n] = ("shop", "acg", 2048, 1024, 512)
+KEYS = {"diff": ("_diff_", "_col_"), "nor": ("_nor_gl_",), "arm": ("_arm_",)}
+def source(n, k, want):
+    w = M[n][1]
+    if w == "build": return f"{ROOT}/build/objects/{n}_{k}.png"
+    if w == "acg": return f"{ROOT}/tools/materials/{n}_{k}.jpg"
+    base = w.split(":")[1] if ":" in w else n
+    for size in (["4k"] if want > 2048 else []) + ["2k", "1k"]:
+        d = f"{ROOT}/raw/" + (f"models/{base}/{size}/textures" if ":" in w else f"textures/{n}/{size}")
+        if not os.path.isdir(d): continue
+        c = sorted(f for f in os.listdir(d) if any(x in f for x in KEYS[k]) and f.lower().startswith(n.lower() + "_"))
+        c = [f for f in c if f[len(n):].startswith(KEYS[k])] or c
+        if c: return f"{d}/{c[0]}"
+def one(n):
+    folder, w, pc, phone, arm = M[n]; done = []
+    for k in KEYS:
+        src = source(n, k, pc)
+        if not src and k == "arm":      # only a roughness picture, or nothing at all
+            d = f"{ROOT}/raw/models/{w.split(':')[-1]}/2k/textures/"; r = next((d + f for f in os.listdir(d) if f.startswith(n) and "_rough_" in f), None)
+            g = Image.open(r).convert("L") if r else Image.new("L", (256, 256), 190); im = Image.merge("RGB", (Image.new("L", g.size, 255), g, Image.new("L", g.size, 0)))
+        elif not src: im = Image.new("RGB", (64, 64), (128, 128, 255))
+        else: im = Image.open(src).convert("RGB")
+        for q, s in (("pc", pc), ("phone", arm if k == "arm" else phone)):
+            out = f"{ROOT}/assets/{folder}/{q}/{n}_{k}.jpg"; os.makedirs(os.path.dirname(out), exist_ok=True); s = min(s, im.width)
+            (im if im.width == s else im.resize((s, s), Image.LANCZOS)).save(out, quality=(88 if s > 2048 else 93), subsampling=0 if k != "diff" else 2)
+            imp = out + ".import"
+            if not os.path.exists(imp): open(imp, "w").write('[remap]\n\nimporter="texture"\ntype="CompressedTexture2D"\n\n[deps]\n\nsource_file="res://%s"\n\n[params]\n\ncompress/mode=2\ncompress/high_quality=%s\ncompress/normal_map=%d\nmipmaps/generate=true\nroughness/mode=0\ndetect_3d/compress_to=0\n' % (os.path.relpath(out, ROOT), "true" if k == "diff" and q == "phone" else "false", 1 if k == "nor" else 2))
+    return n
+def shared():
+    """The street outside (a CC0 panorama, out of focus) and the dust, stains and fingerprints every surface uses."""
+    import numpy as np; from scipy.signal import fftconvolve
+    os.makedirs(ROOT + "/assets/shop/both", exist_ok=True); im = Image.open(ROOT + "/raw/hdris/urban_alley_01/8k/urban_alley_01.jpg").convert("RGB"); w, h = im.size
+    a = (np.asarray(im.crop((int(w * .5), int(h * .14), int(w * .97), int(h * .80))).resize((1536, 1024), Image.LANCZOS), np.float32) / 255) ** 2.2
+    k = 11; yy, xx = np.mgrid[-k:k + 1, -k:k + 1]; d = (xx ** 2 + yy ** 2 <= k * k).astype(np.float32); d /= d.sum(); p = np.pad(a, ((k, k), (k, k), (0, 0)), "edge")
+    b = np.clip(np.stack([fftconvolve(p[..., i], d, "valid") for i in range(3)], -1) * [1.12, 1.0, .82], 0, 1)
+    Image.fromarray((b ** (1 / 2.2) * 255).astype(np.uint8)).resize((1024, 683), Image.LANCZOS).save(ROOT + "/assets/shop/both/street.jpg", quality=90)
+    g = [Image.open(f"{ROOT}/tools/materials/{n}_diff.jpg").convert("L") for n in ("SurfaceImperfections014", "SurfaceImperfections015", "Fingerprints002")]; Image.merge("RGB", g).resize((1024, 1024), Image.LANCZOS).save(ROOT + "/assets/shop/both/grunge.jpg", quality=92)
+if __name__ == "__main__":
+    if not sys.argv[1:] or "shared" in sys.argv: shared()
+    want = [a for a in sys.argv[1:] if a in M] or list(M)
+    with ProcessPoolExecutor(4) as p:
+        for n in p.map(one, want): pass
+    print(len(want), "materials")

@@ -6,3 +6,4 @@ out/
 __pycache__/
 .import_cache/
 *.blend1
+override.cfg
