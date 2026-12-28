@@ -1,0 +1,47 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.1 s
+[net] hosting at 10.1.0.10, code 241591
+BOT Copy0 1.7 code 241591 at 10.1.0.10
+BOT Copy0 47.0 starts with 4
+BOT Copy0 56.6 role hider seed 34580 first (0.5, 13.3, -9.099999)
+BOT Copy0 60.9 event {"changes":2,"hits_left":3,"id":612835697,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy0 76.8 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy0 78.5 event {"changes":2,"hits_left":3,"id":798265442,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy0 110.0 event {"changes":2,"hits_left":3,"id":798265442,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Copy0 159.3 event {"changes":2,"hits_left":3,"id":798265442,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Copy0 179.1 event {"changes":2,"hits_left":3,"id":798265442,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy0 195.1 locked as oil_tin at (-5.71, 2.92, -7.42)
+BOT Copy0 202.7 event {"what":"hunt"}
+BOT Copy0 206.4 event {"id":798265442,"next":33.0666666666668,"own":true,"what":"whistle","whistles":2}
+BOT Copy0 208.4 event {"id":1,"next":31.2500000000002,"own":true,"what":"whistle","whistles":2}
+BOT Copy0 210.3 event {"id":1,"next":29.466666666667,"own":true,"what":"whistle","whistles":1}
+BOT Copy0 215.6 event {"by":1254179342,"id":798265442,"watch":false,"what":"found"}
+BOT Copy0 217.8 event {"id":612835697,"next":23.583333333334,"own":true,"what":"whistle","whistles":2}
+BOT Copy0 218.2 event {"id":612835697,"next":23.4500000000007,"own":true,"what":"whistle","whistles":1}
+BOT Copy0 218.9 event {"id":612835697,"next":22.9666666666674,"own":true,"what":"whistle","whistles":0}
+BOT Copy0 219.8 event {"id":798265442,"what":"back"}
+BOT Copy0 220.1 event {"by":798265442,"id":612835697,"watch":false,"what":"found"}
+BOT Copy0 220.6 event {"by":798265442,"hits_left":2,"id":1,"what":"hit"}
+BOT Copy0 221.2 event {"by":798265442,"hits_left":1,"id":1,"what":"hit"}
+BOT Copy0 222.2 event {"by":798265442,"id":1,"watch":false,"what":"found"}
+BOT Copy0 222.2 event {"places":{"1":{"at":"(-5.713346, 2.922754, -7.421281)","found":true,"kind":"oil_tin","look":0,"yaw":1.10479938200867},"612835697":{"at":"(2.24, -0.028, -3.172)","found":true,"kind":"oil_tin","look":0,"yaw":-2.99423012700611},"798265442":{"at":"(-8.63, 2.928, 3.86)","found":true,"kind":"cardboard_box","look":0,"yaw":-0.6600153760586}},"points":{"1":2,"612835697":3,"798265442":3,"1254179342":3},"what":"over","winner":"hunters"}
+BOT Copy0 222.2 round 1 done, winner hunters
+BOT Copy0 222.5 starts with 4
+BOT Copy0 228.8 role hider seed 413984 first (1.17, 12.0, -14.11)
+BOT Copy0 230.1 event {"changes":2,"hits_left":3,"id":1,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy0 231.8 event {"changes":2,"hits_left":3,"id":612835697,"kind":"rice_sack","look":0,"what":"become"}
+BOT Copy0 238.9 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Copy0 242.6 event {"changes":2,"hits_left":3,"id":1254179342,"kind":"rice_sack","look":0,"what":"become"}
+BOT Copy0 268.2 event {"what":"hunt"}
+BOT Copy0 269.1 locked as rice_sack at (4.09, -0.04, 4.52)
+BOT Copy0 270.7 event {"by":798265442,"id":1254179342,"watch":false,"what":"found"}
+BOT Copy0 270.8 event {"by":798265442,"hits_left":2,"id":1,"what":"hit"}
+BOT Copy0 272.1 event {"id":612835697,"next":32.4166666666668,"own":true,"what":"whistle","whistles":2}
+BOT Copy0 272.4 event {"by":798265442,"hits_left":1,"id":1,"what":"hit"}
+BOT Copy0 272.8 event {"by":798265442,"id":1,"watch":false,"what":"found"}
+BOT Copy0 274.7 event {"by":798265442,"id":612835697,"watch":false,"what":"found"}
+BOT Copy0 274.7 event {"places":{"1":{"at":"(4.087478, -0.037914, 4.515516)","found":true,"kind":"rice_sack","look":0,"yaw":-0.356852965290178},"612835697":{"at":"(3.656, -0.038, -5.39)","found":true,"kind":"rice_sack","look":0,"yaw":-1.70046959758503},"1254179342":{"at":"(2.24, -0.038, 10.132)","found":true,"kind":"rice_sack","look":0,"yaw":-1.9352716975222}},"points":{"1":0,"612835697":1,"798265442":5,"1254179342":0},"what":"over","winner":"hunters"}
+BOT Copy0 274.7 round 2 done, winner hunters
+BOT Copy0 275.5 places {"1":[4.09,-0.04,4.52,"rice_sack",false,false],"612835697":[3.66,-0.04,-5.39,"rice_sack",false,false],"798265442":[2.56,-0.01,14.2,"",false,true],"1254179342":[2.24,-0.04,10.13,"rice_sack",false,false]}
+BOT Copy0 275.5 points {"1":{"color":7,"here":true,"name":"Copy0","points":2},"612835697":{"color":2,"here":true,"name":"Copy1","points":4},"798265442":{"color":5,"here":true,"name":"Copy2","points":8},"1254179342":{"color":0,"here":true,"name":"Windows","points":3}}
