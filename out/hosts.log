@@ -1,0 +1,62 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 909.7 s
+[net] hosting at 10.0.2.16, code 331939
+BOT Phone 914.9 code 331939 at 10.0.2.16,10.0.2.15
+BOT Phone 923.3 starts with 4
+BOT Phone 929.6 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 938.1 event {"changes":2,"hits_left":3,"id":1,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 939.0 role hider seed 373927 first (18.85, 6.5, 1.63)
+BOT Phone 942.8 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Phone 953.4 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 959.1 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Phone 959.8 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Phone 964.0 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 971.1 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 973.9 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Phone 984.4 event {"changes":2,"hits_left":3,"id":1,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 987.4 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1000.0 locked as paint_bucket at (-2.78, -0.02, 3.16)
+BOT Phone 1016.5 event {"what":"hunt"}
+BOT Phone 1022.3 event {"id":1784988048,"next":34.6,"own":true,"what":"whistle","whistles":2}
+BOT Phone 1024.3 event {"by":1480225701,"id":1818283750,"watch":false,"what":"found"}
+BOT Phone 1026.4 event {"by":1480225701,"hits_left":2,"id":1,"what":"hit"}
+BOT Phone 1027.5 event {"by":1480225701,"hits_left":1,"id":1,"what":"hit"}
+BOT Phone 1028.2 event {"by":1480225701,"id":1,"watch":false,"what":"found"}
+BOT Phone 1031.5 event {"by":1480225701,"id":1784988048,"watch":false,"what":"found"}
+BOT Phone 1031.5 event {"places":{"1":{"at":"(-2.783058, -0.020729, 3.158051)","found":true,"kind":"paint_bucket","look":0,"yaw":0.88196652599326},"1784988048":{"at":"(4.076, -0.036, -3.936)","found":true,"kind":"rice_sack","look":0,"yaw":-0.0267496063219566},"1818283750":{"at":"(-4.626, 2.664, 8.32)","found":true,"kind":"rice_sack","look":0,"yaw":0.507763136491334}},"points":{"1":0,"1480225701":5,"1784988048":1,"1818283750":0},"what":"over","winner":"hunters"}
+BOT Phone 1031.5 round 1 done, winner hunters
+BOT Phone 1033.0 starts with 4
+BOT Phone 1039.8 role hunter seed 339048 first (-19.75, 6.5, 10.27)
+BOT Phone 1040.8 event {"changes":2,"hits_left":3,"id":1480225701,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Phone 1041.1 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Phone 1042.4 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1044.8 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Phone 1050.9 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Phone 1057.0 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1069.7 event {"what":"hunt"}
+BOT Phone 1070.3 event {"by":1,"hits_left":2,"id":1784988048,"what":"hit"}
+BOT Phone 1071.9 event {"by":1,"hits_left":1,"id":1784988048,"what":"hit"}
+BOT Phone 1073.8 event {"by":1,"id":1784988048,"watch":false,"what":"found"}
+BOT Phone 1074.4 event {"id":1818283750,"next":34.0666666666667,"own":true,"what":"whistle","whistles":2}
+BOT Phone 1075.6 event {"by":1,"hits_left":2,"id":1818283750,"what":"hit"}
+BOT Phone 1076.4 event {"id":1480225701,"next":33.6666666666667,"own":true,"what":"whistle","whistles":2}
+BOT Phone 1077.6 event {"by":1,"hits_left":1,"id":1818283750,"what":"hit"}
+BOT Phone 1079.1 event {"by":1,"id":1818283750,"watch":false,"what":"found"}
+BOT Phone 1080.8 event {"by":1,"hits_left":2,"id":1480225701,"what":"hit"}
+BOT Phone 1082.3 event {"by":1,"hits_left":1,"id":1480225701,"what":"hit"}
+BOT Phone 1083.8 event {"by":1,"id":1480225701,"watch":false,"what":"found"}
+BOT Phone 1083.8 event {"places":{"1480225701":{"at":"(-2.946, -0.018, 1.178)","found":true,"kind":"bottle_crate","look":0,"yaw":-1.94505112348937},"1784988048":{"at":"(1.378, -0.038, 5.412)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.45760809623912},"1818283750":{"at":"(2.834, 2.864, 1.26)","found":true,"kind":"rice_sack","look":0,"yaw":0.167209008693521}},"points":{"1":5,"1480225701":1,"1784988048":0,"1818283750":1},"what":"over","winner":"hunters"}
+BOT Phone 1083.8 round 2 done, winner hunters
+BOT Phone 1084.9 places {"1":[1.69,-0.01,12.92,"",false,true],"1480225701":[-2.95,-0.02,1.18,"bottle_crate",false,false],"1784988048":[1.38,-0.04,5.41,"wooden_stool",false,false],"1818283750":[2.83,2.86,1.26,"rice_sack",false,false]}
+BOT Phone 1084.9 points {"1":{"color":1,"here":true,"name":"Phone","points":5},"1480225701":{"color":0,"here":true,"name":"Computer1","points":6},"1784988048":{"color":6,"here":true,"name":"Computer2","points":1},"1818283750":{"color":3,"here":true,"name":"Computer3","points":1}}

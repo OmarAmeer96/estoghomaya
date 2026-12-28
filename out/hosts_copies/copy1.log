@@ -1,0 +1,56 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 3.5 s
+[net] trying 127.0.0.1
+BOT Computer1 4.9 joined
+BOT Computer1 5.2 code 331939 at 10.1.1.109
+BOT Computer1 12.5 role hunter seed 373927 first (18.85, 6.5, 1.63)
+BOT Computer1 12.8 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 21.3 event {"changes":2,"hits_left":3,"id":1,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 26.0 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Computer1 36.6 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 42.3 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Computer1 43.0 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Computer1 47.2 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 54.4 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 57.2 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer1 67.6 event {"changes":2,"hits_left":3,"id":1,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 70.7 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 99.7 event {"what":"hunt"}
+BOT Computer1 101.1 event {"by":1480225701,"hits_left":2,"id":1818283750,"what":"hit"}
+BOT Computer1 105.5 event {"id":1784988048,"next":34.6,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 105.9 event {"by":1480225701,"hits_left":1,"id":1818283750,"what":"hit"}
+BOT Computer1 107.5 event {"by":1480225701,"id":1818283750,"watch":false,"what":"found"}
+BOT Computer1 109.7 event {"by":1480225701,"hits_left":2,"id":1,"what":"hit"}
+BOT Computer1 110.7 event {"by":1480225701,"hits_left":1,"id":1,"what":"hit"}
+BOT Computer1 111.4 event {"by":1480225701,"id":1,"watch":false,"what":"found"}
+BOT Computer1 113.2 event {"by":1480225701,"hits_left":2,"id":1784988048,"what":"hit"}
+BOT Computer1 113.8 event {"by":1480225701,"hits_left":1,"id":1784988048,"what":"hit"}
+BOT Computer1 114.7 event {"by":1480225701,"id":1784988048,"watch":false,"what":"found"}
+BOT Computer1 114.7 event {"places":{"1":{"at":"(-2.783058, -0.020729, 3.158051)","found":true,"kind":"paint_bucket","look":0,"yaw":0.88196652599326},"1784988048":{"at":"(4.076, -0.036, -3.936)","found":true,"kind":"rice_sack","look":0,"yaw":-0.0267496063219566},"1818283750":{"at":"(-4.626, 2.664, 8.32)","found":true,"kind":"rice_sack","look":0,"yaw":0.507763136491334}},"points":{"1":0,"1480225701":5,"1784988048":1,"1818283750":0},"what":"over","winner":"hunters"}
+BOT Computer1 114.7 round 1 done, winner hunters
+BOT Computer1 122.3 role hider seed 339048 first (-19.75, 6.5, 10.27)
+BOT Computer1 124.0 event {"changes":2,"hits_left":3,"id":1480225701,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer1 124.3 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Computer1 125.6 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 128.0 event {"changes":2,"hits_left":3,"id":1784988048,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 134.1 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer1 140.3 event {"changes":2,"hits_left":3,"id":1818283750,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 152.9 event {"what":"hunt"}
+BOT Computer1 156.4 locked as bottle_crate at (-2.95, -0.02, 1.18)
+BOT Computer1 157.0 event {"by":1,"id":1784988048,"watch":false,"what":"found"}
+BOT Computer1 157.6 event {"id":1818283750,"next":34.0666666666667,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 159.6 event {"id":1480225701,"next":33.6666666666667,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 162.3 event {"by":1,"id":1818283750,"watch":false,"what":"found"}
+BOT Computer1 164.0 event {"by":1,"hits_left":2,"id":1480225701,"what":"hit"}
+BOT Computer1 165.6 event {"by":1,"hits_left":1,"id":1480225701,"what":"hit"}
+BOT Computer1 167.1 event {"by":1,"id":1480225701,"watch":false,"what":"found"}
+BOT Computer1 167.1 event {"places":{"1480225701":{"at":"(-2.946, -0.018, 1.178)","found":true,"kind":"bottle_crate","look":0,"yaw":-1.94505112348937},"1784988048":{"at":"(1.378, -0.038, 5.412)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.45760809623912},"1818283750":{"at":"(2.834, 2.864, 1.26)","found":true,"kind":"rice_sack","look":0,"yaw":0.167209008693521}},"points":{"1":5,"1480225701":1,"1784988048":0,"1818283750":1},"what":"over","winner":"hunters"}
+BOT Computer1 167.1 round 2 done, winner hunters
+BOT Computer1 167.1 places {"1":[1.69,-0.01,12.92,"",false,true],"1480225701":[-2.95,-0.02,1.18,"bottle_crate",false,false],"1784988048":[1.38,-0.04,5.41,"wooden_stool",false,false],"1818283750":[2.83,2.86,1.26,"rice_sack",false,false]}
+BOT Computer1 167.1 points {"1":{"color":1,"here":true,"name":"Phone","points":5},"1480225701":{"color":0,"here":true,"name":"Computer1","points":6},"1784988048":{"color":6,"here":true,"name":"Computer2","points":1},"1818283750":{"color":3,"here":true,"name":"Computer3","points":1}}
+BOT Computer1 168.1 bye
+WARNING: 16 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 8 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
