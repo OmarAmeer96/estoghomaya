@@ -1,0 +1,13 @@
+Unable to find image 'debian:sid' locally
+sid: Pulling from library/debian
+f92402774096: Pulling fs layer
+f92402774096: Download complete
+f92402774096: Pull complete
+Digest: sha256:b0f6e1fc2c96ae35458c7cb139100f2453c68977d8962bf7d25b0ab06dea6225
+Status: Downloaded newer image for debian:sid
+wine-12.0-rc3 (debian 12.0~rc3~repack-1)
+booted
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.9 s
+BOT  3.3 tell {"buttons":{"@Button@673":[4,29],"@Button@674":[7,29],"@Button@675":[10,29],"@Button@676":[12,29],"@Button@677":[15,29],"@Button@678":[17,29],"@Button@679":[20,29],"@Button@680":[22,29],"Create room":[13,33],"How to play":[15,44],"Join room":[13,37],"Practice":[14,41],"Quit":[21,44],"Settings":[7,44]},"screen":"home"}
