@@ -28,12 +28,17 @@ func _until(what: Callable, longest := 60.0) -> bool:
 
 func _shot(name_: String, pause := 0.8) -> void:
 	await _wait(pause)
-	for i in 3:
+	# Without a graphics card one picture of the shop takes seconds. So the shop is drawn only for the picture, while time nearly stands still.
+	Engine.time_scale = 0.01
+	get_viewport().disable_3d = Platform.arg("blind") != ""
+	for i in (3 if get_viewport().disable_3d else (14 if Graphics.forward else 5) + (0 if number else 26)):
 		await get_tree().process_frame
 	await RenderingServer.frame_post_draw
 	number += 1
 	get_viewport().get_texture().get_image().save_jpg("%s/%02d_%s.jpg" % [out, number, name_], 0.93)
 	print("GALLERY ", name_)
+	get_viewport().disable_3d = true
+	Engine.time_scale = 1.0
 
 
 func _run() -> void:
