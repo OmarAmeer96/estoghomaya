@@ -1,0 +1,89 @@
+12-28 21:20:14.850     0     0 I apexd   : Found "/apex/com.android.art@1" backed by file /system/apex/com.android.art.debug.apex
+12-28 21:20:15.613   510   582 I ActivityManager: Force stopping com.omar.estoghomaya appid=10167 user=0: from pid 5788
+12-28 21:20:15.836   510   540 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:16.243   721  1519 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:16.311   510  1839 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} from uid 0
+12-28 21:20:16.333   510   553 I ActivityManager: Start proc 5818:com.omar.estoghomaya/u0a167 for pre-top-activity {com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:20:16.459   510   547 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{bb95398 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x9cf1
+12-28 21:20:16.744   510   540 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{bb95398 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x9cf1
+12-28 21:20:16.893  5818  5818 D GodotActivity: Launch intent Intent { flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher } with parameters []
+12-28 21:20:17.001   510   547 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{bb95398 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x9cf1
+12-28 21:20:17.102  5818  5818 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-28 21:20:17.245  5818  5818 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:17.258  5818  5818 D vulkan  : searching for layers in '/data/app/~~vr7lFp_eIkxHWG5OGJH4CA==/com.omar.estoghomaya-Eyg066PBmLB1NnvzIQtNkw==/lib/x86_64'
+12-28 21:20:17.258  5818  5818 D vulkan  : searching for layers in '/data/app/~~vr7lFp_eIkxHWG5OGJH4CA==/com.omar.estoghomaya-Eyg066PBmLB1NnvzIQtNkw==/base.apk!/lib/x86_64'
+12-28 21:20:17.300  5818  5818 D Godot   : renderingDevice: vulkan (ProjectSettings)
+12-28 21:20:17.326   429   429 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-28 21:20:17.690   510   546 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{bb95398 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x9cf1
+12-28 21:20:17.690   510   546 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{4188ddf u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:17.691   510   546 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{bb95398 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x9cf1
+12-28 21:20:17.692   510   546 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{4188ddf u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:17.724  5818  5840 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:17.921  5818  5840 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:18.018  5818  5854 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:20:18.025  5818  5854 I chatty  : uid=10167(com.omar.estoghomaya) VkThread identical 8 lines
+12-28 21:20:18.025  5818  5854 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:20:18.029  5818  5854 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:18.043  5818  5854 I godot   : Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+12-28 21:20:18.055   510   551 D ArtManagerInternalImpl: /data/misc/iorapd/com.omar.estoghomaya/10000/com.godot.game.GodotAppLauncher/compiled_traces/compiled_trace.pb doesn't exist
+12-28 21:20:18.061   510   551 I ActivityTaskManager: Displayed com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +1s746ms
+12-28 21:20:18.078   510   547 I WindowManager: Screen frozen for +1s511ms due to Window{4188ddf u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:20:18.674   510   546 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{4188ddf u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:18.691   510  1834 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{4188ddf u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:22.091   510   551 I ActivityTaskManager: Fully drawn com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +5s783ms
+12-28 21:20:48.365  1373  2812 I ChmraDebugLogger: [52] null
+12-28 21:20:48.709  2323  3270 I CarrierServices: [95] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:20:48.902  2323  5070 I CarrierServices: [102] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:20:49.227  2323  5070 I CarrierServices: [102] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:20:49.415  2323  6034 I CarrierServices: [103] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:20:49.457  2323  3270 I CarrierServices: [95] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:20:49.479  5956  6003 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:20:49.479  5956  6003 I FA      : To enable faster debug mode event logging run:
+12-28 21:20:49.479  5956  6003 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.messaging
+12-28 21:20:53.655  2884  2902 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:20:53.655  2884  2902 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:20:53.721  2323  3270 I CarrierServices: [95] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:21:28.028  2884  3226 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:21:28.028  2884  3226 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:22:48.869  2323  3270 I CarrierServices: [95] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:22:48.894  2323  6467 I CarrierServices: [104] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:22:48.895  2323  6034 I CarrierServices: [103] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:24:07.970  2884  3246 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:24:07.970  2884  3246 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:24:29.067  6759  6759 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:25:08.683  6871  6871 I GAv4    : Google Analytics 201.7.02 is starting up. To enable debug logging on a device run:
+12-28 21:25:08.683  6871  6871 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-28 21:25:33.602  6956  6956 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:25:33.754  6958  6958 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:25:33.758  6958  6958 I AndroidRuntime: Using default boot image
+12-28 21:25:33.758  6958  6958 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:25:33.835  6958  6958 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 21:25:33.841  6958  6958 D AndroidRuntime: Shutting down VM
+12-28 21:25:44.399  6984  6984 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:25:52.671  6991  6991 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:26:34.119  7004  7004 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:26:34.278  7011  7011 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:26:34.279  7011  7011 I AndroidRuntime: Using default boot image
+12-28 21:26:34.279  7011  7011 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:26:34.344  7011  7011 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 21:26:37.844  7011  7011 D AndroidRuntime: Shutting down VM
+12-28 21:26:41.329  7027  7027 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:26:41.476  7029  7029 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:26:41.478  7029  7029 I AndroidRuntime: Using default boot image
+12-28 21:26:41.478  7029  7029 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:26:41.543  7029  7029 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 21:26:42.146  7029  7029 D AndroidRuntime: Shutting down VM
+12-28 21:26:45.631  7045  7045 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:26:45.777  7047  7047 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-28 21:26:45.778  7047  7047 I AndroidRuntime: Using default boot image
+12-28 21:26:45.778  7047  7047 I AndroidRuntime: Leaving lock profiling enabled
+12-28 21:26:45.843  7047  7047 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-28 21:26:45.845  7047  7047 D AndroidRuntime: Shutting down VM
+12-28 21:26:47.044   510  7080 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:26:47.178   721  1519 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:26:50.854   429   429 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-28 21:26:52.318   510  1832 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} from uid 0
+12-28 21:26:52.393   510   551 D ArtManagerInternalImpl: /data/misc/iorapd/com.omar.estoghomaya/10000/com.godot.game.GodotAppLauncher/compiled_traces/compiled_trace.pb doesn't exist
+12-28 21:26:52.934   721  1519 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:26:57.320   429   429 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-28 21:27:04.475  7101  7101 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID

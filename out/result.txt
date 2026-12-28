@@ -1,0 +1,6 @@
+  FAILED  open: it starts and shows the first page after 248 s
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+  FAILED  open: a thumb on Create room opens one
+  ok      open: the app is still running
+  ok      open: no crash
+  ok      open: no errors in its log
