@@ -10,7 +10,7 @@ const SHOP := {
 	"tiles": ["Tiles110", {"dust": 0.10, "grime": 0.75, "rough_mul": 0.62, "tint": Color(0.86, 0.78, 0.70), "wear": 0.0}],
 	"cement": ["scuffed_cement", {"dust": 0.25, "grime": 0.6, "tint": Color(0.80, 0.78, 0.76), "wear": 0.0}],
 	"plaster_plain": ["white_plaster_02", {"dust": 0.0, "grime": 0.6, "tint": Color(0.93, 0.87, 0.76), "wear": 0.0}],
-	"wood": ["oak_wood_planks", {"tint": Color(0.60, 0.43, 0.30), "wear": 0.62, "wear_color": Color(0.56, 0.40, 0.25), "dust": 0.45, "rough_mul": 0.8, "tone": 0.5, "grime": 0.6}],
+	"wood": ["wood_cabinet_worn_long", {"turn": true, "saturation": 0.62, "tint": Color(1.30, 1.20, 1.10), "wear": 0.62, "wear_color": Color(0.50, 0.38, 0.26), "dust": 0.40, "rough_mul": 0.9, "tone": 0.6, "grime": 0.35}],
 	"planks": ["wood_cabinet_worn_long", {"tint": Color(1.15, 1.0, 0.86), "wear": 0.6, "wear_color": Color(0.47, 0.30, 0.17), "dust": 0.4}],
 	"painted_planks": ["distressed_painted_planks", {"saturation": 0.35, "tint": Color(0.50, 0.86, 0.80), "wear": 0.5, "dust": 0.2, "grime": 0.5}],
 	"shutter": ["PaintedMetal012", {"tint": Color(0.56, 0.66, 0.60), "wear": 0.4, "wear_color": Color(0.45, 0.43, 0.41), "wear_metal": 0.9, "wear_rough": 0.45, "grime": 0.7, "tone": 0.3}],

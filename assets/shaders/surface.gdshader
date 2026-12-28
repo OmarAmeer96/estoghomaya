@@ -18,12 +18,14 @@ uniform float grime = 0.4;
 uniform float rough_mul = 1.0;
 uniform float rough_add = 0.0;
 uniform float tone = 0.25;
+uniform bool turn = false;      // the picture's grain runs up and down, the wood's runs along
 varying vec3 at;
 varying vec3 up;
 void vertex() { at = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz; up = (MODEL_MATRIX * vec4(NORMAL, 0.0)).xyz; }
 void fragment() {
-	vec3 c = texture(diff, UV).rgb;
-	vec3 a = texture(arm, UV).rgb;
+	vec2 uv = turn ? vec2(-UV.y, UV.x) * 1.2 : UV;
+	vec3 c = texture(diff, uv).rgb;
+	vec3 a = texture(arm, uv).rgb;
 	vec3 n = abs(normalize(up));
 	vec2 w = n.y > 0.6 ? at.xz : (n.x > n.z ? at.zy : at.xy);
 	vec3 g = texture(grunge, w * 0.071).rgb;
@@ -42,5 +44,6 @@ void fragment() {
 	r = clamp(r + (g.b - 0.18) * 0.22, 0.05, 1.0);
 	ALBEDO = c; ROUGHNESS = r; METALLIC = m * (1.0 - d) * (1.0 - dirt * 0.5);
 	AO = a.r; AO_LIGHT_AFFECT = 0.3;
-	NORMAL_MAP = texture(nor, UV).rgb; NORMAL_MAP_DEPTH = normal_depth * (1.0 - 0.5 * d);
+	vec3 bump = texture(nor, uv).rgb;
+	NORMAL_MAP = turn ? vec3(bump.y, 1.0 - bump.x, bump.z) : bump; NORMAL_MAP_DEPTH = normal_depth * (1.0 - 0.5 * d);
 }

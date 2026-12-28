@@ -95,7 +95,25 @@ func _finish() -> void:
 		say("points " + JSON.stringify(Room.members))
 
 
+## --tell: where every button is, in pixels of the screen, for tests that press them like a person.
+var _told := ""
+func _tell() -> void:
+	var out := {}
+	var k := get_tree().root.get_screen_transform()
+	for b: BaseButton in get_tree().root.find_children("*", "BaseButton", true, false):
+		if b.is_visible_in_tree() and not b.disabled:
+			var name_ := str(b.get("text")) if b.get("text") else str(b.name)
+			var at: Vector2 = k * b.get_global_rect().get_center()
+			out[name_] = [int(at.x), int(at.y)]
+	var line := JSON.stringify({"screen": main.screen, "buttons": out})
+	if line != _told:
+		_told = line
+		say("tell " + line)
+
+
 func _each_second() -> void:
+	if Platform.arg("tell") != "":
+		_tell()
 	if Room.is_host() and Room.can_start() and Room.members.size() >= int(Platform.arg("players", "2")) and _rounds < int(Platform.arg("rounds", "1")) and _t > float(Platform.arg("start_after", "0")):
 		say("starts with %d" % Room.members.size())
 		Room.start()

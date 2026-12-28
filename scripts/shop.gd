@@ -87,7 +87,7 @@ func _street() -> void:
 	var m := StandardMaterial3D.new()
 	m.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	m.albedo_texture = load("res://assets/shop/both/street.jpg")
-	m.albedo_color = Color(3.2, 2.9, 2.5)
+	m.albedo_color = Color(1.75, 1.6, 1.42)
 	q.material_override = m
 	q.position = Vector3(-4, 17, 48)
 	q.rotation.y = PI
@@ -118,8 +118,8 @@ func _light() -> void:
 	sun = DirectionalLight3D.new()
 	sun.name = "sun"
 	sun.look_at_from_position(Vector3.ZERO, SUN)
-	sun.light_color = Color(1.0, 0.80, 0.56)
-	sun.light_energy = 9.0
+	sun.light_color = Color(1.0, 0.84, 0.64)
+	sun.light_energy = 7.5
 	sun.light_angular_distance = 0.35
 	sun.shadow_enabled = true
 	sun.directional_shadow_mode = DirectionalLight3D.SHADOW_ORTHOGONAL
@@ -135,7 +135,7 @@ func _light() -> void:
 	bulb = OmniLight3D.new()
 	bulb.name = "bulb"
 	bulb.position = Vector3(12.5, 19.4, -3)
-	bulb.light_color = Color(1.0, 0.70, 0.40)
+	bulb.light_color = Color(1.0, 0.76, 0.50)
 	bulb.light_energy = 9.0
 	bulb.omni_range = 34.0
 	bulb.omni_attenuation = 1.2

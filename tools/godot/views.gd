@@ -67,5 +67,7 @@ func _process(_d: float) -> void:
 	if frames >= (int(OS.get_environment("FRAMES")) if OS.has_environment("FRAMES") else (14 if shop.forward else 4)):
 		frames = 0
 		get_tree().root.get_texture().get_image().save_png("%s/%s.png" % [out, name_])
-		print("saved %s  triangles %d  draw calls %d  objects %d" % [name_, RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_PRIMITIVES_IN_FRAME), RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME), RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_OBJECTS_IN_FRAME)])
+		var view := get_tree().root.get_viewport_rid()
+		var count := func(pass_: int, what: int) -> int: return RenderingServer.viewport_get_render_info(view, pass_, what)
+		print("saved %-14s seen: %7d triangles %4d draw calls   shadows: %7d triangles %4d draw calls   memory: %d MB pictures" % [name_, count.call(0, 1), count.call(0, 2), count.call(1, 1), count.call(1, 2), RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TEXTURE_MEM_USED) / 1048576])
 	return

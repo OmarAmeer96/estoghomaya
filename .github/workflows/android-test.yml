@@ -1,0 +1,31 @@
+name: Android test
+# Opens the APK of a release in an Android emulator that can run ARM programs, and plays rounds with computer copies.
+on:
+  workflow_dispatch:
+    inputs:
+      release: { default: test }
+      modes: { default: "open hosts joins" }
+      image: { default: system-images;android-33;google_apis;x86_64 }
+      gpu: { default: swiftshader_indirect }
+      light: { default: "--tiny" }
+permissions: { contents: write }
+env: { IMAGE: "${{ inputs.image }}", GPU: "${{ inputs.gpu }}", LIGHT: "${{ inputs.light }}", GH_TOKEN: "${{ github.token }}" }
+jobs:
+  phone:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release download ${{ inputs.release }} -p estoghomaya.apk -D dl && .github/setup-godot.sh
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift
+          SM=$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager; yes | $SM --licenses > /dev/null || true
+          $SM "platform-tools" emulator "$IMAGE" > /dev/null
+      - uses: actions/cache@v4
+        with: { path: .godot/imported, key: "imported-${{ hashFiles('assets/**', 'i18n/*.csv') }}", restore-keys: imported- }
+      - run: for i in 1 2; do godot --headless --import > import.log 2>&1 || true; done; pip install -q pillow --break-system-packages
+      - run: .github/android-test.sh dl/estoghomaya.apk "${{ inputs.modes }}"
+      - if: always()
+        run: .github/keep.sh android

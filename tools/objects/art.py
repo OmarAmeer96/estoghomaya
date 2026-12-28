@@ -224,7 +224,7 @@ def robot(L):
     a = Art(*W("back"), RB["body"]); frame(a); rivets(a, -a.w / 2 + .07, .085, a.w / 2 - .07, .085, 9); a.oval(0, .42, .25, .25, RB["deep"]); a.oval(0, .42, .235, .235, RB["cream"])
     for i in range(3):      # which way to wind it
         t0 = math.radians(i * 120 - 80); pts = [(.18 * math.cos(t0 + j * .11), .42 + .18 * math.sin(t0 + j * .11)) for j in range(13)]; a.line(pts, RB["red"], .026); e = t0 + 13.4 * .11; a.poly([(.18 * math.cos(e + .16), .42 + .18 * math.sin(e + .16)), (.135 * math.cos(e - .12), .42 + .135 * math.sin(e - .12)), (.225 * math.cos(e - .12), .42 + .225 * math.sin(e - .12))], RB["red"])
-    a.text(0, .75, "دوّر المفتاح", "Lalezar", .11, RB["cream"], RB["ink"], .008); a.text(0, .87, "صُنع في مصر  ·  MADE IN EGYPT", "Oswald", .05, RB["ink"]); out["back"] = a.done()
+    a.text(0, .75, "دوّر المفتاح", "Lalezar", .11, RB["cream"], RB["ink"], .008); a.text(0, .865, "صُنع في مصر", "Lalezar", .055, RB["ink"]); a.text(0, .925, "MADE IN EGYPT", "Oswald", .04, RB["ink"]); out["back"] = a.done()
     a = Art(*W("right"), RB["body"]); frame(a)
     for i in range(6): a.rect(-.24, .18 + i * .062, .48, .030, RB["ink"], .014); a.rect(-.24, .186 + i * .062, .48, .010, RB["deep"], .005)
     a.oval(0, .72, .09, .09, RB["ink"]); a.oval(0, .72, .078, .078, RB["gold"]); a.text(0, .72, "٧", "Lalezar", .12, RB["ink"]); rivets(a, -.29, .085, .29, .085, 6); rivets(a, -.29, .90, .29, .90, 6); out["right"] = a.done()

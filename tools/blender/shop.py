@@ -84,7 +84,8 @@ def shutter():
             for dz, dy in prof: V.append((xx, -(z + dz), y + dy))
         m = len(prof)
         for i in range(m - 1): q = [i, m + i, m + i + 1, i + 1]; Fa.append(q); U += [(V[c][0] / k, V[c][2] / k * 1.0) for c in q]
-        part(obj("slat", V, Fa, U, ["shutter"], None, 60, [(0, .1, R.random(), 1)] * (4 * (m - 1))), "shutter")
+        Fa += [q[::-1] for q in Fa]; U += [u for i in range(0, len(U), 4) for u in U[i:i + 4][::-1]]           # metal has two sides
+        part(obj("slat", V, Fa, U, ["shutter"], None, 180, [(0, .1, R.random(), 1)] * (8 * (m - 1))), "shutter")
         step = w / cols
         for c in range(cols + 1): part(at(box("link", .32, .05, pitch - .66, None, .01, 1, "shutter", uv_scale=UNITS["shutter"], seed=n * 20 + c), x0 + c * step, y + .68, z + .01), "shutter")
         y += pitch; n += 1
@@ -101,7 +102,7 @@ def fill_shelf(put, ln, y, tall, level, goods=True):
     u = -ln / 2 + .25; pattern = R.choice([[LARGE], [MEDIUM, MEDIUM], [MEDIUM, SMALL, SMALL]] if level == 0 else [[SMALL] * 4, [MEDIUM, SMALL, SMALL], [SMALL, MEDIUM, SMALL], [MEDIUM, MEDIUM]]); free = ln - .5 - sum(NEED[p] for p in pattern); gaps = [R.random() for _ in range(len(pattern) + 1)]; k = max(0, free) / sum(gaps)
     for i, p in enumerate(pattern):
         u += gaps[i] * k + NEED[p] / 2; x, z, yaw = put(u, 2.75 if p != LARGE else 2.2); spot(x, y, z, yaw + R.uniform(-.25, .25), p, tall); u += NEED[p] / 2
-    if goods and pattern != [LARGE] and R.random() < .97: row_of_goods(put, ln, y, tall)
+    if goods: row_of_goods(put, ln, y, tall, .85 if pattern != [LARGE] else .62)
 def shelving(place, ln, bays, depth=4., name="shelves", levels=LEVELS, top=TOP, ends=(True, True), skip=()):
     """Tall timber shelves along a wall: open at the sides, so one can walk from bay to bay. place(along, out) -> x, z, yaw"""
     _, _, yaw = place(0, 0); post = .46; sideways = abs(math.sin(yaw)) > .5
@@ -160,12 +161,12 @@ ROW = [0]
 def row_of_goods(put, ln, y, tall, out=.85):
     u = -ln / 2 + R.uniform(.1, .5); hi = 0
     while u < ln / 2 - 1.2:
-        n = R.choice(list(GOODS)); c = R.randint(2, 5); w = WIDE[n]; stack = 1 + (HIGH[n] * 2 < tall - .3 and R.random() < .7 and n not in ("oil", "pasta", "sugar"))
+        n = R.choice(list(GOODS)); c = R.randint(3, 6); w = WIDE[n]; stack = 1 if n in ("oil", "pasta") else max(1, min(2 if n == "sugar" else 3, int((tall - .35) / HIGH[n])) - (R.random() < .35))
         for i in range(c):
             if u + w > ln / 2: break
-            for s in range(stack if R.random() < .85 else 1): x, z, yaw = put(u + w / 2, out + R.uniform(-.07, .07)); part(at(GOODS[n](), x, y + s * HIGH[n] * .985, z, yaw + R.uniform(-.09, .09)), "goods_%02d" % ROW[0]); hi = max(hi, (s + 1) * HIGH[n])
+            for s in range(stack if R.random() < .85 else max(1, stack - 1)): x, z, yaw = put(u + w / 2, out + R.uniform(-.07, .07)); part(at(GOODS[n](), x, y + s * HIGH[n] * .985, z, yaw + R.uniform(-.09, .09)), "goods_%02d" % (ROW[0] // (1 if Q == "pc" else 4))); hi = max(hi, (s + 1) * HIGH[n])
             u += w * R.uniform(1., 1.07)
-        u += R.uniform(.08, .5)
+        u += R.uniform(.05, .28)
     ROW[0] += 1
     if hi: x, z, yaw = put(0, .8); sideways = abs(math.sin(yaw)) > .5; solid(x, y + hi / 2, z, *((1.2, hi, ln) if sideways else (ln, hi, 1.2)), kind="cardboard")
 
@@ -238,7 +239,7 @@ def open_sack(x, z, r, h, colour, bean):
         for i in range(n + 1): a = i % n / n * math.tau; w = 1 + .05 * noise.noise(Vector((math.cos(a) * 2 + sd, math.sin(a) * 2, y * .9))) + .025 * math.sin(a * 9 + sd) * (y / h); V.append((q * w * math.cos(a), q * w * math.sin(a), y + .06 * noise.noise(Vector((a * 2, sd, y))) * (y > 0)))
     for j in range(len(prof) - 1):
         for i in range(n): t = [(j, i), (j, i + 1), (j + 1, i + 1), (j + 1, i)]; Fa.append([a * (n + 1) + b for a, b in t]); U += [(b / n * r * math.tau / 2.74, a * h / 8 / 2.74) for a, b in t]
-    o = obj("sack", V, Fa, U, ["hessian_380"], None, 180); weld(o); shade(o, 80); part(at(o, x, 0, z), "furniture"); V, Fa, C, U = [], [], [], []; N = 2600 if Q == "pc" else 420; big = bean if Q == "pc" else bean * 2.3; rr = random.Random(int(sd * 9))
+    o = obj("sack", V, Fa, U, ["hessian_380"], None, 180); weld(o); shade(o, 80); part(at(o, x, 0, z), "furniture"); V, Fa, C, U = [], [], [], []; N = 2600 if Q == "pc" else 760; big = bean if Q == "pc" else bean * 1.75; rr = random.Random(int(sd * 9))
     top = lambda q: h * .90 + .24 * r * (1 - (q / r) ** 2) + .02
     m = 24; V += [(0, 0, top(0) - big * .4)] + [(r * .94 * math.cos(i / m * math.tau), r * .94 * math.sin(i / m * math.tau), h * .90 - big * .4) for i in range(m)]
     for i in range(m): Fa.append([0, 1 + i, 1 + (i + 1) % m]); C += [(*[c * .5 for c in colour], 1)] * 3; U += [(0, 0)] * 3
@@ -247,7 +248,7 @@ def open_sack(x, z, r, h, colour, bean):
         q = r * .91 * math.sqrt((i + .5) / N); a = i * 2.39996; rot = Matrix.Rotation(rr.random() * 6, 3, Vector((rr.random() - .5, rr.random() - .5, rr.random()))); b = len(V); s = big * rr.uniform(.8, 1.2); c = [min(1, v * rr.uniform(.72, 1.22)) for v in colour]
         V += [rot @ Vector((v.x * s, v.y * s * .72, v.z * s * .55)) + Vector((q * math.cos(a), q * math.sin(a), top(q) + rr.uniform(-.02, .03))) for v in ico]
         for f in fc[:4] + (fc[4:] if Q == "pc" else []): Fa.append([b + g for g in f]); C += [(*c, 1)] * 3; U += [(0, 0)] * 3
-    part(at(obj("beans", V, Fa, U, ["beans"], None, 180, C), x, 0, z), "beans_%d" % int(abs(x))); solid(x, h / 2, z, r * 1.8, h, r * 1.8, kind="sack")
+    bo = obj("beans", V, Fa, U, ["beans"], None, 180, C); weld(bo, 1e-4); shade(bo, 180); part(at(bo, x, 0, z), "beans_%d" % int(abs(x))); solid(x, h / 2, z, r * 1.8, h, r * 1.8, kind="sack")
 def lamp_and_fan():
     cord = [(12.5, 3, 28), (12.52, 3.02, 25), (12.5, 3, 21.2)]; part(tube("cord", cord, .045, 6 if Q == "pc" else 4, "rubber"), "lamp"); n = 28 if Q == "pc" else 12; st = {"strip": [0, 0, 2048, 300]}
     part(at(lathe("shade", [("strip", [(.16, 1.45), (.2, 1.42), (.25, 1.1), (1.25, .55), (1.3, .5), (1.24, .52), (.24, 1.02), (0, 1.05)])], st, n, "green_enamel", smooth=50), 12.5, 19.75, -3), "lamp"); b = load("lightbulb_01", "2k"); ground(b); move(b, s=1.5, rx=math.pi); ground(b); part(at(b, 12.5, 19.1, -3), "lamp")

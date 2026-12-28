@@ -1,0 +1,25 @@
+name: Windows test
+# Opens the zip of a release on a real Windows machine. A Windows minute counts as two of the free ones.
+on:
+  workflow_dispatch:
+    inputs:
+      release: { default: test }
+      parts: { default: "open rounds" }
+permissions: { contents: write }
+jobs:
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 30
+    defaults: { run: { shell: bash } }
+    env: { GH_TOKEN: "${{ github.token }}", PYTHONIOENCODING: utf-8, PYTHONUTF8: 1 }
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release download ${{ inputs.release }} -p estoghomaya-windows.zip -D dl && pip install -q pillow
+      - run: |
+          mkdir -p out; BAD=0
+          for p in ${{ inputs.parts }}; do
+            python -u tests/windows_test.py $p > out/$p.txt 2>&1 < /dev/null || BAD=1; cat out/$p.txt
+            echo "::notice title=$p::$(cut -c1-230 out/$p.txt | head -c 3500 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
+          done; exit $BAD
+      - if: always()
+        run: rm -rf out/unzipped && .github/keep.sh windows
