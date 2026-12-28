@@ -1,0 +1,1545 @@
+[
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "alarm_clock_01",
+  "page": "https://polyhaven.com/a/alarm_clock_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/alarm_clock_01/alarm_clock_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/alarm_clock_01/alarm_clock_01_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/alarm_clock_01/alarm_clock_01_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/alarm_clock_01/alarm_clock_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/alarm_clock_01/alarm_clock_01_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/alarm_clock_01/alarm_clock_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/alarm_clock_01/alarm_clock_01_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/alarm_clock_01/alarm_clock_01_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/alarm_clock_01/alarm_clock_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/alarm_clock_01/alarm_clock_01.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "boombox",
+  "page": "https://polyhaven.com/a/boombox",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/boombox/boombox_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boombox/boombox_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boombox/boombox_speakers_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boombox/boombox_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/boombox/boombox.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boombox/boombox_speakers_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/boombox/boombox_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/boombox/boombox_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/boombox/boombox_speakers_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/boombox/boombox_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/boombox/boombox.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/boombox/boombox_speakers_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/boombox/boombox_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/boombox/boombox_diff_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "vintage_electric_kettle",
+  "page": "https://polyhaven.com/a/vintage_electric_kettle",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_electric_kettle/vintage_electric_kettle_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/vintage_electric_kettle/vintage_electric_kettle.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/vintage_electric_kettle/vintage_electric_kettle_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_electric_kettle/vintage_electric_kettle_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_electric_kettle/vintage_electric_kettle_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_electric_kettle/vintage_electric_kettle_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/vintage_electric_kettle/vintage_electric_kettle.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "Lantern_01",
+  "page": "https://polyhaven.com/a/Lantern_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Lantern_01/Lantern_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Lantern_01/Lantern_01_brass_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Lantern_01/Lantern_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Lantern_01/Lantern_01_brass_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Lantern_01/Lantern_01_brass_diff_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/Lantern_01/Lantern_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Lantern_01/Lantern_01_brass_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Lantern_01/Lantern_01_brass_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/Lantern_01/Lantern_01_brass_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Lantern_01/Lantern_01.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "pot_enamel_01",
+  "page": "https://polyhaven.com/a/pot_enamel_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/pot_enamel_01/pot_enamel_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pot_enamel_01/pot_enamel_01.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/pot_enamel_01/pot_enamel_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/pot_enamel_01/pot_enamel_01_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/pot_enamel_01/pot_enamel_01_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/pot_enamel_01/pot_enamel_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pot_enamel_01/pot_enamel_01.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "brass_pot_01",
+  "page": "https://polyhaven.com/a/brass_pot_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/brass_pot_01/brass_pot_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_pot_01/brass_pot_01_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/brass_pot_01/brass_pot_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_pot_01/brass_pot_01_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_pot_01/brass_pot_01_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/brass_pot_01/brass_pot_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/brass_pot_01/brass_pot_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/brass_pot_01/brass_pot_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/brass_pot_01/brass_pot_01_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/brass_pot_01/brass_pot_01_diff_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "oil_tin",
+  "page": "https://polyhaven.com/a/oil_tin",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/oil_tin/oil_tin_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/oil_tin/oil_tin_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/oil_tin/oil_tin_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/oil_tin/oil_tin_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/oil_tin/oil_tin.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/oil_tin/oil_tin_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/oil_tin/oil_tin_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/oil_tin/oil_tin_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/oil_tin/oil_tin_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/oil_tin/oil_tin.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "cardboard_box_01",
+  "page": "https://polyhaven.com/a/cardboard_box_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cardboard_box_01/cardboard_box_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cardboard_box_01/cardboard_box_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_nor_gl_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/cardboard_box_01/cardboard_box_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cardboard_box_01/cardboard_box_01.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "wooden_stool_01",
+  "page": "https://polyhaven.com/a/wooden_stool_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_stool_01/wooden_stool_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_stool_01/wooden_stool_01_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_stool_01/wooden_stool_01_rough_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_stool_01/wooden_stool_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_stool_01/wooden_stool_01_nor_gl_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_stool_01/wooden_stool_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_stool_01/wooden_stool_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_stool_01/wooden_stool_01_rough_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_stool_01/wooden_stool_01_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_stool_01/wooden_stool_01_nor_gl_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "plastic_crate_03",
+  "page": "https://polyhaven.com/a/plastic_crate_03",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/plastic_crate_03/plastic_crate_03_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_03/plastic_crate_03_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_03/plastic_crate_03_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_03/plastic_crate_03_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/plastic_crate_03/plastic_crate_03.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/plastic_crate_03/plastic_crate_03_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/plastic_crate_03/plastic_crate_03_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/plastic_crate_03/plastic_crate_03_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/plastic_crate_03/plastic_crate_03_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/plastic_crate_03/plastic_crate_03.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "plastic_crate_02",
+  "page": "https://polyhaven.com/a/plastic_crate_02",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/plastic_crate_02/plastic_crate_02_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_02/plastic_crate_02_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_02/plastic_crate_02_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_crate_02/plastic_crate_02_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/plastic_crate_02/plastic_crate_02.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/plastic_crate_02/plastic_crate_02_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/plastic_crate_02/plastic_crate_02_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/plastic_crate_02/plastic_crate_02_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/plastic_crate_02/plastic_crate_02_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/plastic_crate_02/plastic_crate_02.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "cement_bag",
+  "page": "https://polyhaven.com/a/cement_bag",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cement_bag/cement_bag_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cement_bag/cement_bag_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cement_bag/cement_bag_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cement_bag/cement_bag_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cement_bag/cement_bag.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/cement_bag/cement_bag_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cement_bag/cement_bag_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cement_bag/cement_bag_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cement_bag/cement_bag_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cement_bag/cement_bag.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "can_rusted",
+  "page": "https://polyhaven.com/a/can_rusted",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/can_rusted/can_rusted_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/can_rusted/can_rusted_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/can_rusted/can_rusted_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/can_rusted/can_rusted.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/can_rusted/can_rusted_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/can_rusted/can_rusted_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/can_rusted/can_rusted_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/can_rusted/can_rusted.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/can_rusted/can_rusted_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/can_rusted/can_rusted_diff_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "wooden_ladder",
+  "page": "https://polyhaven.com/a/wooden_ladder",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_ladder/wooden_ladder_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_ladder/wooden_ladder_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_ladder/wooden_ladder_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_ladder/wooden_ladder_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_ladder/wooden_ladder.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_ladder/wooden_ladder_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_ladder/wooden_ladder_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_ladder/wooden_ladder_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_ladder/wooden_ladder_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_ladder/wooden_ladder.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "worn_metal_rack",
+  "page": "https://polyhaven.com/a/worn_metal_rack",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/worn_metal_rack/worn_metal_rack_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/worn_metal_rack/worn_metal_rack_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/worn_metal_rack/worn_metal_rack_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/worn_metal_rack/worn_metal_rack_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/worn_metal_rack/worn_metal_rack.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/worn_metal_rack/worn_metal_rack_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/worn_metal_rack/worn_metal_rack_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/worn_metal_rack/worn_metal_rack_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/worn_metal_rack/worn_metal_rack_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/worn_metal_rack/worn_metal_rack.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "CashRegister_01",
+  "page": "https://polyhaven.com/a/CashRegister_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/CashRegister_01/CashRegister_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CashRegister_01/CashRegister_01_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CashRegister_01/CashRegister_01_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CashRegister_01/CashRegister_01_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CashRegister_01/CashRegister_01_glass_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/CashRegister_01/CashRegister_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CashRegister_01/CashRegister_01_glass_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/CashRegister_01/CashRegister_01_glass_diff_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/CashRegister_01/CashRegister_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/CashRegister_01/CashRegister_01_glass_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/CashRegister_01/CashRegister_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/CashRegister_01/CashRegister_01_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/CashRegister_01/CashRegister_01_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/CashRegister_01/CashRegister_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/CashRegister_01/CashRegister_01_glass_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/CashRegister_01/CashRegister_01_glass_diff_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "power_box_01",
+  "page": "https://polyhaven.com/a/power_box_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/power_box_01/power_box_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/power_box_01/power_box_01_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/power_box_01/power_box_01_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/power_box_01/power_box_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/power_box_01/power_box_01_diff_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/power_box_01/power_box_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/power_box_01/power_box_01_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/power_box_01/power_box_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/power_box_01/power_box_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/power_box_01/power_box_01_diff_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "wicker_basket_01",
+  "page": "https://polyhaven.com/a/wicker_basket_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wicker_basket_01/wicker_basket_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_01/wicker_basket_01_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_01/wicker_basket_01_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_01/wicker_basket_01_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wicker_basket_01/wicker_basket_01.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wicker_basket_01/wicker_basket_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_01/wicker_basket_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wicker_basket_01/wicker_basket_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_01/wicker_basket_01_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_01/wicker_basket_01_diff_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "wicker_basket_02",
+  "page": "https://polyhaven.com/a/wicker_basket_02",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wicker_basket_02/wicker_basket_02_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wicker_basket_02/wicker_basket_02.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wicker_basket_02/wicker_basket_02_diff_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wicker_basket_02/wicker_basket_02_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_02/wicker_basket_02_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_02/wicker_basket_02_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wicker_basket_02/wicker_basket_02.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_02/wicker_basket_02_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "wooden_broom",
+  "page": "https://polyhaven.com/a/wooden_broom",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_broom/wooden_broom_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_bristles_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_broom/wooden_broom.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_broom/wooden_broom_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_broom/wooden_broom_bristles_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_broom/wooden_broom_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_broom/wooden_broom_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_broom/wooden_broom_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_broom/wooden_broom.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "wooden_crate_01",
+  "page": "https://polyhaven.com/a/wooden_crate_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_01/wooden_crate_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_crate_01/wooden_crate_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_01/wooden_crate_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_01/wooden_crate_01_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_01/wooden_crate_01_diff_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "wooden_crate_02",
+  "page": "https://polyhaven.com/a/wooden_crate_02",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_02/wooden_crate_02_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_02/wooden_crate_02_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_02/wooden_crate_02_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_02/wooden_crate_02.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_02/wooden_crate_02_nor_gl_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_crate_02/wooden_crate_02_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_02/wooden_crate_02_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_02/wooden_crate_02_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_crate_02/wooden_crate_02_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_02/wooden_crate_02.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "metal_jug",
+  "page": "https://polyhaven.com/a/metal_jug",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_jug/metal_jug_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_jug/metal_jug_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_jug/metal_jug_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_jug/metal_jug_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/metal_jug/metal_jug.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/metal_jug/metal_jug_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_jug/metal_jug_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_jug/metal_jug_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/metal_jug/metal_jug.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_jug/metal_jug_diff_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "vintage_wooden_drawer_01",
+  "page": "https://polyhaven.com/a/vintage_wooden_drawer_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/vintage_wooden_drawer_01/vintage_wooden_drawer_01.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/vintage_wooden_drawer_01/vintage_wooden_drawer_01.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "painted_wooden_cabinet",
+  "page": "https://polyhaven.com/a/painted_wooden_cabinet",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_cabinet/painted_wooden_cabinet_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_cabinet/painted_wooden_cabinet_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_cabinet/painted_wooden_cabinet_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_cabinet/painted_wooden_cabinet_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_cabinet/painted_wooden_cabinet.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/painted_wooden_cabinet/painted_wooden_cabinet_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_cabinet/painted_wooden_cabinet_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_cabinet/painted_wooden_cabinet_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_cabinet/painted_wooden_cabinet.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_cabinet/painted_wooden_cabinet_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "lightbulb_01",
+  "page": "https://polyhaven.com/a/lightbulb_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/lightbulb_01/lightbulb_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lightbulb_01/lightbulb_01_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/lightbulb_01/lightbulb_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lightbulb_01/lightbulb_01_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lightbulb_01/lightbulb_01_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/lightbulb_01/lightbulb_01_emissive_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/lightbulb_01/lightbulb_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/lightbulb_01/lightbulb_01_emissive_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/lightbulb_01/lightbulb_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/lightbulb_01/lightbulb_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/lightbulb_01/lightbulb_01_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/lightbulb_01/lightbulb_01_nor_gl_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "russian_food_cans_01",
+  "page": "https://polyhaven.com/a/russian_food_cans_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/russian_food_cans_01/russian_food_cans_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/russian_food_cans_01/russian_food_cans_01_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/russian_food_cans_01/russian_food_cans_01_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/russian_food_cans_01/russian_food_cans_01_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/russian_food_cans_01/russian_food_cans_01.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/russian_food_cans_01/russian_food_cans_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/russian_food_cans_01/russian_food_cans_01_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/russian_food_cans_01/russian_food_cans_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/russian_food_cans_01/russian_food_cans_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/russian_food_cans_01/russian_food_cans_01_nor_gl_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "cleaner_tin_01",
+  "page": "https://polyhaven.com/a/cleaner_tin_01",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cleaner_tin_01/cleaner_tin_01_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cleaner_tin_01/cleaner_tin_01_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cleaner_tin_01/cleaner_tin_01_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cleaner_tin_01/cleaner_tin_01.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cleaner_tin_01/cleaner_tin_01_diff_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/cleaner_tin_01/cleaner_tin_01_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cleaner_tin_01/cleaner_tin_01_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cleaner_tin_01/cleaner_tin_01_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cleaner_tin_01/cleaner_tin_01_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cleaner_tin_01/cleaner_tin_01.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "wooden_bucket_02",
+  "page": "https://polyhaven.com/a/wooden_bucket_02",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bucket_02/wooden_bucket_02_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_02/wooden_bucket_02_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_02/wooden_bucket_02_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_bucket_02/wooden_bucket_02.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bucket_02/wooden_bucket_02_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wooden_bucket_02/wooden_bucket_02_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_bucket_02/wooden_bucket_02_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_bucket_02/wooden_bucket_02_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_bucket_02/wooden_bucket_02.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wooden_bucket_02/wooden_bucket_02_nor_gl_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "hand_truck",
+  "page": "https://polyhaven.com/a/hand_truck",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/hand_truck/hand_truck_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hand_truck/hand_truck_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hand_truck/hand_truck_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hand_truck/hand_truck_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/hand_truck/hand_truck.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/hand_truck/hand_truck_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/hand_truck/hand_truck_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/hand_truck/hand_truck_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/hand_truck/hand_truck_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/hand_truck/hand_truck.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "modular_electric_cables",
+  "page": "https://polyhaven.com/a/modular_electric_cables",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_electric_cables/modular_electric_cables_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electric_cables/modular_electric_cables_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electric_cables/modular_electric_cables_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electric_cables/modular_electric_cables_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electric_cables/modular_electric_cables_boxes_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electric_cables/modular_electric_cables_boxes_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electric_cables/modular_electric_cables_boxes_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/modular_electric_cables/modular_electric_cables.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/modular_electric_cables/modular_electric_cables_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_electric_cables/modular_electric_cables_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_electric_cables/modular_electric_cables_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_electric_cables/modular_electric_cables_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_electric_cables/modular_electric_cables_boxes_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_electric_cables/modular_electric_cables_boxes_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_electric_cables/modular_electric_cables_boxes_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/modular_electric_cables/modular_electric_cables.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "painted_wooden_stool",
+  "page": "https://polyhaven.com/a/painted_wooden_stool",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_stool/painted_wooden_stool_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_stool/painted_wooden_stool_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_stool/painted_wooden_stool_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_stool/painted_wooden_stool_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_stool/painted_wooden_stool.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/painted_wooden_stool/painted_wooden_stool_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_stool/painted_wooden_stool_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_stool/painted_wooden_stool_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/painted_wooden_stool/painted_wooden_stool_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_stool/painted_wooden_stool.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "brass_vase_03",
+  "page": "https://polyhaven.com/a/brass_vase_03",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/brass_vase_03/brass_vase_03_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_vase_03/brass_vase_03_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_vase_03/brass_vase_03_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/brass_vase_03/brass_vase_03.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_vase_03/brass_vase_03_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/brass_vase_03/brass_vase_03_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/brass_vase_03/brass_vase_03_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/brass_vase_03/brass_vase_03.bin",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/brass_vase_03/brass_vase_03_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/brass_vase_03/brass_vase_03_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "model",
+  "name": "dustpan",
+  "page": "https://polyhaven.com/a/dustpan",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dustpan/dustpan_1k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dustpan/dustpan_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dustpan/dustpan_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dustpan/dustpan_arm_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/dustpan/dustpan.bin"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/dustpan/dustpan_2k.gltf",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dustpan/dustpan_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dustpan/dustpan_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/dustpan/dustpan_arm_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/dustpan/dustpan.bin"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "white_plaster_02",
+  "page": "https://polyhaven.com/a/white_plaster_02",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_plaster_02/white_plaster_02_arm_2k.jpg"
+   ],
+   "4k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/white_plaster_02/white_plaster_02_diff_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/white_plaster_02/white_plaster_02_nor_gl_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/white_plaster_02/white_plaster_02_arm_4k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "yellow_plaster",
+  "page": "https://polyhaven.com/a/yellow_plaster",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/yellow_plaster/yellow_plaster_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/yellow_plaster/yellow_plaster_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/yellow_plaster/yellow_plaster_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_plaster/yellow_plaster_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_plaster/yellow_plaster_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_plaster/yellow_plaster_arm_2k.jpg"
+   ],
+   "4k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/yellow_plaster/yellow_plaster_diff_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/yellow_plaster/yellow_plaster_nor_gl_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/yellow_plaster/yellow_plaster_arm_4k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "blue_plaster_weathered",
+  "page": "https://polyhaven.com/a/blue_plaster_weathered",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_plaster_weathered/blue_plaster_weathered_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_plaster_weathered/blue_plaster_weathered_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_plaster_weathered/blue_plaster_weathered_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_plaster_weathered/blue_plaster_weathered_arm_2k.jpg"
+   ],
+   "4k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/blue_plaster_weathered/blue_plaster_weathered_diff_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/blue_plaster_weathered/blue_plaster_weathered_nor_gl_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/blue_plaster_weathered/blue_plaster_weathered_arm_4k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "plaster_grey_04",
+  "page": "https://polyhaven.com/a/plaster_grey_04",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_grey_04/plaster_grey_04_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_grey_04/plaster_grey_04_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_grey_04/plaster_grey_04_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plaster_grey_04/plaster_grey_04_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plaster_grey_04/plaster_grey_04_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plaster_grey_04/plaster_grey_04_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "floor_tiles_06",
+  "page": "https://polyhaven.com/a/floor_tiles_06",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_tiles_06/floor_tiles_06_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_tiles_06/floor_tiles_06_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_tiles_06/floor_tiles_06_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_tiles_06/floor_tiles_06_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_tiles_06/floor_tiles_06_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_tiles_06/floor_tiles_06_arm_2k.jpg"
+   ],
+   "4k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/floor_tiles_06/floor_tiles_06_diff_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/floor_tiles_06/floor_tiles_06_nor_gl_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/floor_tiles_06/floor_tiles_06_arm_4k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "scuffed_cement",
+  "page": "https://polyhaven.com/a/scuffed_cement",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/scuffed_cement/scuffed_cement_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/scuffed_cement/scuffed_cement_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/scuffed_cement/scuffed_cement_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/scuffed_cement/scuffed_cement_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/scuffed_cement/scuffed_cement_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/scuffed_cement/scuffed_cement_arm_2k.jpg"
+   ],
+   "4k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/scuffed_cement/scuffed_cement_diff_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/scuffed_cement/scuffed_cement_nor_gl_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/scuffed_cement/scuffed_cement_arm_4k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "wood_table_worn",
+  "page": "https://polyhaven.com/a/wood_table_worn",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_worn/wood_table_worn_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_worn/wood_table_worn_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_worn/wood_table_worn_arm_2k.jpg"
+   ],
+   "4k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table_worn/wood_table_worn_diff_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table_worn/wood_table_worn_nor_gl_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_table_worn/wood_table_worn_arm_4k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "wood_table_001",
+  "page": "https://polyhaven.com/a/wood_table_001",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_001/wood_table_001_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_001/wood_table_001_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_001/wood_table_001_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "stained_pine",
+  "page": "https://polyhaven.com/a/stained_pine",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stained_pine/stained_pine_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stained_pine/stained_pine_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stained_pine/stained_pine_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stained_pine/stained_pine_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stained_pine/stained_pine_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stained_pine/stained_pine_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "wood_cabinet_worn_long",
+  "page": "https://polyhaven.com/a/wood_cabinet_worn_long",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_cabinet_worn_long/wood_cabinet_worn_long_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_cabinet_worn_long/wood_cabinet_worn_long_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_cabinet_worn_long/wood_cabinet_worn_long_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_cabinet_worn_long/wood_cabinet_worn_long_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_cabinet_worn_long/wood_cabinet_worn_long_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_cabinet_worn_long/wood_cabinet_worn_long_arm_2k.jpg"
+   ],
+   "4k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_cabinet_worn_long/wood_cabinet_worn_long_diff_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_cabinet_worn_long/wood_cabinet_worn_long_nor_gl_4k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/wood_cabinet_worn_long/wood_cabinet_worn_long_arm_4k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "fine_grained_wood",
+  "page": "https://polyhaven.com/a/fine_grained_wood",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_col_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fine_grained_wood/fine_grained_wood_col_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fine_grained_wood/fine_grained_wood_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fine_grained_wood/fine_grained_wood_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "plywood",
+  "page": "https://polyhaven.com/a/plywood",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plywood/plywood_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plywood/plywood_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plywood/plywood_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "weathered_brown_planks",
+  "page": "https://polyhaven.com/a/weathered_brown_planks",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "painted_metal_shutter",
+  "page": "https://polyhaven.com/a/painted_metal_shutter",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_metal_shutter/painted_metal_shutter_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_metal_shutter/painted_metal_shutter_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_metal_shutter/painted_metal_shutter_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_metal_shutter/painted_metal_shutter_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_metal_shutter/painted_metal_shutter_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_metal_shutter/painted_metal_shutter_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "rusty_metal_02",
+  "page": "https://polyhaven.com/a/rusty_metal_02",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_02/rusty_metal_02_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "rusty_metal_04",
+  "page": "https://polyhaven.com/a/rusty_metal_04",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_04/rusty_metal_04_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_04/rusty_metal_04_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_04/rusty_metal_04_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_04/rusty_metal_04_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_04/rusty_metal_04_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "green_metal_rust",
+  "page": "https://polyhaven.com/a/green_metal_rust",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/green_metal_rust/green_metal_rust_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "blue_metal_plate",
+  "page": "https://polyhaven.com/a/blue_metal_plate",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_metal_plate/blue_metal_plate_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_metal_plate/blue_metal_plate_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_metal_plate/blue_metal_plate_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_metal_plate/blue_metal_plate_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_metal_plate/blue_metal_plate_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_metal_plate/blue_metal_plate_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "metal_plate_02",
+  "page": "https://polyhaven.com/a/metal_plate_02",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metal_plate_02/metal_plate_02_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "hessian_380",
+  "page": "https://polyhaven.com/a/hessian_380",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hessian_380/hessian_380_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hessian_380/hessian_380_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hessian_380/hessian_380_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_380/hessian_380_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_380/hessian_380_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_380/hessian_380_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "rough_linen",
+  "page": "https://polyhaven.com/a/rough_linen",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "Poly Haven",
+  "kind": "texture",
+  "name": "distressed_painted_planks",
+  "page": "https://polyhaven.com/a/distressed_painted_planks",
+  "licence": "CC0",
+  "sizes": {
+   "1k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/distressed_painted_planks/distressed_painted_planks_diff_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/distressed_painted_planks/distressed_painted_planks_nor_gl_1k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/distressed_painted_planks/distressed_painted_planks_arm_1k.jpg"
+   ],
+   "2k": [
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/distressed_painted_planks/distressed_painted_planks_diff_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/distressed_painted_planks/distressed_painted_planks_nor_gl_2k.jpg",
+    "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/distressed_painted_planks/distressed_painted_planks_arm_2k.jpg"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Tiles040",
+  "page": "https://ambientcg.com/a/Tiles040",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Tiles040_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Tiles043",
+  "page": "https://ambientcg.com/a/Tiles043",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Tiles043_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Tiles110",
+  "page": "https://ambientcg.com/a/Tiles110",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Tiles110_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Terrazzo005",
+  "page": "https://ambientcg.com/a/Terrazzo005",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Terrazzo005_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Cardboard003",
+  "page": "https://ambientcg.com/a/Cardboard003",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Cardboard003_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Cardboard004",
+  "page": "https://ambientcg.com/a/Cardboard004",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Cardboard004_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Paper003",
+  "page": "https://ambientcg.com/a/Paper003",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Paper003_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Paper005",
+  "page": "https://ambientcg.com/a/Paper005",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Paper005_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Metal003",
+  "page": "https://ambientcg.com/a/Metal003",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Metal003_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Metal007",
+  "page": "https://ambientcg.com/a/Metal007",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Metal007_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Metal008",
+  "page": "https://ambientcg.com/a/Metal008",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Metal008_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Metal009",
+  "page": "https://ambientcg.com/a/Metal009",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Metal009_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Metal021",
+  "page": "https://ambientcg.com/a/Metal021",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Metal021_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Metal048B",
+  "page": "https://ambientcg.com/a/Metal048B",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Metal048B_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Foil001",
+  "page": "https://ambientcg.com/a/Foil001",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Foil001_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "PaintedMetal004",
+  "page": "https://ambientcg.com/a/PaintedMetal004",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=PaintedMetal004_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "PaintedMetal006",
+  "page": "https://ambientcg.com/a/PaintedMetal006",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=PaintedMetal006_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "PaintedMetal012",
+  "page": "https://ambientcg.com/a/PaintedMetal012",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=PaintedMetal012_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "PaintedMetal013",
+  "page": "https://ambientcg.com/a/PaintedMetal013",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=PaintedMetal013_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Fingerprints002",
+  "page": "https://ambientcg.com/a/Fingerprints002",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Fingerprints002_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "Fingerprints004",
+  "page": "https://ambientcg.com/a/Fingerprints004",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=Fingerprints004_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "SurfaceImperfections014",
+  "page": "https://ambientcg.com/a/SurfaceImperfections014",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=SurfaceImperfections014_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "SurfaceImperfections015",
+  "page": "https://ambientcg.com/a/SurfaceImperfections015",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=SurfaceImperfections015_2K-JPG.zip"
+   ]
+  }
+ },
+ {
+  "source": "ambientCG",
+  "kind": "texture",
+  "name": "SurfaceImperfections016",
+  "page": "https://ambientcg.com/a/SurfaceImperfections016",
+  "licence": "CC0",
+  "sizes": {
+   "2k": [
+    "https://ambientcg.com/get?file=SurfaceImperfections016_2K-JPG.zip"
+   ]
+  }
+ }
+]

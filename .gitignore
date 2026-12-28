@@ -1,0 +1,8 @@
+.godot/
+build/
+raw/
+out/
+*.tmp
+__pycache__/
+.import_cache/
+*.blend1
