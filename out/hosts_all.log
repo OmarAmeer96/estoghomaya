@@ -1,0 +1,55 @@
+12-28 21:19:59.930     0     0 I apexd   : Found "/apex/com.android.art@1" backed by file /system/apex/com.android.art.debug.apex
+12-28 21:20:00.590   516   547 I ActivityManager: Force stopping com.omar.estoghomaya appid=10167 user=0: from pid 6383
+12-28 21:20:01.079   516  2270 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:01.148   739  1472 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:01.248   516  2277 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} from uid 0
+12-28 21:20:01.293   516   560 I ActivityManager: Start proc 6414:com.omar.estoghomaya/u0a167 for pre-top-activity {com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:20:01.529   436   436 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-28 21:20:01.942  6414  6414 D GodotActivity: Launch intent Intent { flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher } with parameters []
+12-28 21:20:02.089  6414  6414 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-28 21:20:02.198  6414  6414 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:02.206  6414  6414 D vulkan  : searching for layers in '/data/app/~~9FfmHouy-EAuUEV-eYH2EA==/com.omar.estoghomaya-B8_gWKqS_qCIbElgDBX5mw==/lib/x86_64'
+12-28 21:20:02.206  6414  6414 D vulkan  : searching for layers in '/data/app/~~9FfmHouy-EAuUEV-eYH2EA==/com.omar.estoghomaya-B8_gWKqS_qCIbElgDBX5mw==/base.apk!/lib/x86_64'
+12-28 21:20:02.242  6414  6414 D Godot   : renderingDevice: vulkan (ProjectSettings)
+12-28 21:20:02.517  6414  6437 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:02.789  6414  6437 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:03.057  6414  6450 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:20:03.074  6414  6450 I chatty  : uid=10167(com.omar.estoghomaya) VkThread identical 8 lines
+12-28 21:20:03.074  6414  6450 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:20:03.111  6414  6450 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:20:03.112  6414  6450 I godot   : Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+12-28 21:20:03.620   516   558 D ArtManagerInternalImpl: /data/misc/iorapd/com.omar.estoghomaya/10000/com.godot.game.GodotAppLauncher/compiled_traces/compiled_trace.pb doesn't exist
+12-28 21:20:03.634   516   553 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9be33a5 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:03.722   516   558 I ActivityTaskManager: Displayed com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +1s832ms
+12-28 21:20:03.754   516  2606 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9be33a5 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:05.271   516   553 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9be33a5 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:05.292   516  1460 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{9be33a5 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}, surfaceController Surface(name=com.omar.estoghomaya/com.
+12-28 21:20:08.737   516   558 I ActivityTaskManager: Fully drawn com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +7s488ms
+12-28 21:20:58.197  1372  5818 I ChmraDebugLogger: [52] null
+12-28 21:20:58.616  6190  6210 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:20:58.616  6190  6210 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:23:58.197  6190  6342 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:23:58.198  6190  6342 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:23:58.773  2175  7141 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:23:58.775  2175  7141 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:23:59.003  3238  5695 I CarrierServices: [106] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:23:59.012  3238  5489 I CarrierServices: [105] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:23:59.046  3238  5489 I CarrierServices: [105] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:23:59.134  3238  5695 I CarrierServices: [106] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:23:59.140  3238  7228 I CarrierServices: [109] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:23:59.143  3238  5489 I CarrierServices: [105] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:23:59.180  7148  7187 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-28 21:23:59.180  7148  7187 I FA      : To enable faster debug mode event logging run:
+12-28 21:23:59.180  7148  7187 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.messaging
+12-28 21:24:01.831  3238  7228 I CarrierServices: [109] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:24:03.992  6190  6341 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:24:03.992  6190  6341 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:24:03.998  3238  7228 I CarrierServices: [109] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:24:58.824  7354  7354 I GAv4    : Google Analytics 201.7.02 is starting up. To enable debug logging on a device run:
+12-28 21:24:58.824  7354  7354 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-28 21:25:32.587  7397  7397 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:28:26.892  6190  6341 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:28:26.892  6190  6341 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:28:27.452  6190  6341 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-28 21:28:27.452  6190  6341 E libc    : Access denied finding property "service.adb.tls.port"
+12-28 21:28:38.301  7483  7483 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID

@@ -1,0 +1,35 @@
+12-28 21:28:45.612   516  1715 I ActivityManager: Force stopping com.omar.estoghomaya appid=10167 user=0: from pid 7501
+12-28 21:28:45.612   516  1715 I ActivityManager: Killing 6414:com.omar.estoghomaya/u0a167 (adj 0): stop com.omar.estoghomaya due to from pid 7501
+12-28 21:28:45.615   516  1715 W ActivityTaskManager: Force removing ActivityRecord{f2f88ee u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher t9 f}}: app died, no saved state
+12-28 21:28:45.646   345   345 E Layer   : [Bounds for - com.omar.estoghomaya/com.godot.game.GodotAppLauncher#0] No local sync point found
+12-28 21:28:45.646   345   345 E Layer   : [Bounds for - com.omar.estoghomaya/com.godot.game.GodotAppLauncher#0] No local sync point found
+12-28 21:28:46.401   516  2610 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher} from uid 0
+12-28 21:28:46.576   516   548 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{a4d7ee8 u0 Splash Screen com.omar.estoghomaya}, surfaceController Surface(name=Splash Screen com.omar.estoghomaya)/@0x5006
+12-28 21:28:46.648   516  2606 I ActivityManager: Start proc 7535:com.omar.estoghomaya/u0a167 for pre-top-activity {com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-28 21:28:46.819   345   345 E SurfaceFlinger: [Splash Screen com.omar.estoghomaya#0] rejecting buffer: bufWidth=720, bufHeight=1600, front.active_legacy.{w=1600, h=720}
+12-28 21:28:46.913   739  1472 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:28:47.081  7535  7535 D GodotActivity: Launch intent Intent { flg=0x10000000 cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher } with parameters []
+12-28 21:28:47.304  7535  7535 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+12-28 21:28:47.479  7535  7535 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:28:47.489  7535  7535 D vulkan  : searching for layers in '/data/app/~~9FfmHouy-EAuUEV-eYH2EA==/com.omar.estoghomaya-B8_gWKqS_qCIbElgDBX5mw==/lib/x86_64'
+12-28 21:28:47.489  7535  7535 D vulkan  : searching for layers in '/data/app/~~9FfmHouy-EAuUEV-eYH2EA==/com.omar.estoghomaya-B8_gWKqS_qCIbElgDBX5mw==/base.apk!/lib/x86_64'
+12-28 21:28:47.515  7535  7535 D Godot   : renderingDevice: vulkan (ProjectSettings)
+12-28 21:28:47.738  7535  7556 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:28:47.784  7535  7569 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:28:47.785  7535  7569 I chatty  : uid=10167(com.omar.estoghomaya) VkThread identical 8 lines
+12-28 21:28:47.785  7535  7569 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-28 21:28:47.792  7535  7569 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:28:47.794  7535  7569 I godot   : Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+12-28 21:28:47.894  7535  7556 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:28:48.096   516   558 D ArtManagerInternalImpl: /data/misc/iorapd/com.omar.estoghomaya/10000/com.godot.game.GodotAppLauncher/compiled_traces/compiled_trace.pb doesn't exist
+12-28 21:28:48.106   516   558 I ActivityTaskManager: Displayed com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +1s724ms
+12-28 21:28:51.398   436   436 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-28 21:28:51.419   516   558 I ActivityTaskManager: Fully drawn com.omar.estoghomaya/com.godot.game.GodotAppLauncher: +5s48ms
+12-28 21:29:59.743  7611  7611 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:29:59.743  7611  7611 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-28 21:30:02.091  3238  7228 I CarrierServices: [109] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:30:02.157  3238  7688 I CarrierServices: [111] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:30:02.210  3238  5489 I CarrierServices: [105] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:30:08.918  3238  7688 I CarrierServices: [111] ekb.b: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: false
+12-28 21:31:09.015  7758  7758 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
+12-28 21:35:33.693  7875  7875 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID
