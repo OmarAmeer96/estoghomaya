@@ -1,0 +1,16 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.2 s
+[net] trying 10.1.0.154
+BOT Sara 1.9 joined
+BOT Sara 1.9 code 238878 at 10.1.0.154
+BOT Sara 104.4 role hunter seed 967186 first (16.0, 0.0, -7.6)
+BOT Sara 110.5 event {"changes":2,"hits_left":3,"id":201018185,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Sara 117.6 event {"changes":2,"hits_left":3,"id":2112582621,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Sara 447.0 event {"what":"hunt"}
+BOT Sara 469.6 event {"id":2112582621,"next":33.4971666666668,"own":true,"what":"whistle","whistles":2}
+BOT Sara 476.7 event {"id":201018185,"next":33.4958333333335,"own":true,"what":"whistle","whistles":2}
+BOT Sara 476.7 event {"id":201018185,"next":33.4956666666668,"own":true,"what":"whistle","whistles":1}
+BOT Sara 483.7 event {"id":201018185,"next":33.4946666666668,"own":true,"what":"whistle","whistles":0}
+BOT Sara 490.8 event {"id":2112582621,"next":33.4931666666668,"own":true,"what":"whistle","whistles":1}
+BOT Sara 497.8 event {"id":2112582621,"next":33.4916666666668,"own":true,"what":"whistle","whistles":0}

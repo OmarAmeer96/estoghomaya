@@ -1,0 +1,17 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.3 s
+[net] trying 10.1.0.154
+BOT Karim 1.9 joined
+BOT Karim 2.0 code 238878 at 10.1.0.154
+BOT Karim 103.4 role hider seed 967186 first (16.0, 0.0, -7.6)
+BOT Karim 110.1 event {"changes":2,"hits_left":3,"id":201018185,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Karim 117.3 event {"changes":2,"hits_left":3,"id":2112582621,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Karim 133.5 locked as cardboard_box at (-1.53, 2.68, 6.67)
+BOT Karim 446.7 event {"what":"hunt"}
+BOT Karim 469.2 event {"id":2112582621,"next":33.4971666666668,"own":true,"what":"whistle","whistles":2}
+BOT Karim 476.3 event {"id":201018185,"next":33.4958333333335,"own":true,"what":"whistle","whistles":2}
+BOT Karim 476.3 event {"id":201018185,"next":33.4956666666668,"own":true,"what":"whistle","whistles":1}
+BOT Karim 483.4 event {"id":201018185,"next":33.4946666666668,"own":true,"what":"whistle","whistles":0}
+BOT Karim 490.4 event {"id":2112582621,"next":33.4931666666668,"own":true,"what":"whistle","whistles":1}
+BOT Karim 497.5 event {"id":2112582621,"next":33.4916666666668,"own":true,"what":"whistle","whistles":0}
