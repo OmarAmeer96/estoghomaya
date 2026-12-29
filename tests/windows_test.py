@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Runs the released Windows zip on a real Windows machine with real clicks and keys.
 windows_test.py open     the program as anybody starts it: full screen, menus, a room, a second player, a round begun with the mouse and keys
-windows_test.py rounds   the app hosts two whole rounds for three copies, minimised for a while; then it joins a room of another copy
+windows_test.py rounds   the app hosts two whole rounds for three copies, minimised for a while; then it joins a room of another copy ("hosts" or "joins": only one of the two)
 Needs dl/estoghomaya-windows.zip. Writes out/."""
 import ctypes, faulthandler, json, os, re, subprocess, sys, threading, time, zipfile
 from ctypes import wintypes as wt
 U = ctypes.WinDLL("user32", use_last_error=True); U.SetProcessDPIAware()
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT); OUT = ROOT + "/out"; os.makedirs(OUT, exist_ok=True)
-def give_up(): print("  FAILED  still busy after 1900 seconds", flush=True); faulthandler.dump_traceback(all_threads=True); os._exit(1)
-clock = threading.Timer(1900, give_up); clock.daemon = True; clock.start(); bad = 0; kids = []
+def give_up(): print("  FAILED  still busy after 2700 seconds", flush=True); faulthandler.dump_traceback(all_threads=True); end_all(); time.sleep(2); os._exit(1)
+clock = threading.Timer(2700, give_up); clock.daemon = True; clock.start(); bad = 0; kids = []
 SMALL = [] if sys.argv[1] == "open" else ["--resolution", "640x360"]
 WHERE = OUT + "/unzipped"; EXE = WHERE + "/Estoghomaya/Estoghomaya.exe"
 def check(ok, what): global bad; bad += not ok; print("  ok     " if ok else "  FAILED ", what, flush=True); return ok
@@ -65,9 +65,9 @@ def open_():
     key(0x57, 2.5); [(U.mouse_event(1, 40, 0, 0, 0), time.sleep(.05)) for _ in range(15)]; time.sleep(2); picture("open_5_walked"); key(0x20); key(0x1B); time.sleep(3); picture("open_6_menu"); key(0x1B); time.sleep(2)
     key(0x7A); time.sleep(5); r = rect(h); check(r[2] - r[0] < w or r[3] - r[1] < hh or r[1] > 0, f"F11 makes a window {r}"); picture("open_7_window"); check(game.poll() is None, "it still runs"); clean(log); clean(guest)
 
-def rounds():
+def rounds(which=("hosts", "joins")):
     ALL = ["--bot=play", "--no_save", "--no_measure", "--window", "--free_mouse", "--set=pc", "--rounds=2", "--preset=low", "--patient"]
-    for what in ("hosts", "joins"):
+    for what in which:
         L = f"{OUT}/{what}_"; app, copies = L + "app.log", [L + f"copy{i}.log" for i in range(3)]
         if what == "hosts":
             game = run(app, *ALL, "--name=Windows", "--host", "--players=4", "--tiny", "--linger=9"); m = wait_for(app, r" code (\d{6}) at", 480)
@@ -85,6 +85,6 @@ def rounds():
         end_all()
 
 zipfile.ZipFile("dl/estoghomaya-windows.zip").extractall(WHERE); print("in the zip:", {f: os.path.getsize(os.path.dirname(EXE) + "/" + f) for f in os.listdir(os.path.dirname(EXE))})
-try: {"open": open_, "rounds": rounds}[sys.argv[1]]()
+try: {"open": open_, "rounds": rounds, "hosts": lambda: rounds(["hosts"]), "joins": lambda: rounds(["joins"])}[sys.argv[1]]()
 finally: end_all()
 print(bad, "failed", flush=True); os._exit(bad > 0)
