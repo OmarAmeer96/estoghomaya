@@ -4,6 +4,7 @@ extends Node
 var main: Node
 var out := ""                 # --round_only: no menus. --hunter_only: only the hunter's half of the round
 var number := 0
+var warm := false              # the reflections have arrived
 
 
 func _ready() -> void:
@@ -40,7 +41,7 @@ func _shot(name_: String, pause := 0.8) -> void:
 	Engine.time_scale = 0.01
 	shooting = Platform.arg("blind") == ""
 	get_viewport().disable_3d = not shooting
-	for i in (3 if get_viewport().disable_3d else (14 if Graphics.forward else 5) + (0 if number else 26)):
+	for i in (3 if get_viewport().disable_3d else (14 if Graphics.forward else 5) + (0 if number or warm else 26)):
 		await get_tree().process_frame
 	await RenderingServer.frame_post_draw
 	number += 1
@@ -70,6 +71,12 @@ func _run() -> void:
 	for c in main.ui.get_children():
 		if c.name == "message":
 			c.queue_free()
+	if number == 0:                             # the slow part before anybody is in the room, who would take the silence for a lost Wi-Fi
+		shooting = true
+		for i in 28:
+			await get_tree().process_frame
+		shooting = false
+		warm = true
 	main._create()
 	await _until(func(): return Room.members.size() >= int(Platform.arg("players", "4")), 120)
 	if Platform.arg("hunter_only") == "":
