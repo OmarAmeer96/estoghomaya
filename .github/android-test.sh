@@ -16,6 +16,7 @@ for i in 1 2 3 4 5; do adb install $APK 2>&1 | tail -1 | tee out/install.txt; gr
 { sha256sum $APK; adb shell getprop ro.product.cpu.abilist; adb shell dumpsys package $P | grep -E "primaryCpuAbi|versionName|versionCode|targetSdk" | head -4; } | tee out/app.txt
 adb shell settings put secure immersive_mode_confirmations confirmed
 adb shell settings put system accelerometer_rotation 0
+adb shell settings put global hide_error_dialogs 1      # at seconds a picture Android asks whether to wait, and its question takes the next touch
 adb shell wm size ${SIZE:-720x1600}; adb shell wm density 280
 inside() { # add: computers outside the emulator reach a room inside it, which its own network doesn't allow (tests/udp_relay.c). del: that port is free again for a room on this computer
   pkill -x udp_relay; adb shell pkill udp_relay; sleep 1; [ $1 = add ] || return 0; gcc -static -O2 -o udp_relay tests/udp_relay.c; adb push udp_relay /data/local/tmp/ > /dev/null; adb shell chmod 755 /data/local/tmp/udp_relay
