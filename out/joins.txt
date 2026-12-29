@@ -1,0 +1,11 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1018097048}
+  ok      two whole rounds
+  ok      joins: round 1 ended the same for all four: {'hunters'}
+  ok      joins: round 2 ended the same for all four: {'hunters'}
+  ok      joins: everybody had the same shop ['seed 848701 first (16.4, 0.0, -1.0)', 'seed 453218 first (2.71, 12.0, -14.11)']
+        roles: [['hider', 'hunter'], ['hunter', 'hider'], ['hider', 'hider'], ['hider', 'hider']]
+  ok      no errors in joins_app.log
+  ok      no errors in joins_copy0.log
+  ok      no errors in joins_copy1.log
+  ok      no errors in joins_copy2.log
+0 failed
