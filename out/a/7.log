@@ -1,0 +1,103 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.0 s
+[net] trying 10.1.1.85
+BOT P7 2.2 joined
+BOT P7 2.2 code 613088 at 10.1.1.85
+BOT P7 6.2 role hider seed 298561 first (2.71, 12.0, -14.11) on shop
+BOT P7 6.2 event {"changes":2,"hits_left":2,"id":836427250,"kind":"kettle","look":0,"what":"become"}
+BOT P7 9.7 event {"changes":2,"hits_left":3,"id":764723168,"kind":"rice_sack","look":0,"what":"become"}
+BOT P7 10.2 event {"changes":2,"hits_left":3,"id":537922618,"kind":"oil_tin","look":0,"what":"become"}
+BOT P7 11.7 event {"changes":2,"hits_left":3,"id":836427250,"kind":"oil_tin","look":0,"what":"become"}
+BOT P7 12.0 event {"changes":2,"hits_left":3,"id":537922618,"kind":"rice_sack","look":0,"what":"become"}
+BOT P7 13.0 event {"changes":2,"hits_left":3,"id":2100364327,"kind":"rice_sack","look":0,"what":"become"}
+BOT P7 13.7 event {"changes":2,"hits_left":3,"id":836427250,"kind":"rice_sack","look":0,"what":"become"}
+BOT P7 14.4 event {"changes":2,"hits_left":2,"id":1213335892,"kind":"kettle","look":0,"what":"become"}
+BOT P7 15.1 event {"changes":2,"hits_left":3,"id":1824868389,"kind":"rice_sack","look":0,"what":"become"}
+BOT P7 15.2 event {"changes":2,"hits_left":3,"id":1213335892,"kind":"rice_sack","look":0,"what":"become"}
+BOT P7 21.8 event {"changes":2,"hits_left":3,"id":1440018256,"kind":"oil_tin","look":0,"what":"become"}
+BOT P7 24.4 event {"changes":2,"hits_left":3,"id":1440018256,"kind":"rice_sack","look":0,"what":"become"}
+BOT P7 33.9 locked as rice_sack at (-7.11, -0.05, 2.54)
+BOT P7 35.8 event {"what":"hunt"}
+BOT P7 36.0 event {"id":537922618,"next":34.85,"own":true,"what":"whistle","whistles":2}
+BOT P7 36.6 event {"by":1,"id":1824868389,"watch":false,"what":"found"}
+BOT P7 38.3 event {"id":1213335892,"next":32.5000000000001,"own":true,"what":"whistle","whistles":2}
+BOT P7 39.6 event {"id":1824868389,"what":"back"}
+BOT P7 44.7 event {"id":1440018256,"next":26.1500000000005,"own":true,"what":"whistle","whistles":2}
+BOT P7 45.5 event {"id":2100364327,"next":25.3166666666672,"own":true,"what":"whistle","whistles":2}
+BOT P7 47.5 event {"id":764723168,"next":23.3000000000007,"own":true,"what":"whistle","whistles":2}
+BOT P7 48.5 event {"id":1213335892,"next":22.3333333333341,"own":true,"what":"whistle","whistles":1}
+BOT P7 52.4 event {"id":1440018256,"next":18.4500000000009,"own":true,"what":"whistle","whistles":1}
+BOT P7 54.0 event {"id":2100364327,"next":16.8666666666677,"own":true,"what":"whistle","whistles":1}
+BOT P7 54.1 event {"id":2100364327,"next":16.7166666666677,"own":true,"what":"whistle","whistles":0}
+BOT P7 54.2 event {"id":1213335892,"next":16.6333333333344,"own":true,"what":"whistle","whistles":0}
+BOT P7 58.8 event {"id":836427250,"next":12.0333333333342,"own":true,"what":"whistle","whistles":2}
+BOT P7 59.0 event {"id":764723168,"next":11.8833333333342,"own":true,"what":"whistle","whistles":1}
+BOT P7 59.5 event {"id":537922618,"next":11.3333333333342,"own":true,"what":"whistle","whistles":1}
+BOT P7 60.5 event {"id":537922618,"next":10.3333333333341,"own":true,"what":"whistle","whistles":0}
+BOT P7 61.1 event {"id":1440018256,"next":9.7833333333341,"own":true,"what":"whistle","whistles":0}
+BOT P7 67.8 event {"id":537922618,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P7 70.8 event {"id":537922618,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 70.8 event {"id":764723168,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 70.8 event {"id":836427250,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 70.8 event {"id":1213335892,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 70.8 event {"id":1440018256,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 70.8 event {"id":2100364327,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 72.1 event {"id":764723168,"next":33.7500000000001,"own":true,"what":"whistle","whistles":0}
+BOT P7 78.8 event {"id":836427250,"next":27.0666666666671,"own":true,"what":"whistle","whistles":1}
+BOT P7 99.3 event {"id":836427250,"next":6.53333333333402,"own":true,"what":"whistle","whistles":0}
+BOT P7 102.9 event {"id":537922618,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P7 105.9 event {"id":537922618,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 105.9 event {"id":764723168,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 105.9 event {"id":836427250,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 105.9 event {"id":1213335892,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 105.9 event {"id":1440018256,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 105.9 event {"id":2100364327,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 137.9 event {"id":537922618,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P7 140.9 event {"id":537922618,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 140.9 event {"id":764723168,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 140.9 event {"id":836427250,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 140.9 event {"id":1213335892,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 140.9 event {"id":1440018256,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 140.9 event {"id":2100364327,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 172.9 event {"id":537922618,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P7 175.9 event {"id":537922618,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 175.9 event {"id":764723168,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 175.9 event {"id":836427250,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 175.9 event {"id":1213335892,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 175.9 event {"id":1440018256,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 175.9 event {"id":2100364327,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 207.9 event {"id":537922618,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P7 210.9 event {"id":537922618,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 210.9 event {"id":764723168,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 210.9 event {"id":836427250,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 210.9 event {"id":1213335892,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 210.9 event {"id":1440018256,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 210.9 event {"id":2100364327,"next":35.0,"own":false,"what":"whistle"}
+BOT P7 242.9 event {"id":537922618,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P7 245.9 event {"id":537922618,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 245.9 event {"id":764723168,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 245.9 event {"id":836427250,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 245.9 event {"id":1213335892,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 245.9 event {"id":1440018256,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 245.9 event {"id":2100364327,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 252.9 event {"id":537922618,"in":2.99999999999992,"what":"whistle_soon"}
+BOT P7 255.9 event {"id":537922618,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 255.9 event {"id":764723168,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 255.9 event {"id":836427250,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 255.9 event {"id":1213335892,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 255.9 event {"id":1440018256,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 255.9 event {"id":2100364327,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 262.9 event {"id":537922618,"in":2.99999999999992,"what":"whistle_soon"}
+BOT P7 265.9 event {"id":537922618,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 265.9 event {"id":764723168,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 265.9 event {"id":836427250,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 265.9 event {"id":1213335892,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 265.9 event {"id":1440018256,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 265.9 event {"id":2100364327,"next":10.0,"own":false,"what":"whistle"}
+BOT P7 272.9 event {"id":537922618,"in":2.99999999999992,"what":"whistle_soon"}
+BOT P7 275.8 event {"places":{"537922618":{"at":"(-7.112, -0.048, 2.536)","found":false,"kind":"rice_sack","look":0,"yaw":-2.90094207341735},"764723168":{"at":"(-1.236, -0.036, -3.526)","found":false,"kind":"rice_sack","look":0,"yaw":-2.01341122853437},"836427250":{"at":"(1.59, -0.046, -1.124)","found":false,"kind":"rice_sack","look":0,"yaw":1.42664567050435},"1213335892":{"at":"(4.35, -0.036, -3.982)","found":false,"kind":"rice_sack","look":0,"yaw":-1.33191946603807},"1440018256":{"at":"(-8.348, -0.038, -0.078)","found":false,"kind":"rice_sack","look":0,"yaw":-1.68417055430642},"1824868389":{"at":"(-1.978, -0.036, 0.222)","found":true,"kind":"rice_sack","look":0,"yaw":0.28647965480289},"2100364327":{"at":"(-11.014, 1.742, -7.108)","found":false,"kind":"rice_sack","look":0,"yaw":0.811021218198677}},"points":{"1":1,"537922618":6,"764723168":6,"836427250":6,"1213335892":6,"1440018256":6,"1824868389":0,"2100364327":6},"what":"over","winner":"hiders"}
+BOT P7 275.8 round 1 done, winner hiders
+BOT P7 276.6 places {"1":[-3.2,-0.03,8.76,"",false,true],"537922618":[-7.11,-0.05,2.54,"rice_sack",true,true],"764723168":[-1.24,-0.04,-3.53,"rice_sack",true,true],"836427250":[1.59,-0.05,-1.12,"rice_sack",true,true],"1213335892":[4.35,-0.04,-3.98,"rice_sack",true,true],"1440018256":[-8.35,-0.04,-0.08,"rice_sack",true,true],"1824868389":[-3.19,3.55,8.77,"",false,true],"2100364327":[-11.01,1.74,-7.11,"rice_sack",true,true]}
+BOT P7 276.6 points {"1":{"color":1,"here":true,"map":"shop","name":"P1","points":1},"537922618":{"color":6,"here":true,"map":"shop","name":"P7","points":6},"764723168":{"color":4,"here":true,"map":"shop","name":"P6","points":6},"836427250":{"color":7,"here":true,"map":"shop","name":"P3","points":6},"1213335892":{"color":5,"here":true,"map":"shop","name":"P2","points":6},"1440018256":{"color":0,"here":true,"map":"shop","name":"P4","points":6},"1824868389":{"color":2,"here":true,"map":"shop","name":"P5","points":0},"2100364327":{"color":3,"here":true,"map":"shop","name":"P8","points":6}}
+BOT P7 277.6 bye
