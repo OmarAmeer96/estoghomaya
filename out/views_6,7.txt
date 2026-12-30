@@ -1,0 +1,2 @@
+saved family_back    seen:  641028 triangles  258 draw calls   shadows:  425507 triangles  120 draw calls   memory: 2406 MB pictures
+saved kitchen        seen:  194876 triangles   79 draw calls   shadows:      36 triangles    3 draw calls   memory: 2406 MB pictures
