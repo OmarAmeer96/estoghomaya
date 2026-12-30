@@ -1,8 +1,9 @@
 # استغماية · Estoghomaya
 
-Hide and seek for 2 to 8 friends, on the same Wi-Fi or online from different places, in a small old Cairo grocery. Hiders look like ordinary things on the shelves; hunters are wind-up tin robots with foam darts. For Android and Windows, playing together. No accounts, no ads, and no internet needed on the same Wi-Fi.
+Hide and seek for 2 to 8 friends, on the same Wi-Fi or online from different places, in a small old Cairo grocery or a big old Cairo flat on moving day. Hiders look like ordinary things on the shelves; hunters are wind-up tin robots with foam darts. For Android and Windows, playing together. No accounts, no ads, and no internet needed on the same Wi-Fi.
 
 ![The shop](docs/photos/windows_whole_front.jpg)
+![The flat](docs/photos/flat_windows_salon_corner.jpg)
 
 ## Install
 Take the newest files from **Releases**.
@@ -17,7 +18,7 @@ Home has a switch: **Same Wi-Fi** or **Online**. Everybody needs the same versio
 1. Everybody joins the same Wi-Fi, or the hotspot of one phone.
 2. One player presses **Create room**. The host plays too.
 3. The others press **Join room** and tap the room, or type its 6-digit code.
-4. The host presses **Start**.
+4. The host taps the place to play in, **The shop** or **The flat** (for 4 players or more), and presses **Start**.
 
 If a room does not show and the code does not help: some routers and all guest networks keep devices apart. Open a hotspot on one phone and let everybody join that.
 
@@ -56,8 +57,8 @@ Only needed to change them; the finished ones are in `assets/`. The order is in 
 ```
 T="godot --headless --fixed-fps 60 --path . res://tests/run.tscn --"
 $T --do=tests/test_rules.gd                    # every rule, room codes, choosing the address
-$T --do=tests/test_reach.gd robot              # walks everywhere: robot, can, detergent_box, rice_sack ...
-tests/net.sh list; tests/net.sh code           # eight copies play a whole round
+$T --do=tests/test_reach.gd robot              # walks everywhere: robot, can, detergent_box, rice_sack ...; add flat for the other map
+tests/net.sh list; tests/net.sh code           # eight copies play a whole round; MAP=flat for the other map
 tests/leave.sh                                 # people leaving, full room, other version
 xvfb-run godot --path . --rendering-method mobile res://tests/run.tscn -- --do=tests/test_same.gd --set=phone --preset=low
 tests/online.sh 100 3                          # online rounds between separate networks, on a slow line (Linux, root; see tests/lab.sh)
