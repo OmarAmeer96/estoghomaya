@@ -52,7 +52,7 @@ def end_all():
 def clean(log): check("SCRIPT ERROR" not in text(log) and "handle_crash" not in text(log), "no errors in " + os.path.basename(log))
 
 def open_():
-    log = OUT + "/open.log"; t = time.time(); game = run(log, "--bot=tell", "--tell", "--no_measure", "--language=ar", "--patient", "--tiny"); m = wait_for(log, r"tell .*home", 480)
+    log = OUT + "/open.log"; t = time.time(); game = run(log, "--bot=tell", "--players=9", "--tell", "--no_measure", "--language=ar", "--patient", "--tiny"); m = wait_for(log, r"tell .*home", 480)
     if not check(m, "it opens, first page after %.0f s" % (time.time() - t)): print(text(log)[-2500:]); picture("open_0_failed"); return
     print("        ", "\n         ".join(re.findall(r".*(?:Vulkan|D3D12|OpenGL).*", text(log))[:3])); h = window(game.pid); r = rect(h); w, hh = U.GetSystemMetrics(0), U.GetSystemMetrics(1)
     check(r[0] <= 0 and r[1] <= 0 and r[2] >= w and r[3] >= hh, f"it fills the {w} x {hh} screen"); U.SetForegroundWindow(h); time.sleep(4); picture("open_1_home")
