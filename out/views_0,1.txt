@@ -1,0 +1,2 @@
+saved salon_corner   seen:  253333 triangles   99 draw calls   shadows:  218591 triangles   69 draw calls   memory: 2406 MB pictures
+saved salon_whole    seen:  259906 triangles  112 draw calls   shadows:  223618 triangles   74 draw calls   memory: 2406 MB pictures
