@@ -1,0 +1,53 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 3.5 s
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 151 ms
+[online]   IPv6 lookup: 1 address(es), 222 ms
+[online]   IPv4 34.107.226.223: connect 24, tls 144, reply 275, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 3 addresses, 1 seen from outside, network easy
+WARNING: rtc::impl::IceTransport::LogCallback@391: juice: Send failed, errno=101
+     at: LogCallback (src/WebRTCLibPeerConnection.cpp:56)
+[online] connected to 1
+BOT Computer1 9.5 joined
+BOT Computer1 9.8 code 702240 at 10.1.0.189
+BOT Computer1 959.5 role hider seed 337708 first (7.8, 0.0, -1.6)
+BOT Computer1 964.9 event {"changes":2,"hits_left":3,"id":1674248941,"kind":"oil_tin","look":0,"what":"become"}
+BOT Computer1 965.3 event {"changes":2,"hits_left":3,"id":99936349,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 965.4 event {"changes":2,"hits_left":3,"id":99936349,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 967.4 event {"changes":2,"hits_left":3,"id":1674248941,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 983.7 locked as rice_sack at (3.83, 2.91, 3.07)
+BOT Computer1 989.7 event {"what":"hunt"}
+BOT Computer1 992.6 event {"id":1674248941,"next":33.8833333333334,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 992.9 event {"id":1674248941,"next":33.7500000000001,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 993.5 event {"id":1674248941,"next":33.4833333333334,"own":true,"what":"whistle","whistles":0}
+BOT Computer1 994.5 event {"by":1,"id":1674248941,"watch":false,"what":"found"}
+BOT Computer1 995.6 event {"by":1,"hits_left":2,"id":99936349,"what":"hit"}
+BOT Computer1 997.1 event {"by":1,"hits_left":1,"id":99936349,"what":"hit"}
+BOT Computer1 998.0 event {"id":99936349,"next":32.0166666666668,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 998.4 event {"by":1,"id":99936349,"watch":false,"what":"found"}
+BOT Computer1 998.4 event {"places":{"99936349":{"at":"(3.832, 2.906, 3.066)","found":true,"kind":"rice_sack","look":0,"yaw":1.7087149959495},"1674248941":{"at":"(-6.9, -0.038, 6.77)","found":true,"kind":"wooden_stool","look":0,"yaw":2.44955445132498}},"points":{"1":4,"99936349":1,"1674248941":3},"what":"over","winner":"hunters"}
+BOT Computer1 998.4 round 1 done, winner hunters
+BOT Computer1 1005.2 role hider seed 13040 first (-19.15, 6.5, -15.27)
+BOT Computer1 1010.7 event {"changes":2,"hits_left":3,"id":99936349,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1030.1 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1037.0 event {"changes":2,"hits_left":3,"id":99936349,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Computer1 1037.9 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 1038.4 event {"changes":2,"hits_left":3,"id":1,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Computer1 1042.2 event {"changes":2,"hits_left":3,"id":99936349,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1066.4 event {"changes":2,"hits_left":3,"id":99936349,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 1068.8 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 1072.4 locked as rice_sack at (2.35, 2.46, -4.36)
+BOT Computer1 1102.1 event {"what":"hunt"}
+BOT Computer1 1105.4 event {"by":1674248941,"id":1,"watch":false,"what":"found"}
+BOT Computer1 1106.3 event {"by":1674248941,"hits_left":2,"id":99936349,"what":"hit"}
+BOT Computer1 1107.9 event {"by":1674248941,"hits_left":1,"id":99936349,"what":"hit"}
+BOT Computer1 1108.9 event {"by":1674248941,"id":99936349,"watch":false,"what":"found"}
+BOT Computer1 1108.9 event {"places":{"1":{"at":"(-6.447072, -0.037229, 3.980609)","found":true,"kind":"rice_sack","look":0,"yaw":2.4910130372704},"99936349":{"at":"(2.346, 2.464, -4.36)","found":true,"kind":"rice_sack","look":0,"yaw":1.26125831958903}},"points":{"1":0,"99936349":0,"1674248941":4},"what":"over","winner":"hunters"}
+BOT Computer1 1108.9 round 2 done, winner hunters
+BOT Computer1 1109.9 places {"1":[-6.45,-0.04,3.98,"rice_sack",false,false],"99936349":[2.35,2.46,-4.36,"rice_sack",false,false],"1674248941":[-2.91,2.69,7.23,"",false,true]}
+BOT Computer1 1109.9 points {"1":{"color":5,"here":true,"name":"Windows","points":4},"99936349":{"color":2,"here":true,"name":"Computer1","points":1},"1674248941":{"color":7,"here":true,"name":"Phone","points":7}}
+BOT Computer1 1109.9 delay to Windows 471 ms
+BOT Computer1 1110.9 bye
