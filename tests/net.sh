@@ -2,7 +2,7 @@
 # Eight copies on this machine play a whole round over the real network code. tests/net.sh [list|code|quiet]
 # MAP=flat: on that map; THEN=flat: the host changes to it in the room, with everybody already there.
 # list: they find the room by themselves. code: by the 6-digit code, broadcasts switched off. quiet: the host does not answer who looks for rooms either.
-cd "$(dirname "$0")/.."; GODOT=${GODOT:-godot}; HOW=${1:-list}; N=${N:-8}; L=$(mktemp -d); IP=$(hostname -I | awk '{print $1}')
+cd "$(dirname "$0")/.."; GODOT=${GODOT:-godot}; HOW=${1:-list}; N=${N:-8}; L=${LOGS:-$(mktemp -d)}; mkdir -p $L; IP=$(hostname -I | awk '{print $1}')
 ALL="--set=phone --no_save --no_measure --window --free_mouse --address=$IP --bot=play --rounds=1 --map=${MAP:-shop} --then_map=$THEN"
 case $HOW in list) H=""; J="--join=list";; code) H=""; J="--no_broadcast";; quiet) H="--hidden"; J="--no_broadcast";; esac
 $GODOT --headless --path . -- $ALL --name=P1 --host --players=$N --seed=5 --hunter=host --linger=4 $H > $L/1.log 2>&1 &

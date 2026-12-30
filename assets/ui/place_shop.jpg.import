@@ -17,7 +17,7 @@ dest_files=["res://.godot/imported/place_shop.jpg-32cbd6b16b684c4a5c924fb3f20bed
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

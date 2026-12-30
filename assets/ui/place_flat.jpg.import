@@ -17,7 +17,7 @@ dest_files=["res://.godot/imported/place_flat.jpg-6c70c0d805078a5fc2442195a98021
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
