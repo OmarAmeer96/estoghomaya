@@ -1,0 +1,56 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 1981.3 s
+[online] this network: easy, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 46 ms
+[online]   IPv6 lookup: 1 address(es), 137 ms
+[online]   IPv4 34.107.226.223: connect 13, tls 121, reply 243, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] room 810121 is open
+BOT Phone 1991.4 code 810121 at 10.0.2.16,10.0.2.15
+[online] 2033042305 wants to join
+[online] 2033042305 answered: 2 addresses, 1 seen from outside, network easy
+[online] connected to 2033042305
+[online] 1614565211 wants to join
+[online] 1614565211 answered: 3 addresses, 1 seen from outside, network easy
+[online] connected to 1614565211
+BOT Phone 2006.1 starts with 3
+BOT Phone 2012.2 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Phone 2012.4 role hider seed 318569 first (-19.75, 6.5, 10.27)
+BOT Phone 2019.0 event {"changes":2,"hits_left":3,"id":1,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 2029.6 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Phone 2034.7 locked as oil_tin at (-9.679999, -0.03, -1.18)
+BOT Phone 2041.9 event {"what":"hunt"}
+BOT Phone 2044.0 event {"by":2033042305,"id":1614565211,"watch":false,"what":"found"}
+BOT Phone 2044.3 event {"by":2033042305,"hits_left":2,"id":1,"what":"hit"}
+BOT Phone 2044.7 event {"by":2033042305,"hits_left":1,"id":1,"what":"hit"}
+BOT Phone 2045.1 event {"by":2033042305,"id":1,"watch":false,"what":"found"}
+BOT Phone 2045.1 event {"places":{"1":{"at":"(-9.676374, -0.027729, -1.184645)","found":true,"kind":"oil_tin","look":0,"yaw":0.551690659823621},"1614565211":{"at":"(-8.452, -0.01, 0.796)","found":true,"kind":"biscuit_tin","look":0,"yaw":-1.46547574419752}},"points":{"1":0,"1614565211":0,"2033042305":4},"what":"over","winner":"hunters"}
+BOT Phone 2045.1 round 1 done, winner hunters
+BOT Phone 2045.1 starts with 3
+BOT Phone 2050.2 role hunter seed 383036 first (-19.47, 6.5, 8.78)
+BOT Phone 2064.7 event {"changes":2,"hits_left":3,"id":2033042305,"kind":"oil_tin","look":0,"what":"become"}
+BOT Phone 2080.1 event {"what":"hunt"}
+BOT Phone 2081.2 event {"by":1,"hits_left":2,"id":2033042305,"what":"hit"}
+BOT Phone 2081.5 event {"by":1,"hits_left":1,"id":2033042305,"what":"hit"}
+BOT Phone 2081.9 event {"by":1,"id":2033042305,"watch":false,"what":"found"}
+BOT Phone 2082.2 event {"by":1,"hits_left":1,"id":1614565211,"what":"hit"}
+BOT Phone 2082.6 event {"by":1,"id":1614565211,"watch":false,"what":"found"}
+BOT Phone 2082.6 event {"places":{"1614565211":{"at":"(-11.636, -0.012, 6.936)","found":true,"kind":"sweets_jar","look":0,"yaw":2.95357839553475},"2033042305":{"at":"(-7.116, -0.044, 7.472)","found":true,"kind":"oil_tin","look":0,"yaw":1.16269704611601}},"points":{"1":4,"1614565211":0,"2033042305":0},"what":"over","winner":"hunters"}
+BOT Phone 2082.6 round 2 done, winner hunters
+BOT Phone 2083.4 places {"1":[-1.5,-0.01,9.13,"",false,true],"1614565211":[-11.64,-0.01,6.94,"sweets_jar",false,false],"2033042305":[-7.12,-0.04,7.47,"oil_tin",false,false]}
+BOT Phone 2083.4 points {"1":{"color":7,"here":true,"name":"Phone","points":4},"1614565211":{"color":2,"here":true,"name":"Windows","points":0},"2033042305":{"color":3,"here":true,"name":"Computer1","points":4}}
+BOT Phone 2083.4 delay to Computer1 107 ms
+BOT Phone 2083.4 delay to Windows 921 ms
+BOT Phone 2092.4 bye
