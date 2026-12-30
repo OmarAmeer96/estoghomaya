@@ -1,0 +1,44 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 4.5 s
+[net] trying 127.0.0.1
+BOT Computer2 6.4 joined
+BOT Computer2 6.5 code 331939 at 10.1.0.45
+BOT Computer2 10.2 role hider seed 413418 first (-3.1, 0.0, -35.8)
+BOT Computer2 10.3 event {"changes":2,"hits_left":3,"id":1249727944,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer2 12.4 event {"changes":2,"hits_left":2,"id":1,"kind":"biscuit_tin","look":0,"what":"become"}
+BOT Computer2 12.5 event {"changes":2,"hits_left":3,"id":824503346,"kind":"oil_tin","look":0,"what":"become"}
+BOT Computer2 19.5 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Computer2 23.8 event {"changes":2,"hits_left":3,"id":824503346,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer2 24.4 event {"changes":2,"hits_left":3,"id":1249727944,"kind":"oil_tin","look":0,"what":"become"}
+BOT Computer2 26.4 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer2 33.9 locked as rice_sack at (-2.56, -0.06, -1.98)
+BOT Computer2 40.2 event {"what":"hunt"}
+BOT Computer2 41.0 event {"by":498277918,"id":1249727944,"watch":false,"what":"found"}
+BOT Computer2 43.0 event {"by":498277918,"id":1,"watch":false,"what":"found"}
+BOT Computer2 43.7 event {"by":498277918,"hits_left":2,"id":824503346,"what":"hit"}
+BOT Computer2 44.0 event {"by":498277918,"hits_left":1,"id":824503346,"what":"hit"}
+BOT Computer2 44.0 event {"id":1249727944,"what":"back"}
+BOT Computer2 44.1 event {"by":1249727944,"id":824503346,"watch":false,"what":"found"}
+BOT Computer2 44.1 event {"places":{"1":{"at":"(-8.736881, -0.038137, 6.245924)","found":true,"kind":"rice_sack","look":0,"yaw":-2.87422967596122},"824503346":{"at":"(-2.56, -0.056, -1.98)","found":true,"kind":"rice_sack","look":0,"yaw":0.880148337045024},"1249727944":{"at":"(5.594, 2.854, 3.76)","found":true,"kind":"oil_tin","look":0,"yaw":3.05003038105406}},"points":{"1":0,"498277918":4,"824503346":0,"1249727944":1},"what":"over","winner":"hunters"}
+BOT Computer2 44.1 round 1 done, winner hunters
+BOT Computer2 48.8 role hunter seed 658768 first (-14.2, 0.0, 11.8)
+BOT Computer2 52.8 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Computer2 58.9 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer2 64.2 event {"changes":2,"hits_left":3,"id":498277918,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer2 68.9 event {"changes":2,"hits_left":3,"id":498277918,"kind":"oil_tin","look":0,"what":"become"}
+BOT Computer2 78.2 event {"what":"hunt"}
+BOT Computer2 79.6 event {"by":824503346,"hits_left":2,"id":1,"what":"hit"}
+BOT Computer2 80.0 event {"by":824503346,"hits_left":1,"id":1,"what":"hit"}
+BOT Computer2 80.3 event {"by":824503346,"id":1,"watch":false,"what":"found"}
+BOT Computer2 80.7 event {"by":824503346,"hits_left":1,"id":1249727944,"what":"hit"}
+BOT Computer2 80.8 event {"id":1249727944,"next":32.3166666666668,"own":true,"what":"whistle","whistles":2}
+BOT Computer2 81.0 event {"by":824503346,"id":1249727944,"watch":false,"what":"found"}
+BOT Computer2 81.4 event {"by":824503346,"hits_left":2,"id":498277918,"what":"hit"}
+BOT Computer2 81.7 event {"by":824503346,"hits_left":1,"id":498277918,"what":"hit"}
+BOT Computer2 82.0 event {"by":824503346,"id":498277918,"watch":false,"what":"found"}
+BOT Computer2 82.0 event {"places":{"1":{"at":"(-1.631375, -0.039339, -0.004069)","found":true,"kind":"wooden_stool","look":0,"yaw":1.29971900436958},"498277918":{"at":"(-9.702, -0.032, -1.808)","found":true,"kind":"oil_tin","look":0,"yaw":2.98694349589332},"1249727944":{"at":"(1.428, -0.02, -2.374)","found":true,"kind":"oil_lantern","look":0,"yaw":-0.41025650699517}},"points":{"1":0,"498277918":0,"824503346":5,"1249727944":1},"what":"over","winner":"hunters"}
+BOT Computer2 82.0 round 2 done, winner hunters
+BOT Computer2 82.4 places {"1":[-1.63,-0.04,0.0,"wooden_stool",false,false],"498277918":[-9.7,-0.03,-1.81,"oil_tin",false,false],"824503346":[-2.05,-0.01,2.71,"",false,true],"1249727944":[1.43,-0.02,-2.37,"oil_lantern",false,false]}
+BOT Computer2 82.4 points {"1":{"color":1,"here":true,"name":"Phone","points":0},"498277918":{"color":7,"here":true,"name":"Windows","points":4},"824503346":{"color":2,"here":true,"name":"Computer2","points":5},"1249727944":{"color":6,"here":true,"name":"Computer1","points":2}}
+BOT Computer2 83.4 bye

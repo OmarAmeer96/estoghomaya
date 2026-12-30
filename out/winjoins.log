@@ -1,0 +1,53 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 1946.6 s
+[net] hosting at 10.0.2.16, code 331939
+BOT Phone 1954.9 code 331939 at 10.0.2.16,10.0.2.15
+BOT Phone 1962.0 starts with 4
+BOT Phone 1965.6 event {"changes":2,"hits_left":3,"id":1249727944,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Phone 1966.3 role hider seed 413418 first (-3.1, 0.0, -35.8)
+BOT Phone 1967.8 event {"changes":2,"hits_left":2,"id":1,"kind":"biscuit_tin","look":0,"what":"become"}
+BOT Phone 1967.9 event {"changes":2,"hits_left":3,"id":824503346,"kind":"oil_tin","look":0,"what":"become"}
+BOT Phone 1974.8 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Phone 1979.1 event {"changes":2,"hits_left":3,"id":824503346,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1979.8 event {"changes":2,"hits_left":3,"id":1249727944,"kind":"oil_tin","look":0,"what":"become"}
+BOT Phone 1981.8 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1993.9 locked as rice_sack at (-8.74, -0.04, 6.25)
+BOT Phone 1995.5 event {"what":"hunt"}
+BOT Phone 1996.3 event {"by":498277918,"id":1249727944,"watch":false,"what":"found"}
+BOT Phone 1997.7 event {"by":498277918,"hits_left":2,"id":1,"what":"hit"}
+BOT Phone 1998.0 event {"by":498277918,"hits_left":1,"id":1,"what":"hit"}
+BOT Phone 1998.4 event {"by":498277918,"id":1,"watch":false,"what":"found"}
+BOT Phone 1999.3 event {"id":1249727944,"what":"back"}
+BOT Phone 1999.4 event {"by":1249727944,"id":824503346,"watch":false,"what":"found"}
+BOT Phone 1999.4 event {"places":{"1":{"at":"(-8.736881, -0.038137, 6.245924)","found":true,"kind":"rice_sack","look":0,"yaw":-2.87422967596122},"824503346":{"at":"(-2.56, -0.056, -1.98)","found":true,"kind":"rice_sack","look":0,"yaw":0.880148337045024},"1249727944":{"at":"(5.594, 2.854, 3.76)","found":true,"kind":"oil_tin","look":0,"yaw":3.05003038105406}},"points":{"1":0,"498277918":4,"824503346":0,"1249727944":1},"what":"over","winner":"hunters"}
+BOT Phone 1999.4 round 1 done, winner hunters
+BOT Phone 1999.9 starts with 4
+BOT Phone 2004.1 role hider seed 658768 first (-14.2, 0.0, 11.8)
+BOT Phone 2008.2 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Phone 2014.3 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Phone 2019.5 event {"changes":2,"hits_left":3,"id":498277918,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Phone 2024.2 event {"changes":2,"hits_left":3,"id":498277918,"kind":"oil_tin","look":0,"what":"become"}
+BOT Phone 2028.3 locked as wooden_stool at (-1.63, -0.04, 0.0)
+BOT Phone 2033.5 event {"what":"hunt"}
+BOT Phone 2035.0 event {"by":824503346,"hits_left":2,"id":1,"what":"hit"}
+BOT Phone 2035.3 event {"by":824503346,"hits_left":1,"id":1,"what":"hit"}
+BOT Phone 2035.6 event {"by":824503346,"id":1,"watch":false,"what":"found"}
+BOT Phone 2036.2 event {"id":1249727944,"next":32.3166666666668,"own":true,"what":"whistle","whistles":2}
+BOT Phone 2036.3 event {"by":824503346,"id":1249727944,"watch":false,"what":"found"}
+BOT Phone 2037.4 event {"by":824503346,"id":498277918,"watch":false,"what":"found"}
+BOT Phone 2037.4 event {"places":{"1":{"at":"(-1.631375, -0.039339, -0.004069)","found":true,"kind":"wooden_stool","look":0,"yaw":1.29971900436958},"498277918":{"at":"(-9.702, -0.032, -1.808)","found":true,"kind":"oil_tin","look":0,"yaw":2.98694349589332},"1249727944":{"at":"(1.428, -0.02, -2.374)","found":true,"kind":"oil_lantern","look":0,"yaw":-0.41025650699517}},"points":{"1":0,"498277918":0,"824503346":5,"1249727944":1},"what":"over","winner":"hunters"}
+BOT Phone 2037.4 round 2 done, winner hunters
+BOT Phone 2038.1 places {"1":[-1.63,-0.04,0.0,"wooden_stool",false,false],"498277918":[-9.7,-0.03,-1.81,"oil_tin",false,false],"824503346":[-2.05,-0.01,2.71,"",false,true],"1249727944":[1.43,-0.02,-2.37,"oil_lantern",false,false]}
+BOT Phone 2038.1 points {"1":{"color":1,"here":true,"name":"Phone","points":0},"498277918":{"color":7,"here":true,"name":"Windows","points":4},"824503346":{"color":2,"here":true,"name":"Computer2","points":5},"1249727944":{"color":6,"here":true,"name":"Computer1","points":2}}
+BOT Phone 2047.0 bye
