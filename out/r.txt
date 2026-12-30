@@ -1,0 +1,8 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+
+robot: 2500 places reached in 119 s, heights ["0:795", "1:145", "2:59", "3:105", "4:67", "5:48", "6:179", "7:49", "8:30", "9:117", "10:63", "11:26", "12:187", "13:23", "14:87", "15:38", "17:132", "19:97", "20:52", "21:19", "23:182"]
+RESULT reach shop robot: OK   (0 of 218 hiding places not walked to, 0 of those out of sight, 0 dead ends)
+can: 2735 places reached in 128 s, heights ["0:852", "1:156", "2:46", "3:109", "4:113", "5:44", "6:193", "7:54", "8:31", "9:131", "10:78", "11:26", "12:203", "13:18", "14:85", "15:62", "16:14", "17:143", "19:102", "20:51", "21:29", "22:13", "23:182"]
+RESULT reach shop can: OK   (0 of 218 hiding places not walked to, 0 of those out of sight, 0 dead ends)
