@@ -18,6 +18,7 @@ WINDOWS = [("kitchen", "back", 9, 19, 14, 24), ("laundry", "back", 34, 40, 14, 2
 FLOOR = {"kitchen": "terrazzo", "laundry": "mosaic", "bathroom": "mosaic", "kids": "parquet_dark", "store": "cement", "entrance": "cairo_tiles", "family": "cairo_tiles", "lobby": "cairo_tiles", "salon": "parquet", "dining": "parquet", "bedroom": "parquet", "balcony": "terrazzo"}
 UNITS.update({"terrazzo": 18.5, "mosaic": 9, "parquet": 14, "parquet_dark": 14, "cairo_tiles": 8, "wall_tiles": 6, "sheet": 8, "damask": 9, "velvet_rose": 9, "quilt": 7, "quilt_blue": 7, "door_paint": 16, "louvre": 16, "enamel": 10, "iron": 10, "marble": 12, "carpet": 1, "dark_wood": 9, "linen": 6})
 def part(o, group):
+    if "Col" not in o.data.color_attributes: a = o.data.color_attributes.new("Col", "FLOAT_COLOR", "CORNER"); a.data.foreach_set("color", [0, 0, .5, 1.] * len(o.data.loops))
     PIECES.setdefault(RM[0] + ("" if group in ("floor", "ceiling", "walls") else "_glass" if group == "glass" else "_lamp" if group == "lamp" else "_set"), []).append(o); return o
 def spot(x, y, z, yaw, size, tall=5., room=None): PLAN["spots"].append({"at": [round(v, 2) for v in (x, y, z)], "yaw": round(yaw, 3), "size": size, "tall": round(tall, 2), "room": room or RM[0]})
 S.part = part; S.spot = spot
@@ -205,7 +206,7 @@ def carpet(x, z, w, d, yaw=0., y=.03):
         for i in range(n + 1): a, b = i / n - .5, j / n - .5; V.append((a * w, b * d, .10 + .06 * noise.noise(Vector((a * 5 + w, b * 5, 1))) + .05 * max(0, noise.noise(Vector((a * 9, b * 2, 4))))))
     for j in range(n):
         for i in range(n): t = [(i, j), (i + 1, j), (i + 1, j + 1), (i, j + 1)]; F_.append([q * (n + 1) + p for p, q in t]); U += [(p / n, q / n) for p, q in t]
-    o = obj("carpet", V, F_, U, ["carpet"], None, 180); s = move(box("edge", w, d, .11, None, 0, 1, "hessian_380"), z=.0); part(at(join([o, s], "carpet"), x, y - .03, z, yaw), "cloth")
+    o = obj("carpet", V, F_, U, ["carpet"], None, 180); s = move(box("edge", w * 1.012, d * 1.03, .05, None, 0, 1, "hessian_380"), z=-.01); part(at(join([o, s], "carpet"), x, y - .03, z, yaw), "cloth")
 def mattress(x, z, w, d, y, h=1.7, yaw=0., m="quilt", sag=.12):
     k = 8 if Q == "pc" else 3; o = box("mt", w, d, h, None, .45, 4 if Q == "pc" else 2, m, k, .10, .10, R.randrange(99), UNITS[m], 180); part(at(o, x, y, z, yaw), "cloth"); solid(x, y + h / 2, z, w, h, d, yaw, "sack")
 def pillow(x, y, z, w, d, h, yaw=0., m="linen", tilt=0.):
@@ -233,7 +234,7 @@ def floor_spots(room, large, medium, small, paths=()):
             c, n = math.cos(s["yaw"]), math.sin(s["yaw"]); dx, dz = x - s["at"][0], z - s["at"][2]; u, v = dx * c - dz * n, dx * n + dz * c
             if math.hypot(max(0, abs(u) - s["size"][0] / 2), max(0, abs(v) - s["size"][2] / 2)) < r: return False
         return True
-    for sz, count, r, apart in ((LARGE, large, 2.4, 5.2), (MEDIUM, medium, 1.5, 3.6), (SMALL, small, .9, 2.7)):
+    for sz, count, r, apart in ((LARGE, large, 2.3, 5.0), (MEDIUM, round(medium * 1.4), 1.4, 3.2), (SMALL, round(small * 1.7), .8, 2.1)):
         got = tries = 0
         while got < count and tries < 30000:
             tries += 1; x, z = rr.uniform(x0 + r, x1 - r), rr.uniform(z0 + r, z1 - r)
@@ -262,7 +263,7 @@ def fridge_old(x, z, yaw):
     part(at(join(g, "fridge"), x, 0, z, yaw), "furniture"); solid(x, h / 2, z, d if abs(math.sin(yaw)) > .5 else w, h, w if abs(math.sin(yaw)) > .5 else d, kind="metal")
 def bath(x, z):
     """A cast-iron bath on four feet, its long side against the wall."""
-    n, L, W_, h = 56 if Q == "pc" else 26, 15.6, 6.6, 5.6; prof = [(.70, .55, .9), (.84, .74, 1.3), (.93, .90, 2.6), (.97, .97, 4.6), (1.0, 1.0, 5.3), (1.045, 1.09, 5.42), (1.05, 1.10, 5.55), (1.03, 1.06, 5.62), (.975, .95, 5.5), (.95, .91, 4.6), (.90, .84, 2.6), (.80, .66, 1.45), (.5, .4, 1.15), (0, 0, 1.12)]; V, F_, U = [], [], []
+    n, L, W_, h = 56 if Q == "pc" else 26, 15.6, 6.6, 5.6; prof = [(.70, .55, .9), (.84, .74, 1.3), (.93, .90, 2.6), (.97, .97, 4.6), (1.0, 1.0, 5.3), (1.045, 1.09, 5.42), (1.05, 1.10, 5.55), (1.03, 1.06, 5.62), (.975, .95, 5.5), (.95, .91, 4.6), (.93, .88, 3.3), (.84, .72, 2.6), (.5, .4, 2.36), (0, 0, 2.32)]; V, F_, U = [], [], []
     for i, (a, b, y) in enumerate(prof):
         for j in range(n + 1): t = j / n * math.tau; c, s = math.cos(t), math.sin(t); p = (abs(c) ** 3 + abs(s) ** 3) ** (-1 / 3); V.append((b * W_ / 2 * c * p, a * L / 2 * s * p, y + (.0 if y < 5 else .35 * max(0, s) ** 3)))
     for i in range(len(prof) - 1):
@@ -272,7 +273,7 @@ def bath(x, z):
         for b in (-1, 1): g.append(tube("foot", [(b * 2.0, a * 5.0, 1.6), (b * 2.6, a * 5.4, .9), (b * 2.5, a * 5.4, .35), (b * 2.9, a * 5.6, .12)], [.42, .34, .24, .3], 8 if Q == "pc" else 5, "iron"))
     g.append(tube("tap", [(0, 7.9, 6.4), (0, 7.2, 6.6), (0, 6.6, 6.5), (0, 6.5, 6.1)], .17, 8 if Q == "pc" else 5, "brass")); part(at(join(g, "bath"), x, 0, z), "furniture")
     for a in (-1, 1): solid(x + a * 3.05, 3, z, .7, 5.4, L, kind="metal"); solid(x, 3, z + a * (L / 2 - .3), W_, 5.4, .7, kind="metal")
-    solid(x, 1.0, z, W_, .5, L, kind="metal")
+    solid(x, 2.1, z, W_, .5, L, kind="metal")
 def basin(x, z):
     n = 32 if Q == "pc" else 16; st = {"strip": [0, 0, 2048, 600]}; b = lathe("bs", [("strip", [(.8, 0), (.7, .5), (.55, 2.), (.5, 4.5), (.75, 6.0), (1.9, 7.2), (2.45, 8.2), (2.5, 8.42), (2.4, 8.5), (2.2, 8.4), (1.7, 7.7), (.9, 7.25), (0, 7.2)])], st, n, "enamel", smooth=50)
     for v in b.data.vertices:
@@ -337,8 +338,8 @@ def laundry():
     on(39.2, 15.3, 41.8, 23, 8.2, 3.4, [SM, MD], -math.pi / 2); on(39.2, 15.3, 41.8, 23, 12.2, 3.4, [MD, SM], -math.pi / 2); on(39.2, 15.3, 41.8, 23, 16.2, 9, [SM, MD], -math.pi / 2); on(33, 1.4, 41, 5.0, 3.0, 9, [MD, SM], 0); floor_spots("laundry", 3, 3, 3)
 def bathroom():
     RM[0] = "bathroom"; tiles_round("bathroom", 13.2); bath(48.0, 8.6); basin(55.5, 2.9); toilet(56.9, 20.0, -math.pi / 2); put("painted_wooden_cabinet", 56.7, 10.8, -math.pi / 2, .95, 1500); stairs([(45.4, 9.0, 18.0, "left"), (45.4, 12.1, 15.2, "left")])
-    if not GREY: x, z = on_wall("back", 50.2, .12); picture_mirror("back", 47.6, 15.5, 4.2, 5.4)
-    lamp(52, 12, 23.5, "white_metal"); on(54.2, 5.4, 59.2, 16.2, 11.2, 9, [SM, MD, SM, SM], -math.pi / 2); on(45.6, 4, 50.4, 13, 1.25, 9, [MD, LG], .2); floor_spots("bathroom", 4, 5, 6)
+    if not GREY: x, z = on_wall("back", 50.2, .12); picture_mirror("back", 47.8, 18.0, 4.2, 5.4)
+    lamp(52, 12, 23.5, "white_metal"); on(54.2, 5.4, 59.2, 16.2, 11.2, 9, [SM, MD, SM, SM], -math.pi / 2); on(45.6, 4, 50.4, 13, 2.36, 9, [MD, LG], .2); shelf_wall(47.8, 1.4, 6.4, 2.6, (10.2,)); on(44.8, .4, 50.8, 2.6, 10.2, 5, [SM, SM, SM]); floor_spots("bathroom", 4, 5, 7)
     shelf_wall(45.5, 21.6, 2.6, 4.2, (4.2,)); on(44.4, 19.8, 46.6, 23.4, 4.2, 4, [SM, SM], math.pi / 2)
 def picture_mirror(side, u, y, w, h):
     """An old mirror hung with a cloth: one covers mirrors in a house that is being left."""
@@ -361,14 +362,14 @@ def store():
     RM[0] = "store"; rack = [4.3, 9.2, 14.1, 19.0]
     for z in (5.4, 16.4):
         put("worn_metal_rack", 97.1, z, math.pi / 2, 1, 1400, hit=False)
-        for lv, y in enumerate(rack): solid(97.1, y - .15, z, 6, .3, 9.2, kind="metal"); on(94.6, z - 4.3, 99.8, z + 4.3, y, (rack + [H])[lv + 1] - y - .5, [[MD, SM, SM], [SM, MD, MD], [MD, SM, SM], [MD, LG]][lv], math.pi / 2)
+        for lv, y in enumerate(rack): solid(97.1, y - .15, z, 6, .3, 9.2, kind="metal"); on(96.2, z - 4.3, 99.8, z + 4.3, y, (rack + [H])[lv + 1] - y - .5, [[MD, SM, SM], [SM, MD, MD], [MD, SM, SM], [MD, LG]][lv], math.pi / 2)
         for a in (-4.4, 4.4):
             for x in (94.3, 99.9): solid(x, 9.5, z + a, .3, 19, .3, kind="metal")
         on(95, z - 3.8, 99.6, z + 3.8, 0, 3.8, [MD, SM], math.pi / 2)
     ladder(103.0, 7.6, math.pi - .1); pbox(107.0, 3.0, 5.6, 5.6, 6.0, .05, label="l_glass"); pbox(106.9, 3.1, 5.2, 5.0, 4.4, -.12, 6.0); pbox(107.2, 9.2, 5.0, 6.0, 5.4, -.08, label="l_books"); pbox(107.0, 14.6, 5.4, 4.4, 3.4, .1); put("wicker_basket_02", 107.2, 19.6, .4, 1.6, 1500); rolled(108.6, 18.2, 17, .85, math.pi / 2, tilt=1.35, seed=3); lamp(103, 12, 23.5)
     spot(107.0, 10.4, 3.1, .1, MD, 9); spot(106.2, 5.4, 8.4, -1.4, MD, 9); spot(108.2, 5.4, 10.6, -1.2, SM, 9); spot(107.0, 3.4, 14.6, -1.5, LG, 9); floor_spots("store", 5, 5, 4)
 def entrance():
-    RM[0] = "entrance"; S.robots_box(4.7, 39.0); PLAN["marks"]["box"] = [4.7, 0, 39.0]
+    RM[0] = "entrance"; S.robots_box(3.7, 39.2); PLAN["marks"]["box"] = [3.7, 0, 39.2]
     # the front door of the flat, shut: two leaves with iron and glass
     for a, b in ((29.4, 32.4), (32.4, 35.4)):
         c = (a + b) / 2; bx(-.9, 0, c, .5, 21, b - a - .04, "dark_wood", grain="y"); bx(-.62, 1.4, c, .25, 7.4, b - a - 1.0, "dark_wood", grain="y"); bx(-.62, 10.2, c, .25, 9.2, b - a - 1.0, "frost", bevel=0, inset=0)
@@ -377,7 +378,7 @@ def entrance():
     bx(-.4, 9.0, 32.0, .3, .5, .5, "brass", bevel=.1)
     put("vintage_grandfather_clock_01", 4.4, 28.2, 0, 1, 1900); put("ClassicConsole_01", 21.6, 28.4, 0, 1, 1700, hit=[(0, 8.6, 0, 14.8, .9, 5.4), (0, 0, -1.8, 14, 8.6, .8)]); picture_mirror("back", 21.6, 17.0, 6, 7.4); lamp(14.5, 34, 23)
     pbox(24.6, 39.0, 6.4, 4.8, 6.2, .08, label="l_salon"); pbox(24.4, 38.9, 5.4, 4.2, 3.4, -.1, 6.2); stairs([(12.4, 3.2, 40.6, "front"), (9.6, 6.4, 40.6, "front")]); on(15, 26.8, 28, 30, 9.5, 9, [SM, MD, SM, SM, MD]); spot(12.4, 3.2, 40.8, 3.1, SM, 6); spot(24.4, 9.6, 38.9, 3.0, MD, 9)
-    x, z = on_wall("front", 11.0, .05); floor_spots("entrance", 5, 4, 4)
+    x, z = on_wall("front", 11.0, .05); shelf_wall(26.4, 38.6, 2.8, 5.6, (12.8, 16.8)); on(25.2, 35.9, 27.8, 41.3, 12.8, 3.4, [SM, MD], -math.pi / 2); on(25.2, 35.9, 27.8, 41.3, 16.8, 9, [MD, SM], -math.pi / 2); floor_spots("entrance", 5, 4, 5)
 def family():
     RM[0] = "family"; carpet(52, 34.6, 22, 12); put("round_wooden_table_01", 52.4, 34.6, .5, .72, 1500, squash=(1, 1, .42), hit=[(0, 2.4, 0, 9.4, .62, 6.8), (0, 2.4, 0, 6.8, .62, 9.4)]); on(48.6, 31, 56.2, 38.2, 3.02, 9, [SM, MD, SM, SM]); shelf_wall(66.0, 40.6, 6.4, 2.6, (12.6, 16.6)); on(62.9, 39.4, 69.1, 41.8, 12.6, 3.4, [SM, SM, MD], math.pi); on(62.9, 39.4, 69.1, 41.8, 16.6, 9, [MD, SM, SM], math.pi); put("Sofa_01", 38.6, 38.3, math.pi, 1, 2600, hit=[(0, 0, .2, 15.4, 4.0, 5.6), (0, 4.0, -2.2, 15.4, 3.9, 1.6)] + [(s * 7.2, 0, 0, 1.4, 5.4, 6.2) for s in (-1, 1)])
     put("vintage_wooden_drawer_01", 59.6, 28.7, 0, .44, 1700); put("Television_01", 59.4, 28.6, .08, 1, 1300, y=4.75, kind="glass"); put("ArmChair_01", 67.2, 38.4, math.pi + .5, .92, 3000, hit=[(0, 0, .2, 6.4, 4.0, 5.6), (0, 4.0, -2.3, 6.4, 5.6, 1.6)] + [(s * 3.1, 0, 0, 1.0, 6.2, 5.8) for s in (-1, 1)]); put("side_table_01", 44.6, 28.6, 0, 1, 1100, hit=[(0, 3.2, 0, 5.4, .3, 4.4), (0, 5.0, 0, 5.4, .5, 4.4)] + [(p * 2.5, 0, q * 2.0, .4, 5.2, .4) for p in (-1, 1) for q in (-1, 1)])
@@ -385,22 +386,22 @@ def family():
     lamp(41, 33.4, 23); lamp(62, 33.4, 23); on(55.8, 26.6, 63.4, 30.6, 4.75, 9, []); on(42.2, 26.6, 47, 30.6, 5.5, 9, [SM, SM]); on(42.4, 27, 46.8, 30.2, 3.5, 1.4, [SM]); spot(61.6, 5.2, 39.6, 3.0, MD, 9)
     spot(36.0, 4.05, 37.9, 3.1, MD, 5); spot(41.2, 4.05, 37.9, 3.3, SM, 5); spot(56.4 + 6.0, 4.75, 28.6, .2, SM, 5); floor_spots("family", 17, 10, 10)
 def lobby():
-    RM[0] = "lobby"; put("GothicCommode_01", 84.6, 38.9, math.pi, 1, 1900); picture_mirror("front", 84.6, 19.5, 6.4, 8.0); s = .68; put("GothicCabinet_01", 106.3, 34.6, -math.pi / 2, s, 3200, pick=None); put("ClassicNightstand_01", 79.4, 28.4, 0, 1, 1100); rolled(92.6, 28.0, 8.6, .85, 0.05, seed=11)
+    RM[0] = "lobby"; pbox(107.3, 27.35, 4.6, 2.5, 5.0, .02); put("GothicCommode_01", 84.6, 38.9, math.pi, 1, 1900); picture_mirror("front", 84.6, 19.5, 6.4, 8.0); s = .68; put("GothicCabinet_01", 106.3, 34.6, -math.pi / 2, s, 3200, pick=None); put("ClassicNightstand_01", 79.4, 28.4, 0, 1, 1100); rolled(92.6, 28.0, 8.6, .85, 0.05, seed=11)
     stairs([(101.4, 4.0, 40.5, "front"), (104.2, 7.2, 40.5, "front"), (107.2, 10.4, 40.5, "front"), (104.4, 13.4, 40.5, "front")])
-    ghost("back", 93.4, 19, 5, 6.6, "wall_ghost_lobby"); picture("fields", "back", 93.4, 19.0, 6.6, 4.3); lamp(92.5, 33.8, 23); on(79.2, 36.6, 90, 41.4, 12.1, 9, [SM, MD, SM, MD], math.pi); on(77.2, 26.8, 81.6, 30, 7.0, 9, [SM, SM]); on(103, 29.4, 109, 39.4, 23.55 * s, 9, [MD, LG, SM], -math.pi / 2); floor_spots("lobby", 8, 6, 6)
+    ghost("back", 93.4, 19, 5, 6.6, "wall_ghost_lobby"); picture("fields", "back", 93.4, 19.0, 6.6, 4.3); lamp(92.5, 33.8, 23); on(79.2, 36.6, 90, 41.4, 12.1, 9, [SM, MD, SM, MD], math.pi); on(77.2, 26.8, 81.6, 30, 7.0, 9, [SM, SM]); on(103, 29.4, 109, 39.4, 23.55 * s, 9, [MD, LG, SM], -math.pi / 2); shelf_wall(78.6, 28.2, 4.8, 3.6, (12.4, 16.4)); on(76.4, 26.6, 81, 29.8, 12.4, 3.4, [SM, SM]); on(76.4, 26.6, 81, 29.8, 16.4, 9, [MD, SM]); floor_spots("lobby", 8, 7, 8)
 def chair_shape(): o = load("ArmChair_01"); decimate(o, 2500); return o
 def sofa_shape(): return load("Sofa_01")
 def salon():
     RM[0] = "salon"; carpet(17.5, 56.4, 25, 17, .02); put("Sofa_01", 3.75, 53.4, math.pi / 2, .94, 900, hit=[(0, 0, .2, 15.4, 4.2, 5.8), (0, 4.0, -2.2, 15.4, 3.8, 1.8)] + [(s * 7.2, 0, 0, 1.4, 5.4, 6.4) for s in (-1, 1)]); drape("sofa", sofa_shape, 3.75, 53.4, math.pi / 2, 24, 17, 8.2, 9000, 2000, 96)
-    H1 = [(0, 0, .2, 7.0, 4.4, 6.4), (0, 4.0, -2.6, 7.0, 6.4, 1.8)] + [(s * 3.6, 0, 0, 1.2, 6.8, 6.4) for s in (-1, 1)]; put("ArmChair_01", 30.4, 48.4, -.35, 1, 3400, hit=H1); put("ArmChair_01", 5.4, 65.4, 2.3, .94, 700, hit=H1); drape("chair", chair_shape, 5.4, 65.4, 2.3, 21, 21, 10.7, 7000, 1500, 76)
+    H1 = [(0, 0, .2, 7.0, 4.4, 6.4), (0, 4.0, -2.6, 7.0, 6.4, 1.8)] + [(s * 3.6, 0, 0, 1.2, 6.8, 6.4) for s in (-1, 1)]; put("ArmChair_01", 30.4, 48.4, -.35, 1, 3400, hit=H1); put("ArmChair_01", 5.4, 65.4, 2.3, .94, 700, hit=H1); drape("chair", chair_shape, 5.4, 65.4, 2.3, 21, 21, 10.7, 7000, 1500, 76); solid(2.2, 4, 65.6, 4.4, 8, 8.8, kind="sack")          # under the sheet there is no way in, so there need be none out
     put("CoffeeTable_01", 17.4, 56.4, .04, 1, 2600, hit=[(0, 4.6, 0, 15, .65, 9.2), (0, 0, 0, 12, 1.2, 7)]); put("GothicCommode_01", 31.6, 66.8, math.pi, 1, 1900); picture("domes", "front", 31.6, 20, 8.6, 5.7)
     o = load("Chandelier_01"); decimate(o, 24000 if Q == "pc" else 3600); move(o, s=1.25)
     for m in o.data.materials: m.name = {"basecolor_classic_chandelier_1": "Chandelier_01", "lamps_classic_chandelier_1": "bulb_soft"}.get(m.name, m.name)
     part(at(o, 17.4, 19.6, 56.4), "lamp"); part(tube("rod", [(17.4, -56.4, 29), (17.4, -56.4, H)], .12, 8 if Q == "pc" else 5, "brass"), "lamp"); PLAN["marks"].setdefault("lamps", []).append(["salon", 17.4, 22.0, 56.4, .8])
     GREY or part(at(lathe("rose", [("strip", [(4.4, .6), (4.3, .3), (3.7, .15), (3.2, .3), (2.2, .2), (1.0, .05), (0, 0)])], {"strip": [0, 0, 2048, 700]}, 48 if Q == "pc" else 20, "plaster_plain", smooth=50), 17.4, H - .6, 56.4), "ceiling")
-    rail("front", 10.6, 27.4, 25.2); curtain("front", 10.8, 13.8, 25.0, .5, "damask", seed=2); curtain("front", 24.2, 27.2, 25.0, .5, "damask", seed=6); ghost("left", 53.4, 19.5, 9.6, 6.4, "wall_ghost_salon"); ghost("back", 8.0, 19, 4.4, 5.8, "wall_ghost_salon"); picture("nile", "right", 63.6, 18.5, 7.4, 4.9)
-    pbox(35.0 - .4, 61.0, 4.4, 5.4, 5.6, .06, label="l_salon"); rolled(36.6, 45.6, 21, 1.0, .9, tilt=1.38, seed=4)
-    on(10.4, 52.2, 24.6, 60.6, 5.22, 9, [MD, SM, LG, SM, MD]); on(26.4, 64.4, 37, 69.2, 12.1, 9, [MD, SM, SM, MD], math.pi); spot(34.6, 5.6, 61, -1.4, MD, 9); spot(30.2, 4.5, 48.8, -.3, MD, 5); floor_spots("salon", 16, 10, 11, [(19, 66), (19, 47)])
+    rail("front", 10.6, 27.4, 25.2); curtain("front", 10.8, 13.8, 25.0, .5, "damask", seed=2); curtain("front", 24.2, 27.2, 25.0, .5, "damask", seed=6); ghost("left", 53.4, 19.5, 9.6, 6.4, "wall_ghost_salon"); ghost("back", 8.0, 19, 4.4, 5.8, "wall_ghost_salon"); picture("nile", "right", 63.0, 20.5, 7.4, 4.9)
+    pbox(35.0 - .4, 61.0, 4.4, 5.4, 5.6, .06, label="l_salon"); rolled(36.6, 46.0, 21, 1.0, math.pi / 2, tilt=1.44, seed=4)
+    on(10.4, 52.2, 24.6, 60.6, 5.22, 9, [MD, SM, LG, SM, MD]); on(26.4, 64.4, 37, 69.2, 12.1, 9, [MD, SM, SM, MD], math.pi); spot(34.6, 5.6, 61, -1.4, MD, 9); spot(30.2, 4.5, 48.8, -.3, MD, 5); shelf_wall(36.4, 63.0, 2.8, 7.4, (9.6, 13.4)); on(35.2, 59.6, 37.8, 66.5, 9.6, 3.3, [SM, SM, SM], -math.pi / 2); on(35.2, 59.6, 37.8, 66.5, 13.4, 9, [MD, SM], -math.pi / 2); floor_spots("salon", 16, 11, 12, [(19, 66), (19, 47)])
 def dining():
     RM[0] = "dining"; put("round_wooden_table_01", 53.4, 55.6, .2, 1, 2300, hit=[(0, 9.2, 0, 10, .8, 13.6), (0, 9.2, 0, 13.6, .8, 10), (0, 0, 0, 3, 9.2, 3)])
     for a, d in ((.3, 8.2), (1.9, 7.6), (3.5, 8.4), (4.9, 9.2)): chair("dining_chair_02", 53.4 + math.sin(a) * d, 55.6 + math.cos(a) * d, a + math.pi, phone=1500)
@@ -409,9 +410,9 @@ def dining():
     rail("front", 46.8, 63.2, 25.2); curtain("front", 47.0, 49.8, 25.0, .5, "damask", seed=12); curtain("front", 60.2, 63, 25.0, .5, "damask", seed=16); pbox(43.2, 66.6, 5.2, 4.4, 6.0, .1, label="l_glass"); plates(52.2, 53.8, 10.0, 8); on(48.6, 51, 58.2, 60.2, 10.0, 9, [SM, MD, SM, MD]); on(48.6, 57.4, 58, 60.6, 10., 9, [SM, SM]); on(66.4, 45.6, 68.4, 61.6, 9.08 * s, 4., [SM, SM, SM, SM, SM], -math.pi / 2, .3); spot(70.2, 20.0 * s, 53.6 - 2.6, -1.4, MD, 9); spot(70.2, 20.0 * s, 53.6 + 2.2, -1.7, SM, 9); spot(43.2, 6.0, 66.6, 1.5, MD, 9); spot(61.6, 3.2, 46.9, .2, MD, 2.8); floor_spots("dining", 12, 8, 8, [(55, 66)])
 def bedroom():
     RM[0] = "bedroom"; bed(91.4, 59.7)
-    put("ClassicNightstand_01", 101.8, 67.6, math.pi, 1, 1200); put("vintage_wooden_drawer_01", 77.4, 52.4, math.pi / 2, .66, 2000); s = .85; put("GothicCabinet_01", 105.3, 55.0, -math.pi / 2, s, 3600)
-    stairs([(101.0, 3.4, 45.4, "back"), (104.4, 6.6, 45.4, "back"), (107.8, 9.8, 45.4, "back"), (104.6, 13.1, 45.4, "back"), (107.9, 16.4, 45.4, "back")]); rail("front", 73.6 + .6, 85.6, 25.2); curtain("front", 74.3, 76.4, 25.0, .5, "velvet_rose", seed=21); curtain("front", 83.2, 85.4, 25., .5, "velvet_rose", seed=25); lamp(86.5, 55.5, 23, "white_metal"); picture("fields", "right", 66.2, 18.5, 5.6, 3.7) ; picture_mirror("left", 52.4, 14.5, 5.6, 7.0); ghost("back", 86.0, 19, 6, 7.4, "wall_ghost_bedroom")
-    pbox(80.6 + 2.0, 46.6, 5.6, 4.4, 6.2, -.06, label="l_kids"); on(75.4, 47.4, 80.0, 57.4, 10.83 * .66, 9, [SM, MD, SM, MD], math.pi / 2); on(99.4, 66, 104.4, 69.4, 7.0, 9, [SM, SM], math.pi); on(101.6, 48, 109, 62, 23.55 * s, 9, [MD, LG, SM, MD], -math.pi / 2); spot(82.6, 6.2, 46.6, .2, MD, 9); on(86.4, 53, 96.2, 64, BED, 9, [MD, LG, SM, SM, MD], .3); floor_spots("bedroom", 13, 8, 9)
+    put("ClassicNightstand_01", 101.2, 67.6, math.pi, 1, 1200); put("vintage_wooden_drawer_01", 77.4, 50.3, math.pi / 2, .66, 2000); s = .85; put("GothicCabinet_01", 105.3, 55.0, -math.pi / 2, s, 3600)
+    stairs([(101.0, 3.4, 45.4, "back"), (104.4, 6.6, 45.4, "back"), (107.8, 9.8, 45.4, "back"), (104.6, 13.1, 45.4, "back"), (107.9, 16.4, 45.4, "back")]); rail("front", 73.6 + .6, 85.6, 25.2); curtain("front", 74.3, 76.4, 25.0, .5, "velvet_rose", seed=21); curtain("front", 83.2, 85.4, 25., .5, "velvet_rose", seed=25); lamp(86.5, 55.5, 23, "white_metal"); picture("fields", "right", 66.2, 18.5, 5.6, 3.7) ; picture_mirror("left", 50.3, 14.5, 5.6, 7.0); ghost("back", 86.0, 19, 6, 7.4, "wall_ghost_bedroom")
+    pbox(80.6 + 2.0, 46.6, 5.6, 4.4, 6.2, -.06, label="l_kids"); on(75.4, 45.3, 80.0, 55.3, 10.83 * .66, 9, [SM, MD, SM, MD], math.pi / 2); on(98.8, 66, 103.8, 69.4, 7.0, 9, [SM, SM], math.pi); on(101.6, 48, 109, 62, 23.55 * s, 9, [MD, LG, SM, MD], -math.pi / 2); spot(82.6, 6.2, 46.6, .2, MD, 9); on(86.4, 53, 96.2, 64, BED, 9, [MD, LG, SM, SM, MD], .3); floor_spots("bedroom", 13, 9, 11)
 BED = 6.05
 def bed(x, z):
     """The carved bed, its foot towards the room, with a bare mattress."""
@@ -425,10 +426,10 @@ def balcony():
         part(tube("line", [(27, -80.6, 21), (37, -80.7, 20.2), (47, -80.6, 21)], .045, 4, "rope"), "furniture"); hanging_cloth(29, 34.4, 80.6, 20.6, 8.5, "sheet", 1); hanging_cloth(35.6, 39.6, 80.7, 20.4, 6.5, "quilt_blue", 4); hanging_cloth(40.6, 45.2, 80.6, 20.6, 9.0, "linen", 7)
     for x in (27, 47): bx(x, 0, 80.9, .5, 21.6, .5, "door_paint", hit=True, grain="y")
     bx(36, 4.0, 74.0, 13, .5, 3.2, "planks", hit=True); [bx(x, 0, 74.0, .6, 4.0, 2.8, "planks", hit=True) for x in (30.6, 41.4)]
-    put("painted_wooden_nightstand", 7.0, 78.6, math.pi / 2, 1.1, 460); put("wicker_basket_01", 12.0, 78.8, .3, 1.5, 1300); pbox(63.0, 79.0, 4.6, 4.8, 5.4, .1); pbox(62.9, 74.6, 4.4, 4.0, 3.4, -.1); on(30, 72.6, 42, 75.4, 4.5, 9, [MD, SM, MD, SM]); spot(7.0, 6.82, 78.6, .4, SM, 6); spot(63, 5.4, 79, -.3, MD, 9); spot(62.9, 3.4, 74.6, -.6, SM, 6); floor_spots("balcony", 6, 4, 4)
+    put("painted_wooden_nightstand", 7.0, 78.6, math.pi / 2, 1.1, 460); put("wicker_basket_01", 12.0, 78.8, .3, 1.5, 1300); pbox(63.0, 79.0, 4.6, 4.8, 5.4, .1); pbox(62.9, 74.6, 4.4, 4.0, 3.4, -.1); on(30, 72.6, 42, 75.4, 4.5, 9, [MD, SM, MD, SM]); spot(7.0, 6.82, 78.6, .4, SM, 6); spot(63, 5.4, 79, -.3, MD, 9); spot(62.9, 3.4, 74.6, -.6, SM, 6); floor_spots("balcony", 7, 6, 7)
 def doors_and_shutters():
     d = math.pi / 2
-    leaf(16.0, 23.7, d + .12, 7.9, 20.6, room="kitchen"); leaf(55.1, 23.7, d - .15, 6.9, 20.6, room="bathroom"); leaf(71.1, 23.7, d - .05, 6.9, 20.6, room="kids"); leaf(104.9, 26.3, -d + .5, 6.9, 20.6, room="lobby"); leaf(91.9, 44.3, -d - .25, 6.9, 20.6, room="bedroom")
+    leaf(16.0, 23.7, d + .12, 7.9, 20.6, room="kitchen"); leaf(71.1, 23.7, d - .05, 6.9, 20.6, room="kids"); leaf(98.1, 26.3, -d - .3, 6.9, 20.6, room="lobby"); leaf(91.9, 44.5, math.pi + .06, 6.9, 20.6, room="bedroom")
     # louvred shutters on the street: one leaf shut, the others half open
     for room, a, b in (("salon", 14, 24), ("dining", 50, 60)):
         w = (b - a) / 2; RM[0] = "balcony"; louvre(a + .1, 72.1, -.12, w - .1, 22.8); louvre(b - .1, 72.1, math.pi + 1.95, w - .1, 22.8)
@@ -442,6 +443,17 @@ def glazed(x, z, yaw, w, h, m):
     for v, k in ((0, 5.2), (h - f, f), (h * .5, .5), (h * .75, .5)): b(w - 2 * f + .04, k, w / 2, v)
     part(at(join(g, "glazed"), x, 0, z, yaw), "trim"); part(at(move(box("pn", w - 2 * f, .04, h - 5.9, None, 0, 1, "glass_clear", uv_scale=9), w / 2, 0, 5.2), x, 0, z, yaw), "glass"); c, n = math.cos(yaw), math.sin(yaw); solid(x + c * w / 2, h / 2, z - n * w / 2, w, h, .5, yaw)
 # ------------------------------------------------------------------------------- out
+def fill_gaps():
+    """Slits between furniture and wall that something could fall into and never get out of: closed, where nobody sees it."""
+    for s in list(PLAN["solid"]):
+        if s["kind"] in ("wall", "floor") or s["size"][1] < 3: continue
+        q = abs(s["yaw"]) % (math.pi / 2); q = min(q, math.pi / 2 - q)
+        if q > .16: continue
+        w, d = (s["size"][0], s["size"][2]) if abs(math.sin(s["yaw"])) < .5 else (s["size"][2], s["size"][0]); e = math.sin(q); w, d = w + e * d, d + e * w; x, y, z = s["at"]; h = s["size"][1]
+        for name, (x0, z0, x1, z1) in ROOMS.items():
+            if not (x0 < x < x1 and z0 < z < z1) or name == "balcony": continue
+            for gap, at_, size_ in ((x - w / 2 - x0, lambda g: (x0 + g / 2, z), lambda g: (g + .1, d)), (x1 - x - w / 2, lambda g: (x1 - g / 2, z), lambda g: (g + .1, d)), (z - d / 2 - z0, lambda g: (x, z0 + g / 2), lambda g: (w, g + .1)), (z1 - z - d / 2, lambda g: (x, z1 - g / 2), lambda g: (w, g + .1))):
+                if .02 < gap < 1.5: (a, b), (c, e2) = at_(gap), size_(gap); solid(a, y, b, c, h, e2, kind=s["kind"])
 def light_well():
     """What the back windows look out on: a shaft between the houses, with pipes and other people's shutters."""
     RM[0] = "shaft"; m = "wall_shaft"; x0, x1, z0, z1, y0, y1 = 3, 86, -11, -.02, -24, 54
@@ -464,7 +476,7 @@ def eyes():
     """Where a robot's eyes can be (all over the floor and on the tops of things), and where hiders may begin."""
     views, starts = [], []; free = lambda x, z, y, r: not any(s["at"][1] + s["size"][1] / 2 > y + .1 and s["at"][1] - s["size"][1] / 2 < y + 2.6 and abs(x - s["at"][0]) < s["size"][0] / 2 + r and abs(z - s["at"][2]) < s["size"][2] / 2 + r for s in PLAN["solid"] if s["kind"] != "floor")
     for name, (x0, z0, x1, z1) in ROOMS.items():
-        nx, nz = max(2, round((x1 - x0) / 7.5)), max(2, round((z1 - z0) / 7.5))
+        nx, nz = max(2, round((x1 - x0) / 5)), max(2, round((z1 - z0) / 5))
         for i in range(nx):
             for j in range(nz):
                 for a, b in ((0, 0), (1.5, 0), (-1.5, 0), (0, 1.5), (0, -1.5), (2.5, 2.5), (-2.5, -2.5)):
@@ -485,6 +497,7 @@ def whole_flat():
         if w[1] != "left": window(*w)
     doors_and_shutters()
     for f in (kitchen, laundry, bathroom, kids, store, entrance, family, lobby, salon, dining, bedroom, balcony): f()
+    fill_gaps()
 def write_flat():
     global SEEN, EYES
     if Q == "pc": SEEN, EYES = sees(), eyes(); print({k: len(v) for k, v in SEEN.items()}, len(EYES[0]), "views", len(EYES[1]), "starts")
@@ -492,7 +505,7 @@ def write_flat():
     for g, ps in PIECES.items(): objs.append(tidy(join(ps, g)))
     for o in objs:
         o.data.transform(Matrix.Translation((SHIFT[0], -SHIFT[1], 0)))
-        if "Col" not in o.data.color_attributes: a = o.data.color_attributes.new("Col", "FLOAT_COLOR", "CORNER"); a.data.foreach_set("color", [0, 0, .5, 1.] * len(o.data.loops))
+        o.data.color_attributes.active_color_index = o.data.color_attributes.render_color_index = o.data.color_attributes.find("Col")          # joining forgets which one counts
     export(objs, f"{ROOT}/build/glb/{Q}/flat.glb"); n = [sum(q["size"] == i for q in PLAN["spots"]) for i in range(3)]; print("FLAT", Q, {o.name: tris(o) for o in objs}, sum(map(tris, objs)), "solids", len(PLAN["solid"]), "spots", len(PLAN["spots"]), n, {r: sum(q["room"] == r for q in PLAN["spots"]) for r in ROOMS})
     if Q == "pc":
         for k in ("solid", "spots"):

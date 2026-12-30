@@ -1,9 +1,10 @@
 #!/bin/bash
 # People leaving, a full room, another version, a silent player. tests/leave.sh [one of them]
+# MAP=flat: on that map.
 # ONLINE=1: the same in online rooms, every copy in a home of its own; needs tests/lab.sh up with 9 homes.
 cd "$(dirname "$0")/.."; GODOT=${GODOT:-godot}; IP=$(hostname -I | awk '{print $1}'); BAD=0
-C="--set=phone --no_save --no_measure --window --free_mouse --address=$IP"; L=$(mktemp -d)
-SLOW=0; [ -z "$ONLINE" ] || { SLOW=8; C="--set=phone --no_save --no_measure --window --free_mouse --online --db=http://9.9.9.1:9000?ns=x --stun=9.9.9.1:3478,9.9.9.2:3478"; }
+C="--set=phone --no_save --no_measure --window --free_mouse --map=${MAP:-shop} --address=$IP"; L=$(mktemp -d)
+SLOW=0; [ -z "$ONLINE" ] || { SLOW=8; C="--set=phone --no_save --no_measure --window --free_mouse --map=${MAP:-shop} --online --db=http://9.9.9.1:9000?ns=x --stun=9.9.9.1:3478,9.9.9.2:3478"; }
 home() { case $1 in a) echo 1;; b) echo 2;; c) echo 3;; p*) echo $((${1#p} + 1));; late) echo 9;; esac; }
 run() { n=$1; shift; [ -n "$ONLINE" ] || { $GODOT --headless --path . -- $C --case=$CASE --name=$n "$@" > $L/$n.log 2>&1 & return; }
   case "$*" in *--join=*) for i in $(seq 60); do grep -q " code " $L/a.log && break; sleep .5; done; set -- "${@/--join=$IP/--join=$(grep -oE "code [0-9]{6} at" $L/a.log | cut -d' ' -f2)}";; esac

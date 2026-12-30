@@ -42,11 +42,11 @@ const ALL := {
 const SHOP_ONLY := ["tuna_tin", "bulb_box", "soda_bottle", "sweets_jar", "tea_tin", "detergent_box", "bottle_crate", "oil_tin"]
 ## Where things belong in the flat. Everywhere else they are out of place, which is nothing special while a family is moving out.
 const HOMES := {
-	"can": ["kitchen", "kids", "store"], "tea_box": ["kitchen", "dining"], "matchbox": ["kitchen", "balcony", "entrance", "store"], "soap_bar": ["bathroom", "laundry"], "tea_glass": ["kitchen", "dining", "family", "balcony"],
-	"candlestick": ["dining", "salon", "lobby", "entrance"], "coffee_cup": ["kitchen", "dining", "salon", "family"], "book": ["kids", "family", "lobby", "bedroom"],
-	"biscuit_tin": ["bedroom", "kitchen", "lobby"], "alarm_clock": ["bedroom", "kids"], "radio": ["family", "kitchen", "bedroom", "balcony"], "kettle": ["kitchen"], "coffee_pot": ["kitchen", "dining"], "oil_lantern": ["store", "balcony"], "enamel_pot": ["kitchen", "laundry"],
-	"photo_frame": ["salon", "family", "bedroom", "lobby"], "table_clock": ["salon", "dining", "family", "entrance"], "flower_jug": ["dining", "salon", "entrance", "bathroom", "laundry"],
-	"cardboard_box": ["store", "lobby", "entrance"], "rice_sack": ["kitchen", "store"], "paint_bucket": ["store", "balcony", "laundry"], "wooden_stool": ["kitchen", "bathroom", "balcony", "laundry", "dining"], "suitcase": ["bedroom", "kids", "store", "lobby", "entrance"], "pouf": ["salon", "family", "bedroom", "kids"],
+	"can": ["kitchen", "store", "kids"], "tea_box": ["kitchen", "dining", "family"], "matchbox": ["kitchen", "balcony", "entrance", "store", "laundry", "kids"], "soap_bar": ["bathroom", "laundry", "store"], "tea_glass": ["kitchen", "dining", "family", "balcony", "bathroom"],
+	"candlestick": ["dining", "salon", "lobby", "entrance", "bathroom", "bedroom"], "coffee_cup": ["kitchen", "dining", "salon", "balcony", "bedroom"], "book": ["kids", "family", "lobby", "bedroom", "salon", "entrance"],
+	"biscuit_tin": ["bedroom", "kitchen", "lobby", "kids"], "alarm_clock": ["bedroom", "kids"], "radio": ["family", "kids", "bedroom", "balcony"], "kettle": ["kitchen", "bathroom", "laundry"], "coffee_pot": ["kitchen", "dining", "balcony"], "oil_lantern": ["store", "balcony", "entrance"], "enamel_pot": ["kitchen", "laundry", "store", "bathroom"],
+	"photo_frame": ["salon", "family", "bedroom", "lobby", "kids"], "table_clock": ["salon", "dining", "family", "entrance"], "flower_jug": ["dining", "salon", "entrance", "bathroom", "laundry", "lobby"],
+	"cardboard_box": ["store", "lobby", "entrance"], "rice_sack": ["kitchen", "store"], "paint_bucket": ["store", "balcony", "laundry"], "wooden_stool": ["kitchen", "bathroom", "balcony", "laundry", "dining"], "suitcase": ["bedroom", "kids", "store", "lobby", "entrance"], "pouf": ["salon", "family", "bedroom", "kids", "dining"],
 }
 
 static var _names := {}

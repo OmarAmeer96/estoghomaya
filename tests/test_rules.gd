@@ -43,6 +43,7 @@ func _ready() -> void:
 	codes()
 	finding()
 	far()
+	flat()
 	print("RESULT rules: %s   (%d checks, %d failed)" % ["OK" if bad == 0 else "FAILED", good + bad, bad])
 	get_tree().quit(0 if bad == 0 else 1)
 
@@ -337,3 +338,30 @@ func far() -> void:
 			hits += int(r.dart(1, 0))
 		check("%s: darts in bunches, %d counted" % ["online" if online else "Wi-Fi", hits], hits <= 6 and (hits > 3) == online)
 	Net.far = false
+
+
+## The flat's own numbers; the shop's stay as they were.
+func flat() -> void:
+	for n in range(2, 9):
+		check("flat, %d players: number of hunters" % n, Rules.hunters_for(n, "flat") == (1 if n <= 3 else 2 if n <= 6 else 3))
+		check("shop, %d players: number of hunters" % n, Rules.hunters_for(n, "shop") == (1 if n <= 5 else 2))
+	Place.now = "flat"
+	var r := Rules.new([1, 2, 3], [1], 5)
+	run(r, 44.9)
+	check("flat: 45 s to hide", r.stage == Rules.HIDE)
+	run(r, 0.2)
+	check("flat: then the hunt", r.stage == Rules.HUNT)
+	check("flat: 4, 5 or 6 minutes, 5 at first", Place.rule("minutes") == [4, 5, 6] and Place.rule("minutes_default") == 5)
+	check("flat: whistles reach further", Place.rule("whistle_reach") == 28.0)
+	var here := Kinds.names()
+	check("flat: 24 kinds, 8 of them new", here.size() == 24 and here.filter(func(k): return Kinds.ALL[k].has("maps")).size() == 8)
+	for size in 3:
+		check("flat: enough kinds of size %d" % size, here.filter(func(k): return Kinds.size_of(k) == size).size() >= 6)
+	for k in here:
+		check("flat: %s belongs somewhere" % k, Kinds.HOMES[k].size() > 0 and Kinds.HOMES[k].size() < 9)
+	var rnd := RandomNumberGenerator.new()
+	rnd.seed = 3
+	var three := Rules.pick_hunters([1, 2, 3, 4, 5, 6, 7, 8], [], rnd, "flat")
+	check("flat: three different hunters among eight", three.size() == 3 and three[0] != three[1] and three[1] != three[2] and three[0] != three[2])
+	Place.now = "shop"
+	check("shop: 24 kinds as before", Kinds.names().size() == 24 and Place.rule("hide") == 30.0 and Place.rule("whistle_reach") == 18.0)

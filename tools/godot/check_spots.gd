@@ -1,8 +1,10 @@
 extends Node
-## Goes over the marked places in scenes/shop_plan.json after tools/blender/shop.py wrote it: moves a place a little where things would
+## Goes over the marked places in scenes/<map>_plan.json after tools/blender/<map>.py wrote it: moves a place a little where things would
 ## stand in a post or a wall, and notes the kinds that do not fit there at all ("not").
-## godot --headless --path . res://tests/run.tscn -- --do=tools/godot/check_spots.gd
+## godot --headless --path . res://tests/run.tscn -- --do=tools/godot/check_spots.gd [shop|flat]
 func _ready() -> void:
+	var said := preload("res://tests/run.gd").words()
+	Place.now = said[0] if said.size() else "shop"
 	var w := World.new()
 	add_child(w)
 	w.build()
@@ -66,7 +68,7 @@ func _ready() -> void:
 	for s in plan.spots.filter(func(q): return _allowed(q).size() < 3):
 		plan.spots.erase(s)
 		useless.append(s)
-	FileAccess.open("res://scenes/shop_plan.json", FileAccess.WRITE).store_string(JSON.stringify(plan, "", false))
+	FileAccess.open("res://scenes/%s_plan.json" % Place.now, FileAccess.WRITE).store_string(JSON.stringify(plan, "", false))
 	print("taken away: ", useless.map(func(q): return [q.at, q.size]))
 	print("RESULT places: %d moved, %d taken away, %d kinds left out in all, %d places now" % [moved, useless.size(), left_out, plan.spots.size()])
 	get_tree().quit()
@@ -79,11 +81,17 @@ func _fits(w: World, kind: String, at: Vector3, yaw: float, none: Array[RID]) ->
 	return _seen_from(w, kind, at) >= 5
 
 
-## From how many of the fixed viewpoints: one or two are not enough, another object may stand in the way.
+## From how many of the fixed viewpoints, five at most: one or two are not enough, another object may stand in the way.
 func _seen_from(w: World, kind: String, at: Vector3) -> int:
 	var middle := at + Vector3.UP * Kinds.bounds(kind).y * 0.7
 	var space := w.get_world_3d().direct_space_state
-	return w.viewpoints().filter(func(v): return v.distance_to(middle) < Config.DART_RANGE and space.intersect_ray(PhysicsRayQueryParameters3D.create(v, middle, Layers.WORLD)).is_empty()).size()
+	var n := 0
+	for v in w.viewpoints():
+		if v.distance_to(middle) < Config.DART_RANGE and space.intersect_ray(PhysicsRayQueryParameters3D.create(v, middle, Layers.WORLD)).is_empty():
+			n += 1
+			if n >= 5:
+				break
+	return n
 
 
 func _allowed(s: Dictionary) -> Array:

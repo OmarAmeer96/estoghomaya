@@ -1,8 +1,8 @@
 extends Node
-## Walks and jumps through the whole shop in every direction and draws a map of where one can get.
+## Walks and jumps through the whole map in every direction and draws a map of where one can get.
 ## Checks: every place where a hider can hide can be reached by a robot or be shot at, every shelf is reached,
 ## and from everywhere there is a way back to the floor (nobody is ever stuck).
-## godot --headless --fixed-fps 60 --path . --script tests/test_reach.gd -- robot|can|detergent_box|rice_sack [seed]
+## godot --headless --fixed-fps 60 --path . --script tests/test_reach.gd -- robot|can|kettle|rice_sack shop|flat [seed]
 const CREW := 500
 const TICKS := 84                       ## long enough to fall from a top shelf to the floor
 const CELL := 1.5
@@ -22,11 +22,12 @@ func _ready() -> void:
 	var a := preload("res://tests/run.gd").words()
 	who = a[0] if a.size() else "robot"
 	Mats.quality = "phone"
+	Place.now = a[1] if a.size() > 1 else "shop"
 	world = World.new()
 	add_child(world)
 	world.build()
-	if a.size() > 1:
-		world.arrange(int(a[1]))
+	if a.size() > 2:
+		world.arrange(int(a[2]))
 	for i in CREW:
 		var p := Player.new()
 		p.own = true
@@ -40,7 +41,11 @@ func _ready() -> void:
 		p.target.collision_layer = 0
 		crew.append(p)
 	started = Time.get_ticks_msec()
-	_found(Vector3(0, 0.05, 6), null)
+	_found(_door(), null)
+
+
+func _door() -> Vector3:
+	return Vector3(-10, 0.05, -12.5) if Place.now == "flat" else Vector3(0, 0.05, 6)
 
 
 func _cell(p: Vector3) -> Vector3i:
@@ -98,7 +103,7 @@ func _physics_process(_delta: float) -> void:
 
 func _judge() -> void:
 	var back := {}
-	var start := _cell(Vector3(0, 0.05, 6))
+	var start := _cell(_door())
 	var into := {}
 	for c in ways:
 		for d in ways[c]:
@@ -138,4 +143,4 @@ func _judge() -> void:
 			print("  only shot at: ", at)
 	for c in stuck:
 		print("  no way back from ", cells[c])
-	print("RESULT %s: %s   (%d of %d hiding places not walked to, %d of those out of sight, %d dead ends)" % [who, "OK" if (bad == 0 or who != "robot") and stuck.is_empty() else "FAILED", unreached, Arrangement.plan().spots.size(), bad, stuck.size()])
+	print("RESULT reach %s %s: %s   (%d of %d hiding places not walked to, %d of those out of sight, %d dead ends)" % [Place.now, who, "OK" if (bad == 0 or who != "robot") and stuck.is_empty() else "FAILED", unreached, Arrangement.plan().spots.size(), bad, stuck.size()])

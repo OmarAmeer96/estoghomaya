@@ -9,6 +9,7 @@ const SUN_DOORS := [[-41.0, -31.0, 0.0, 23.0], [-5.0, 5.0, 0.0, 23.0], [20.5, 29
 const FRONT := 31.0                               ## z of that side
 const SUNNY := ["salon", "dining", "bedroom", "balcony"]
 const FIRST_ROOM_LAYER := 5                       ## every room has a layer of its own, so a room's walls are lit by its own lamp only
+const LAYER_DARK := 1 << 17                       ## the thick blocks round the building
 const LAMP_REACH := 34.0
 
 const SCENES := {
@@ -188,25 +189,35 @@ func _street() -> void:
 func _keep_light_out() -> void:
 	_dark([[Vector3(0, 35.6, 0), Vector3(124, 6, 90)], [Vector3(-59.5, 16, -5), Vector3(6, 34, 74)], [Vector3(59.5, 16, -5), Vector3(6, 34, 74)], [Vector3(0, -3.6, 0), Vector3(124, 6, 90)],
 			[Vector3(16.4, 16, 32.2), Vector3(7, 34, 2)], [Vector3(42.6, 16, 32.2), Vector3(26, 34, 2)], [Vector3(24.7, 3.2, 32.2), Vector3(10, 6.8, 2)], [Vector3(24.7, 28.4, 32.2), Vector3(10, 10, 2)], [Vector3(-54, 16, 32.2), Vector3(5, 34, 2)]])
+	for c in get_children():
+		if c.name.begins_with("dark_"):
+			c.layers |= LAYER_DARK
+
+
+## The layers of these rooms' walls and furniture.
+static func room_layers(which: Array) -> int:
+	var names: Array = Arrangement.plan().rooms.keys()
+	return which.reduce(func(sum, r): return sum | (1 << (FIRST_ROOM_LAYER + names.find(r))), 0)
 
 
 func _light() -> void:
 	super()
+	if not baking:                          # the sun never reaches the rooms behind: nothing there is drawn for it
+		sun.shadow_caster_mask = room_layers(SUNNY) | LAYER_DARK | LAYER_IN_SUN | Robot.LAYER_OWN
+		sun.light_cull_mask = room_layers(SUNNY) | LAYER_THINGS | Robot.LAYER_OWN
 	sun.look_at_from_position(Vector3.ZERO, MORNING)
 	sun.light_color = Color(1.0, 0.90, 0.74)
 	sun.light_energy = 8.0
 	sun.directional_shadow_max_distance = 95.0
-	for old: Light3D in [bulb, back_bulb]:
+	for old: Light3D in [bulb, back_bulb, get_node("cold")]:
 		remove_child(old)
 		old.free()
-	remove_child(get_node("cold"))
-	var names: Array = Arrangement.plan().rooms.keys()
 	for l: Array in Arrangement.plan().marks.lamps:
 		var o := OmniLight3D.new()
 		o.name = "lamp_%d" % lamps.size()
 		o.position = Vector3(l[1], l[2], l[3])
 		o.light_color = Color(1.0, 0.78, 0.53)
-		o.light_energy = 7.0 * float(l[4])
+		o.light_energy = 10.0 * float(l[4])
 		o.omni_range = LAMP_REACH
 		o.omni_attenuation = 1.15
 		o.light_size = 0.35
@@ -214,17 +225,19 @@ func _light() -> void:
 		o.shadow_bias = 0.06
 		o.shadow_normal_bias = 1.0
 		o.light_bake_mode = Light3D.BAKE_DYNAMIC
-		o.light_cull_mask = (1 << (FIRST_ROOM_LAYER + names.find(l[0]))) | LAYER_THINGS | Robot.LAYER_OWN
+		o.light_cull_mask = room_layers([l[0]]) | LAYER_THINGS | Robot.LAYER_OWN
+		o.shadow_caster_mask = o.light_cull_mask
 		add_child(o)
 		lamps.append(o)
 		_lamp_rooms.append(l[0])
 	if baking:                              # what the light well and the street give through the windows
-		for w: Array in [[Vector3(-41, 19, -40.6), Vector2(10, 10), 5.0], [Vector3(-18, 18.5, -40.6), Vector2(6, 9), 5.0], [Vector3(0.5, 18.5, -40.6), Vector2(5, 7), 5.0], [Vector3(22, 17, -40.6), Vector2(8, 12), 6.0]]:
+		for w: Array in [[Vector3(-41, 19, -40.6), Vector2(10, 10), 2.0, PI], [Vector3(-18, 18.5, -40.6), Vector2(6, 9), 1.6, PI], [Vector3(0.5, 18.5, -40.6), Vector2(5, 7), 1.6, PI], [Vector3(22, 17, -40.6), Vector2(8, 12), 1.8, PI],
+				[Vector3(-36, 12, 30.0), Vector2(10, 22), 0.4, 0.0], [Vector3(0, 12, 30.0), Vector2(10, 22), 0.4, 0.0], [Vector3(24.7, 15, 30.0), Vector2(8, 16), 0.5, 0.0]]:
 			var a := AreaLight3D.new()
 			a.area_size = w[1]
 			a.position = w[0]
-			a.rotation.y = PI
-			a.light_color = Color(0.80, 0.90, 1.0)
+			a.rotation.y = w[3]
+			a.light_color = Color(0.86, 0.93, 1.0) if w[3] > 0.0 else Color(1.0, 0.95, 0.86)
 			a.area_normalize_energy = false
 			a.light_energy = w[2]
 			a.area_range = 40.0

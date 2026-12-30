@@ -64,3 +64,17 @@ Things GAME.md leaves open, and what was chosen.
 - Without a graphics card a picture takes seconds, so the screens are photographed while the game's clock nearly stands still.
 - The goods that never move are picked separately for the two sets, so a phone can show flour where a computer shows sugar. Nobody can become or hide in them, and what blocks the way is the same on both.
 
+## The flat (1.2.0)
+Omar asked for a second map and left matters of taste to the build, to be looked at afterwards. What was chosen:
+- **45% of the things in every room are out of place** (`odd` in `Config.MAPS`). He asked for as many as possible while a room still looks like itself.
+- **66% of the marked places are filled in a round** (`full`), about 280 things on about 420 places.
+- One class for each map: `Flat` is a `Shop` with other rooms and lights. `Place` knows which map is on. Everything that differs in numbers is in `Config.MAPS`.
+- The shop's arrangement of 300 seeds was compared with version 1.1.0: identical.
+- Only the map that is on is in memory. It is loaded in the room, not at Start, so nobody waits in a round.
+- A room that cannot be seen from the camera's room is not drawn, with its lamp. Which rooms see which is worked out once, with straight lines between many places, and goes by rooms alone.
+- Every room's walls and furniture are lit by its own lamp only (light layers); things and robots by every lamp near them, with shadows.
+- No mirrors: they would have to show hidden players. In the story they are hung with cloth, as in a house that is being left.
+- The cement tiles, the wall tiles and the carpet are drawn for this game over scanned cement and cloth, because no scan of an old Cairo floor exists in the free libraries. GAME.md asks for scans; this is the one exception.
+- Dust sheets, curtains and washing are made by script; the sheets fall by a real cloth simulation.
+- The painting in the hall is Poly Haven's own; the photographs, the calendar and the handwriting are drawn for this game.
+- In the flat the paint is worn at the edges only. In the shop that mark never reached the finished meshes, so its wood is evenly worn; Omar liked it, and the shop was to stay as it is.

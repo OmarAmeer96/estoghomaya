@@ -4,7 +4,7 @@ Show the name as **استغماية** in Arabic and **Estoghomaya** in English. 
 
 ## 1. The game in one minute
 
-- 2 to 8 friends, on the same Wi-Fi or online from different networks (added in 1.1.0, see section 12), inside a small old Cairo grocery shop after closing time.
+- 2 to 8 friends, on the same Wi-Fi or online from different networks (added in 1.1.0, see section 12), inside a small old Cairo grocery shop after closing time, or an old Cairo family flat on moving day (added in 1.2.0, see section 13).
 - Most players are **hiders**: each one looks like an ordinary object in the shop, such as a tin, a radio or a crate.
 - One or two are **hunters**: wind-up tin toy robots that shoot foam darts.
 - Hiders get 30 seconds to choose an object and a place. Then the hunters are let out.
@@ -119,7 +119,7 @@ Moving must feel good before anything is built on top of it.
 
 ## 5. The shop: "بقالة عم شوقي"
 
-One place, small and very full. **Detail before size.**
+The first map, small and very full. **Detail before size.**
 
 - **Front room:** 45 × 35 units, 28 high. Wooden counter with a brass scale, tall shelves on three walls, a glass-door drinks fridge, sacks on the floor, a hanging bulb, a ceiling fan.
 - **Back store:** 45 × 20 units through an open doorway. Crates, boxes, a metal shelf, a step ladder, a small high window.
@@ -205,7 +205,7 @@ Player colours: `#D8432F` `#E9A820` `#2E8B62` `#2B78B8` `#7D4FA8` `#D9689A` `#2A
 | Windows, built-in graphics, Low, 1080p | 30 fps or better |
 | Android view | Up to 300,000 triangles and 250 draw calls |
 | Windows view | Up to 3 million triangles and 1,500 draw calls |
-| APK / Windows zip | Up to 300 MB / 1.2 GB |
+| APK / Windows zip | Up to 330 MB / 1.2 GB (300 MB until 1.1.0; Omar raised it for the second map) |
 | Home to playing | Under 10 s on a mid-range phone |
 
 - Use occlusion culling, LODs, MultiMesh where it does not break section 3, and texture compression.
@@ -226,13 +226,13 @@ Arabic (Egyptian) by default with full right-to-left layout, plus an English swi
 
 1. **Home:** name, colour, Create room, Join room, Practice, Settings, How to play.
 2. **Join:** rooms found nearby, one tap to join, and a box for the 6-digit code.
-3. **Lobby:** players and colours, room code, round length, "found players only watch", Start for the host (needs 2 players).
+3. **Lobby:** players and colours, room code, the map, round length, "found players only watch", Start for the host (needs 2 players).
 4. **Role card:** 3 seconds, private. "إنت مستخبي" or "إنت الصياد".
 5. **Game:** controls, timer, hiders left. Hunter: energy. Hider: next whistle, changes left, hits left.
 6. **Round end:** the camera flies to each hider's place, then who won, scores and Play again.
 7. **Settings:** General, Controls, Graphics, Sound, About (version and credits).
 
-**Practice:** alone in the shop. Try every object as a hider, or shoot at 10 hidden objects as a robot. No AI players.
+**Practice:** alone, on either map. Try every object as a hider, or shoot at 10 hidden objects as a robot. No AI players.
 
 **Look of the menus:** the shopkeeper's credit notebook (دفتر الشكك). Squared paper `#F3EFE3` with pale blue lines `#A9C3DA`, blue pen `#1F3A6E`, a red rubber stamp `#C0322B` and yellow price stickers `#E9B824` as buttons. Titles in Aref Ruqaa, everything else in Readex Pro (both free, Open Font License). Short, smooth animations: a page turns, a stamp lands, a sticker presses. It stands in front of the real shop. Do not reuse the koshk-sign look of Mesh Hamama. In-game screens stay almost empty so the picture is what people see.
 
@@ -291,7 +291,7 @@ Each step must work before the next one starts.
 
 ## 11. Not in this version
 
-iPhone and web versions, accounts, chat, AI players, more maps, more weapons, skins, a shop, game controllers, Mac and Linux.
+iPhone and web versions, accounts, chat, AI players, more than the two maps, more weapons, skins, a shop, game controllers, Mac and Linux.
 
 ## 12. Online rooms (added in 1.1.0)
 
@@ -302,3 +302,32 @@ Omar asked for this on 30 December 2026. It replaces "no Firebase" and "nothing 
 - **The connection:** Firebase introduces the devices, then they connect directly by WebRTC. No server and no paid relay. When two networks do not allow it, both sides are told, with what to try.
 - **The database holds as little as possible, as briefly as possible:** connection details are wiped once two devices are connected, the room when the host leaves. A room nobody refreshed for 15 minutes counts as gone.
 - **A slower line:** others are shown at most 0.25 s late, a hit counts as the shooter saw it up to 0.6 s back, and a device may be silent for 12 s in a round and 90 s in the room, because people leave the game to send the code.
+
+## 13. The second map: a family's flat on moving day (added in 1.2.0)
+
+Omar asked for a bigger place on 30 December 2026. It is a second map beside the shop, and the shop stays exactly as it is. The host chooses the map in the room, everybody chooses it in Practice. Where this section says nothing, the sections above hold for both maps.
+
+### The place
+- An old Cairo flat, 110 × 82 units, 32 high: entrance, kitchen, laundry, bathroom, children's room, storeroom, family room, back hall, salon, dining room, bedroom and a balcony. Sixteen openings join them, so there are several ways round, and two high windows and seven climbing routes lead over the furniture.
+- **The family is moving out.** Dust sheets over the salon chairs, rolled carpets, taped boxes, pale patches where pictures hung. That is why things may stand anywhere.
+- **Light:** morning. The sun comes through the shutters of the balcony and the bedroom, the back windows look into a light well between the houses, and every room has a bulb or a chandelier.
+- Whoever stands in one room is drawn that room and those it can see, with their lamps. It goes by rooms alone, never by who is where.
+
+### Its own numbers
+| | Shop | Flat |
+|---|---|---|
+| Made for | 2 to 5 players | 4 to 8 players |
+| Hide | 30 s | 45 s |
+| Hunt | 3, 4 or 5 min, default 4 | 4, 5 or 6 min, default 5 |
+| Hunters | 2 from 6 players | 2 from 4 players, 3 from 7 |
+| Whistle heard within | 18 units | 28 units |
+| Real objects a round | About 130 | About 280 |
+
+### Its objects: 24 kinds
+Sixteen of the shop's, and eight new ones: candlestick, coffee cup and book (small), photo frame, table clock and flowered jug (medium), suitcase and pouf (large). The soda bottle, tuna tin, light bulb box, sweets jar, tea tin, detergent box, bottle crate and oil tin stay in the shop.
+
+- **New arrangement every round**, as in the shop, and at least 3 of every kind.
+- **Most things belong to their room, but nearly half do not.** In every room about 45% of the things come from another room, of different kinds and sizes, so something odd is never an easy catch. Omar asked for this.
+
+### Loading
+Only one map is in memory. When the host changes it, every device loads the other one behind a loading page while still in the room. Start waits until all have it; a device that needs longer than three minutes is not waited for.

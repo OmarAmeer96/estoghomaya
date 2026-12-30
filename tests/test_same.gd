@@ -1,8 +1,8 @@
 extends Node
 ## A hidden player must look exactly like a real object. Photographs 20 places twice, with the real thing and with a locked
 ## player in its place, and once more with the real thing to know how much two pictures differ anyway.
-## xvfb-run godot --path . --rendering-method forward_plus|mobile res://tests/run.tscn -- --do=tests/test_same.gd [--set=phone] [--preset=low|medium|high|ultra] [folder for pictures]
-var world := World.new()
+## xvfb-run godot --path . --rendering-method forward_plus|mobile res://tests/run.tscn -- --do=tests/test_same.gd [--set=phone] [--map=flat] [--preset=low|medium|high|ultra] [folder for pictures]
+var world: World
 var cam := Camera3D.new()
 var worst := 0.0
 var bad := []
@@ -11,13 +11,16 @@ const SPOTS := 20
 
 func _ready() -> void:
 	seed(4)
+	Place.now = Platform.arg("map", "shop")
+	world = World.new()
 	world.shop.forward = Graphics.forward
 	add_child(world)
 	world.build()
 	world.arrange(4711)
 	Graphics.shop = world.shop
 	Graphics.apply()
-	world.shop.fan.visible = false
+	if world.shop.fan:
+		world.shop.fan.visible = false
 	if world.shop._dust:
 		world.shop._dust.visible = false            # it moves by itself
 	add_child(cam)
@@ -27,7 +30,7 @@ func _ready() -> void:
 	for i in 40:                                 # until reflections and textures have settled
 		await get_tree().process_frame
 	await _run()
-	print("RESULT same %s %s: %s   (%d places, largest difference beyond the usual noise %.3f of 255)" % [Graphics.kind, Settings.preset, "OK" if bad.is_empty() else "FAILED " + str(bad), SPOTS, worst])
+	print("RESULT same %s %s %s: %s   (%d places, largest difference beyond the usual noise %.3f of 255)" % [Place.now, Graphics.kind, Settings.preset, "OK" if bad.is_empty() else "FAILED " + str(bad), SPOTS, worst])
 	OS.kill(OS.get_process_id())
 
 

@@ -9,7 +9,7 @@ var corners := []
 func _ready() -> void:
 	var a := preload("res://tests/run.gd").words()
 	Mats.quality = a[0]
-	var all := a.size() > 3 and a[3] == "sun"
+	var all: bool = a.size() > 3 and a[3] == "sun"
 	if a.size() > 4:
 		Place.now = a[4]
 	if all:
@@ -36,7 +36,7 @@ func _ready() -> void:
 	lm.max_texture_size = 4096
 	lm.environment_mode = LightmapGI.ENVIRONMENT_MODE_CUSTOM_COLOR
 	lm.environment_custom_color = Color(0.86, 0.92, 1.0)
-	lm.environment_custom_energy = 17.0
+	lm.environment_custom_energy = 17.0 if Place.now == "shop" else 11.0
 	lm.generate_probes_subdiv = LightmapGI.GENERATE_PROBES_DISABLED
 	shop.add_child(lm)
 	for want: Vector3 in shop.probe_places():

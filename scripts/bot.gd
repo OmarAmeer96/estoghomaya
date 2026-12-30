@@ -124,6 +124,10 @@ func _tell() -> void:
 func _each_second() -> void:
 	if Platform.arg("tell") != "":
 		_tell()
+	if Room.is_host() and Room.can_start() and Platform.arg("then_map") != "" and Room.members.size() >= int(Platform.arg("players", "2")) and _rounds == 0 and Room.map != Platform.arg("then_map"):
+		say("changes to " + Platform.arg("then_map"))
+		Room.set_map(Platform.arg("then_map"))
+		return
 	if Room.is_host() and Room.can_start() and Room.members.size() >= int(Platform.arg("players", "2")) and _rounds < int(Platform.arg("rounds", "1")) and _t > float(Platform.arg("start_after", "0")):
 		say("starts with %d" % Room.members.size())
 		Room.start()
@@ -131,7 +135,7 @@ func _each_second() -> void:
 		_finish()
 	if main.game and main.game.me and main.game.stage in [Match.HIDE, Match.HUNT]:
 		var g: Match = main.game
-		once("role%d" % _rounds, "role %s seed %d first %s" % ["hunter" if g.me.hunter else "hider", g.world.seed_, str(g.world.things[0].position.snapped(Vector3.ONE * 0.01))])
+		once("role%d" % _rounds, "role %s seed %d first %s on %s" % ["hunter" if g.me.hunter else "hider", g.world.seed_, str(g.world.things[0].position.snapped(Vector3.ONE * 0.01)), Place.now])
 
 
 ## Quick and simple, but by the same buttons as anybody: it only fills in the wish and presses.
@@ -147,7 +151,8 @@ func _play(delta: float) -> void:
 	_new_goal -= delta
 	if _new_goal <= 0.0:
 		_new_goal = _r.randf_range(2.0, 5.0)
-		_goal = Vector3(_r.randf_range(-15, 8), 0, _r.randf_range(-9, 12))
+		var all: Array = g.world.shop.views()
+		_goal = Vector3(_r.randf_range(-15, 8), 0, _r.randf_range(-9, 12)) if Place.now == "shop" else all[_r.randi() % all.size()]
 	if not g.me.hunter:
 		if g.stage == Match.HIDE and g.left > 8.0:
 			_walk(_goal, delta)

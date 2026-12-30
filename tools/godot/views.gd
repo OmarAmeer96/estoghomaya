@@ -1,6 +1,6 @@
 extends Node
-## Photographs the shop from the 12 fixed cameras.
-## godot --path . --rendering-method forward_plus|mobile res://tests/run.tscn -- --do=tools/godot/views.gd [--preset=ultra] pc|phone folder [numbers|all] [seed]
+## Photographs a map from its fixed cameras.
+## godot --path . --rendering-method forward_plus|mobile res://tests/run.tscn -- --do=tools/godot/views.gd [--preset=ultra] [--map=flat] pc|phone folder [numbers|all] [seed]
 const VIEWS := [
 	["corner", Vector3(-5.5, 8.6, 9.0), Vector3(-19.6, 6.8, -0.2), 52],
 	["whole_front", Vector3(9.0, 17.5, 15.6), Vector3(-9.5, 6.0, -11), 68],
@@ -15,6 +15,24 @@ const VIEWS := [
 	["close_shelf", Vector3(-15.6, 8.6, 3.2), Vector3(-20.6, 7.4, 1.6), 50],
 	["from_the_top", Vector3(-19.0, 25.4, 8.0), Vector3(6.0, 4.0, -6.0), 62],
 ]
+const FLAT_VIEWS := [
+	["salon_corner", Vector3(-26.0, 9.0, 9.5), Vector3(-47.5, 4.6, 20.0), 58],
+	["salon_whole", Vector3(-20.6, 12.0, 6.8), Vector3(-44.0, 5.0, 22.5), 72],
+	["salon_shutters", Vector3(-38.0, 8.0, 5.0), Vector3(-35.0, 8.0, 30.0), 66],
+	["dining", Vector3(-13.0, 10.5, 27.0), Vector3(11.0, 7.0, 7.0), 66],
+	["bedroom", Vector3(20.5, 10.5, 5.0), Vector3(43.0, 5.5, 23.0), 68],
+	["family", Vector3(-23.5, 9.5, -13.4), Vector3(8.0, 4.6, -4.0), 66],
+	["family_back", Vector3(17.5, 9.0, -1.0), Vector3(-20.0, 6.0, -12.0), 66],
+	["kitchen", Vector3(-28.0, 11.0, -20.0), Vector3(-50.0, 6.0, -36.0), 68],
+	["bathroom", Vector3(3.6, 10.5, -19.0), Vector3(-8.5, 4.5, -36.0), 70],
+	["kids", Vector3(9.5, 11.0, -18.5), Vector3(28.0, 4.5, -36.0), 70],
+	["store", Vector3(53.5, 10.5, -18.5), Vector3(42.0, 6.5, -37.0), 72],
+	["entrance", Vector3(-28.6, 9.5, -13.5), Vector3(-50.0, 5.0, -2.0), 70],
+	["lobby", Vector3(23.0, 9.5, -13.0), Vector3(50.0, 6.0, -5.0), 68],
+	["balcony", Vector3(-49.0, 8.0, 38.6), Vector3(8.0, 5.0, 35.0), 66],
+	["laundry", Vector3(-14.0, 12.0, -18.6), Vector3(-19.5, 5.0, -38.0), 74],
+	["floor", Vector3(-10.0, 1.9, 0.2), Vector3(4.0, 6.0, 24.0), 72],
+]
 var shots := []
 var frames := 0
 var first := true
@@ -28,10 +46,15 @@ func _ready() -> void:
 	Mats.smaller_by = 0
 	Graphics.kind = "android" if a[0] == "phone" else "pc"
 	out = a[1]
-	var want: Array = Array(a[2].split(",")).map(func(s): return int(s)) if a.size() > 2 and a[2] != "all" else range(12)
+	Place.now = Platform.arg("map", "shop")
+	var want: Array = Array(a[2].split(",")).map(func(s): return int(s)) if a.size() > 2 and a[2] != "all" else range((FLAT_VIEWS if Place.now == "flat" else VIEWS).size())
 	for i in want:
-		shots.append(VIEWS[i])
-	shop = Shop.new()
+		shots.append((FLAT_VIEWS if Place.now == "flat" else VIEWS)[i])
+	if Platform.arg("cam") != "":            # any other place: --cam=x,y,z,x,y,z,fov/...
+		shots = Array(Platform.arg("cam").split("/")).map(func(s: String): var v: PackedFloat64Array = s.split_floats(","); return ["cam", Vector3(v[0], v[1], v[2]), Vector3(v[3], v[4], v[5]), v[6]])
+		for i in shots.size():
+			shots[i][0] = "cam%d" % i
+	shop = Place.build()
 	shop.forward = RenderingServer.get_current_rendering_method() == "forward_plus"
 	add_child(shop)
 	shop.build()
@@ -53,6 +76,8 @@ func _ready() -> void:
 	cam.current = true
 	Graphics.shop = shop
 	Graphics.use_preset(Platform.arg("preset", "ultra"))
+	if shop is Flat:
+		shop._all_for = 12                # enough for the mirrors here, and then as in the game: only what this room can see
 	Settings.auto_resolution = false
 func _process(_d: float) -> void:
 	if frames == 0:

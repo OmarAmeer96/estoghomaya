@@ -75,20 +75,25 @@ static func _flat(seed_: int) -> Array:
 			_shuffle(of_size, r)
 			here.append_array(of_size.slice(0, roundi(of_size.size() * float(Place.rule("full")))))
 		_shuffle(here, r)
-		# which places get an odd thing: evenly from small, medium and large
+		# which places get an odd thing: small, medium and large ones by their numbers, at least one of each
 		var odd := roundi(here.size() * float(Place.rule("odd")))
 		var left := [0, 0, 0]
 		for s in here:
 			left[int(s.size)] += 1
-		var want := left.map(func(n): return n * odd / float(maxi(1, here.size())))
-		var given := [0, 0, 0]
-		for i in here.size():
-			var size := int(here[i].size)
-			var is_odd: bool = given[size] < ceili(want[size]) and odd > 0
-			if is_odd:
-				given[size] += 1
-				odd -= 1
-			chosen.append({"spot": here[i], "odd": is_odd, "kind": ""})
+		var give := left.map(func(n): return mini(1, n))
+		while give[0] + give[1] + give[2] < odd:
+			var next := -1
+			for size in 3:
+				if left[size] > give[size] and (next < 0 or give[size] / float(left[size]) < give[next] / float(left[next])):
+					next = size
+			give[next] += 1
+		# first those where nothing of the room's own fits
+		var own := func(s): return Kinds.names().any(func(k): return Kinds.size_of(k) == int(s.size) and _suits(k, {"spot": s, "odd": false}))
+		here = here.filter(func(s): return not own.call(s)) + here.filter(own)
+		for s in here:
+			var is_odd: bool = give[int(s.size)] > 0
+			give[int(s.size)] -= int(is_odd)
+			chosen.append({"spot": s, "odd": is_odd, "kind": ""})
 	for size in 3:
 		var places: Array = chosen.filter(func(c): return int(c.spot.size) == size)
 		_shuffle(places, r)

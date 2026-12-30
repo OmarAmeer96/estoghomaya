@@ -118,7 +118,7 @@ const SHOT_FORGIVES := 0.9                 ## units a hit may be off, against wh
 ## suits: players it is made for, shown where the host chooses. odd: how many of a room's things belong to another room (flat only).
 const MAPS := {
 	"shop": {"hide": HIDE_SECONDS, "minutes": HUNT_MINUTES, "minutes_default": HUNT_MINUTES_DEFAULT, "hunters_from": [TWO_HUNTERS_FROM], "whistle_reach": WHISTLE_REACH, "suits": [2, 5]},
-	"flat": {"hide": 45.0, "minutes": [4, 5, 6], "minutes_default": 5, "hunters_from": [4, 7], "whistle_reach": 28.0, "suits": [4, 8], "odd": 0.45, "full": 0.6},
+	"flat": {"hide": 45.0, "minutes": [4, 5, 6], "minutes_default": 5, "hunters_from": [4, 7], "whistle_reach": 28.0, "suits": [4, 8], "odd": 0.45, "full": 0.66},
 }
 const MAP_WAIT_SECONDS := 180.0            ## a device that needs longer to load a map in the room is not waited for
 
