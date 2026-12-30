@@ -1,0 +1,26 @@
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 50 ms
+[online]   IPv6 lookup: 1 address(es), 71 ms
+[online]   IPv4 34.107.226.223: connect 11, tls 117, reply 241, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 3 addresses, 1 seen from outside, network easy
+[online] no direct connection to 1 (answered: true, ice state 1)
+[online] stopped: NET_NO_DIRECT (here strict, there easy)
+BOT Phone 936.2 ended NET_NO_DIRECT 
+[online] this network: strict, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 15 ms
+[online]   IPv6 lookup: 1 address(es), 15 ms
+[online]   IPv4 34.107.226.223: connect 5, tls 95, reply 199, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 3 addresses, 1 seen from outside, network easy
+[online] no direct connection to 1 (answered: true, ice state 1)
+[online] stopped: NET_NO_DIRECT (here strict, there easy)
+BOT Computer1 25.7 ended NET_NO_DIRECT 
+  FAILED  onjoins: round 1 ended the same for all 2
+  FAILED  onjoins: round 2 ended the same for all 2
+  FAILED  onjoins: everybody had the same shop
+  ok      onjoins: the app is still running
+  ok      onjoins: no crash
+  ok      onjoins: no errors in its log
