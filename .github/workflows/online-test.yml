@@ -1,12 +1,13 @@
 name: Online test
 # Online rooms over the real internet and the real room list: a Windows machine and an Android emulator with a computer copy, in two different places.
-# Windows opens a room and the others join it; then the phone opens one and Windows joins. After that, the backup ways to the room list.
+# phone onjoins with windows onhosts: Windows opens the room. phone onhosts with windows onjoins: the phone does.
+# Such rented machines sit in networks that do not always let two of them connect directly; then the test says so, and the next try may get others.
 on:
   workflow_dispatch:
     inputs:
       release: { default: test }
-      phone: { default: "onjoins onhosts onbackup" }
-      windows: { default: "online backup" }
+      phone: { default: "onjoins" }
+      windows: { default: "onhosts" }
 permissions: { contents: write }
 env: { GH_TOKEN: "${{ github.token }}" }
 jobs:
@@ -32,12 +33,12 @@ jobs:
             echo "::notice title=$p::$(cut -c1-230 out/$p.txt | head -c 3500 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
           done; exit $BAD
       - if: always()
-        run: rm -rf out/unzipped && .github/keep.sh online-windows
+        run: rm -rf out/unzipped && .github/keep.sh online-windows-${{ github.run_id }}
   phone:
     needs: rooms
     runs-on: ubuntu-24.04
     timeout-minutes: 90
-    env: { IMAGE: "system-images;android-34;google_apis;x86_64", GPU: swiftshader_indirect, LIGHT: "--tiny", WORDS: "--headless", FIRST: 900, ROOM1: "${{ needs.rooms.outputs.one }}", ROOM2: "${{ needs.rooms.outputs.two }}" }
+    env: { IMAGE: "system-images;android-34;google_apis;x86_64", GPU: swiftshader_indirect, LIGHT: "--preset=low --blind", FIRST: 3000, ROOM1: "${{ needs.rooms.outputs.one }}", ROOM2: "${{ needs.rooms.outputs.two }}" }
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -53,4 +54,4 @@ jobs:
       - run: .github/swap-engine.sh
       - run: .github/android-test.sh dl/estoghomaya.apk "${{ inputs.phone }}"
       - if: always()
-        run: .github/keep.sh online-phone
+        run: .github/keep.sh online-phone-${{ github.run_id }}

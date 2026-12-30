@@ -38,7 +38,7 @@ finish() { sleep 1; rm -f out/$1_*.tmp; log > out/$1.log; adb logcat -b crash -d
 HERE="--set=pc --no_save --no_measure --window --free_mouse --patient --bot=play"
 copies() { for i in $(seq $1); do godot --headless --main-pack win/Estoghomaya/Estoghomaya.pck -- $HERE --name=Computer$i "${@:2}" > out/copy$i.log 2>&1 & done; }
 windows() { # the released Windows program itself, run by Wine next to the emulator, without a picture
-  docker run --rm --name win --network host -e WINEDEBUG=-all -v "$PWD:/w" -w /w wine timeout ${LIMIT:-4500} xvfb-run -a wine win/Estoghomaya/Estoghomaya.exe --headless --log-file 'Z:\w\out\copy9.log' -- --set=pc --no_save --no_measure --window --free_mouse --patient --bot=play --name=Windows "$@" > out/wine.txt 2>&1 & }
+  docker run --rm --name win --network ${WINNET:-host} -e WINEDEBUG=-all -v "$PWD:/w" -w /w wine timeout ${LIMIT:-4500} xvfb-run -a wine win/Estoghomaya/Estoghomaya.exe --headless --log-file 'Z:\w\out\copy9.log' -- --set=pc --no_save --no_measure --window --free_mouse --patient --bot=play --name=Windows "$@" > out/wine.txt 2>&1 & }
 rounds() { cat out/$1.log out/copy*.log | grep -oE "round [0-9]+ done, winner [a-z]+" | sort | uniq -c | tee -a out/result.txt; for r in $(seq $2); do [ $(cat out/$1.log out/copy*.log | grep -oE "round $r done, winner [a-z]+" | sort | uniq -c | awk '{print $1}' | head -1) = $3 ]; ok $? "$1: round $r ended the same for all $3"; done
   [ $(cat out/$1.log out/copy*.log | grep -oE "role [a-z]+ seed [0-9]+ first .*" | cut -d' ' -f3- | sort | uniq -c | wc -l) = $2 ]; ok $? "$1: everybody had the same shop"; }
 for m in $MODES; do rm -f out/copy*.log; case $m in
@@ -65,6 +65,11 @@ for m in $MODES; do rm -f out/copy*.log; case $m in
     inside del; adb shell svc wifi enable; sleep 4; rm -f out/copy*.log; start --bot=play --online $A --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9
     copies 1 --online $B --rounds=2; for i in $(seq 330); do sleep 8; log | grep -q "round 2 done\|BOT .* ended" && break; done; sleep 6; log > out/$m.log; grep -hE "online\]|delay|ended" out/$m.log out/copy1.log | cut -c1-150 | tee -a out/result.txt
     rounds $m 2 2; pkill -f "headless --main-pack"; finish $m ended ;;
+  onwinhosts|onwinjoins)  # online, on this one computer: Windows sits in a network of its own behind a router (Docker's), the phone in the emulator's
+    ROOM=$(shuf -i 700000-799999 -n 1); inside del; adb shell svc wifi enable; sleep 4; rm -f out/copy*.log; H="--host --players=3 --room=$ROOM"; J="--join=$ROOM --retry"; [ $m = onwinhosts ] && { W=$H; A=$J; } || { W=$J; A=$H; }
+    start --bot=play --online $A --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; WINNET=bridge windows --online $W --rounds=2 --linger=9; copies 1 --online $J --rounds=2
+    for i in $(seq 330); do sleep 8; log | grep -q "round 2 done\|BOT .* ended" && break; done; sleep 6; log > out/$m.log; grep -hE "online\]|delay|ended" out/$m.log out/copy*.log | grep -v NO_ROOM | cut -c1-150 | tee -a out/result.txt
+    rounds $m 2 3; pkill -f "headless --main-pack"; docker rm -f win > /dev/null 2>&1; sudo chmod -R a+rw out; finish $m ended ;;
   onbackup)  # as on Omar's phone: the usual way to the room list is blocked, only Android's own network code gets through; and then nothing at all does
     python3 tests/proxy.py 8899 > out/proxy.log 2>&1 & adb shell settings put global http_proxy 10.0.2.2:8899; for t in iptables ip6tables; do adb shell $t -A OUTPUT -p tcp --dport 443 -j DROP; done
     start --bot=lobby --online --host --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=3 --for=60; wait_for "online. room [0-9]+ is open|BOT .* ended" $FIRST; log | grep -q "room [0-9]* is open"; ok $? "onbackup: a room opens through Android's own network code"; log | grep -E "online\]" | cut -c1-150 | tee -a out/result.txt; sleep 40; finish onbackup ended
