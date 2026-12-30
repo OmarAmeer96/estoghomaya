@@ -1,0 +1,48 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 928.9 s
+[net] trying 10.0.2.2
+BOT Phone 936.0 joined
+BOT Phone 936.3 code 559751 at 10.0.2.16,10.0.2.15
+BOT Phone 940.1 role hider seed 799592 first (18.7, 18.6, 6.4)
+BOT Phone 940.2 event {"changes":2,"hits_left":3,"id":29327919,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 944.6 event {"changes":2,"hits_left":3,"id":219977505,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 947.2 event {"changes":2,"hits_left":3,"id":1297049114,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 952.0 event {"changes":2,"hits_left":3,"id":29327919,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 961.6 locked as rice_sack at (-7.68, -0.04, 6.1)
+BOT Phone 969.5 event {"what":"hunt"}
+BOT Phone 971.0 event {"by":1,"hits_left":2,"id":29327919,"what":"hit"}
+BOT Phone 971.4 event {"by":1,"hits_left":1,"id":29327919,"what":"hit"}
+BOT Phone 971.8 event {"by":1,"id":29327919,"watch":false,"what":"found"}
+BOT Phone 973.3 event {"by":1,"id":219977505,"watch":false,"what":"found"}
+BOT Phone 974.3 event {"by":1,"id":1297049114,"watch":false,"what":"found"}
+BOT Phone 974.3 event {"places":{"29327919":{"at":"(-7.68, -0.038, 6.096)","found":true,"kind":"rice_sack","look":0,"yaw":1.36566807329731},"219977505":{"at":"(-6.216, -0.022, 2.87)","found":true,"kind":"paint_bucket","look":0,"yaw":3.1324843646988},"1297049114":{"at":"(-4.98, -0.036, 0.1)","found":true,"kind":"rice_sack","look":0,"yaw":1.32137302626956}},"points":{"1":5,"29327919":0,"219977505":0,"1297049114":0},"what":"over","winner":"hunters"}
+BOT Phone 974.3 round 1 done, winner hunters
+BOT Phone 978.5 role hider seed 656074 first (-19.11, 12.0, 9.12)
+BOT Phone 980.6 event {"changes":2,"hits_left":3,"id":219977505,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Phone 984.6 event {"changes":2,"hits_left":3,"id":29327919,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Phone 992.2 event {"changes":2,"hits_left":3,"id":29327919,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Phone 995.7 event {"changes":2,"hits_left":3,"id":219977505,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 1000.5 locked as cardboard_box at (-1.68, -0.02, 0.8)
+BOT Phone 1008.1 event {"what":"hunt"}
+BOT Phone 1008.2 event {"by":1297049114,"hits_left":2,"id":29327919,"what":"hit"}
+BOT Phone 1008.5 event {"by":1297049114,"hits_left":1,"id":29327919,"what":"hit"}
+BOT Phone 1008.8 event {"by":1297049114,"id":29327919,"watch":false,"what":"found"}
+BOT Phone 1009.9 event {"by":1297049114,"id":219977505,"watch":false,"what":"found"}
+BOT Phone 1011.3 event {"by":1297049114,"id":1,"watch":false,"what":"found"}
+BOT Phone 1011.3 event {"places":{"1":{"at":"(-8.907044, -0.001056, -1.199753)","found":true,"kind":"tea_glass","look":0,"yaw":-3.31006378499889},"29327919":{"at":"(-1.682, -0.02, 0.804)","found":true,"kind":"cardboard_box","look":0,"yaw":2.79480653865604},"219977505":{"at":"(-3.786, -0.038, -2.39)","found":true,"kind":"paint_bucket","look":0,"yaw":-2.39672637575725}},"points":{"1":0,"29327919":0,"219977505":0,"1297049114":5},"what":"over","winner":"hunters"}
+BOT Phone 1011.3 round 2 done, winner hunters
+BOT Phone 1011.7 places {"1":[-8.91,0.0,-1.2,"tea_glass",false,false],"29327919":[-1.68,-0.02,0.8,"cardboard_box",false,false],"219977505":[-3.79,-0.04,-2.39,"paint_bucket",false,false],"1297049114":[-1.59,2.87,8.48,"",false,true]}
+BOT Phone 1011.7 points {"1":{"color":5,"here":true,"name":"Windows","points":5},"29327919":{"color":2,"here":true,"name":"Phone","points":0},"219977505":{"color":4,"here":true,"name":"Computer2","points":0},"1297049114":{"color":6,"here":true,"name":"Computer1","points":5}}
+BOT Phone 1020.4 ended NET_HOST_LEFT 
+BOT Phone 1020.8 bye

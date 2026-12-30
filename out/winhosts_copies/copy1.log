@@ -1,0 +1,42 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 2.5 s
+[net] trying 127.0.0.1
+BOT Computer1 3.6 joined
+BOT Computer1 3.6 code 559751 at 10.0.129.242
+BOT Computer1 940.7 role hider seed 799592 first (18.7, 18.6, 6.4)
+BOT Computer1 941.2 event {"changes":2,"hits_left":3,"id":29327919,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 945.6 event {"changes":2,"hits_left":3,"id":219977505,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 948.3 event {"changes":2,"hits_left":3,"id":1297049114,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 953.0 event {"changes":2,"hits_left":3,"id":29327919,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 963.0 locked as rice_sack at (-4.98, -0.04, 0.1)
+BOT Computer1 970.5 event {"what":"hunt"}
+BOT Computer1 972.8 event {"by":1,"id":29327919,"watch":false,"what":"found"}
+BOT Computer1 974.3 event {"by":1,"id":219977505,"watch":false,"what":"found"}
+BOT Computer1 974.7 event {"by":1,"hits_left":2,"id":1297049114,"what":"hit"}
+BOT Computer1 975.0 event {"by":1,"hits_left":1,"id":1297049114,"what":"hit"}
+BOT Computer1 975.4 event {"by":1,"id":1297049114,"watch":false,"what":"found"}
+BOT Computer1 975.4 event {"places":{"29327919":{"at":"(-7.68, -0.038, 6.096)","found":true,"kind":"rice_sack","look":0,"yaw":1.36566807329731},"219977505":{"at":"(-6.216, -0.022, 2.87)","found":true,"kind":"paint_bucket","look":0,"yaw":3.1324843646988},"1297049114":{"at":"(-4.98, -0.036, 0.1)","found":true,"kind":"rice_sack","look":0,"yaw":1.32137302626956}},"points":{"1":5,"29327919":0,"219977505":0,"1297049114":0},"what":"over","winner":"hunters"}
+BOT Computer1 975.4 round 1 done, winner hunters
+BOT Computer1 979.3 role hunter seed 656074 first (-19.11, 12.0, 9.12)
+BOT Computer1 981.6 event {"changes":2,"hits_left":3,"id":219977505,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer1 985.7 event {"changes":2,"hits_left":3,"id":29327919,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer1 993.2 event {"changes":2,"hits_left":3,"id":29327919,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Computer1 996.7 event {"changes":2,"hits_left":3,"id":219977505,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 1009.1 event {"what":"hunt"}
+BOT Computer1 1009.2 event {"by":1297049114,"hits_left":2,"id":29327919,"what":"hit"}
+BOT Computer1 1009.6 event {"by":1297049114,"hits_left":1,"id":29327919,"what":"hit"}
+BOT Computer1 1009.9 event {"by":1297049114,"id":29327919,"watch":false,"what":"found"}
+BOT Computer1 1010.3 event {"by":1297049114,"hits_left":2,"id":219977505,"what":"hit"}
+BOT Computer1 1010.6 event {"by":1297049114,"hits_left":1,"id":219977505,"what":"hit"}
+BOT Computer1 1010.9 event {"by":1297049114,"id":219977505,"watch":false,"what":"found"}
+BOT Computer1 1012.4 event {"by":1297049114,"id":1,"watch":false,"what":"found"}
+BOT Computer1 1012.4 event {"places":{"1":{"at":"(-8.907044, -0.001056, -1.199753)","found":true,"kind":"tea_glass","look":0,"yaw":-3.31006378499889},"29327919":{"at":"(-1.682, -0.02, 0.804)","found":true,"kind":"cardboard_box","look":0,"yaw":2.79480653865604},"219977505":{"at":"(-3.786, -0.038, -2.39)","found":true,"kind":"paint_bucket","look":0,"yaw":-2.39672637575725}},"points":{"1":0,"29327919":0,"219977505":0,"1297049114":5},"what":"over","winner":"hunters"}
+BOT Computer1 1012.4 round 2 done, winner hunters
+BOT Computer1 1012.9 places {"1":[-8.91,0.0,-1.2,"tea_glass",false,false],"29327919":[-1.68,-0.02,0.8,"cardboard_box",false,false],"219977505":[-3.79,-0.04,-2.39,"paint_bucket",false,false],"1297049114":[-1.59,2.87,8.48,"",false,true]}
+BOT Computer1 1012.9 points {"1":{"color":5,"here":true,"name":"Windows","points":5},"29327919":{"color":2,"here":true,"name":"Phone","points":0},"219977505":{"color":4,"here":true,"name":"Computer2","points":0},"1297049114":{"color":6,"here":true,"name":"Computer1","points":5}}
+BOT Computer1 1013.9 bye
+WARNING: 12 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 6 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

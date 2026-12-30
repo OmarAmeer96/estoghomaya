@@ -1,0 +1,40 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 2.0 s
+[net] hosting at 10.0.2.2, code 559751
+BOT Windows 2.4 code 559751 at 10.0.2.2
+BOT Windows 940.6 starts with 4
+BOT Windows 944.5 event {"changes":2,"hits_left":3,"id":29327919,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Windows 944.7 role hunter seed 799592 first (18.7, 18.6, 6.4)
+BOT Windows 948.9 event {"changes":2,"hits_left":3,"id":219977505,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Windows 951.6 event {"changes":2,"hits_left":3,"id":1297049114,"kind":"rice_sack","look":0,"what":"become"}
+BOT Windows 956.3 event {"changes":2,"hits_left":3,"id":29327919,"kind":"rice_sack","look":0,"what":"become"}
+BOT Windows 973.8 event {"what":"hunt"}
+BOT Windows 975.4 event {"by":1,"hits_left":2,"id":29327919,"what":"hit"}
+BOT Windows 975.8 event {"by":1,"hits_left":1,"id":29327919,"what":"hit"}
+BOT Windows 976.1 event {"by":1,"id":29327919,"watch":false,"what":"found"}
+BOT Windows 976.9 event {"by":1,"hits_left":2,"id":219977505,"what":"hit"}
+BOT Windows 977.3 event {"by":1,"hits_left":1,"id":219977505,"what":"hit"}
+BOT Windows 977.6 event {"by":1,"id":219977505,"watch":false,"what":"found"}
+BOT Windows 978.0 event {"by":1,"hits_left":2,"id":1297049114,"what":"hit"}
+BOT Windows 978.3 event {"by":1,"hits_left":1,"id":1297049114,"what":"hit"}
+BOT Windows 978.7 event {"by":1,"id":1297049114,"watch":false,"what":"found"}
+BOT Windows 978.7 event {"places":{"29327919":{"at":"(-7.68, -0.038, 6.096)","found":true,"kind":"rice_sack","look":0,"yaw":1.36566807329731},"219977505":{"at":"(-6.216, -0.022, 2.87)","found":true,"kind":"paint_bucket","look":0,"yaw":3.1324843646988},"1297049114":{"at":"(-4.98, -0.036, 0.1)","found":true,"kind":"rice_sack","look":0,"yaw":1.32137302626956}},"points":{"1":5,"29327919":0,"219977505":0,"1297049114":0},"what":"over","winner":"hunters"}
+BOT Windows 978.7 round 1 done, winner hunters
+BOT Windows 979.2 starts with 4
+BOT Windows 983.3 role hider seed 656074 first (-19.11, 12.0, 9.12)
+BOT Windows 984.9 event {"changes":2,"hits_left":3,"id":219977505,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 989.0 event {"changes":2,"hits_left":3,"id":29327919,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 996.5 event {"changes":2,"hits_left":3,"id":29327919,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Windows 1000.0 event {"changes":2,"hits_left":3,"id":219977505,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Windows 1005.4 locked as tea_glass at (-8.91, 0.0, -1.2)
+BOT Windows 1012.4 event {"what":"hunt"}
+BOT Windows 1013.2 event {"by":1297049114,"id":29327919,"watch":false,"what":"found"}
+BOT Windows 1014.2 event {"by":1297049114,"id":219977505,"watch":false,"what":"found"}
+BOT Windows 1015.7 event {"by":1297049114,"id":1,"watch":false,"what":"found"}
+BOT Windows 1015.7 event {"places":{"1":{"at":"(-8.907044, -0.001056, -1.199753)","found":true,"kind":"tea_glass","look":0,"yaw":-3.31006378499889},"29327919":{"at":"(-1.682, -0.02, 0.804)","found":true,"kind":"cardboard_box","look":0,"yaw":2.79480653865604},"219977505":{"at":"(-3.786, -0.038, -2.39)","found":true,"kind":"paint_bucket","look":0,"yaw":-2.39672637575725}},"points":{"1":0,"29327919":0,"219977505":0,"1297049114":5},"what":"over","winner":"hunters"}
+BOT Windows 1015.7 round 2 done, winner hunters
+BOT Windows 1015.7 places {"1":[-8.91,0.0,-1.2,"tea_glass",false,false],"29327919":[-1.68,-0.02,0.8,"cardboard_box",false,false],"219977505":[-3.79,-0.04,-2.39,"paint_bucket",false,false],"1297049114":[-1.55,1.83,8.62,"",false,true]}
+BOT Windows 1015.7 points {"1":{"color":5,"here":true,"name":"Windows","points":5},"29327919":{"color":2,"here":true,"name":"Phone","points":0},"219977505":{"color":4,"here":true,"name":"Computer2","points":0},"1297049114":{"color":6,"here":true,"name":"Computer1","points":5}}
+BOT Windows 1024.7 bye
+X connection to :99 broken (explicit kill or server shutdown).
