@@ -124,9 +124,9 @@ def bottle_crate(q):
         for j in range(3):
             b = soda_bottle(q, seg(q, 14, 7)); (random.Random(i * 7 + j).random() < .12) and [0]; move(b, -1.78 + i * .71, -.7 + j * .7, .12, rz=random.Random(i + j * 9).random() * 6); bs.append(b)
     return join([c] + bs, "bottle_crate")
-def ph(name, src, target, scale=1., rz=0., **k):
+def ph(name, src, target, scale=1., rz=0., weld=False, **k):
     def go(q):
-        o = load(src, **k); move(o, s=scale, rz=rz); ground(o); decimate(o, target[0 if q == "pc" else 1]); o.name = o.data.name = name
+        o = load(src, **k); move(o, s=scale, rz=rz); ground(o); weld and tidy(o); decimate(o, target[0 if q == "pc" else 1]); o.name = o.data.name = name
         for m in o.data.materials:
             if "lass" in m.name: m.name = "glass_clear_" + name if False else "glass_clear"
         return o
@@ -141,7 +141,7 @@ def photo_frame(q):
     return o
 KINDS = {f.__name__: f for f in (can, soda_bottle, tuna_tin, tea_glass, biscuit_tin, sweets_jar, coffee_pot, tea_box, matchbox, soap_bar, bulb_box, detergent_box, tea_tin, oil_tin, paint_bucket, rice_sack, bottle_crate, book, coffee_cup, photo_frame)}
 KINDS |= {"alarm_clock": ph("alarm_clock", "alarm_clock_01", (8900, 1900)), "radio": ph("radio", "boombox", (10200, 2300), .47), "kettle": ph("kettle", "vintage_electric_kettle", (12000, 2300), .84), "oil_lantern": ph("oil_lantern", "Lantern_01", (15000, 2600), 1.0), "enamel_pot": ph("enamel_pot", "pot_enamel_01", (9000, 1900)), "cardboard_box": ph("cardboard_box", "cardboard_box_01", (12000, 1900), .9), "wooden_stool": ph("wooden_stool", "wooden_stool_01", (10900, 2300)),
-  "candlestick": ph("candlestick", "wooden_candlestick", (7000, 1300)), "table_clock": ph("table_clock", "mantel_clock_01", (11000, 2200), 1.12), "flower_jug": ph("flower_jug", "jug_01", (5800, 1500)), "suitcase": ph("suitcase", "vintage_suitcase", (7000, 2200), .74, pick=["suitcase_01"]), "pouf": ph("pouf", "Ottoman_01", (4300, 1800), .54)}
+  "candlestick": ph("candlestick", "wooden_candlestick", (7000, 1700), weld=True), "table_clock": ph("table_clock", "mantel_clock_01", (11000, 2200), 1.12), "flower_jug": ph("flower_jug", "jug_01", (5800, 1500)), "suitcase": ph("suitcase", "vintage_suitcase", (7000, 2200), .74, pick=["suitcase_01"]), "pouf": ph("pouf", "Ottoman_01", (4300, 1800), .54)}
 if __name__ == "__main__":
     want = [a for a in sys.argv[1:] if a in KINDS] or list(KINDS); info = {}
     for n in want:
