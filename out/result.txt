@@ -1,0 +1,18 @@
+  ok      onbackup: a room opens through Android's own network code
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 92 ms
+[online]   IPv6 lookup: 1 address(es), 144 ms
+[online]   IPv4 34.107.226.223: stuck at connecting, 2801 ms
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: stuck at connecting, 1297 ms
+[online]   Android : reply 888, answer 200
+[online] room 599189 is open
+  ok      onbackup: the app is still running
+  ok      onbackup: no crash
+  ok      onbackup: no errors in its log
+  ok      onoff: with everything blocked it says so
+[online] stopped: NET_NO_SERVER (here easy, there )
+BOT Phone 881.7 ended NET_NO_SERVER 
+  ok      onoff: the app is still running
+  ok      onoff: no crash
+  ok      onoff: no errors in its log
