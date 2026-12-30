@@ -1,0 +1,23 @@
+a hider leaves
+  ok      the round begins
+tests/leave.sh: line 12:  3388 Killed                  $GODOT --headless --path . -- $C --case=$CASE --name=$n "$@" > $L/$n.log 2>&1
+  ok      the host notices within 10 s
+  ok      the others are told
+  ok      the round goes on
+the last hunter leaves
+  ok      the round begins
+tests/leave.sh: line 12:  3624 Killed                  $GODOT --headless --path . -- $C --case=$CASE --name=$n "$@" > $L/$n.log 2>&1
+  ok      cancelled, back to the room
+  ok      for everybody
+the host leaves
+  ok      the round begins
+  ok      the others go home with a message
+a device goes silent
+  ok      the round begins
+  ok      out after a while of silence
+  ok      and it is told when it wakes up
+a ninth player
+  ok      the room is full
+another version
+  ok      both numbers are shown
+RESULT leave: OK
