@@ -17,10 +17,16 @@ Read this first when starting again. Then GAME.md (what to build) and DECISIONS.
    - Windows machine: opens, room by mouse, hosts and joins whole rounds (`tests/windows_test.py`).
    - Android 14 emulator: the untouched APK opens, room, join page, Back, practice, home button. Whole rounds with Windows and computer copies, hosting and joining, ran with the same APK whose engine file was swapped for Godot's x86 one, because ARM code is too slow there.
 
+10. **Online rooms** (1.1.0, section 12 of GAME.md): `scripts/online.gd`, `stun.gd`, `https.gd`; the switch on Home and Join.
+   - `tests/online.sh`: rounds between copies that each sit behind a router of their own (`tests/lab.sh`), also with 100 ms and 3% loss each way; eight copies too. `ONLINE=1 tests/leave.sh` for leaving, silence, a full room and another version.
+   - Workflow **Online test**: the Windows program on one machine and the Android app in an emulator on another, through the real room list, each hosting in turn; and the backup ways to the room list.
+
 ## Next
 - Nothing open. A new version: raise `config/version` in `project.godot` and `version/code` in `export_presets.cfg`, then Build, both tests, `tools/make_signature.sh`, Release.
 
 ## Known to be weaker than GAME.md asks
+- Online: two networks can refuse a direct connection, most often when one is mobile data; the game then says so. Only a relay would always work. How often this happens with Egyptian providers is unknown.
+- The automatic hunters of the tests sometimes stand still behind a real object, so a test round can last the whole hunt.
 - Never run on a real phone or a real graphics card: frame rates, heat, touch feel, vibration and Wi-Fi reach are untested.
 - The Windows machine used for tests has no Vulkan, so there the game ran on its Direct3D 12 fallback. Vulkan was only seen with a software driver on Linux.
 - Loading takes 15 to 20 minutes in the emulator, because every material is drawn once by the processor. How long a real phone needs is unknown.
