@@ -198,7 +198,7 @@ func can_start() -> bool:
 
 ## Somebody's device is too slow or stuck: the others need not wait for ever.
 func waited_long() -> bool:
-	return Net.now() - _map_since > Config.MAP_WAIT_SECONDS * 1000.0
+	return Net.now() - _map_since > Config.MAP_WAIT_SECONDS * 1000.0 * Net._calm()
 
 
 ## Whoever loads a map may be silent for a while.

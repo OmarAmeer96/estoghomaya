@@ -24,7 +24,7 @@ def wait_for(f, pattern, seconds):
         if m: return m
         time.sleep(.4)
 def run(log, *words, headless=False):
-    p = subprocess.Popen([EXE, "--log-file", log, *(["--headless"] if headless else SMALL), "--", *words], cwd=os.path.dirname(EXE), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, stdin=subprocess.DEVNULL); kids.append(p); return p
+    p = subprocess.Popen([EXE, "--log-file", log, *(["--headless"] if headless else SMALL), "--", "--map=" + os.environ.get("MAP", "shop"), *words], cwd=os.path.dirname(EXE), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, stdin=subprocess.DEVNULL); kids.append(p); return p
 def window(pid):
     found = []
     @ctypes.WINFUNCTYPE(wt.BOOL, wt.HWND, wt.LPARAM)

@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       release: { default: test }
+      map: { default: shop }
       modes: { default: "open winhosts winjoins" }
       image: { default: system-images;android-34;google_apis;x86_64 }
       gpu: { default: swiftshader_indirect }
@@ -11,7 +12,7 @@ on:
       words: { default: "", description: "words for the engine itself, such as --headless for rounds that nobody looks at" }
       engine: { default: x86_64, description: "x86_64: the released APK with only the engine file swapped for the same Godot's x86 one. arm64: untouched, if the image can run it" }
 permissions: { contents: write }
-env: { IMAGE: "${{ inputs.image }}", GPU: "${{ inputs.gpu }}", LIGHT: "${{ inputs.light }}", ENGINE: "${{ inputs.engine }}", WORDS: "${{ inputs.words }}", GH_TOKEN: "${{ github.token }}" }
+env: { MAP: "${{ inputs.map }}", IMAGE: "${{ inputs.image }}", GPU: "${{ inputs.gpu }}", LIGHT: "${{ inputs.light }}", ENGINE: "${{ inputs.engine }}", WORDS: "${{ inputs.words }}", GH_TOKEN: "${{ github.token }}" }
 jobs:
   phone:
     runs-on: ubuntu-24.04
