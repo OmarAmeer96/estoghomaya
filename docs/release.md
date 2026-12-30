@@ -7,4 +7,6 @@
 
 Hide and seek for 2 to 8 friends, Android and Windows together, on the same Wi-Fi or **online** from different places. Everybody needs the same version. How to install and play is in the README.
 
-New in 1.1.0: online rooms with a 6-digit code. Playing on the same Wi-Fi works as before.
+**جديد في 1.2.0:** مكان تاني تلعبوا فيه: شقة قديمة يوم العزال، 12 مكان و8 حاجات جديدة تستخبوا في شكلها. صاحب الأوضة بيختار المكان.
+
+New in 1.2.0: a second place to play in, an old Cairo flat on moving day, with 12 rooms and spaces and 8 new objects to hide as. The host picks the place in the room. The shop is as it was. Everybody needs 1.2.0.

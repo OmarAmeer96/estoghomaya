@@ -22,16 +22,16 @@ const FLAT_VIEWS := [
 	["dining", Vector3(-13.0, 10.5, 27.0), Vector3(11.0, 7.0, 7.0), 66],
 	["bedroom", Vector3(20.5, 10.5, 5.0), Vector3(43.0, 5.5, 23.0), 68],
 	["family", Vector3(-23.5, 9.5, -13.4), Vector3(8.0, 4.6, -4.0), 66],
-	["family_back", Vector3(17.5, 9.0, -1.0), Vector3(-20.0, 6.0, -12.0), 66],
+	["family_back", Vector3(16.5, 13.0, -13.4), Vector3(-20.0, 4.5, -3.5), 66],
 	["kitchen", Vector3(-28.0, 11.0, -20.0), Vector3(-50.0, 6.0, -36.0), 68],
-	["bathroom", Vector3(3.6, 10.5, -19.0), Vector3(-8.5, 4.5, -36.0), 70],
-	["kids", Vector3(9.5, 11.0, -18.5), Vector3(28.0, 4.5, -36.0), 70],
+	["bathroom", Vector3(-8.6, 11.0, -19.0), Vector3(2.5, 4.0, -36.0), 70],
+	["kids", Vector3(9.5, 13.5, -18.5), Vector3(27.0, 3.0, -36.0), 70],
 	["store", Vector3(53.5, 10.5, -18.5), Vector3(42.0, 6.5, -37.0), 72],
-	["entrance", Vector3(-28.6, 9.5, -13.5), Vector3(-50.0, 5.0, -2.0), 70],
-	["lobby", Vector3(23.0, 9.5, -13.0), Vector3(50.0, 6.0, -5.0), 68],
+	["entrance", Vector3(-26.4, 13.0, -11.6), Vector3(-50.0, 5.0, -5.0), 70],
+	["lobby", Vector3(22.4, 13.0, -8.6), Vector3(50.0, 4.0, -8.0), 68],
 	["balcony", Vector3(-49.0, 8.0, 38.6), Vector3(8.0, 5.0, 35.0), 66],
 	["laundry", Vector3(-14.0, 12.0, -18.6), Vector3(-19.5, 5.0, -38.0), 74],
-	["floor", Vector3(-10.0, 1.9, 0.2), Vector3(4.0, 6.0, 24.0), 72],
+	["floor", Vector3(-3.0, 1.9, -1.4), Vector3(5.0, 6.0, 24.0), 72],
 ]
 var shots := []
 var frames := 0

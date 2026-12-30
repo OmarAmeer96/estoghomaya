@@ -137,11 +137,13 @@ func apply() -> void:
 		RenderingServer.directional_soft_shadow_filter_set_quality(soft)
 		RenderingServer.positional_soft_shadow_filter_set_quality(soft)
 	RenderingServer.directional_shadow_atlas_set_size(sun, kind == "android")
-	view.positional_shadow_atlas_size = small
-	view.positional_shadow_atlas_quad_0 = Viewport.SHADOW_ATLAS_QUADRANT_SUBDIV_4
-	view.positional_shadow_atlas_quad_1 = Viewport.SHADOW_ATLAS_QUADRANT_SUBDIV_4
+	# In the flat many lamps can be in sight: room for each at the same size, or they would push one another out and be drawn anew again and again.
+	var many := Place.now == "flat"
+	view.positional_shadow_atlas_size = small * (2 if many else 1)
+	view.positional_shadow_atlas_quad_0 = Viewport.SHADOW_ATLAS_QUADRANT_SUBDIV_16 if many else Viewport.SHADOW_ATLAS_QUADRANT_SUBDIV_4
+	view.positional_shadow_atlas_quad_1 = Viewport.SHADOW_ATLAS_QUADRANT_SUBDIV_16 if many else Viewport.SHADOW_ATLAS_QUADRANT_SUBDIV_4
 	view.positional_shadow_atlas_quad_2 = Viewport.SHADOW_ATLAS_QUADRANT_SUBDIV_16
-	view.positional_shadow_atlas_quad_3 = Viewport.SHADOW_ATLAS_QUADRANT_SUBDIV_64
+	view.positional_shadow_atlas_quad_3 = Viewport.SHADOW_ATLAS_QUADRANT_SUBDIV_16 if many else Viewport.SHADOW_ATLAS_QUADRANT_SUBDIV_64
 	_fps_text.visible = Settings.show_fps
 	if shop:
 		_light()

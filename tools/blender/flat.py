@@ -362,11 +362,11 @@ def store():
     RM[0] = "store"; rack = [4.3, 9.2, 14.1, 19.0]
     for z in (5.4, 16.4):
         put("worn_metal_rack", 97.1, z, math.pi / 2, 1, 1400, hit=False)
-        for lv, y in enumerate(rack): solid(97.1, y - .15, z, 6, .3, 9.2, kind="metal"); on(96.2, z - 4.3, 99.8, z + 4.3, y, (rack + [H])[lv + 1] - y - .5, [[MD, SM, SM], [SM, MD, MD], [MD, SM, SM], [MD, LG]][lv], math.pi / 2)
+        for lv, y in enumerate(rack): solid(97.1, y - .15, z, 6, .3, 9.2, kind="metal"); on(94.7 if lv == 3 else 96.2, z - 4.3, 96.9 if lv == 3 else 99.8, z + 4.3, y, (rack + [H])[lv + 1] - y - .5, [[MD, SM, SM], [SM, MD, MD], [MD, SM, SM], [MD, LG]][lv], math.pi / 2)
         for a in (-4.4, 4.4):
             for x in (94.3, 99.9): solid(x, 9.5, z + a, .3, 19, .3, kind="metal")
         on(95, z - 3.8, 99.6, z + 3.8, 0, 3.8, [MD, SM], math.pi / 2)
-    ladder(103.0, 7.6, math.pi - .1); pbox(107.0, 3.0, 5.6, 5.6, 6.0, .05, label="l_glass"); pbox(106.9, 3.1, 5.2, 5.0, 4.4, -.12, 6.0); pbox(107.2, 9.2, 5.0, 6.0, 5.4, -.08, label="l_books"); pbox(107.0, 14.6, 5.4, 4.4, 3.4, .1); put("wicker_basket_02", 107.2, 19.6, .4, 1.6, 1500); rolled(108.6, 18.2, 17, .85, math.pi / 2, tilt=1.35, seed=3); lamp(103, 12, 23.5)
+    ladder(103.0, 7.6, math.pi - .1); pbox(107.0, 3.0, 5.6, 5.6, 6.0, .05, label="l_glass"); pbox(106.9, 3.1, 5.2, 5.0, 4.4, -.12, 6.0); pbox(107.2, 9.2, 5.0, 6.0, 5.4, -.08, label="l_books"); pbox(107.0, 14.6, 5.4, 4.4, 3.4, .1); put("wicker_basket_02", 107.2, 19.6, .4, 1.6, 1500); rolled(108.6, 18.2, 17, .85, math.pi / 2, tilt=1.35, seed=3); lamp(103, 12, 23.5, energy=1.7)
     spot(107.0, 10.4, 3.1, .1, MD, 9); spot(106.2, 5.4, 8.4, -1.4, MD, 9); spot(108.2, 5.4, 10.6, -1.2, SM, 9); spot(107.0, 3.4, 14.6, -1.5, LG, 9); floor_spots("store", 5, 5, 4)
 def entrance():
     RM[0] = "entrance"; S.robots_box(3.7, 39.2); PLAN["marks"]["box"] = [3.7, 0, 39.2]
@@ -472,6 +472,31 @@ def sees():
             for x in w: t0, t1 = (np.float64(x[:3]) - p) / d, (np.float64(x[3:]) - p) / d; free &= ~(np.maximum(np.minimum(t0, t1).max(1), 0) < np.minimum(np.maximum(t0, t1).min(1), 1))
             if free.any(): out[a].append(b); out[b].append(a)
     return out
+def sight(job):
+    """What can be seen from each part of a room (4 units wide, 3 heights): one bit for every room. The parts next to it count too, to be sure."""
+    import numpy as np
+    a, seen, solid_ = job; names = list(ROOMS); w = np.array(solid_); x0, z0, x1, z1 = ROOMS[a]; nx, nz = math.ceil((x1 - x0) / 4), math.ceil((z1 - z0) / 4); r = np.random.default_rng(names.index(a)); m = np.zeros((3, nz, nx), int) | 1 << names.index(a); n = 2500; ys = (0, 9, 18, 31.5)
+    for lv in range(3):
+        for j in range(nz):
+            for i in range(nx):
+                lo = [x0 + (x1 - x0) * i / nx - (1.2 if i == 0 else 0), ys[lv], z0 + (z1 - z0) * j / nz - (1.2 if j == 0 else 0)]; hi = [x0 + (x1 - x0) * (i + 1) / nx + (1.2 if i == nx - 1 else 0), ys[lv + 1], z0 + (z1 - z0) * (j + 1) / nz + (1.2 if j == nz - 1 else 0)]
+                for b in seen:
+                    if b == a: continue
+                    v = ROOMS[b]; p = r.uniform(lo, hi, (n, 3)); d = r.uniform((v[0] - 1.1, .2, v[1] - 1.1), (v[2] + 1.1, 31, v[3] + 1.1), (n, 3)) - p; d[d == 0] = 1e-9; left = np.arange(n)
+                    for x in w:
+                        t0, t1 = (x[:3] - p[left]) / d[left], (x[3:] - p[left]) / d[left]; left = left[~(np.maximum(np.minimum(t0, t1).max(1), 0) < np.minimum(np.maximum(t0, t1).min(1), 1))]
+                        if not len(left): break
+                    if len(left): m[lv, j, i] |= 1 << names.index(b)
+    out = m.copy()
+    for lv in range(3):
+        for j in range(nz):
+            for i in range(nx): out[lv, j, i] = np.bitwise_or.reduce(m[lv, max(0, j - 1):j + 2, max(0, i - 1):i + 2].ravel())
+    return a, [nx, nz, out.ravel().tolist()]
+def sights():
+    from multiprocessing import get_context
+    w = [[s["at"][k] + e * s["size"][k] / 2 for e in (-1, 1) for k in range(3)] for s in PLAN["solid"] if s["kind"] == "wall"]
+    with get_context("fork").Pool(4) as p: out = dict(p.imap_unordered(sight, [(a, SEEN[a], w) for a in ROOMS], 1))
+    return {a: out[a] for a in ROOMS}
 def eyes():
     """Where a robot's eyes can be (all over the floor and on the tops of things), and where hiders may begin."""
     views, starts = [], []; free = lambda x, z, y, r: not any(s["at"][1] + s["size"][1] / 2 > y + .1 and s["at"][1] - s["size"][1] / 2 < y + 2.6 and abs(x - s["at"][0]) < s["size"][0] / 2 + r and abs(z - s["at"][2]) < s["size"][2] / 2 + r for s in PLAN["solid"] if s["kind"] != "floor")
@@ -498,9 +523,10 @@ def whole_flat():
     doors_and_shutters()
     for f in (kitchen, laundry, bathroom, kids, store, entrance, family, lobby, salon, dining, bedroom, balcony): f()
     fill_gaps()
+    for x, y, z, w, h, d in ((28.8, 3.2, 23.3, 2.6, 6.4, 1.5), (64.6, 2.6, 41.5, 1.8, 5.2, 1.1), (109.6, 2.7, 6.0, 1.0, 5.4, .9), (8.2, 3.0, 69.45, 3.2, 6.0, 1.3)): solid(x, y, z, w, h, d, kind="wood")          # three-cornered holes behind slanted furniture
 def write_flat():
     global SEEN, EYES
-    if Q == "pc": SEEN, EYES = sees(), eyes(); print({k: len(v) for k, v in SEEN.items()}, len(EYES[0]), "views", len(EYES[1]), "starts")
+    if Q == "pc": SEEN = sees(); EYES = eyes(); PLAN["sights"] = sights(); print({k: round(sum(bin(q).count("1") for q in v[2]) / len(v[2]), 1) for k, v in PLAN["sights"].items()}); print({k: len(v) for k, v in SEEN.items()}, len(EYES[0]), "views", len(EYES[1]), "starts")
     objs = []
     for g, ps in PIECES.items(): objs.append(tidy(join(ps, g)))
     for o in objs:

@@ -12,6 +12,6 @@ func _init() -> void:
 
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_TRANSFORM_CHANGED or what == NOTIFICATION_ENTER_TREE:
-		var want := Shop.LAYER_THINGS | (Shop.LAYER_IN_SUN if Shop.in_sun(global_position) else 0)
+		var want := Flat.thing_layers(global_position) if Place.now == "flat" else Shop.LAYER_THINGS | (Shop.LAYER_IN_SUN if Shop.in_sun(global_position) else 0)
 		if layers != want:
 			layers = want

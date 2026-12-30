@@ -23,7 +23,7 @@ const SCENES := {
 var lamps: Array[OmniLight3D] = []
 var _lamp_rooms := []
 var _pieces := {}                                 ## room: its meshes
-var _seen := {}
+var _seen := 0                                    ## the rooms that are drawn, one bit each
 var _all_for := 90                                ## pictures for which nothing is left out: the mirrors are being filled
 var _clock := 0.0
 
@@ -142,6 +142,7 @@ func _process(delta: float) -> void:
 		return
 	if _all_for > 0:
 		_all_for -= 1
+		_show((1 << Arrangement.plan().rooms.size()) - 1)
 		if _all_for == 0:
 			_clock = 1.0
 		return
@@ -151,38 +152,47 @@ func _process(delta: float) -> void:
 	_clock = 0.0
 	var camera := get_viewport().get_camera_3d()
 	if camera:
-		_show_from(camera.global_position)
+		_show_from(camera)
 
 
-## Rooms that cannot be seen from the camera's room are not drawn and their lamps are off. It goes by rooms alone, never by who is where.
-func _show_from(at: Vector3) -> void:
-	var here := {}
-	var plan := Arrangement.plan()
-	for r in plan.rooms:
-		var b: Array = plan.rooms[r]
-		if at.x > b[0] - 2.6 and at.x < b[2] + 2.6 and at.z > b[1] - 2.6 and at.z < b[3] + 2.6:
-			for s in plan.sees[r]:
-				here[s] = true
-	if here.is_empty():
-		here = plan.rooms
-	if SUNNY.any(func(r): return here.has(r)):
-		here = here.duplicate()
-		here["balcony"] = true          # its shutters throw their stripes into the rooms
-	if here.keys() == _seen.keys():
+## Rooms that cannot be seen from the camera's place are not drawn and their lamps are off. It goes by rooms alone, never by who is where.
+func _show_from(camera: Camera3D) -> void:
+	var at := camera.global_position
+	var rooms: Dictionary = Arrangement.plan().rooms
+	var here := room_at(at)
+	var b: Array = rooms[here]
+	var bits := (1 << rooms.size()) - 1
+	if at.x > b[0] - 2.6 and at.x < b[2] + 2.6 and at.z > b[1] - 2.6 and at.z < b[3] + 2.6:
+		var s: Array = Arrangement.plan().sights[here]
+		var i := clampi(int((at.x - b[0]) / (b[2] - b[0]) * s[0]), 0, int(s[0]) - 1)
+		var j := clampi(int((at.z - b[1]) / (b[3] - b[1]) * s[1]), 0, int(s[1]) - 1)
+		bits = int(s[2][((0 if at.y < 9.0 else 1 if at.y < 18.0 else 2) * int(s[1]) + j) * int(s[0]) + i])
+	_show(bits)
+	var all := ((1 << rooms.size()) - 1) << FIRST_ROOM_LAYER
+	var mask := (camera.cull_mask & ~(all | LAYER_IN_SUN)) | (bits << FIRST_ROOM_LAYER)
+	if camera.cull_mask != mask:
+		camera.cull_mask = mask
+
+
+func _show(bits: int) -> void:
+	if bits == _seen:
 		return
-	_seen = here
-	for r in _pieces:
+	_seen = bits
+	var names: Array = Arrangement.plan().rooms.keys()
+	var sunny_ := SUNNY.any(func(r): return bits >> names.find(r) & 1)
+	for r in _pieces:                  # the shutters of the balcony throw their stripes into the rooms behind them
+		var on: bool = bits >> names.find(r) & 1 or (r == "balcony" and sunny_)
 		for m: MeshInstance3D in _pieces[r]:
-			m.visible = here.has(r)
+			m.visible = on
 	for i in lamps.size():
-		lamps[i].visible = here.has(_lamp_rooms[i]) and sun.visible
+		lamps[i].visible = bool(bits >> names.find(_lamp_rooms[i]) & 1) and sun.visible
 
 
 func _street() -> void:
 	super()
 	var q: MeshInstance3D = get_node("street")
 	q.scale = Vector3(1.55, 1.25, 0.9)
-	q.position = Vector3(-20, 14, 34)
+	q.position = Vector3(-20, 14, 38.4)          # its ends stay outside the front wall
 
 
 ## Thick blocks that only throw shadows, so that no sun slips in where two walls meet.
@@ -194,7 +204,12 @@ func _keep_light_out() -> void:
 			c.layers |= LAYER_DARK
 
 
-## The layers of these rooms' walls and furniture.
+## The layer of a thing or a hider: that of the room it is in, so that only this room's lamp lights it and it is drawn with this room.
+static func thing_layers(at: Vector3) -> int:
+	return room_layers([room_at(at)]) | (LAYER_IN_SUN if sunny(at) else 0)
+
+
+## The layers of these rooms' walls, furniture and things.
 static func room_layers(which: Array) -> int:
 	var names: Array = Arrangement.plan().rooms.keys()
 	return which.reduce(func(sum, r): return sum | (1 << (FIRST_ROOM_LAYER + names.find(r))), 0)
@@ -231,7 +246,7 @@ func _light() -> void:
 		lamps.append(o)
 		_lamp_rooms.append(l[0])
 	if baking:                              # what the light well and the street give through the windows
-		for w: Array in [[Vector3(-41, 19, -40.6), Vector2(10, 10), 2.0, PI], [Vector3(-18, 18.5, -40.6), Vector2(6, 9), 1.6, PI], [Vector3(0.5, 18.5, -40.6), Vector2(5, 7), 1.6, PI], [Vector3(22, 17, -40.6), Vector2(8, 12), 1.8, PI],
+		for w: Array in [[Vector3(-41, 19, -40.6), Vector2(10, 10), 1.5, PI], [Vector3(-18, 18.5, -40.6), Vector2(6, 9), 1.6, PI], [Vector3(0.5, 18.5, -40.6), Vector2(5, 7), 1.6, PI], [Vector3(22, 17, -40.6), Vector2(8, 12), 1.5, PI],
 				[Vector3(-36, 12, 30.0), Vector2(10, 22), 0.4, 0.0], [Vector3(0, 12, 30.0), Vector2(10, 22), 0.4, 0.0], [Vector3(24.7, 15, 30.0), Vector2(8, 16), 0.5, 0.0]]:
 			var a := AreaLight3D.new()
 			a.area_size = w[1]
@@ -258,7 +273,7 @@ func use_lamps(on: bool, _all: bool, big: float) -> void:
 func use_sun_map(on: bool) -> void:
 	sun.visible = not on
 	for i in lamps.size():
-		lamps[i].visible = not on and (_seen.is_empty() or _seen.has(_lamp_rooms[i]))
+		lamps[i].visible = not on and (_seen == 0 or bool(room_layers([_lamp_rooms[i]]) >> FIRST_ROOM_LAYER & _seen))
 	var file := Mats.path("flat", "light_sun.tres" if on else "light.tres")
 	if light_map and ResourceLoader.exists(file):
 		var data: LightmapGIData = load(file)

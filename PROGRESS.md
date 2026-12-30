@@ -21,6 +21,8 @@ Read this first when starting again. Then GAME.md (what to build) and DECISIONS.
    - `tests/online.sh`: rounds between copies that each sit behind a router of their own (`tests/lab.sh`), also with 100 ms and 3% loss each way; eight copies too. `ONLINE=1 tests/leave.sh` for leaving, silence, a full room and another version.
    - Workflow **Online test**: the Windows program on one machine and the Android app in an emulator on another, through the real room list, each hosting in turn; and the backup ways to the room list.
 
+11. **The flat** (1.2.0, section 13 of GAME.md): a second map, `scripts/place.gd` says which one is played, `scripts/flat.gd` builds it, `tools/blender/flat.py` made it. Every test takes `shop` or `flat` (`MAP=flat tests/net.sh`, `test_places.gd flat`, `test_reach.gd robot flat`).
+
 ## Next
 - Nothing open. A new version: raise `config/version` in `project.godot` and `version/code` in `export_presets.cfg`, then Build, both tests, `tools/make_signature.sh`, Release.
 
@@ -40,9 +42,9 @@ Read this first when starting again. Then GAME.md (what to build) and DECISIONS.
 
 ## Order of the asset scripts
 1. `tools/fetch_assets.py` (`raw/`, not committed)
-2. `tools/objects/paint.py` draws the labels on the scanned materials, `tools/textures.py` writes both sets
-3. `tools/blender/objects.py`, `shop.py`, `robot.py`, then `tools/godot/check_spots.gd` (moves or removes places where something would not fit)
+2. `tools/objects/paint.py` and `flat_paint.py` draw the labels on the scanned materials, `tools/textures.py` writes both sets
+3. `tools/blender/objects.py`, `shop.py`, `flat.py`, `robot.py`, then `tools/godot/check_spots.gd` (moves or removes places where something would not fit)
 4. `godot --headless --script tools/godot/build_meshes.gd`, then `godot --headless --import`
-5. `godot --rendering-method forward_plus res://tests/run.tscn -- --do=tools/godot/bake.gd --window pc 0 0.6`, then `phone 0 0.7`, then `phone 0 0.7 sun`; import again
+5. `godot --rendering-method forward_plus res://tests/run.tscn -- --do=tools/godot/bake.gd --window pc 0 0.6`, then `phone 0 0.7`, then `phone 0 0.7 sun`; the flat the same way with `flat` at the end, then `tools/lift_light.py` on each of its light maps; import again
 6. `tools/godot/icon.gd` and `tools/icon.py` for the icon, `tools/make_sounds.py` for the sounds
-7. `tools/godot/views.gd` photographs the 12 views
+7. `tools/godot/views.gd` photographs the 12 views of the shop and the 16 of the flat
