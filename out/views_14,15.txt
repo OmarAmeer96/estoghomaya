@@ -1,0 +1,2 @@
+saved laundry        seen:  238928 triangles  118 draw calls   shadows:  302761 triangles   83 draw calls   memory: 2406 MB pictures
+saved floor          seen:  481800 triangles  167 draw calls   shadows:  504753 triangles  152 draw calls   memory: 2406 MB pictures
