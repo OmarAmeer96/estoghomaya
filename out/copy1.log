@@ -1,0 +1,44 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 4.7 s
+[online] this network: easy, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 75 ms
+[online]   IPv6 lookup: 1 address(es), 170 ms
+[online]   IPv4 34.107.226.223: connect 8, tls 101, reply 206, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] the host: 1 addresses, 1 seen from outside, network easy
+WARNING: rtc::impl::IceTransport::LogCallback@391: juice: Send failed, errno=101
+     at: LogCallback (src/WebRTCLibPeerConnection.cpp:56)
+[online] connected to 1
+BOT Computer1 16.1 joined
+BOT Computer1 16.2 code 759540 at 10.1.1.6
+BOT Computer1 1337.5 event {"changes":2,"hits_left":3,"id":1952097439,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1338.3 role hider seed 708862 first (-19.9, 5.2, 13.4)
+BOT Computer1 1345.8 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1359.7 locked as wooden_stool at (-8.02, 3.57, -2.34)
+BOT Computer1 1367.4 event {"what":"hunt"}
+BOT Computer1 1367.6 event {"id":1952097439,"next":34.8333333333333,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 1368.4 event {"by":190219591,"id":1,"watch":false,"what":"found"}
+BOT Computer1 1369.9 event {"by":190219591,"hits_left":2,"id":1952097439,"what":"hit"}
+BOT Computer1 1370.3 event {"by":190219591,"hits_left":1,"id":1952097439,"what":"hit"}
+BOT Computer1 1370.6 event {"by":190219591,"id":1952097439,"watch":false,"what":"found"}
+BOT Computer1 1370.6 event {"places":{"1":{"at":"(3.946961, -0.036486, 5.346649)","found":true,"kind":"wooden_stool","look":0,"yaw":3.09869666948896},"1952097439":{"at":"(-8.018, 3.566, -2.338)","found":true,"kind":"wooden_stool","look":0,"yaw":-0.529335399654202}},"points":{"1":0,"190219591":4,"1952097439":1},"what":"over","winner":"hunters"}
+BOT Computer1 1370.6 round 1 done, winner hunters
+BOT Computer1 1374.9 role hunter seed 976683 first (11.37, 10.0, 0.0)
+BOT Computer1 1376.6 event {"changes":2,"hits_left":3,"id":190219591,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1380.0 event {"changes":2,"hits_left":2,"id":190219591,"kind":"radio","look":0,"what":"become"}
+BOT Computer1 1404.0 event {"what":"hunt"}
+BOT Computer1 1404.9 event {"id":190219591,"next":34.1166666666667,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 1405.5 event {"by":1952097439,"hits_left":1,"id":190219591,"what":"hit"}
+BOT Computer1 1405.6 event {"id":190219591,"next":33.3833333333334,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 1405.8 event {"by":1952097439,"id":190219591,"watch":false,"what":"found"}
+BOT Computer1 1406.2 event {"by":1952097439,"hits_left":1,"id":1,"what":"hit"}
+BOT Computer1 1406.6 event {"by":1952097439,"id":1,"watch":false,"what":"found"}
+BOT Computer1 1406.6 event {"places":{"1":{"at":"(1.660059, -0.012656, -7.135171)","found":true,"kind":"radio","look":0,"yaw":-2.98274286678379},"190219591":{"at":"(2.2, -0.03, -0.006)","found":true,"kind":"radio","look":0,"yaw":-2.96891867156168}},"points":{"1":0,"190219591":2,"1952097439":4},"what":"over","winner":"hunters"}
+BOT Computer1 1406.6 round 2 done, winner hunters
+BOT Computer1 1407.4 places {"1":[1.66,-0.01,-7.14,"radio",false,false],"190219591":[2.2,-0.03,-0.01,"radio",false,false],"1952097439":[3.06,-0.02,2.96,"",false,true]}
+BOT Computer1 1407.4 points {"1":{"color":1,"here":true,"name":"Windows","points":0},"190219591":{"color":2,"here":true,"name":"Phone","points":6},"1952097439":{"color":3,"here":true,"name":"Computer1","points":5}}
+BOT Computer1 1407.4 delay to Windows 19 ms
+BOT Computer1 1408.4 bye

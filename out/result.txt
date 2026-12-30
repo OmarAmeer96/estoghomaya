@@ -1,0 +1,42 @@
+[online] this network: easy, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 56 ms
+[online]   IPv6 lookup: 1 address(es), 127 ms
+[online]   IPv4 34.107.226.223: connect 9, tls 206, reply 322, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 1 addresses, 1 seen from outside, network easy
+[online] connected to 1
+BOT Phone 1408.4 delay to Windows 66 ms
+[online] this network: easy, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 75 ms
+[online]   IPv6 lookup: 1 address(es), 170 ms
+[online]   IPv4 34.107.226.223: connect 8, tls 101, reply 206, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 1 addresses, 1 seen from outside, network easy
+[online] connected to 1
+BOT Computer1 1407.4 delay to Windows 19 ms
+[online] this network: easy, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 58 ms
+[online]   IPv6 lookup: 1 address(es), 89 ms
+[online]   IPv4 34.107.226.223: connect 13, tls 106, reply 213, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] room 759540 is open
+[online] 1952097439 wants to join
+[online] 1952097439 answered: 2 addresses, 1 seen from outside, network easy
+[online] connected to 1952097439
+[online] 190219591 wants to join
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] 190219591 answered: 4 addresses, 1 seen from outside, network easy
+[online] connected to 190219591
+BOT Windows 1405.0 delay to Computer1 33 ms
+BOT Windows 1405.0 delay to Phone 50 ms
+      3 round 1 done, winner hunters
+      3 round 2 done, winner hunters
+  ok      onwinhosts: round 1 ended the same for all 3
+  ok      onwinhosts: round 2 ended the same for all 3
+  ok      onwinhosts: everybody had the same shop
+  ok      onwinhosts: the app is still running
+  ok      onwinhosts: no crash
+  ok      onwinhosts: no errors in its log
