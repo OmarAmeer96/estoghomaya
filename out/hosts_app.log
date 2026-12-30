@@ -1,0 +1,64 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+ERROR: Required Vulkan instance extension VK_KHR_surface not found.
+   at: _initialize_instance_extensions (drivers/vulkan/rendering_context_driver_vulkan.cpp:494)
+ERROR: Condition "err != OK" is true. Returning: err
+   at: initialize (drivers/vulkan/rendering_context_driver_vulkan.cpp:918)
+D3D12 12_0 - Forward+ - Using Device #0: Microsoft - Microsoft Basic Render Driver
+WARNING: Your video card drivers seem not to support Vulkan, switching to Direct3D 12.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8304)
+ERROR: Condition "hr != ((HRESULT)0x00000000)" is true. Returning: ERR_CANT_OPEN
+   at: audio_device_init (drivers/wasapi/audio_driver_wasapi.cpp:275)
+ERROR: WASAPI: init_output_device error.
+   at: init (drivers/wasapi/audio_driver_wasapi.cpp:600)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+   at: initialize (servers/audio/audio_driver.cpp:244)
+
+[main] loaded in 27.9 s
+[net] hosting at 10.1.0.115, code 171346
+BOT Windows 30.1 code 171346 at 10.1.0.115
+BOT Windows 43.6 starts with 4
+BOT Windows 48.9 event {"changes":2,"hits_left":2,"id":1078671495,"kind":"detergent_box","look":0,"what":"become"}
+BOT Windows 53.7 role hider seed 924656 first (2.71, 12.0, -14.11) on shop
+BOT Windows 59.2 event {"changes":2,"hits_left":3,"id":1078671495,"kind":"rice_sack","look":0,"what":"become"}
+BOT Windows 59.6 event {"changes":2,"hits_left":2,"id":954400984,"kind":"biscuit_tin","look":0,"what":"become"}
+BOT Windows 60.4 event {"changes":2,"hits_left":3,"id":954400984,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 60.9 event {"changes":2,"hits_left":3,"id":1078671495,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 69.6 event {"changes":2,"hits_left":3,"id":954400984,"kind":"rice_sack","look":0,"what":"become"}
+BOT Windows 69.6 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 73.1 event {"changes":2,"hits_left":3,"id":954400984,"kind":"oil_tin","look":0,"what":"become"}
+BOT Windows 89.3 event {"changes":2,"hits_left":3,"id":1078671495,"kind":"oil_tin","look":0,"what":"become"}
+BOT Windows 98.2 event {"changes":2,"hits_left":3,"id":1078671495,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 124.3 event {"changes":2,"hits_left":3,"id":954400984,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 127.0 locked as wooden_stool at (4.25, -0.05, -2.52)
+BOT Windows 150.7 event {"what":"hunt"}
+BOT Windows 153.8 event {"by":77349194,"id":1078671495,"watch":false,"what":"found"}
+BOT Windows 154.7 event {"id":954400984,"next":33.9000000000001,"own":true,"what":"whistle","whistles":2}
+BOT Windows 157.6 event {"id":954400984,"next":33.1000000000001,"own":true,"what":"whistle","whistles":1}
+BOT Windows 158.1 event {"by":77349194,"id":954400984,"watch":false,"what":"found"}
+BOT Windows 159.1 event {"by":77349194,"hits_left":2,"id":1,"what":"hit"}
+BOT Windows 160.6 event {"by":77349194,"hits_left":1,"id":1,"what":"hit"}
+BOT Windows 161.6 event {"by":77349194,"id":1,"watch":false,"what":"found"}
+BOT Windows 161.6 event {"places":{"1":{"at":"(4.254924, -0.052205, -2.518898)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.92387058433923},"954400984":{"at":"(-2.588, -0.038, 0.748)","found":true,"kind":"wooden_stool","look":0,"yaw":1.69845618635649},"1078671495":{"at":"(1.172, 0.368, 5.992)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.0717042774367}},"points":{"1":0,"77349194":5,"954400984":2,"1078671495":0},"what":"over","winner":"hunters"}
+BOT Windows 161.6 round 1 done, winner hunters
+BOT Windows 165.0 starts with 4
+BOT Windows 171.5 role hunter seed 689119 first (-0.58, 6.5, -14.95) on shop
+BOT Windows 186.2 event {"changes":2,"hits_left":3,"id":954400984,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Windows 189.6 event {"changes":2,"hits_left":3,"id":77349194,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 190.8 event {"changes":2,"hits_left":3,"id":954400984,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 201.3 event {"what":"hunt"}
+BOT Windows 202.0 event {"by":1,"hits_left":2,"id":77349194,"what":"hit"}
+BOT Windows 203.5 event {"by":1,"hits_left":1,"id":77349194,"what":"hit"}
+BOT Windows 206.8 event {"by":1,"id":77349194,"watch":false,"what":"found"}
+BOT Windows 207.3 event {"id":1078671495,"next":33.3000000000001,"own":true,"what":"whistle","whistles":2}
+BOT Windows 208.7 event {"by":1,"hits_left":1,"id":1078671495,"what":"hit"}
+BOT Windows 210.1 event {"by":1,"id":1078671495,"watch":false,"what":"found"}
+BOT Windows 212.0 event {"id":954400984,"next":31.7000000000002,"own":true,"what":"whistle","whistles":2}
+BOT Windows 212.4 event {"id":954400984,"next":31.5666666666669,"own":true,"what":"whistle","whistles":1}
+BOT Windows 213.9 event {"by":1,"hits_left":2,"id":954400984,"what":"hit"}
+BOT Windows 215.2 event {"by":1,"hits_left":1,"id":954400984,"what":"hit"}
+BOT Windows 215.6 event {"id":77349194,"what":"back"}
+BOT Windows 215.9 event {"by":77349194,"id":954400984,"watch":false,"what":"found"}
+BOT Windows 215.9 event {"places":{"77349194":{"at":"(-3.794, 3.508, 4.062)","found":true,"kind":"bottle_crate","look":0,"yaw":-1.16327230646702},"954400984":{"at":"(4.08, 2.682, 1.888)","found":true,"kind":"bottle_crate","look":0,"yaw":1.98110077215265},"1078671495":{"at":"(-4.732, -0.026, 3.168)","found":true,"kind":"oil_lantern","look":0,"yaw":-2.69336896342798}},"points":{"1":4,"77349194":1,"954400984":2,"1078671495":1},"what":"over","winner":"hunters"}
+BOT Windows 215.9 round 2 done, winner hunters
+BOT Windows 217.2 places {"1":[1.49,2.67,2.95,"",false,true],"77349194":[1.53,-0.01,15.22,"",false,true],"954400984":[4.08,2.68,1.89,"bottle_crate",false,false],"1078671495":[-4.73,-0.03,3.17,"oil_lantern",false,false]}
+BOT Windows 217.2 points {"1":{"color":7,"here":true,"map":"shop","name":"Windows","points":4},"77349194":{"color":1,"here":true,"map":"shop","name":"Copy2","points":6},"954400984":{"color":0,"here":true,"map":"shop","name":"Copy0","points":4},"1078671495":{"color":2,"here":true,"map":"shop","name":"Copy1","points":1}}

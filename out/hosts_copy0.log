@@ -1,0 +1,49 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 5.9 s
+[net] trying 127.0.0.1
+BOT Copy0 9.2 joined
+BOT Copy0 9.7 code 171346 at 10.1.0.115
+BOT Copy0 17.9 role hider seed 924656 first (2.71, 12.0, -14.11) on shop
+BOT Copy0 18.6 event {"changes":2,"hits_left":2,"id":1078671495,"kind":"detergent_box","look":0,"what":"become"}
+BOT Copy0 28.8 event {"changes":2,"hits_left":3,"id":1078671495,"kind":"rice_sack","look":0,"what":"become"}
+BOT Copy0 29.3 event {"changes":2,"hits_left":2,"id":954400984,"kind":"biscuit_tin","look":0,"what":"become"}
+BOT Copy0 30.1 event {"changes":2,"hits_left":3,"id":954400984,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 30.6 event {"changes":2,"hits_left":3,"id":1078671495,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 39.2 event {"changes":2,"hits_left":3,"id":954400984,"kind":"rice_sack","look":0,"what":"become"}
+BOT Copy0 39.2 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 42.7 event {"changes":2,"hits_left":3,"id":954400984,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy0 59.0 event {"changes":2,"hits_left":3,"id":1078671495,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy0 68.2 event {"changes":2,"hits_left":3,"id":1078671495,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 94.4 event {"changes":2,"hits_left":3,"id":954400984,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 97.9 locked as wooden_stool at (-2.59, -0.04, 0.75)
+BOT Copy0 120.5 event {"what":"hunt"}
+BOT Copy0 123.5 event {"by":77349194,"id":1078671495,"watch":false,"what":"found"}
+BOT Copy0 124.3 event {"id":954400984,"next":33.9000000000001,"own":true,"what":"whistle","whistles":2}
+BOT Copy0 125.3 event {"by":77349194,"hits_left":2,"id":954400984,"what":"hit"}
+BOT Copy0 126.3 event {"by":77349194,"hits_left":1,"id":954400984,"what":"hit"}
+BOT Copy0 127.3 event {"id":954400984,"next":33.1000000000001,"own":true,"what":"whistle","whistles":1}
+BOT Copy0 127.9 event {"by":77349194,"id":954400984,"watch":false,"what":"found"}
+BOT Copy0 131.4 event {"by":77349194,"id":1,"watch":false,"what":"found"}
+BOT Copy0 131.4 event {"places":{"1":{"at":"(4.254924, -0.052205, -2.518898)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.92387058433923},"954400984":{"at":"(-2.588, -0.038, 0.748)","found":true,"kind":"wooden_stool","look":0,"yaw":1.69845618635649},"1078671495":{"at":"(1.172, 0.368, 5.992)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.0717042774367}},"points":{"1":0,"77349194":5,"954400984":2,"1078671495":0},"what":"over","winner":"hunters"}
+BOT Copy0 131.4 round 1 done, winner hunters
+BOT Copy0 146.2 role hider seed 689119 first (-0.58, 6.5, -14.95) on shop
+BOT Copy0 155.9 event {"changes":2,"hits_left":3,"id":954400984,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Copy0 159.3 event {"changes":2,"hits_left":3,"id":77349194,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Copy0 160.5 event {"changes":2,"hits_left":3,"id":954400984,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Copy0 167.4 locked as bottle_crate at (4.08, 2.68, 1.89)
+BOT Copy0 171.0 event {"what":"hunt"}
+BOT Copy0 176.5 event {"by":1,"id":77349194,"watch":false,"what":"found"}
+BOT Copy0 177.0 event {"id":1078671495,"next":33.3000000000001,"own":true,"what":"whistle","whistles":2}
+BOT Copy0 179.8 event {"by":1,"id":1078671495,"watch":false,"what":"found"}
+BOT Copy0 181.8 event {"id":954400984,"next":31.7000000000002,"own":true,"what":"whistle","whistles":2}
+BOT Copy0 182.0 event {"id":954400984,"next":31.5666666666669,"own":true,"what":"whistle","whistles":1}
+BOT Copy0 183.6 event {"by":1,"hits_left":2,"id":954400984,"what":"hit"}
+BOT Copy0 184.9 event {"by":1,"hits_left":1,"id":954400984,"what":"hit"}
+BOT Copy0 185.3 event {"id":77349194,"what":"back"}
+BOT Copy0 185.6 event {"by":77349194,"id":954400984,"watch":false,"what":"found"}
+BOT Copy0 185.6 event {"places":{"77349194":{"at":"(-3.794, 3.508, 4.062)","found":true,"kind":"bottle_crate","look":0,"yaw":-1.16327230646702},"954400984":{"at":"(4.08, 2.682, 1.888)","found":true,"kind":"bottle_crate","look":0,"yaw":1.98110077215265},"1078671495":{"at":"(-4.732, -0.026, 3.168)","found":true,"kind":"oil_lantern","look":0,"yaw":-2.69336896342798}},"points":{"1":4,"77349194":1,"954400984":2,"1078671495":1},"what":"over","winner":"hunters"}
+BOT Copy0 185.6 round 2 done, winner hunters
+BOT Copy0 186.5 places {"1":[1.49,2.67,2.95,"",false,true],"77349194":[1.53,-0.01,15.22,"",false,true],"954400984":[4.08,2.68,1.89,"bottle_crate",false,false],"1078671495":[-4.73,-0.03,3.17,"oil_lantern",false,false]}
+BOT Copy0 186.5 points {"1":{"color":7,"here":true,"map":"shop","name":"Windows","points":4},"77349194":{"color":1,"here":true,"map":"shop","name":"Copy2","points":6},"954400984":{"color":0,"here":true,"map":"shop","name":"Copy0","points":4},"1078671495":{"color":2,"here":true,"map":"shop","name":"Copy1","points":1}}
+BOT Copy0 187.5 bye
