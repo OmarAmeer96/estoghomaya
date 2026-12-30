@@ -1,0 +1,3 @@
+MEMORY flat phone high: textures 525 MB, meshes 37 MB, all 625 MB
+MEMORY flat phone ultra: textures 566 MB, meshes 37 MB, all 666 MB
+MEMORY flat phone medium: textures 367 MB, meshes 38 MB, all 468 MB
