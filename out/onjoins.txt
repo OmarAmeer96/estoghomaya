@@ -1,0 +1,34 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1018143764, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+  ok      online, Windows joins: two whole rounds
+        [online] stopped: NET_NO_ROOM (here easy, there )
+        [online] this network: easy, by stun.l.google.com:19302
+        [online] stopped: NET_NO_ROOM (here easy, there )
+        [online] this network: easy, by stun.l.google.com:19302
+        [online] stopped: NET_NO_ROOM (here easy, there )
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] stopped: NET_NO_ROOM (here easy, there )
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] stopped: NET_NO_ROOM (here easy, there )
+        [online] this network: easy, by stun.l.google.com:19302
+        [online] stopped: NET_NO_ROOM (here easy, there )
+        [online] this network: easy, by stun.l.google.com:19302
+        [online] stopped: NET_NO_ROOM (here easy, there )
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] stopped: NET_NO_ROOM (here easy, there )
+        [online] this network: easy, by stun.l.google.com:19302
+        [online] stopped: NET_NO_ROOM (here easy, there )
+        [online] this network: easy, by stun.l.google.com:19302
+        [online] stopped: NET_NO_ROOM (here easy, there )
+        [online] this network: easy, by stun.l.google.com:19302
+        [online] stopped: NET_NO_ROOM (here easy, there )
+        [online] this network: easy, by stun.l.google.com:19302
+        [online] the host: 4 addresses, 1 seen from outside, network easy
+        [online] connected to 1
+        BOT Windows 2227.5 role hider seed 318569 first (-19.75, 6.5, 10.27)
+        BOT Windows 2246.7 round 1 done, winner hunters
+        BOT Windows 2272.9 role hider seed 383036 first (-19.47, 6.5, 8.78)
+        BOT Windows 2284.7 round 2 done, winner hunters
+        BOT Windows 2287.5 delay to Phone 922 ms
+        BOT Windows 2294.8 ended NET_HOST_LEFT 
+  ok      no errors in online_joins.log
+0 failed
