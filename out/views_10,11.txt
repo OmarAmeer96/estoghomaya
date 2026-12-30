@@ -1,0 +1,2 @@
+saved store          seen:  252984 triangles   72 draw calls   shadows:  326079 triangles   92 draw calls   memory: 2406 MB pictures
+saved entrance       seen:  383138 triangles  158 draw calls   shadows:  157844 triangles   64 draw calls   memory: 2406 MB pictures
