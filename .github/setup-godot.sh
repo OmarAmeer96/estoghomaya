@@ -11,8 +11,8 @@ z=zipfile.ZipFile(sys.argv[1])
 for n in sys.argv[3:] or z.namelist():
     p=os.path.join(sys.argv[2],os.path.basename(n)); open(p,"wb").write(z.read(n)); os.chmod(p,0o755)' "$@"; }
 [ "$RUNNER_OS" = Windows ] && G=win64.exe.zip || G=linux.x86_64.zip
-curl -sSfLO $B/Godot_v$V-stable_$G
-curl -sSfLO $B/Godot_v$V-stable_export_templates.tpz
+curl -sSfLO --retry 5 --retry-all-errors $B/Godot_v$V-stable_$G
+curl -sSfLO --retry 5 --retry-all-errors $B/Godot_v$V-stable_export_templates.tpz
 curl -sSfL $B/SHA512-SUMS.txt | grep -E " +Godot_v4.8-stable_($G|export_templates.tpz)\$" | sha512sum -c
 take Godot_v$V-stable_$G .
 if [ "$RUNNER_OS" = Windows ]; then
