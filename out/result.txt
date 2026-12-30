@@ -1,0 +1,15 @@
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 90 ms
+[online]   IPv6 lookup: 1 address(es), 156 ms
+[online]   IPv4 34.107.226.223: connect 7, tls 94, reply 198, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 3 addresses, 1 seen from outside, network easy
+[online] connected to 1
+BOT Computer1 2234.0 ended NET_ONLINE_LOST 
+  FAILED  onjoins: round 1 ended the same for all 2
+  FAILED  onjoins: round 2 ended the same for all 2
+  FAILED  onjoins: everybody had the same shop
+  ok      onjoins: the app is still running
+  ok      onjoins: no crash
+  ok      onjoins: no errors in its log
