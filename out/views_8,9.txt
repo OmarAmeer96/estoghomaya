@@ -1,0 +1,2 @@
+saved bathroom       seen:  129720 triangles   78 draw calls   shadows:  368477 triangles  117 draw calls   memory: 2406 MB pictures
+saved kids           seen:  320513 triangles  138 draw calls   shadows:  345136 triangles  101 draw calls   memory: 2406 MB pictures
