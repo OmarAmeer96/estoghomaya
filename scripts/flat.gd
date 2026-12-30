@@ -1,0 +1,324 @@
+class_name Flat
+extends Shop
+## The old Cairo flat on moving day: twelve rooms on one floor, morning sun from the street side, bulbs on their cords in the rooms behind.
+## What stands where comes from tools/blender/flat.py.
+
+const MORNING := Vector3(0.35, -0.62, -0.70)      ## the way the sun looks in from the street
+## Where the sun comes in, on the outer side of the front wall: from x, to x, bottom, top
+const SUN_DOORS := [[-41.0, -31.0, 0.0, 23.0], [-5.0, 5.0, 0.0, 23.0], [20.5, 29.0, 7.0, 23.0]]
+const FRONT := 31.0                               ## z of that side
+const SUNNY := ["salon", "dining", "bedroom", "balcony"]
+const FIRST_ROOM_LAYER := 5                       ## every room has a layer of its own, so a room's walls are lit by its own lamp only
+const LAMP_REACH := 34.0
+
+const SCENES := {
+	"home": [Vector3(-21.5, 9.5, 6.5), Vector3(-44.0, 6.4, 20.0), 64],
+	"join": [Vector3(-12.0, 9.5, 24.0), Vector3(9.0, 8.0, 8.0), 60],
+	"lobby": [Vector3(-22.5, 10.0, -13.0), Vector3(6.0, 5.4, -4.0), 62],
+	"practice": [Vector3(22.0, 9.5, 5.5), Vector3(42.0, 6.0, 22.0), 62],
+	"help": [Vector3(-28.0, 9.5, -20.5), Vector3(-50.0, 7.6, -36.0), 60],
+}
+
+var lamps: Array[OmniLight3D] = []
+var _lamp_rooms := []
+var _pieces := {}                                 ## room: its meshes
+var _seen := {}
+var _all_for := 90                                ## pictures for which nothing is left out: the mirrors are being filled
+var _clock := 0.0
+
+
+func _init() -> void:
+	name = "Flat"
+
+
+func views() -> Array:
+	return Arrangement.plan().marks.views.map(func(v): return Vector3(v[0], v[1], v[2]))
+
+
+func poses() -> Dictionary:
+	return SCENES
+
+
+func measured() -> Array:
+	return [Vector3(-22.5, 11.0, -13.0), Vector3(12.0, 5.0, -3.0)]
+
+
+func warm() -> Array:
+	return [[Vector3(-21, 10, 8), Vector3(-45, 6, 22)], [Vector3(-12, 10, 24), Vector3(12, 8, 8)], [Vector3(22, 10, 6), Vector3(45, 6, 24)], [Vector3(-27, 10, -20), Vector3(-50, 6, -36)], [Vector3(9, 10, -19), Vector3(30, 6, -36)], [Vector3(-9, 10, -38), Vector3(0, 6, -20)], [Vector3(52, 10, -19), Vector3(42, 6, -38)], [Vector3(-10, 8, 36), Vector3(-45, 8, 36)]]
+
+
+func hums() -> Array:
+	return [["hum_street", Vector3(-20, 8, 40), 80.0, -13.0]]
+
+
+func starts() -> Array:
+	return Arrangement.plan().marks.starts.map(func(v): return Vector3(v[0], v[1], v[2]))
+
+
+## The room a place belongs to; in a doorway the nearer one.
+static func room_at(at: Vector3) -> String:
+	var best := ""
+	var far := INF
+	var rooms: Dictionary = Arrangement.plan().rooms
+	for r in rooms:
+		var b: Array = rooms[r]
+		var d := maxf(maxf(b[0] - at.x, at.x - b[2]), maxf(b[1] - at.z, at.z - b[3]))
+		if d < far:
+			far = d
+			best = r
+	return best
+
+
+func corner_of(at: Vector3) -> String:
+	return room_at(at)
+
+
+func probe_places() -> Array:
+	var out := []
+	var rooms: Dictionary = Arrangement.plan().rooms
+	for r in rooms:
+		var b: Array = rooms[r]
+		var nx := maxi(2, roundi((b[2] - b[0]) / 4.2))
+		var nz := maxi(2, roundi((b[3] - b[1]) / 4.2))
+		for i in nx:
+			for j in nz:
+				for y in [0.7, 2.6, 5.5, 9.0, 13.0, 18.0, 25.0]:
+					out.append(Vector3(lerpf(b[0], b[2], (i + 0.5) / nx), y, lerpf(b[1], b[3], (j + 0.5) / nz)))
+	for d in Arrangement.plan().doors:
+		if d[3] == 0.0:
+			for y in [0.7, 3.0, 7.0, 13.0]:
+				out.append(Vector3((d[2][0] + d[2][2]) / 2.0, y, (d[2][1] + d[2][3]) / 2.0))
+	return out
+
+
+func fixed_lights() -> Array:
+	return [sun] + lamps
+
+
+func build() -> void:
+	var names: Array = Arrangement.plan().rooms.keys()
+	for f in ResourceLoader.list_directory(Mats.path("flat", "").trim_suffix("/")):
+		if not f.ends_with(".res"):
+			continue
+		var g := f.get_basename()
+		var m := _piece(g)
+		var room := g.get_slice("_", 0)
+		if room in names:
+			m.layers = LAYER_FIXED | (1 << (FIRST_ROOM_LAYER + names.find(room)))
+			_pieces.get_or_add(room, []).append(m)
+		if g.ends_with("_glass") or g.ends_with("_lamp"):
+			m.gi_mode = GeometryInstance3D.GI_MODE_DYNAMIC
+			m.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		else:
+			m.gi_mode = GeometryInstance3D.GI_MODE_STATIC
+			if g == room:
+				m.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_DOUBLE_SIDED
+	_street()
+	_keep_light_out()
+	_light()
+	var baked := Mats.path("flat", "light.tres")
+	if ResourceLoader.exists(baked) and not baking:
+		light_map = LightmapGI.new()
+		light_map.name = "light_map"
+		light_map.light_data = load(baked)
+		add_child(light_map)
+		world.environment.ambient_light_source = Environment.AMBIENT_SOURCE_DISABLED
+	if not baking:
+		_hide_behind_walls()
+
+
+func _piece(g: String) -> MeshInstance3D:
+	var m := MeshInstance3D.new()
+	m.name = g
+	m.mesh = Mats.dress(load(Mats.path("flat", g + ".res")))
+	m.layers = LAYER_FIXED
+	add_child(m)
+	return m
+
+
+func _process(delta: float) -> void:
+	if baking or _pieces.is_empty():
+		return
+	if _all_for > 0:
+		_all_for -= 1
+		if _all_for == 0:
+			_clock = 1.0
+		return
+	_clock += delta
+	if _clock < 0.05:
+		return
+	_clock = 0.0
+	var camera := get_viewport().get_camera_3d()
+	if camera:
+		_show_from(camera.global_position)
+
+
+## Rooms that cannot be seen from the camera's room are not drawn and their lamps are off. It goes by rooms alone, never by who is where.
+func _show_from(at: Vector3) -> void:
+	var here := {}
+	var plan := Arrangement.plan()
+	for r in plan.rooms:
+		var b: Array = plan.rooms[r]
+		if at.x > b[0] - 2.6 and at.x < b[2] + 2.6 and at.z > b[1] - 2.6 and at.z < b[3] + 2.6:
+			for s in plan.sees[r]:
+				here[s] = true
+	if here.is_empty():
+		here = plan.rooms
+	if SUNNY.any(func(r): return here.has(r)):
+		here = here.duplicate()
+		here["balcony"] = true          # its shutters throw their stripes into the rooms
+	if here.keys() == _seen.keys():
+		return
+	_seen = here
+	for r in _pieces:
+		for m: MeshInstance3D in _pieces[r]:
+			m.visible = here.has(r)
+	for i in lamps.size():
+		lamps[i].visible = here.has(_lamp_rooms[i]) and sun.visible
+
+
+func _street() -> void:
+	super()
+	var q: MeshInstance3D = get_node("street")
+	q.scale = Vector3(1.55, 1.25, 0.9)
+	q.position = Vector3(-20, 14, 34)
+
+
+## Thick blocks that only throw shadows, so that no sun slips in where two walls meet.
+func _keep_light_out() -> void:
+	_dark([[Vector3(0, 35.6, 0), Vector3(124, 6, 90)], [Vector3(-59.5, 16, -5), Vector3(6, 34, 74)], [Vector3(59.5, 16, -5), Vector3(6, 34, 74)], [Vector3(0, -3.6, 0), Vector3(124, 6, 90)],
+			[Vector3(16.4, 16, 32.2), Vector3(7, 34, 2)], [Vector3(42.6, 16, 32.2), Vector3(26, 34, 2)], [Vector3(24.7, 3.2, 32.2), Vector3(10, 6.8, 2)], [Vector3(24.7, 28.4, 32.2), Vector3(10, 10, 2)], [Vector3(-54, 16, 32.2), Vector3(5, 34, 2)]])
+
+
+func _light() -> void:
+	super()
+	sun.look_at_from_position(Vector3.ZERO, MORNING)
+	sun.light_color = Color(1.0, 0.90, 0.74)
+	sun.light_energy = 8.0
+	sun.directional_shadow_max_distance = 95.0
+	for old: Light3D in [bulb, back_bulb]:
+		remove_child(old)
+		old.free()
+	remove_child(get_node("cold"))
+	var names: Array = Arrangement.plan().rooms.keys()
+	for l: Array in Arrangement.plan().marks.lamps:
+		var o := OmniLight3D.new()
+		o.name = "lamp_%d" % lamps.size()
+		o.position = Vector3(l[1], l[2], l[3])
+		o.light_color = Color(1.0, 0.78, 0.53)
+		o.light_energy = 7.0 * float(l[4])
+		o.omni_range = LAMP_REACH
+		o.omni_attenuation = 1.15
+		o.light_size = 0.35
+		o.shadow_enabled = true
+		o.shadow_bias = 0.06
+		o.shadow_normal_bias = 1.0
+		o.light_bake_mode = Light3D.BAKE_DYNAMIC
+		o.light_cull_mask = (1 << (FIRST_ROOM_LAYER + names.find(l[0]))) | LAYER_THINGS | Robot.LAYER_OWN
+		add_child(o)
+		lamps.append(o)
+		_lamp_rooms.append(l[0])
+	if baking:                              # what the light well and the street give through the windows
+		for w: Array in [[Vector3(-41, 19, -40.6), Vector2(10, 10), 5.0], [Vector3(-18, 18.5, -40.6), Vector2(6, 9), 5.0], [Vector3(0.5, 18.5, -40.6), Vector2(5, 7), 5.0], [Vector3(22, 17, -40.6), Vector2(8, 12), 6.0]]:
+			var a := AreaLight3D.new()
+			a.area_size = w[1]
+			a.position = w[0]
+			a.rotation.y = PI
+			a.light_color = Color(0.80, 0.90, 1.0)
+			a.area_normalize_energy = false
+			a.light_energy = w[2]
+			a.area_range = 40.0
+			a.light_bake_mode = Light3D.BAKE_STATIC
+			add_child(a)
+	var e := world.environment
+	e.tonemap_exposure = 1.12
+	e.volumetric_fog_density = 0.005
+
+
+func use_lamps(on: bool, _all: bool, big: float) -> void:
+	for l in lamps:
+		l.shadow_enabled = on
+		l.light_size = big
+
+
+## Sun without shadows would shine through the walls, so then all light comes from a second light map.
+func use_sun_map(on: bool) -> void:
+	sun.visible = not on
+	for i in lamps.size():
+		lamps[i].visible = not on and (_seen.is_empty() or _seen.has(_lamp_rooms[i]))
+	var file := Mats.path("flat", "light_sun.tres" if on else "light.tres")
+	if light_map and ResourceLoader.exists(file):
+		var data: LightmapGIData = load(file)
+		if light_map.light_data != data:
+			light_map.light_data = data
+
+
+## Soft shafts behind the two balcony doors and the bedroom window.
+func _make_beams() -> Node3D:
+	var n := Node3D.new()
+	n.name = "beams"
+	var paint := ShaderMaterial.new()
+	paint.shader = preload("res://assets/shaders/beam.gdshader")
+	var way := MORNING.normalized()
+	for d: Array in SUN_DOORS:
+		for i in 6:
+			var q := QuadMesh.new()
+			q.size = Vector2(d[1] - d[0], 34.0)
+			var m := MeshInstance3D.new()
+			m.mesh = q
+			m.material_override = paint
+			m.layers = LAYER_FIXED
+			m.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
+			m.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+			var side := (Vector3.RIGHT - way * Vector3.RIGHT.dot(way)).normalized()
+			m.basis = Basis(side, -way, side.cross(-way))
+			m.position = Vector3((d[0] + d[1]) / 2.0, lerpf(d[2] + 2.0, d[3] - 1.0, i / 5.0), FRONT - 1.0) + way * 17.0
+			m.set_instance_shader_parameter("strength", 0.55)
+			n.add_child(m)
+	return n
+
+
+func show_dust(on: bool) -> void:
+	super(on)
+	if _dust:
+		_dust.position = Vector3(-18, 9, 16)
+		_dust.visibility_aabb = AABB(Vector3(-38, -9, -16), Vector3(76, 20, 34))
+		(_dust.process_material as ParticleProcessMaterial).emission_box_extents = Vector3(35, 8, 13)
+		_dust.amount = 380 if forward else 120
+
+
+## One mirror picture for each room: only the building and furniture, never an object or a player.
+func use_probes(level: int) -> void:
+	var rooms: Dictionary = Arrangement.plan().rooms
+	if _probes.is_empty():
+		for r in ["family", "salon", "dining", "bedroom", "kitchen", "kids", "lobby", "bathroom", "entrance", "store", "laundry", "balcony"]:
+			var b: Array = rooms[r]
+			var p := ReflectionProbe.new()
+			p.position = Vector3((b[0] + b[2]) / 2.0, 16, (b[1] + b[3]) / 2.0)
+			p.size = Vector3(b[2] - b[0] + 1.6, 33, b[3] - b[1] + 1.6)
+			p.origin_offset = Vector3(0, -6, 0)
+			p.box_projection = true
+			p.interior = r != "balcony"
+			p.enable_shadows = forward
+			p.cull_mask = LAYER_FIXED
+			p.reflection_mask = 0xFFFFF
+			p.ambient_mode = ReflectionProbe.AMBIENT_DISABLED
+			p.update_mode = ReflectionProbe.UPDATE_ONCE
+			p.max_distance = 70.0
+			p.intensity = 0.8
+			p.blend_distance = 0.8
+			add_child(p)
+			_probes.append(p)
+		_all_for = 90
+	for i in _probes.size():
+		_probes[i].visible = i < (12 if level > 0 else 5)
+
+
+## Whether the morning sun can come near this place.
+static func sunny(at: Vector3) -> bool:
+	if at.z > FRONT - 1.5:                       # on the balcony
+		return at.z < 60.0
+	var k := (FRONT - at.z) / -MORNING.z
+	var x := at.x - MORNING.x * k
+	var y := at.y - MORNING.y * k
+	return at.z > -2.0 and y < 29.0 and SUN_DOORS.any(func(d): return x > d[0] - 4.0 and x < d[1] + 4.0 and y > d[2] - 5.0)

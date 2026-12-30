@@ -25,8 +25,84 @@ var baking := false
 var forward := true                             ## Forward+ rather than the phone's renderer
 
 
+## Where a robot's eyes can be: all over the floor, on the counter, the crates and the top shelves.
+const VIEWS := [Vector3(-15, 0, 10), Vector3(-8, 0, 9), Vector3(-1, 0, 11), Vector3(12, 0, 14), Vector3(-15, 0, 2), Vector3(-7, 0, 2), Vector3(1, 0, 4), Vector3(7, 0, 3), Vector3(-14, 0, -6), Vector3(-7, 0, -7), Vector3(1, 0, -6), Vector3(7, 0, -8),
+	Vector3(16.5, 0, 1), Vector3(16.5, 0, -9), Vector3(12, 0, -14.5), Vector3(5, 0, -13), Vector3(12.5, 0, -21.5), Vector3(4, 0, -23), Vector3(-4, 0, -24), Vector3(-12, 0, -26), Vector3(-5, 0, -30), Vector3(8, 0, -31), Vector3(15, 0, -28), Vector3(-14, 0, -32),
+	Vector3(12, 10, -4), Vector3(-19, 23.4, 0), Vector3(-6, 23.4, -14.5), Vector3(19, 23.4, -6), Vector3(13, 11.8, -35), Vector3(-15, 19, -34.5), Vector3(20, 18.6, 8), Vector3(-5, 19, -34.5)]
+## Where the camera stands behind the menus: [from, towards, view]
+const POSES := {
+	"home": [Vector3(5.5, 9.0, 11.5), Vector3(-10.5, 6.6, -9.0), 62],
+	"join": [Vector3(4.0, 11.5, 5.0), Vector3(15.5, 9.0, -6.0), 56],
+	"lobby": [Vector3(-3.0, 8.0, 9.0), Vector3(-15.0, 6.0, -10.0), 60],
+	"practice": [Vector3(1.0, 6.5, -4.0), Vector3(-12.0, 4.0, -13.0), 58],
+	"help": [Vector3(-9.0, 7.5, 8.0), Vector3(-21.0, 6.8, 0.0), 54],
+}
+## The view the first start is measured with, and what is drawn once while loading.
+const MEASURED := [Vector3(9.0, 17.5, 15.6), Vector3(-9.5, 6.0, -11)]
+const WARM := [[Vector3(3, 9, 6), Vector3(20, 9, 9)], [Vector3(14, 10, -21), Vector3(-10, 6, -34)], [Vector3(0, 8, -10), Vector3(-3, 7, 17)]]
+const HUMS := [["hum_fridge", Vector3(19, 5, 9), 26.0, -14.0], ["hum_fan", Vector3(-4, 24, 1), 34.0, -20.0], ["hum_street", Vector3(-3, 6, 19), 70.0, -13.0]]
+
+
 func _init() -> void:
 	name = "Shop"
+
+
+# --- what another map does differently ---
+
+func views() -> Array:
+	return VIEWS
+
+
+func poses() -> Dictionary:
+	return POSES
+
+
+func measured() -> Array:
+	return MEASURED
+
+
+func warm() -> Array:
+	return WARM
+
+
+func hums() -> Array:
+	return HUMS
+
+
+## Places on the floor where hiders may begin.
+func starts() -> Array:
+	var all := []
+	for x in range(-15, 9, 3):
+		for z in range(-9, 11, 3):
+			all.append(Vector3(x, 0.05, z))
+	return all
+
+
+## Which part of the building a place is in: probes on two sides of a wall have nothing to do with each other.
+func corner_of(at: Vector3) -> String:
+	return "front" if at.z > -18.5 else "store"
+
+
+## Where the light is caught that objects and robots are lit with.
+func probe_places() -> Array:
+	var out := []
+	for x in range(-21, 22, 3):
+		for z in range(-38, 17, 3):
+			for y in [0.7, 2.5, 5.0, 8.0, 11.0, 14.0, 17.5, 21.5, 26.0]:
+				out.append(Vector3(x, y, z))
+	return out
+
+
+func fixed_lights() -> Array:
+	return [sun, bulb, back_bulb]
+
+
+## Lamps: whether they throw shadows, whether the lesser ones do too, and how large they are.
+func use_lamps(on: bool, all: bool, big: float) -> void:
+	bulb.shadow_enabled = on
+	back_bulb.shadow_enabled = on and all
+	bulb.light_size = big
+	back_bulb.light_size = big
 
 
 ## Walls and the counter hide what is behind them, so it is not drawn. The same for every object, player or not.
@@ -122,8 +198,12 @@ func _street() -> void:
 
 ## Thick blocks round the building that only throw shadows, so no sun slips through where two walls meet.
 func _keep_light_out() -> void:
-	for b: Array in [[Vector3(0, 31, -11), Vector3(66, 5, 72)], [Vector3(-25.4, 14, 2), Vector3(5, 34, 44)], [Vector3(25.4, 14, -11), Vector3(5, 34, 72)], [Vector3(-25.4, 14, -36.8), Vector3(5, 34, 6)], [Vector3(-25.4, 8.6, -29.5), Vector3(5, 18, 9)], [Vector3(-25.4, 27, -29.5), Vector3(5, 5.6, 9)], [Vector3(-25.4, 14, -22.4), Vector3(5, 34, 8)],
-			[Vector3(0, 14, -42.6), Vector3(60, 34, 5)], [Vector3(-20.6, 14, 19.2), Vector3(6.6, 34, 2.8)], [Vector3(17.6, 14, 19.2), Vector3(12.6, 34, 2.8)], [Vector3(-3, 27, 19.2), Vector3(30, 7.4, 2.8)], [Vector3(0, -3.2, -11), Vector3(66, 5, 60)]]:
+	_dark([[Vector3(0, 31, -11), Vector3(66, 5, 72)], [Vector3(-25.4, 14, 2), Vector3(5, 34, 44)], [Vector3(25.4, 14, -11), Vector3(5, 34, 72)], [Vector3(-25.4, 14, -36.8), Vector3(5, 34, 6)], [Vector3(-25.4, 8.6, -29.5), Vector3(5, 18, 9)], [Vector3(-25.4, 27, -29.5), Vector3(5, 5.6, 9)], [Vector3(-25.4, 14, -22.4), Vector3(5, 34, 8)],
+			[Vector3(0, 14, -42.6), Vector3(60, 34, 5)], [Vector3(-20.6, 14, 19.2), Vector3(6.6, 34, 2.8)], [Vector3(17.6, 14, 19.2), Vector3(12.6, 34, 2.8)], [Vector3(-3, 27, 19.2), Vector3(30, 7.4, 2.8)], [Vector3(0, -3.2, -11), Vector3(66, 5, 60)]])
+
+
+func _dark(blocks: Array) -> void:
+	for b: Array in blocks:
 		var m := MeshInstance3D.new()
 		var box := BoxMesh.new()
 		box.size = b[1]
@@ -343,6 +423,8 @@ func use_probes(level: int) -> void:
 
 ## Whether light through the street door can come near this place (the door is from x -17 to 11, 23 high, at z 17.5).
 static func in_sun(at: Vector3) -> bool:
+	if Place.now == "flat":
+		return Flat.sunny(at)
 	var k := (17.5 - at.z) / -SUN.z
 	var x := at.x - SUN.x * k
 	var y := at.y - SUN.y * k

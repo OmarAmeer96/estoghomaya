@@ -11,9 +11,10 @@ signal lock_answer(ok: bool, why: String)
 signal to_lobby(why: String)               ## the round is over or cancelled
 signal ended(reason: String, more: String) ## no room any more
 
-enum { HELLO = 1, ME, READY, SHOT, LOCK, BECOME, WHISTLE, WELCOME = 20, REFUSED, ROSTER, ROUND, GO, EVENT, SHOWN, LOCKED, LOBBY }
+enum { HELLO = 1, ME, READY, SHOT, LOCK, BECOME, WHISTLE, LOADED, WELCOME = 20, REFUSED, ROSTER, ROUND, GO, EVENT, SHOWN, LOCKED, LOBBY }
 
-var members := {}                          ## id -> {name, color, points, ready}
+var members := {}                          ## id -> {name, color, points, map: the one this device has loaded}
+var map := "shop"                          ## the one the host chose
 var minutes := Config.HUNT_MINUTES_DEFAULT
 var watch_only := false
 var playing := false                       ## a round is on
@@ -23,6 +24,7 @@ var _been := []                            ## who was a starting hunter already
 var _waiting := {}                         ## who still has to get ready
 var _wait_until := 0
 var _random := RandomNumberGenerator.new()
+var _map_since := 0                        ## ms: since when everybody has been loading
 
 
 func _ready() -> void:
@@ -70,9 +72,11 @@ func open_online() -> void:
 
 func _furnish() -> void:
 	_reset()
-	minutes = Settings.minutes if Settings.minutes in Config.HUNT_MINUTES else Config.HUNT_MINUTES_DEFAULT
+	map = Settings.map
+	_map_since = Net.now()
+	minutes = _usual_minutes()
 	watch_only = Settings.watch_only
-	members[Net.HOST] = {"name": my_name(), "color": Settings.color, "points": 0, "here": true}
+	members[Net.HOST] = {"name": my_name(), "color": Settings.color, "points": 0, "here": true, "map": Place.now}
 	_changed()
 
 
@@ -103,10 +107,44 @@ func set_me(name: String, color: int) -> void:
 		Net.send(Net.HOST, [ME, name, color])
 
 
+func _usual_minutes() -> int:
+	var m: int = Settings.minutes_flat if map == "flat" else Settings.minutes
+	return m if m in Place.rule("minutes", map) else int(Place.rule("minutes_default", map))
+
+
+## Host: another place for the next rounds. Everybody loads it now, in the room.
+func set_map(new_map: String) -> void:
+	if not is_host() or playing or new_map == map or not Place.known(new_map):
+		return
+	map = new_map
+	Settings.set_value("map", map)
+	minutes = _usual_minutes()
+	_map_since = Net.now()
+	_changed()
+
+
+## This device has the map ready.
+func map_loaded(name_: String) -> void:
+	if is_host():
+		if members.has(Net.HOST) and members[Net.HOST].get("map") != name_:
+			members[Net.HOST].map = name_
+			_changed()
+	elif Net.state == Net.State.JOINED:
+		Net.send(Net.HOST, [LOADED, name_])
+
+
+func has_map(id: int) -> bool:
+	return members.has(id) and members[id].get("map", "") == map
+
+
+func all_have_map() -> bool:
+	return members.keys().all(has_map)
+
+
 func set_rules(new_minutes: int, new_watch: bool) -> void:
 	minutes = new_minutes
 	watch_only = new_watch
-	Settings.set_value("minutes", minutes)
+	Settings.set_value("minutes_flat" if map == "flat" else "minutes", minutes)
 	Settings.set_value("watch_only", watch_only)
 	_changed()
 
@@ -135,8 +173,9 @@ func _dress(id: int, name: String, color: int) -> void:
 func _changed() -> void:
 	if not is_host():
 		return
-	Net.answer = {"name": members[Net.HOST].name, "players": members.size(), "version": Net.version(), "playing": playing}
-	Net.send_all([ROSTER, members, minutes, watch_only, playing])
+	Net.answer = {"name": members[Net.HOST].name, "players": members.size(), "version": Net.version(), "playing": playing, "map": map}
+	Net.send_all([ROSTER, members, minutes, watch_only, playing, map])
+	_be_patient()
 	roster_changed.emit()
 
 
@@ -154,17 +193,28 @@ func _on_left(id: int) -> void:
 # --- the round -------------------------------------------------------------------
 
 func can_start() -> bool:
-	return is_host() and not playing and members.size() >= Config.MIN_PLAYERS
+	return is_host() and not playing and members.size() >= Config.MIN_PLAYERS and has_map(Net.HOST) and (all_have_map() or waited_long())
+
+
+## Somebody's device is too slow or stuck: the others need not wait for ever.
+func waited_long() -> bool:
+	return Net.now() - _map_since > Config.MAP_WAIT_SECONDS * 1000.0
+
+
+## Whoever loads a map may be silent for a while.
+func _be_patient() -> void:
+	if not playing:
+		Net.patient = not all_have_map()
 
 
 func start() -> void:
 	if not can_start():
 		return
 	var ids := members.keys()
-	var hunters := Rules.pick_hunters(ids, _been, _random)
+	var hunters := Rules.pick_hunters(ids, _been, _random, map)
 	if Platform.arg("hunter") != "":       # tests only: the host hunts, or does not
 		hunters = [Net.HOST] if Platform.arg("hunter") == "host" else [ids[1]]
-	var data := {"seed": _random.randi() % 1000000, "minutes": minutes, "watch": watch_only, "people": {}}
+	var data := {"seed": _random.randi() % 1000000, "minutes": minutes, "watch": watch_only, "map": map, "people": {}}
 	for i in ids.size():
 		var m: Dictionary = members[ids[i]]
 		data.people[ids[i]] = {"name": m.name, "color": m.color, "hunter": ids[i] in hunters}
@@ -271,7 +321,8 @@ func _from_player(from: int, m: Array) -> void:
 		elif members.size() >= Config.MAX_PLAYERS:
 			_refuse(from, "NET_FULL")
 		else:
-			members[from] = {"name": "", "color": 0, "points": 0, "here": true}
+			members[from] = {"name": "", "color": 0, "points": 0, "here": true, "map": ""}
+			_map_since = Net.now()
 			Net.send(from, [WELCOME, Net.code])
 			_dress(from, m[3], m[4])
 		return
@@ -283,6 +334,10 @@ func _from_player(from: int, m: Array) -> void:
 				_dress(from, m[1], m[2])
 		READY:
 			_is_ready(from)
+		LOADED:
+			if _good(m, [TYPE_STRING]) and Place.known(m[1]) and members[from].map != m[1]:
+				members[from].map = m[1]
+				_changed()
 		SHOT:
 			if game and playing and _good(m, [TYPE_DICTIONARY]):
 				game.judge_shot(from, m[1])
@@ -315,6 +370,8 @@ func _from_host(m: Array) -> void:
 			minutes = m[2]
 			watch_only = m[3]
 			playing = m[4]
+			map = m[5] if Place.known(m[5]) else "shop"
+			_be_patient()
 			roster_changed.emit()
 		ROUND:
 			in_round = true

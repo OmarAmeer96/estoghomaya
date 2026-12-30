@@ -1,7 +1,8 @@
 keys,ar,en
 GAME_NAME,استغماية,Estoghomaya
 SUBTITLE,في بقالة عم شوقي,in Uncle Shawky's shop
-LOADING,بنفتح الدكان…,Opening the shop…
+SUBTITLE_FLAT,في شقة يوم العزال,"in the old flat, on moving day"
+LOADING,بنجهّز المكان…,Getting the place ready…
 MEASURING,بنظبط الصورة على جهازك…,Setting the picture for your device…
 PLAYER,لاعب,Player
 YOUR_NAME,اسمك,Your name
@@ -54,7 +55,7 @@ HOST,صاحب الأوضة,host
 YOU,إنت,you
 POINTS_X,%d نقطة,%d points
 YOU_HIDE,إنت مستخبي,You are hiding
-YOU_HIDE_HINT,بقيت حاجة من حاجات الدكان. دوّر على مكان واقف فيه.,You are one of the things in the shop. Find a good place.
+YOU_HIDE_HINT,بقيت حاجة من حاجات المكان. دوّر على حتة تقف فيها.,You are one of the things here. Find a good place.
 YOU_HUNT,إنت الصياد,You are the hunter
 YOU_HUNT_HINT,بص كويس قبل ما تضرب. كل ضربة غلط بتفك الزمبلك.,Look before you shoot. Every miss unwinds your spring.
 HIDE_NOW,استخبى,Hide
@@ -97,7 +98,7 @@ TO_LOBBY,ارجع للأوضة,Back to the room
 WAIT_FOR_HOST,مستنيين صاحب الأوضة,Waiting for the host
 SKIP,عدّي,Skip
 PRACTICE_HIDE,اتدرب مستخبي,Practise hiding
-PRACTICE_HIDE_HINT,جرّب كل الحاجات في الدكان براحتك,Try every object in the shop
+PRACTICE_HIDE_HINT,جرّب كل الحاجات براحتك,Try every object
 PRACTICE_HUNT,اتدرب صياد,Practise hunting
 PRACTICE_HUNT_HINT,عشر حاجات مستخبية، دوّر عليهم,Ten hidden objects to find
 FOUND_ALL,لقيتهم كلهم!,You found them all!
@@ -115,7 +116,7 @@ LEFT_HANDED,للأشول,Left-handed
 SENSITIVITY,سرعة اللفّ,Look sensitivity
 INVERT_LOOK,اعكس فوق وتحت,Invert up and down
 VOLUME,صوت اللعبة,Game volume
-ROOM_VOLUME,صوت الدكان نفسه,Shop sounds
+ROOM_VOLUME,صوت المكان نفسه,Sounds of the place
 PRESET,المستوى,Preset
 LOW,قليل,Low
 MEDIUM,وسط,Medium
@@ -146,7 +147,7 @@ MONITOR,أنهي شاشة,Monitor
 MEASURE_AGAIN,قيس تاني,Measure again
 VERSION_X,إصدار %s,Version %s
 CREDITS,"الخامات والموديلات من Poly Haven و ambientCG (CC0). الأصوات من Kenney و Ben Burnes و rubberduck (CC0). الخطوط: Aref Ruqaa و Readex Pro (Open Font License). الاتصال الأونلاين: libdatachannel (MPL 2.0). معمولة بمحرك Godot.","Materials and models from Poly Haven and ambientCG (CC0). Sounds by Kenney, Ben Burnes and rubberduck (CC0). Fonts: Aref Ruqaa and Readex Pro (Open Font License). Online connection: libdatachannel (MPL 2.0). Made with Godot Engine."
-HOW_1,كل واحد مستخبي شكله حاجة من حاجات الدكان. قدامكم 30 ثانية تختاروا الشكل والمكان وتتثبتوا.,"Every hider looks like something in the shop. You have 30 seconds to choose a shape and a place, then lock."
+HOW_1,كل واحد مستخبي شكله حاجة من حاجات المكان. اختاروا الشكل والمكان واتثبتوا: 30 ثانية في البقالة و45 في الشقة.,"Every hider looks like something in the place. Choose a shape and a spot, then lock: 30 seconds in the shop, 45 in the flat."
 HOW_2,الصيادين روبوتات زمبلك بتضرب سهام فوم. اللي يضرب حاجة حقيقية الزمبلك بتاعه يفك.,Hunters are wind-up robots with foam darts. Shooting a real thing unwinds their spring.
 HOW_3,كل 35 ثانية المستخبي بيصفّر غصب عنه. لو صفّرت بمزاجك تكسب نقطة، 3 مرات بالكتير.,"Every 35 seconds a hider whistles, like it or not. Whistle on purpose for a point, up to 3 times."
 HOW_4,الحاجة الصغيرة بتتمسك من ضربة، الوسط من اتنين، والكبيرة من تلاتة. واللي يتمسك يبقى روبوت.,"Small things are found with 1 hit, medium 2, large 3. Whoever is found becomes a robot."
@@ -206,3 +207,17 @@ KIND_rice_sack,شوال رز,Rice sack
 KIND_paint_bucket,جردل بوية,Paint bucket
 KIND_oil_tin,صفيحة سمنة,Ghee tin
 KIND_wooden_stool,كرسي خشب,Wooden stool
+PLACE,المكان,The place
+MAP_SHOP,البقالة,The shop
+MAP_FLAT,الشقة,The flat
+SUITS_X,%d لـ %d لاعبين,%d to %d players
+STILL_LOADING,بيجهّز المكان…,getting the place ready…
+WAIT_LOADING,مستنيين كل الأجهزة تجهّز المكان,Waiting until every device has the place ready
+KIND_candlestick,شمعدان,Candlestick
+KIND_coffee_cup,فنجان قهوة,Coffee cup
+KIND_book,كتاب,Book
+KIND_photo_frame,برواز صورة,Photo frame
+KIND_table_clock,ساعة مكتب,Table clock
+KIND_flower_jug,دورق بورد,Flower jug
+KIND_suitcase,شنطة سفر,Suitcase
+KIND_pouf,بوف جلد,Leather pouf

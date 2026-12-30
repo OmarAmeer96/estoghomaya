@@ -1,5 +1,5 @@
 class_name Kinds
-## The 24 kinds of things a player can become. Real things and players use exactly the same mesh, surfaces and shape.
+## The kinds of things a player can become: 24 on each map. Real things and players use exactly the same mesh, surfaces and shape.
 ## size: small, medium or large. box: the solid shape in units (width, height, depth), or cylinder: (radius, height).
 
 enum { SMALL, MEDIUM, LARGE }
@@ -29,14 +29,39 @@ const ALL := {
 	"paint_bucket": {"size": LARGE, "cylinder": Vector2(1.42, 2.90), "sound": "tin"},
 	"oil_tin": {"size": LARGE, "box": Vector3(2.32, 3.60, 2.32), "sound": "tin"},
 	"wooden_stool": {"size": LARGE, "cylinder": Vector2(2.0, 4.36), "sound": "wood"},
+	# only in the flat
+	"candlestick": {"size": SMALL, "cylinder": Vector2(0.50, 2.2), "sound": "wood", "maps": ["flat"]},
+	"coffee_cup": {"size": SMALL, "cylinder": Vector2(0.74, 0.83), "sound": "glass", "maps": ["flat"]},
+	"book": {"size": SMALL, "box": Vector3(1.55, 0.42, 2.25), "sound": "cardboard", "maps": ["flat"]},
+	"photo_frame": {"size": MEDIUM, "box": Vector3(2.01, 2.50, 1.00), "sound": "wood", "maps": ["flat"]},
+	"table_clock": {"size": MEDIUM, "box": Vector3(3.83, 1.80, 1.41), "sound": "wood", "maps": ["flat"]},
+	"flower_jug": {"size": MEDIUM, "box": Vector3(2.76, 2.11, 1.68), "sound": "glass", "maps": ["flat"]},
+	"suitcase": {"size": LARGE, "box": Vector3(5.13, 4.21, 1.77), "sound": "sack", "maps": ["flat"]},
+	"pouf": {"size": LARGE, "box": Vector3(4.78, 3.37, 3.35), "sound": "sack", "maps": ["flat"]},
+}
+const SHOP_ONLY := ["tuna_tin", "bulb_box", "soda_bottle", "sweets_jar", "tea_tin", "detergent_box", "bottle_crate", "oil_tin"]
+## Where things belong in the flat. Everywhere else they are out of place, which is nothing special while a family is moving out.
+const HOMES := {
+	"can": ["kitchen", "kids", "store"], "tea_box": ["kitchen", "dining"], "matchbox": ["kitchen", "balcony", "entrance", "store"], "soap_bar": ["bathroom", "laundry"], "tea_glass": ["kitchen", "dining", "family", "balcony"],
+	"candlestick": ["dining", "salon", "lobby", "entrance"], "coffee_cup": ["kitchen", "dining", "salon", "family"], "book": ["kids", "family", "lobby", "bedroom"],
+	"biscuit_tin": ["bedroom", "kitchen", "lobby"], "alarm_clock": ["bedroom", "kids"], "radio": ["family", "kitchen", "bedroom", "balcony"], "kettle": ["kitchen"], "coffee_pot": ["kitchen", "dining"], "oil_lantern": ["store", "balcony"], "enamel_pot": ["kitchen", "laundry"],
+	"photo_frame": ["salon", "family", "bedroom", "lobby"], "table_clock": ["salon", "dining", "family", "entrance"], "flower_jug": ["dining", "salon", "entrance", "bathroom", "laundry"],
+	"cardboard_box": ["store", "lobby", "entrance"], "rice_sack": ["kitchen", "store"], "paint_bucket": ["store", "balcony", "laundry"], "wooden_stool": ["kitchen", "bathroom", "balcony", "laundry", "dining"], "suitcase": ["bedroom", "kids", "store", "lobby", "entrance"], "pouf": ["salon", "family", "bedroom", "kids"],
 }
 
-static var _names: Array = ALL.keys()
+static var _names := {}
 static var _meshes := {}
 
 
+## Those of the map that is on.
 static func names() -> Array:
-	return _names
+	if not _names.has(Place.now):
+		_names[Place.now] = ALL.keys().filter(func(k): return k not in SHOP_ONLY if Place.now == "flat" else not ALL[k].has("maps"))
+	return _names[Place.now]
+
+
+static func forget() -> void:
+	_meshes.clear()
 
 
 static func size_of(kind: String) -> int:

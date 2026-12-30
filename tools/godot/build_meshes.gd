@@ -20,7 +20,7 @@ func _init() -> void:
 			var found := root.find_children("*", "MeshInstance3D", true, false) + root.find_children("*", "ImporterMeshInstance3D", true, false)
 			for node in found:
 				var from: Mesh = node.mesh if node is MeshInstance3D else node.mesh.get_mesh()
-				_save(from, q, name if found.size() == 1 else name + "_" + str(node.name).to_lower(), name.begins_with("shop"))
+				_save(from, q, name if found.size() == 1 else name + "_" + str(node.name).to_lower(), name.begins_with("shop") or name.begins_with("flat"))
 			root.free()
 	quit()
 
@@ -46,7 +46,7 @@ func _save(from: Mesh, q: String, name: String, fixed: bool) -> void:
 			printerr("no light map space for ", name)
 		for i in names.size():
 			mesh.surface_set_name(i, names[i])
-	var out := "res://assets/%s/%s/%s.res" % ["shop" if fixed else ("robot" if name.begins_with("robot") else "objects"), q, name.trim_prefix("shop_")]
+	var out := "res://assets/%s/%s/%s.res" % [name.get_slice("_", 0) if fixed or name.begins_with("robot") else "objects", q, name.trim_prefix("shop_").trim_prefix("flat_")]
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(out.get_base_dir()))
 	ResourceSaver.save(mesh, out, ResourceSaver.FLAG_COMPRESS)
 	var tris := 0

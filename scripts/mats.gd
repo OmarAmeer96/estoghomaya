@@ -26,9 +26,55 @@ const SHOP := {
 	"cardboard": ["Cardboard004", {"wear": 0.3, "wear_color": Color(0.75, 0.63, 0.47), "dust": 0.3}],
 	"paper": ["Paper005", {"wear": 0.0, "dust": 0.1}],
 }
+## The flat's own surfaces, and the shop's in other colours (third: the folder the pictures are in).
+const FLAT := {
+	"terrazzo": ["Tiles110", {"dust": 0.10, "grime": 0.55, "rough_mul": 0.60, "tint": Color(0.92, 0.88, 0.82), "wear": 0.0}, "shop"],
+	"mosaic": ["marble_mosaic_tiles", {"dust": 0.10, "grime": 0.5, "rough_mul": 0.62, "tint": Color(1.05, 1.0, 0.94), "wear": 0.0}],
+	"parquet": ["herringbone_parquet", {"dust": 0.22, "grime": 0.45, "rough_mul": 0.72, "tint": Color(0.86, 0.76, 0.66), "wear": 0.0}],
+	"parquet_dark": ["herringbone_parquet", {"dust": 0.25, "grime": 0.6, "rough_mul": 0.8, "tint": Color(0.62, 0.52, 0.44), "wear": 0.0}],
+	"cairo_tiles": ["cairo_tiles", {"dust": 0.16, "grime": 0.5, "wear": 0.0, "tint": Color(1.10, 1.06, 1.0)}],
+	"wall_tiles": ["wall_tiles", {"dust": 0.0, "grime": 0.35, "wear": 0.0}],
+	"marble": ["scuffed_cement", {"saturation": 0.35, "tint": Color(1.45, 1.42, 1.34), "rough_mul": 0.42, "wear": 0.25, "wear_color": Color(0.72, 0.68, 0.62), "dust": 0.12, "grime": 0.4}, "shop"],
+	"sheet": ["rough_linen", {"saturation": 0.0, "tint": Color(1.30, 1.25, 1.14), "wear": 0.0, "dust": 0.10, "grime": 0.28, "tone": 0.0}],
+	"linen": ["rough_linen", {"saturation": 0.45, "tint": Color(1.10, 1.02, 0.86), "wear": 0.0, "dust": 0.10, "grime": 0.25, "tone": 0.2}],
+	"damask": ["floral_jacquard", {"saturation": 0.0, "tint": Color(2.9, 1.05, 0.72), "wear": 0.0, "dust": 0.15, "grime": 0.3, "tone": 0.0}],
+	"velvet_rose": ["floral_jacquard", {"saturation": 0.0, "tint": Color(2.6, 1.75, 1.55), "wear": 0.0, "dust": 0.15, "grime": 0.3, "tone": 0.0}],
+	"quilt": ["floral_jacquard", {"saturation": 0.0, "tint": Color(3.6, 3.1, 2.3), "wear": 0.0, "dust": 0.15, "grime": 0.55, "tone": 0.2}],
+	"quilt_blue": ["floral_jacquard", {"saturation": 0.0, "tint": Color(1.5, 2.0, 2.7), "wear": 0.0, "dust": 0.15, "grime": 0.45, "tone": 0.2}],
+	"door_paint": ["distressed_painted_planks", {"saturation": 0.25, "tint": Color(1.45, 1.38, 1.18), "wear": 0.62, "wear_color": Color(0.45, 0.34, 0.24), "grime": 0.45, "dust": 0.2}, "shop"],
+	"louvre": ["distressed_painted_planks", {"saturation": 0.4, "tint": Color(0.42, 0.66, 0.50), "wear": 0.6, "grime": 0.5, "dust": 0.3}, "shop"],
+	"dark_wood": ["stained_pine", {"saturation": 0.8, "tint": Color(0.62, 0.52, 0.48), "rough_mul": 0.7, "wear": 0.45, "wear_color": Color(0.42, 0.27, 0.17), "dust": 0.3, "grime": 0.4}, "shop"],
+	"gold_wood": ["Metal007", {"saturation": 0.8, "tint": Color(0.80, 0.62, 0.40), "wear": 0.6, "wear_color": Color(0.30, 0.17, 0.11), "wear_rough": 0.8, "dust": 0.3, "grime": 0.6, "rough_mul": 1.2}, "shop"],
+	"enamel": ["green_metal_rust", {"saturation": 0.03, "tint": Color(3.5, 3.45, 3.2), "wear": 0.4, "wear_color": Color(0.28, 0.17, 0.11), "wear_rough": 0.9, "rough_mul": 0.42, "dust": 0.12, "grime": 0.18}, "shop"],
+	"iron": ["PaintedMetal006", {"saturation": 0.1, "tint": Color(0.16, 0.17, 0.17), "wear": 0.55, "wear_color": Color(0.33, 0.20, 0.13), "wear_rough": 0.85, "dust": 0.3, "grime": 0.5}, "shop"],
+	"frost": ["scuffed_cement", {"saturation": 0.1, "tint": Color(0.95, 1.05, 1.05), "rough_mul": 0.4, "wear": 0.0, "dust": 0.0, "grime": 0.5}, "shop"],
+	"leather_red": ["rough_linen", {"saturation": 0.0, "tint": Color(0.46, 0.14, 0.11), "wear": 0.0, "dust": 0.4, "tone": 0.5}],
+	"leather_green": ["rough_linen", {"saturation": 0.0, "tint": Color(0.16, 0.24, 0.18), "wear": 0.0, "dust": 0.4, "tone": 0.5}],
+	"leather_brown": ["rough_linen", {"saturation": 0.0, "tint": Color(0.36, 0.22, 0.13), "wear": 0.0, "dust": 0.4, "tone": 0.6}],
+	"wall_shaft": ["scuffed_cement", {"tint": Color(1.05, 1.0, 0.92), "wear": 0.0, "dust": 0.0, "grime": 1.0}, "shop"],
+}
 const WALLS := {
 	"wall": {"line": 11.0},
 	"wall_store": {"line": 0.0, "tint": Color(0.86, 0.80, 0.70), "stains": 0.9},
+	# the flat: every room was painted in its own colour
+	"wall_kitchen": {"line": 0.0, "tint": Color(1.02, 0.94, 0.70), "stains": 0.75},
+	"wall_laundry": {"line": 0.0, "tint": Color(0.92, 0.94, 0.84), "stains": 0.9},
+	"wall_bathroom": {"line": 0.0, "tint": Color(0.74, 0.90, 0.84), "stains": 0.85},
+	"wall_kids": {"line": 0.0, "tint": Color(0.66, 0.82, 0.94), "stains": 0.4},
+	"wall_entrance": {"line": 11.0, "tint": Color(1.02, 0.95, 0.78), "tint2": Color(0.80, 0.92, 0.74), "stains": 0.45},
+	"wall_family": {"line": 0.0, "tint": Color(1.10, 0.86, 0.54), "stains": 0.4},
+	"wall_lobby": {"line": 11.0, "tint": Color(1.02, 0.95, 0.78), "tint2": Color(0.80, 0.92, 0.74), "stains": 0.45},
+	"wall_salon": {"line": 0.0, "tint": Color(0.62, 0.80, 0.70), "stains": 0.35},
+	"wall_dining": {"line": 0.0, "tint": Color(0.98, 0.72, 0.56), "stains": 0.35},
+	"wall_bedroom": {"line": 0.0, "tint": Color(0.98, 0.76, 0.74), "stains": 0.35},
+	"wall_balcony": {"line": 0.0, "tint": Color(1.0, 0.90, 0.72), "stains": 1.0},
+	# where a picture hung, the paint kept its colour
+	"wall_ghost_kids": {"line": 0.0, "tint": Color(0.80, 0.98, 1.12), "stains": 0.0},
+	"wall_ghost_family": {"line": 0.0, "tint": Color(1.28, 1.02, 0.66), "stains": 0.0},
+	"wall_ghost_lobby": {"line": 0.0, "tint": Color(1.18, 1.10, 0.92), "stains": 0.0},
+	"wall_ghost_salon": {"line": 0.0, "tint": Color(0.70, 0.96, 0.84), "stains": 0.0},
+	"wall_ghost_dining": {"line": 0.0, "tint": Color(1.14, 0.86, 0.68), "stains": 0.0},
+	"wall_ghost_bedroom": {"line": 0.0, "tint": Color(1.14, 0.90, 0.88), "stains": 0.0},
 }
 
 static var quality := "pc"                 ## which set of files this device uses
@@ -61,6 +107,38 @@ static func _fit(p: String) -> Texture2D:
 	return _small[p]
 
 
+static func forget() -> void:
+	_made.clear()
+	_small.clear()
+
+
+## The picture files a surface needs, for loading them ahead.
+static func pictures(name: String) -> Array:
+	var from := []
+	if SHOP.has(name):
+		from = [["shop", SHOP[name][0]]]
+	elif FLAT.has(name):
+		from = [[FLAT[name][2] if FLAT[name].size() > 2 else "flat", FLAT[name][0]]]
+	elif WALLS.has(name) and WALLS[name].line == 0.0:
+		from = [["shop", "white_plaster_02"]]
+	elif WALLS.has(name):
+		from = [["shop", "white_plaster_02"], ["shop", "blue_plaster_weathered"]]
+	elif name == "rope":
+		from = [["shop", "hessian_380"]]
+	else:
+		for f in ["robot", "objects", "flat", "shop"]:
+			if ResourceLoader.exists(path(f, name + "_diff.jpg")):
+				from = [[f, name]]
+				break
+	var out := []
+	for s in from:
+		for map in ["diff", "nor", "arm"]:
+			var p := path(s[0], "%s_%s.jpg" % [s[1], map])
+			if ResourceLoader.exists(p):
+				out.append(p)
+	return out
+
+
 static func find(name: String) -> Material:
 	if not _made.has(name):
 		_made[name] = _make(name)
@@ -69,14 +147,16 @@ static func find(name: String) -> Material:
 
 static func _make(name: String) -> Material:
 	var grunge := load("res://assets/shop/both/grunge.jpg")
-	if SHOP.has(name):
+	if SHOP.has(name) or FLAT.has(name):
+		var one: Array = SHOP[name] if SHOP.has(name) else FLAT[name]
+		var from: String = "shop" if SHOP.has(name) else (one[2] if one.size() > 2 else "flat")
 		var m := ShaderMaterial.new()
 		m.shader = SURFACE
 		for map in ["diff", "nor", "arm"]:
-			m.set_shader_parameter(map, texture("shop", SHOP[name][0], map))
+			m.set_shader_parameter(map, texture(from, one[0], map))
 		m.set_shader_parameter("grunge", grunge)
-		for key in SHOP[name][1]:
-			m.set_shader_parameter(key, SHOP[name][1][key])
+		for key in one[1]:
+			m.set_shader_parameter(key, one[1][key])
 		return m
 	if WALLS.has(name):
 		var m := ShaderMaterial.new()
@@ -84,7 +164,7 @@ static func _make(name: String) -> Material:
 		for map in ["diff", "nor", "arm"]:
 			m.set_shader_parameter(map, texture("shop", "white_plaster_02", map))
 			if map != "arm":
-				m.set_shader_parameter(map + "2", texture("shop", "blue_plaster_weathered", map))
+				m.set_shader_parameter(map + "2", texture("shop", "blue_plaster_weathered" if name in ["wall", "wall_store"] or WALLS[name].line > 0.0 else "white_plaster_02", map))
 		m.set_shader_parameter("grunge", grunge)
 		for key in WALLS[name]:
 			m.set_shader_parameter(key, WALLS[name][key])
@@ -95,7 +175,7 @@ static func _make(name: String) -> Material:
 		m.set_shader_parameter("grunge", grunge)
 		return m
 	# An ORM material without its texture counts as bare metal, so plain colours need the other kind.
-	var plain: bool = name in ["candy", "beans", "bulb_glow", "tea"] or name.begins_with("robot_eye")
+	var plain: bool = name in ["candy", "beans", "bulb_glow", "bulb_soft", "tea"] or name.begins_with("robot_eye")
 	var o: BaseMaterial3D = StandardMaterial3D.new() if plain else ORMMaterial3D.new()
 	o.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
 	if name == "candy":
@@ -108,11 +188,11 @@ static func _make(name: String) -> Material:
 		o.vertex_color_is_srgb = true
 		o.roughness = 0.62
 		return o
-	if name == "bulb_glow":
+	if name == "bulb_glow" or name == "bulb_soft":
 		o.albedo_color = Color(1.0, 0.86, 0.62)
 		o.emission_enabled = true
 		o.emission = Color(1.0, 0.66, 0.34)
-		o.emission_energy_multiplier = 9.0
+		o.emission_energy_multiplier = 9.0 if name == "bulb_glow" else 3.0
 		return o
 	if name == "tea":
 		o.albedo_color = Color(0.42, 0.10, 0.02)
@@ -132,7 +212,7 @@ static func _make(name: String) -> Material:
 		name = "robot"
 	if name == "rope":
 		name = "hessian_380"
-	var folder := "robot" if name == "robot" else ("objects" if texture("objects", name, "diff") else "shop")
+	var folder := "robot" if name == "robot" else ("objects" if texture("objects", name, "diff") else ("shop" if texture("shop", name, "diff") else "flat"))
 	o.albedo_texture = texture(folder, name, "diff")
 	o.orm_texture = texture(folder, name, "arm")
 	var n := texture(folder, name, "nor")

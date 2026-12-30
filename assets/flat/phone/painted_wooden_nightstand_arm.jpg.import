@@ -1,0 +1,17 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+
+[deps]
+
+source_file="res://assets/flat/phone/painted_wooden_nightstand_arm.jpg"
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/normal_map=2
+mipmaps/generate=true
+roughness/mode=0
+detect_3d/compress_to=0

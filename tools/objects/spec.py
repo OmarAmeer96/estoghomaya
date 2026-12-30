@@ -17,7 +17,8 @@ def box(w, d, h):
     return out
 SIZE = {
   "can": (.33, 1.15), "soda_bottle": (.31, 2.4), "tuna_tin": (.5, .42), "tea_glass": (.36, .95), "biscuit_tin": (1.15, .85), "sweets_jar": (.78, 2.05), "coffee_pot": (.58, 1.35), "paint_bucket": (1.4, 2.9),
-  "tea_box": (1.05, .68, 1.4), "matchbox": (1.25, .75, .42), "soap_bar": (1.0, .64, .4), "bulb_box": (.68, .68, 1.12), "tea_tin": (1.15, 1.15, 1.75), "detergent_box": (1.75, .7, 2.45), "oil_tin": (2.3, 2.3, 3.5), "rice_sack": (3.3, 2.1, 4.6) }
+  "tea_box": (1.05, .68, 1.4), "matchbox": (1.25, .75, .42), "soap_bar": (1.0, .64, .4), "bulb_box": (.68, .68, 1.12), "tea_tin": (1.15, 1.15, 1.75), "detergent_box": (1.75, .7, 2.45), "oil_tin": (2.3, 2.3, 3.5), "rice_sack": (3.3, 2.1, 4.6),
+  "book": (1.55, 2.25, .42) }
 LAYOUT = {k: (lathe(*v) if len(v) == 2 else box(*v)) for k, v in SIZE.items()}
 # the tin robot: one sheet for all its parts
 LAYOUT["robot"] = {"scale": 650, "front": [10, 10, 620, 560], "back": [640, 10, 620, 560], "right": [1270, 10, 430, 560], "left": [1270, 10, 430, 560], "gun": [1710, 10, 328, 560],

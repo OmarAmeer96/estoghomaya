@@ -129,7 +129,7 @@ func _see() -> void:
 func begin() -> void:
 	stage = CARD
 	_card_left = Config.ROLE_CARD_SECONDS if practice == "" else 0.0
-	left = Config.HIDE_SECONDS
+	left = Place.rule("hide")
 	changed.emit()
 
 
@@ -179,7 +179,7 @@ func show_again(h: Dictionary) -> void:
 
 func _begin_hide() -> void:
 	stage = HIDE
-	left = Config.HIDE_SECONDS
+	left = Place.rule("hide")
 	if not me.hunter:
 		me.active = true
 	changed.emit()
@@ -644,7 +644,7 @@ func on_event(e: Dictionary) -> void:
 			notice.emit("WHISTLE_SOON", "")
 			Sound.play("tick")
 		"whistle":
-			Sound.at("whistle", p.global_position + Vector3.UP, id, Config.WHISTLE_REACH)
+			Sound.at("whistle", p.global_position + Vector3.UP, id, Place.rule("whistle_reach"))
 			if mine:
 				next_whistle = e.get("next", Config.WHISTLE_EVERY)
 				if e.own:

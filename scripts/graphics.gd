@@ -166,14 +166,11 @@ func _light() -> void:
 	var real := kind == "pc" or s > 0
 	var e := shop.world.environment
 	shop.sun.shadow_enabled = real
-	shop.bulb.shadow_enabled = real
-	shop.back_bulb.shadow_enabled = real and (kind == "pc" or s > 1)
 	shop.use_sun_map(not real)
 	shop.sun.shadow_blur = 1.0 if forward else 0.6           # few samples: a narrower edge shows no dots
 	shop.sun.light_angular_distance = [0.0, 0.25, 0.35, 0.4][clampi(s, 0, 3)] if forward else 0.0
 	var big: float = [0.0, 0.0, 0.3, 0.4][clampi(s, 0, 3)] if forward else 0.0
-	shop.bulb.light_size = big
-	shop.back_bulb.light_size = big
+	shop.use_lamps(real, kind == "pc" or s > 1, big)
 	var fx: int = Settings.effects
 	e.glow_enabled = fx > 0
 	shop.show_beams(fx > 0 and not forward)
@@ -260,7 +257,7 @@ func measure(camera: Camera3D, seconds := 5.0) -> String:
 	RenderingServer.viewport_set_measure_render_time(view.get_viewport_rid(), true)
 	var limit := Engine.max_fps
 	Engine.max_fps = 0
-	camera.look_at_from_position(Vector3(9.0, 17.5, 15.6), Vector3(-9.5, 6.0, -11))
+	camera.look_at_from_position(shop.measured()[0], shop.measured()[1])
 	camera.fov = 70
 	var start := Time.get_ticks_msec()
 	var frames := 0

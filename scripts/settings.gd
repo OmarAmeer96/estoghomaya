@@ -35,13 +35,15 @@ var window := "full"                       ## full or windowed
 var monitor := 0
 var window_size := 1                       ## in Graphics.WINDOW_SIZES
 # --- the host's last choices ---
-var minutes := Config.HUNT_MINUTES_DEFAULT
+var minutes := Config.HUNT_MINUTES_DEFAULT  ## in the shop
+var minutes_flat := 5
+var map := "shop"                          ## see Config.MAPS
 var watch_only := false
 var online := false                        ## the last choice between the same Wi-Fi and online
 
 const KEYS := ["player_name", "color", "language", "vibration", "left_handed", "sensitivity", "invert_look", "volume", "room_volume",
 	"measured", "preset", "resolution", "fsr", "textures", "shadows", "reflections", "effects", "ambient", "edges", "frame_limit", "auto_resolution",
-	"show_fps", "window", "monitor", "window_size", "minutes", "watch_only", "online"]
+	"show_fps", "window", "monitor", "window_size", "minutes", "minutes_flat", "map", "watch_only", "online"]
 var _save_in := -1.0
 
 
@@ -57,6 +59,10 @@ func _ready() -> void:
 				set(k, v)
 	color = clampi(color, 0, Config.PLAYER_COLORS.size() - 1)
 	sensitivity = clampf(sensitivity, 0.3, 3.0)
+	if Platform.arg("map") != "":
+		map = Platform.arg("map")
+	if not Place.known(map):
+		map = "shop"
 	if Platform.arg("name") != "":
 		player_name = Platform.arg("name")
 	if Platform.arg("language") != "":

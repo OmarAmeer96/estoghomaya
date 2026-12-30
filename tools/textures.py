@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the finished textures of both sets from raw/, tools/materials/ and build/objects/ into assets/{objects,shop}/{pc,phone}/.
+"""Writes the finished textures of both sets from raw/, tools/materials/ and build/objects/ into assets/{objects,shop,flat,robot}/{pc,phone}/.
 Each material is three pictures: diff (colour), nor (normal), arm (occlusion, roughness, metal). textures.py [names]"""
 import os, sys
 from concurrent.futures import ProcessPoolExecutor
@@ -20,6 +20,16 @@ for n in "white_plaster_02 blue_plaster_weathered scuffed_cement wood_cabinet_wo
 for n in "green_metal_rust rusty_metal_02 hessian_380 distressed_painted_planks stained_pine".split(): M[n] = ("shop", "texture", 2048, 1024, 512)
 for n in ("Tiles110",): M[n] = ("shop", "acg", 2048, 2048, 1024)
 for n in "PaintedMetal006 PaintedMetal012 Metal007 Metal009 Cardboard004 Paper005".split(): M[n] = ("shop", "acg", 2048, 1024, 512)
+# the flat
+for n in ("cairo_tiles", "carpet"): M[n] = ("flat", "build", 2048, 1024, 512)
+for n in ("wall_tiles", "flat_pictures"): M[n] = ("flat", "build", 2048, 1024 if n == "flat_pictures" else 512, 512)
+for n in ("herringbone_parquet",): M[n] = ("flat", "texture", 2048, 1024, 512)
+for n in ("marble_mosaic_tiles", "floral_jacquard", "rough_linen"): M[n] = ("flat", "texture", 2048, 512, 512)
+for n, s in {"Sofa_01": "", "Armchair_01": "ArmChair_01", "GothicBed_01": "", "GothicCabinet_01": "", "vintage_cabinet_01_a": "vintage_cabinet_01", "vintage_cabinet_01_b": "vintage_cabinet_01", "GothicCommode_01": "", "CoffeeTable_01": "", "Chandelier_01": "", "vintage_grandfather_clock_01": "", "electric_stove": "", "Television_01": "",
+             "ClassicConsole_01": "", "ClassicNightstand_01": "", "round_wooden_table_01": "", "painted_wooden_chair_01": "", "dining_chair_02": "", "small_lpg_tank": "", "wooden_bookshelf_worn": "", "SchoolDesk_01": "", "painted_wooden_nightstand": "", "old_bed_frame": "", "WoodenTable_01": "", "side_table_01": ""}.items():
+    M[n] = ("flat", "model:" + (s or n), 2048, 1024 if n in ("Armchair_01", "GothicBed_01", "GothicCabinet_01", "vintage_cabinet_01_a", "CoffeeTable_01") else 512, 512)
+for n, s in {"vintage_suitcase_01": "vintage_suitcase", "Ottoman_01": "", "jug_01": "", "mantel_clock_01": "", "standing_picture_frame_01": "", "wooden_candlestick": "", "tea_set_01": ""}.items(): M[n] = ("objects", "model:" + (s or n), 2048, 1024, 512)
+M["photo_print"] = ("objects", "build", 1024, 512, 256)
 FONT = ROOT + "/tools/fonts/Lalezar.ttf"
 KEYS = {"diff": ("_diff_", "_col_"), "nor": ("_nor_gl_",), "arm": ("_arm_",)}
 def source(n, k, want):

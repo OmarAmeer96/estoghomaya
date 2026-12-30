@@ -1,14 +1,7 @@
 extends Node
 ## Loading, the menus in front of the shop, and the way from Home through a round and back.
 
-## Where the camera stands behind the menus: [from, towards]
-const POSES := {
-	"home": [Vector3(5.5, 9.0, 11.5), Vector3(-10.5, 6.6, -9.0), 62],
-	"join": [Vector3(4.0, 11.5, 5.0), Vector3(15.5, 9.0, -6.0), 56],
-	"lobby": [Vector3(-3.0, 8.0, 9.0), Vector3(-15.0, 6.0, -10.0), 60],
-	"practice": [Vector3(1.0, 6.5, -4.0), Vector3(-12.0, 4.0, -13.0), 58],
-	"help": [Vector3(-9.0, 7.5, 8.0), Vector3(-21.0, 6.8, 0.0), 54],
-}
+signal map_ready()
 
 var world: World
 var effects: Effects
@@ -21,7 +14,7 @@ var _now: Control                          ## the page on show
 var _shade: TextureRect
 var _pose := Vector3.ZERO
 var _aim := Vector3(0, 6, -10)
-var _want: Array = POSES.home
+var _want: Array = Shop.POSES.home
 var _t := 0.0
 var _join_note: Label
 var _join_list: VBoxContainer
@@ -30,6 +23,10 @@ var _fly: Tween
 var _result_ui: Control
 var _loading: Control
 var _steps: Array[Label] = []              ## while an online room is joined
+var _cover: ColorRect                      ## hides the place while another one is being loaded
+var _changing := false
+var _places: Places
+var _bar: ProgressBar
 var _missed := false                       ## a friend could not connect to this online room
 
 
@@ -44,6 +41,7 @@ func _ready() -> void:
 	ui.add_child(_shade)
 	Net.rooms_changed.connect(_list_rooms)
 	Room.roster_changed.connect(_show_roster)
+	Room.roster_changed.connect(func(): _use_map(Room.map))
 	Room.round_begins.connect(_on_round)
 	Room.go.connect(func():
 		if game:
@@ -127,13 +125,27 @@ func _load() -> void:
 	mid.add_child(says)
 	paint.set_shader_parameter("size", get_viewport().get_visible_rect().size)
 	await _frames(2)
-	# files first, a few at a time, so the bar moves
 	var started := Time.get_ticks_msec()
-	var files: Array = []
-	for set_ in ["shop", "objects", "robot"]:
-		for f in ResourceLoader.list_directory("res://assets/%s/%s" % [set_, Mats.quality]):
-			if f.get_extension() in ["res", "jpg"]:
-				files.append("res://assets/%s/%s/%s" % [set_, Mats.quality, f])
+	add_child(camera)
+	camera.current = true
+	effects = Effects.new()
+	add_child(effects)
+	effects.build()
+	Place.change(Settings.map)
+	await _build_map(bar)
+	print("[main] loaded in %.1f s" % ((Time.get_ticks_msec() - started) / 1000.0))
+	if not Settings.measured and Platform.arg("no_measure") == "":
+		says.text = tr("MEASURING")
+		await Graphics.measure(camera)
+	Graphics.hold(3.0)
+	var t := create_tween()
+	t.tween_property(cover, "modulate:a", 0.0, 0.45)
+	t.tween_callback(cover.queue_free)
+
+
+## The map that Place names: files first, a few at a time, so the bar moves; then the place itself; then all of it drawn once.
+func _build_map(bar: ProgressBar) -> void:
+	var files := Place.files()
 	var keep := []
 	for f in files:
 		ResourceLoader.load_threaded_request(f, "", true)
@@ -150,11 +162,6 @@ func _load() -> void:
 	world.build()
 	bar.value = 80
 	await _frames(1)
-	add_child(camera)
-	camera.current = true
-	effects = Effects.new()
-	add_child(effects)
-	effects.build()
 	Graphics.shop = world.shop
 	Graphics.apply()
 	world.arrange(randi() % 100000)
@@ -162,24 +169,66 @@ func _load() -> void:
 	await _frames(1)
 	await _warm_up()
 	bar.value = 96
-	Sound.hum("hum_fridge", Vector3(19, 5, 9), 26.0, -14.0)
-	Sound.hum("hum_fan", Vector3(-4, 24, 1), 34.0, -20.0)
-	Sound.hum("hum_street", Vector3(-3, 6, 19), 70.0, -13.0)
-	print("[main] loaded in %.1f s" % ((Time.get_ticks_msec() - started) / 1000.0))
-	if not Settings.measured and Platform.arg("no_measure") == "":
-		says.text = tr("MEASURING")
-		await Graphics.measure(camera)
-	Graphics.hold(3.0)
+	Sound.no_hums()
+	for h in world.shop.hums():
+		Sound.hum(h[0], h[1], h[2], h[3])
+
+
+## Changes to another map behind plain paper; the page in front stays. Tells the room when it is done.
+func _use_map(map: String) -> void:
+	if _changing or world == null or not Place.known(map) or game:
+		return
+	if map == Place.now:
+		Room.map_loaded(map)
+		return
+	_changing = true
+	Graphics.hold(5.0)
+	var started := Time.get_ticks_msec()
+	_cover = ColorRect.new()
+	_cover.color = Look.PAPER.darkened(0.12)
+	_cover.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_cover.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_cover.modulate.a = 0.0
+	ui.add_child(_cover)
+	ui.move_child(_cover, 1)
 	var t := create_tween()
-	t.tween_property(cover, "modulate:a", 0.0, 0.45)
-	t.tween_callback(cover.queue_free)
+	t.tween_property(_cover, "modulate:a", 1.0, 0.25)
+	await t.finished
+	var bar := ProgressBar.new()            # its value is shown on the place's card
+	_bar = bar
+	add_child(bar)
+	bar.visible = false
+	Graphics.shop = null
+	world.queue_free()
+	world = null
+	await _frames(2)
+	Place.change(map)
+	await _build_map(bar)
+	bar.queue_free()
+	_bar = null
+	_want = world.shop.poses().get(screen, world.shop.poses().home)
+	_pose = _want[0]
+	_aim = _want[1]
+	Graphics.hold(3.0)
+	print("[main] %s loaded in %.1f s" % [map, (Time.get_ticks_msec() - started) / 1000.0])
+	_changing = false
+	var c := _cover
+	var o := create_tween()
+	o.tween_property(c, "modulate:a", 0.0, 0.35)
+	o.tween_callback(c.queue_free)
+	map_ready.emit()
+	var want: String = Room.map if Net.state != Net.State.OFF else Settings.map
+	if want != Place.now:                    # the host changed his mind meanwhile
+		_use_map(want)
+	else:
+		Room.map_loaded(map)
 
 
 ## Draws every mesh and every effect in front of the camera once, behind the cover.
 func _warm_up() -> void:
 	var shelf := Node3D.new()
 	camera.add_child(shelf)
-	camera.look_at_from_position(Vector3(3, 9, 6), Vector3(-10, 6, -10))
+	camera.look_at_from_position(world.shop.warm()[0][0], world.shop.warm()[0][1])
 	shelf.position = Vector3(0, 0, -9)
 	var i := 0
 	for k in Kinds.names():
@@ -206,7 +255,7 @@ func _warm_up() -> void:
 	await _frames(2)
 	shelf.queue_free()
 	world.hideout.visible = false
-	for spot in [[Vector3(3, 9, 6), Vector3(20, 9, 9)], [Vector3(14, 10, -21), Vector3(-10, 6, -34)], [Vector3(0, 8, -10), Vector3(-3, 7, 17)]]:
+	for spot in world.shop.warm():
 		camera.look_at_from_position(spot[0], spot[1])
 		await _frames(2)
 
@@ -237,7 +286,9 @@ func _process(delta: float) -> void:
 ## Puts a page up; the old one is turned away.
 func _turn_to(name_: String, page: Control) -> void:
 	screen = name_
-	_want = POSES.get(name_, _want)
+	_want = world.shop.poses().get(name_, _want)
+	if _places and is_instance_valid(_places):
+		_places.visible = name_ in ["lobby", "practice"]
 	_shade.visible = true
 	var rtl := TranslationServer.get_locale().begins_with("ar")
 	if _now and is_instance_valid(_now):
@@ -300,7 +351,7 @@ func show_home() -> void:
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	title.add_theme_constant_override("line_spacing", -12)
 	col.add_child(title)
-	var sub := Look.label(tr("SUBTITLE"), 22, Look.STAMP, false, 500)
+	var sub := Look.label(tr("SUBTITLE_FLAT" if Place.now == "flat" else "SUBTITLE"), 22, Look.STAMP, false, 500)
 	sub.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	col.add_child(sub)
 	var r := Look.row(10)
@@ -427,6 +478,8 @@ func _list_rooms() -> void:
 			more = tr("OTHER_VERSION_X") % r.version
 		elif r.playing:
 			more += " · " + tr("PLAYING_NOW")
+		if not other:
+			more = tr("MAP_" + str(r.get("map", "shop")).to_upper()) + " · " + more
 		var b := Look.sticker("%s   %s" % [tr("ROOM_OF_X") % r.name, more], func():
 			if other:
 				_message(tr("NET_VERSION") + "\n" + tr("NET_VERSIONS_X") % [Net.version(), r.version])
@@ -530,6 +583,8 @@ func _show_roster() -> void:
 			tag.append(tr("HOST"))
 		if m.points > 0:
 			tag.append(tr("POINTS_X") % m.points)
+		if not Room.has_map(id):
+			tag = [tr("STILL_LOADING")]
 		var t := Look.label(" · ".join(tag), 15, Color(Look.PEN, 0.65))
 		t.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 		r.add_child(t)
@@ -541,7 +596,8 @@ func _show_roster() -> void:
 	var l := Look.label(tr("ROUND_LENGTH"), 21)
 	l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	row.add_child(l)
-	var len_ := Look.choice(Config.HUNT_MINUTES.map(func(x): return tr("MINUTES_X") % x), Config.HUNT_MINUTES.find(Room.minutes), func(i): Room.set_rules(Config.HUNT_MINUTES[i], Room.watch_only), 18)
+	var lengths: Array = Place.rule("minutes", Room.map)
+	var len_ := Look.choice(lengths.map(func(x): return tr("MINUTES_X") % x), lengths.find(Room.minutes), func(i): Room.set_rules(lengths[i], Room.watch_only), 18)
 	len_.lock(not host)
 	row.add_child(len_)
 	var row2 := Look.row(10)
@@ -560,10 +616,15 @@ func _show_roster() -> void:
 			var need := Look.label(tr("NEEDS_TWO"), 18, Look.STAMP)
 			need.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 			_roster.add_child(need)
+		elif not Room.all_have_map():
+			var need := Look.label(tr("WAIT_LOADING"), 18, Look.STAMP)
+			need.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			_roster.add_child(need)
 	else:
 		var wait := Look.words(tr("ROUND_RUNNING" if Room.playing and not Room.in_round else "HOST_STARTS"), 22, Look.STAMP)
 		wait.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		_roster.add_child(wait)
+	_show_places(Room.map, host and not Room.playing, Room.set_map)
 	if _missed:
 		_roster.add_child(Look.words(tr("NET_MISSED"), 17, Look.STAMP))
 	var out := Look.link(tr("LEAVE_ROOM"), func():
@@ -574,6 +635,7 @@ func _show_roster() -> void:
 
 
 func show_practice() -> void:
+	_use_map(Settings.map)
 	var p := _side_page(480)
 	_head(p, "PRACTICE", show_home)
 	p.inside.add_child(Look.sticker("PRACTICE_HIDE", func(): start_practice("hider")))
@@ -582,6 +644,21 @@ func show_practice() -> void:
 	p.inside.add_child(Look.sticker("PRACTICE_HUNT", func(): start_practice("hunter")))
 	p.inside.add_child(Look.words(tr("PRACTICE_HUNT_HINT"), 19))
 	_turn_to("practice", p)
+	_show_places(Settings.map, true, func(m):
+		Settings.set_value("map", m)
+		_show_places(m, true, Callable())
+		_use_map(m))
+
+
+## The card with the photographs of the places, beside the page. Everybody sees it; the host chooses.
+func _show_places(map: String, mine: bool, picked: Callable) -> void:
+	if _places == null or not is_instance_valid(_places):
+		_places = Places.new()
+		ui.add_child(_places)
+	_places.visible = true
+	if picked.is_valid():
+		_places.picked = picked
+	_places.show_choice(map, mine)
 
 
 func show_help() -> void:
@@ -652,6 +729,9 @@ func _on_back() -> void:
 # --- the round -------------------------------------------------------------------
 
 func _on_round(data: Dictionary) -> void:
+	while _changing or Place.now != data.map:           # a device that was slower than the host wanted to wait
+		_use_map(data.map)
+		await map_ready
 	_new_game()
 	game.setup(data, Net.my_id(), world, camera, effects)
 	_start_hud()
@@ -667,6 +747,8 @@ func _new_game() -> void:
 	if _now and is_instance_valid(_now):
 		_now.queue_free()
 	_now = null
+	if _places and is_instance_valid(_places):
+		_places.visible = false
 	_shade.visible = false
 	screen = "game"
 	Graphics.hold(3.0)
@@ -720,6 +802,8 @@ func _end_game() -> void:
 
 
 func start_practice(role: String) -> void:
+	while _changing:
+		await map_ready
 	_new_game()
 	var hunter := role == "hunter"
 	var data := {"seed": randi() % 1000000, "minutes": 60, "watch": true, "people": {1: {"name": Room.my_name(), "color": Settings.color, "hunter": hunter}}}
@@ -926,3 +1010,86 @@ class Colors:
 				if Settings.color == i:
 					b.draw_arc(mid, 21.5, 0.3, TAU - 0.15, 40, Look.PEN, 3.0, true))
 			add_child(b)
+
+
+## Two photographs on a piece of the notebook: the places one can play in, and for how many players they are made.
+class Places:
+	extends Control
+	const WIDE := 268.0
+	var picked: Callable
+	var _photos := {}
+	var _notes := {}
+	var _box: Look.Page
+	var _mine := false
+	var _map := ""
+
+	func _init() -> void:
+		name = "places"
+		mouse_filter = Control.MOUSE_FILTER_IGNORE
+		set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+
+	func _ready() -> void:
+		var m := Platform.safe_margins()
+		_box = Look.page(Vector2(WIDE + 48, 0), 0)
+		_box.anchor_left = 1.0
+		_box.anchor_right = 1.0
+		_box.anchor_top = 0.5
+		_box.anchor_bottom = 0.5
+		_box.grow_vertical = Control.GROW_DIRECTION_BOTH
+		_box.grow_horizontal = Control.GROW_DIRECTION_BEGIN
+		_box.offset_right = -40 - m.z
+		_box.offset_left = _box.offset_right - WIDE - 48
+		_box.rotation = deg_to_rad(0.6)
+		add_child(_box)
+		_box.inside.add_theme_constant_override("separation", 6)
+		var title := Look.label(tr("PLACE"), 30, Look.PEN, true)
+		title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		_box.inside.add_child(title)
+		for map: String in Config.MAPS:
+			var b := Button.new()
+			b.name = "map_" + map
+			b.focus_mode = Control.FOCUS_NONE
+			b.flat = true
+			b.custom_minimum_size = Vector2(WIDE, WIDE * 0.56)
+			for st in ["normal", "hover", "pressed", "disabled", "focus"]:
+				b.add_theme_stylebox_override(st, StyleBoxEmpty.new())
+			var photo: Texture2D = load("res://assets/ui/place_%s.jpg" % map)
+			b.draw.connect(func():
+				var on := _map == map
+				b.draw_rect(Rect2(Vector2(3, 5), b.size), Color(0, 0, 0, 0.28))
+				b.draw_rect(Rect2(Vector2.ZERO, b.size), Color("FBF8F0"))
+				b.draw_texture_rect(photo, Rect2(Vector2(7, 7), b.size - Vector2(14, 14)), false, Color.WHITE if on or _mine else Color(1, 1, 1, 0.45))
+				if on:
+					b.draw_rect(Rect2(Vector2(1, 1), b.size - Vector2(2, 2)), Look.STAMP, false, 5.0))
+			b.pressed.connect(func():
+				if map != _map and picked.is_valid():
+					Sound.play("button")
+					Platform.vibrate(8, 0.3)
+					picked.call(map))
+			_box.inside.add_child(b)
+			_photos[map] = b
+			var n := Look.label("", 19, Look.PEN, false, 600)
+			n.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			_box.inside.add_child(n)
+			_notes[map] = n
+		if _map:
+			show_choice(_map, _mine)
+
+	func show_choice(map: String, mine: bool) -> void:
+		_map = map
+		_mine = mine
+		if _box == null:
+			return
+		for k in _photos:
+			_photos[k].disabled = not mine
+			_photos[k].queue_redraw()
+			var s: Array = Place.rule("suits", k)
+			_notes[k].text = tr("MAP_" + k.to_upper()) + "  ·  " + tr("SUITS_X") % [s[0], s[1]]
+			_notes[k].modulate.a = 1.0 if k == map or mine else 0.55
+
+	func _process(_delta: float) -> void:
+		var main := get_tree().current_scene
+		if _map and is_visible_in_tree() and main and main.get("_bar") and _notes.has(_map):
+			_notes[_map].text = tr("MAP_" + _map.to_upper()) + "  ·  %d%%" % int(main._bar.value)
+		elif _map and _notes.has(_map) and _notes[_map].text.ends_with("%"):
+			show_choice(_map, _mine)

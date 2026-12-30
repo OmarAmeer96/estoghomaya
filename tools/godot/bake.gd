@@ -1,25 +1,28 @@
 extends Node
-## Bakes the light that bounces round the shop, and the light every object takes from the air (probes).
-## Needs an editor build with tools/godot/bake_from_script.patch. godot --script tools/godot/bake.gd pc|phone [quality 0-3] [texel scale] [sun]
+## Bakes the light that bounces round a map, and the light every object takes from the air (probes).
+## Needs an editor build with tools/godot/bake_from_script.patch. godot --script tools/godot/bake.gd pc|phone [quality 0-3] [texel scale] [sun|-] [shop|flat]
 var frames := 0
 var shop: Shop
 var lm: LightmapGI
 var file := "light.tres"
+var corners := []
 func _ready() -> void:
 	var a := preload("res://tests/run.gd").words()
 	Mats.quality = a[0]
-	if a.size() > 3:
+	var all := a.size() > 3 and a[3] == "sun"
+	if a.size() > 4:
+		Place.now = a[4]
+	if all:
 		file = "light_sun.tres"
-	var out := Mats.path("shop", file)
+	var out := Mats.path(Place.now, file)
 	if FileAccess.file_exists(out):
 		DirAccess.remove_absolute(ProjectSettings.globalize_path(out))
-	shop = Shop.new()
+	shop = Place.build()
 	shop.baking = true
 	add_child(shop)
 	shop.build()
-	if a.size() > 3:                # "sun": all light in the map, for phones with shadows switched off
-		file = "light_sun.tres"
-		for l: Light3D in [shop.sun, shop.bulb, shop.back_bulb]:
+	if all:                         # "sun": all light in the map, for phones with shadows switched off
+		for l: Light3D in shop.fixed_lights():
 			l.light_bake_mode = Light3D.BAKE_STATIC
 	lm = LightmapGI.new()
 	lm.quality = int(a[1]) if a.size() > 1 else 1
@@ -36,14 +39,12 @@ func _ready() -> void:
 	lm.environment_custom_energy = 17.0
 	lm.generate_probes_subdiv = LightmapGI.GENERATE_PROBES_DISABLED
 	shop.add_child(lm)
-	for x in range(-21, 22, 3):
-		for z in range(-38, 17, 3):
-			for y in [0.7, 2.5, 5.0, 8.0, 11.0, 14.0, 17.5, 21.5, 26.0]:
-				var at := _free(Vector3(x, y, z))
-				if at != Vector3.INF:
-					var p := LightmapProbe.new()
-					p.position = at
-					lm.add_child(p)
+	for want: Vector3 in shop.probe_places():
+		var at := _free(want)
+		if at != Vector3.INF:
+			var p := LightmapProbe.new()
+			p.position = at
+			lm.add_child(p)
 
 
 ## A probe inside a post or a board sees nothing and paints everything near it black: it steps aside.
@@ -73,9 +74,9 @@ func _process(_d: float) -> void:
 	for n in shop.find_children("*", "", true, false):
 		n.owner = shop                  # the baker skips nodes without one
 	var t := Time.get_ticks_msec()
-	var err: int = lm.bake_now(shop, Mats.path("shop", file))
-	_even(Mats.path("shop", file))
-	_fix(Mats.path("shop", file))
+	var err: int = lm.bake_now(shop, Mats.path(Place.now, file))
+	_even(Mats.path(Place.now, file))
+	_fix(Mats.path(Place.now, file))
 	print("baked: ", err, "  ", (Time.get_ticks_msec() - t) / 1000, " s")
 	get_tree().quit()
 	return
@@ -90,12 +91,14 @@ func _even(p: String) -> void:
 	var at: PackedVector3Array = d.points
 	var sh: PackedColorArray = d.sh
 	var bright := func(i: int) -> float: return sh[i * 9].r + sh[i * 9].g + sh[i * 9].b
+	for one in at:
+		corners.append(shop.corner_of(one))
 	var dark := []
 	var near := {}
 	for i in at.size():
 		var n := []
 		for j in at.size():
-			if i != j and at[i].distance_to(at[j]) < 4.3 and (at[i].z > -18.5) == (at[j].z > -18.5):
+			if i != j and at[i].distance_to(at[j]) < 4.5 and corners[i] == corners[j]:
 				n.append(j)
 		var b: Array = n.map(bright)
 		b.sort()

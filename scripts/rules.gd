@@ -25,7 +25,7 @@ class One:
 
 var players := {}                        ## id -> One, everybody still here
 var stage := HIDE
-var left := Config.HIDE_SECONDS          ## seconds left in this stage
+var left: float = Place.rule("hide")          ## seconds left in this stage
 var events: Array[Dictionary] = []       ## {what, ...} in the order they happened
 var points := {}                         ## id -> points of this round
 var winner := ""                         ## "hunters", "hiders" or "nobody"
@@ -48,14 +48,14 @@ func _init(ids: Array, hunters: Array, minutes: int, found_watch := false) -> vo
 		points[id] = 0
 
 
-static func hunters_for(count: int) -> int:
-	return 2 if count >= Config.TWO_HUNTERS_FROM else 1
+static func hunters_for(count: int, map := Place.now) -> int:
+	return 1 + Place.rule("hunters_from", map).filter(func(n): return count >= n).size()
 
 
 ## Picks at random, but nobody twice until everyone has been one. been: ids who already were; it is updated.
-static func pick_hunters(ids: Array, been: Array, r: RandomNumberGenerator) -> Array:
+static func pick_hunters(ids: Array, been: Array, r: RandomNumberGenerator, map := Place.now) -> Array:
 	var out := []
-	for i in hunters_for(ids.size()):
+	for i in hunters_for(ids.size(), map):
 		var free := ids.filter(func(id): return id not in been and id not in out)
 		if free.is_empty():
 			been.clear()

@@ -1,20 +1,19 @@
 class_name Arrangement
 ## Which thing stands where this round. The host picks a seed; every device works out the same places from it.
 
-const HOW_MANY := [58, 46, 26]              ## small, medium, large: 130 things on 230 marked places
+const HOW_MANY := [58, 46, 26]              ## the shop: small, medium, large: 130 things on 230 marked places
 const LEAST := 3                            ## of every kind, so nothing is suspicious for being alone
 
-static var _plan := {}
-
-
 static func plan() -> Dictionary:
-	if _plan.is_empty():
-		_plan = JSON.parse_string(FileAccess.get_file_as_string("res://scenes/shop_plan.json"))
-	return _plan
+	return Place.plan()
 
 
 ## [{kind, look, place: Transform3D}]
 static func make(seed_: int) -> Array:
+	return _flat(seed_) if Place.now == "flat" else _shop(seed_)
+
+
+static func _shop(seed_: int) -> Array:
 	var r := RandomNumberGenerator.new()
 	r.seed = seed_
 	var out := []
@@ -57,3 +56,66 @@ static func _shuffle(a: Array, r: RandomNumberGenerator) -> void:
 		var t = a[i]
 		a[i] = a[j]
 		a[j] = t
+
+
+## The flat: part of every room's marked places is filled. Most things belong to their room, but a fixed share of each room comes from
+## another one, so that something odd is never remarkable. There are at least three of every kind.
+static func _flat(seed_: int) -> Array:
+	var r := RandomNumberGenerator.new()
+	r.seed = seed_
+	var out := []
+	var rooms := {}
+	for s in plan().spots:
+		rooms.get_or_add(s.room, []).append(s)
+	var chosen := []                     # {spot, odd}
+	for room in rooms:
+		var here := []
+		for size in 3:
+			var of_size: Array = rooms[room].filter(func(s): return int(s.size) == size)
+			_shuffle(of_size, r)
+			here.append_array(of_size.slice(0, roundi(of_size.size() * float(Place.rule("full")))))
+		_shuffle(here, r)
+		# which places get an odd thing: evenly from small, medium and large
+		var odd := roundi(here.size() * float(Place.rule("odd")))
+		var left := [0, 0, 0]
+		for s in here:
+			left[int(s.size)] += 1
+		var want := left.map(func(n): return n * odd / float(maxi(1, here.size())))
+		var given := [0, 0, 0]
+		for i in here.size():
+			var size := int(here[i].size)
+			var is_odd: bool = given[size] < ceili(want[size]) and odd > 0
+			if is_odd:
+				given[size] += 1
+				odd -= 1
+			chosen.append({"spot": here[i], "odd": is_odd, "kind": ""})
+	for size in 3:
+		var places: Array = chosen.filter(func(c): return int(c.spot.size) == size)
+		_shuffle(places, r)
+		var kinds: Array = Kinds.names().filter(func(k): return Kinds.size_of(k) == size)
+		var fits := {}
+		for k in kinds:
+			fits[k] = places.filter(func(c): return _suits(k, c)).size()
+		kinds.sort_custom(func(a, b): return fits[a] < fits[b] or (fits[a] == fits[b] and a < b))
+		for k in kinds:                  # three of each first, once out of its rooms if that can be
+			for i in LEAST:
+				for c in places:
+					if c.kind == "" and _suits(k, c) and (i > 0 or c.odd):
+						c.kind = k
+						break
+		for c in places:
+			if c.kind == "":
+				var can: Array = kinds.filter(func(k): return _suits(k, c))
+				if can.is_empty():       # nothing of that sort fits here: anything that does
+					can = kinds.filter(func(k): return _fits(k, c.spot))
+				if can.size():
+					c.kind = can[r.randi() % can.size()]
+	for c in chosen:
+		if c.kind:
+			var s: Dictionary = c.spot
+			out.append({"kind": c.kind, "look": r.randi() % int(Kinds.ALL[c.kind].get("looks", 1)), "place": Transform3D(Basis(Vector3.UP, float(s.yaw) + r.randf_range(-0.2, 0.2)), Vector3(s.at[0], s.at[1], s.at[2])), "room": s.room})
+	return out
+
+
+static func _suits(kind: String, c: Dictionary) -> bool:
+	return (c.spot.room not in Kinds.HOMES[kind]) == c.odd and _fits(kind, c.spot)

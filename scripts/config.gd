@@ -2,7 +2,7 @@ class_name Config
 ## Every value worth changing lives here. 1 unit = 10 cm of the real shop. Seconds, degrees.
 
 # --- Network ---
-const PROTOCOL_VERSION := 1                ## only the same version plays together
+const PROTOCOL_VERSION := 2                ## only the same version plays together
 const PORT_GAME := 47770                   ## UDP
 const PORT_FIND := 47771                   ## UDP, for finding rooms
 const MAX_PLAYERS := 8
@@ -112,6 +112,15 @@ const POINTS_ALL_FOUND := 2
 const POINTS_WHISTLE := 1
 const SHOT_REWIND_SECONDS := 0.3
 const SHOT_FORGIVES := 0.9                 ## units a hit may be off, against where the shooter saw it
+
+# --- The maps ---
+## things: how many small, medium and large ones stand about in a round. hunters_from: another starting hunter from so many players on.
+## suits: players it is made for, shown where the host chooses. odd: how many of a room's things belong to another room (flat only).
+const MAPS := {
+	"shop": {"hide": HIDE_SECONDS, "minutes": HUNT_MINUTES, "minutes_default": HUNT_MINUTES_DEFAULT, "hunters_from": [TWO_HUNTERS_FROM], "whistle_reach": WHISTLE_REACH, "suits": [2, 5]},
+	"flat": {"hide": 45.0, "minutes": [4, 5, 6], "minutes_default": 5, "hunters_from": [4, 7], "whistle_reach": 28.0, "suits": [4, 8], "odd": 0.45, "full": 0.6},
+}
+const MAP_WAIT_SECONDS := 180.0            ## a device that needs longer to load a map in the room is not waited for
 
 # --- Look ---
 const PLAYER_COLORS := ["D8432F", "E9A820", "2E8B62", "2B78B8", "7D4FA8", "D9689A", "2A9D98", "E8E2D0"]

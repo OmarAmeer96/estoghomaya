@@ -6,7 +6,7 @@ extends Node3D
 const INSIDE := Vector3(0, -60, 0)         ## far below: the dark inside of the cardboard box
 const INSIDE_SIZE := Vector3(9, 5.2, 7)
 
-var shop := Shop.new()
+var shop := Place.build()
 var things: Array[Thing] = []
 var solids := StaticBody3D.new()
 var seed_ := -1
@@ -141,10 +141,7 @@ func robot_place(i: int, waiting: bool) -> Vector3:
 
 ## Free places on the floor where hiders begin, well apart.
 func free_places(count: int, r: RandomNumberGenerator) -> Array:
-	var all := []
-	for x in range(-15, 9, 3):
-		for z in range(-9, 11, 3):
-			all.append(Vector3(x, 0.05, z))
+	var all := shop.starts()
 	for i in range(all.size() - 1, 0, -1):
 		var j := r.randi() % (i + 1)
 		var t: Vector3 = all[i]
@@ -161,7 +158,7 @@ func free_places(count: int, r: RandomNumberGenerator) -> Array:
 			if out.size() < count and not touches(room, Transform3D(Basis.IDENTITY, p + Vector3.UP * 2.1)) and out.all(func(o): return o.distance_to(p) >= maxf(apart, 0.1)):
 				out.append(p)
 	while out.size() < count:            # never too few; whoever stands inside another simply walks out
-		out.append(out[out.size() % maxi(1, out.size() / 2)] if out.size() else Vector3(-4, 0.05, 2))
+		out.append(out[out.size() % maxi(1, out.size() / 2)] if out.size() else shop.starts()[0])
 	return out
 
 
@@ -189,12 +186,10 @@ func is_free(kind: String, feet: Vector3, yaw: float, skip: Array[RID], by := 0.
 	return not touches(smaller(kind, by), Transform3D(Basis(Vector3.UP, yaw), feet + Vector3.UP * (Kinds.bounds(kind).y / 2 + 0.02)), Layers.SOLID, skip)
 
 
-## About 30 places where a robot's eyes can be: all over the floor, on the counter, the crates and the top shelves.
+## Places where a robot's eyes can be.
 func viewpoints() -> Array[Vector3]:
 	if _views.is_empty():
-		for p: Vector3 in [Vector3(-15, 0, 10), Vector3(-8, 0, 9), Vector3(-1, 0, 11), Vector3(12, 0, 14), Vector3(-15, 0, 2), Vector3(-7, 0, 2), Vector3(1, 0, 4), Vector3(7, 0, 3), Vector3(-14, 0, -6), Vector3(-7, 0, -7), Vector3(1, 0, -6), Vector3(7, 0, -8),
-				Vector3(16.5, 0, 1), Vector3(16.5, 0, -9), Vector3(12, 0, -14.5), Vector3(5, 0, -13), Vector3(12.5, 0, -21.5), Vector3(4, 0, -23), Vector3(-4, 0, -24), Vector3(-12, 0, -26), Vector3(-5, 0, -30), Vector3(8, 0, -31), Vector3(15, 0, -28), Vector3(-14, 0, -32),
-				Vector3(12, 10, -4), Vector3(-19, 23.4, 0), Vector3(-6, 23.4, -14.5), Vector3(19, 23.4, -6), Vector3(13, 11.8, -35), Vector3(-15, 19, -34.5), Vector3(20, 18.6, 8), Vector3(-5, 19, -34.5)]:
+		for p: Vector3 in shop.views():
 			_views.append(p + Vector3.UP * 1.9)
 	return _views
 

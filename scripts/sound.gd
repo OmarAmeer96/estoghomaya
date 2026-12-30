@@ -123,6 +123,12 @@ func at(name_: String, place: Vector3, id := 0, reach := 60.0, volume := 1.0) ->
 	p.play()
 
 
+func no_hums() -> void:
+	for p in _loops.values():
+		p.queue_free()
+	_loops.clear()
+
+
 ## Sounds that never stop: the fridge, the fan, the street.
 func hum(name_: String, place: Vector3, reach: float, db: float) -> void:
 	if _loops.has(name_) or not _files.has(name_):
