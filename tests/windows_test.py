@@ -42,7 +42,10 @@ def picture(name):
 def buttons(log):
     m = re.findall(r"tell (\{.*\})", text(log)); return json.loads(m[-1]) if m else {"buttons": {}}
 def press(log, word, h):
-    b = next((v for k, v in buttons(log)["buttons"].items() if word in k), None)
+    for _ in range(90):       # without a graphics card a picture can take many seconds
+        b = next((v for k, v in buttons(log)["buttons"].items() if word in k), None)
+        if b: break
+        time.sleep(1)
     if not check(b, f"there is a button {word}"): print("        ", buttons(log)); return False
     x, y, *_ = rect(h); click(x + b[0], y + b[1]); return True
 def share(p, cores): k = ctypes.WinDLL("kernel32"); k.OpenProcess.restype = wt.HANDLE; k.SetProcessAffinityMask.argtypes = [wt.HANDLE, ctypes.c_size_t]; k.SetProcessAffinityMask(k.OpenProcess(0x0600, False, p.pid), cores)
