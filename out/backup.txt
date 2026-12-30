@@ -1,0 +1,17 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1018143540, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+Ok.
+
+  ok      a room opens through curl.exe while the game itself is blocked
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] database: answer 200
+        [online]   IPv4 lookup: 1 address(es), 5 ms
+        [online]   IPv6 lookup: 0 address(es), 5 ms
+        [online]   IPv4 34.107.226.223: stuck at connecting, 2605 ms
+        [online]   Windows : reply 607, answer 200
+        [online] room 548073 is open
+  ok      no errors in backup.log
+
+Deleted 1 rule(s).
+Ok.
+
+0 failed

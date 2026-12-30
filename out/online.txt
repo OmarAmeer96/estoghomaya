@@ -1,0 +1,24 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1018143540, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+  FAILED  online, Windows hosts: two whole rounds
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] database: answer 200
+        [online]   IPv4 lookup: 1 address(es), 249 ms
+        [online]   IPv6 lookup: 0 address(es), 295 ms
+        [online]   IPv4 34.107.226.223: connect 5, tls 170, reply 343, answer 200
+        [online] room 715238 is open
+        [online] 2145285072 wants to join
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] 2145285072 answered: 2 addresses, 1 seen from outside, network easy
+        [online] connected to 2145285072
+  ok      no errors in online_hosts.log
+  FAILED  still busy after 2700 seconds
+Current thread 0x00000de0 (most recent call first):
+  File "D:\a\estoghomaya\estoghomaya\tests\windows_test.py", line 12 in give_up
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1433 in run
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1075 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\threading.py", line 1032 in _bootstrap
+
+Thread 0x00000720 (most recent call first):
+  File "D:\a\estoghomaya\estoghomaya\tests\windows_test.py", line 25 in wait_for
+  File "D:\a\estoghomaya\estoghomaya\tests\windows_test.py", line 93 in online
+  File "D:\a\estoghomaya\estoghomaya\tests\windows_test.py", line 103 in <module>
