@@ -1,0 +1,23 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 0.8 s
+[online] this network: easy, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 171 ms
+[online]   IPv6 lookup: 1 address(es), 188 ms
+[online]   IPv4 34.107.226.223: connect 4, tls 91, reply 193, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] room 901234 is open
+BOT A 1.8 code 901234 at 10.1.0.175
+[online] 1572711633 wants to join
+[online] this network: easy, by stun.cloudflare.com:3478
+WARNING: rtc::impl::IceTransport::LogCallback@391: juice: Send failed, errno=101
+     at: LogCallback (src/WebRTCLibPeerConnection.cpp:56)
+[online] 1572711633 answered: 2 addresses, 1 seen from outside, network strict
+[online] no direct connection to 1572711633 (answered: true, ice state 1)
+[online] 569259103 wants to join
+[online] this network: easy, by stun.cloudflare.com:3478
+WARNING: rtc::impl::IceTransport::LogCallback@391: juice: Send failed, errno=101
+     at: LogCallback (src/WebRTCLibPeerConnection.cpp:56)
+[online] 569259103 answered: 2 addresses, 1 seen from outside, network strict
+[online] no direct connection to 569259103 (answered: true, ice state 1)
