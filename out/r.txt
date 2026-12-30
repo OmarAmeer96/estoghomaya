@@ -1,0 +1,13 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+RESULT rules: OK   (6927 checks, 0 failed)
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+RESULT controls: OK   (120 checks, 0 failed)
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+RESULT places shop: OK   (1429 checks, 0 failed)
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+  out of place in each room: 43% to 50%, never fewer than 5 things
+RESULT places flat: OK   (17580 checks, 0 failed)
