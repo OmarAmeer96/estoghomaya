@@ -31,6 +31,7 @@ var points := {}                         ## id -> points of this round
 var winner := ""                         ## "hunters", "hiders" or "nobody"
 var watch_only := false                  ## found players only watch
 var hunt_seconds := 0.0
+var early := 0.34                        ## how much of a reload a dart may come too soon
 
 
 ## ids: everybody in the round. hunters: who starts as one (see pick_hunters).
@@ -180,8 +181,8 @@ func hits_left(id: int) -> int:
 
 func can_shoot(id: int) -> bool:
 	var p: One = players.get(id)
-	# a tenth of forgiveness: messages do not arrive evenly
-	return p != null and p.hunter and stage == HUNT and p.wound_down <= 0.0 and p.reload <= 0.34 / Config.DARTS_PER_SECOND
+	# some forgiveness: messages do not arrive evenly. Who shot early waits longer afterwards.
+	return p != null and p.hunter and stage == HUNT and p.wound_down <= 0.0 and p.reload <= early / Config.DARTS_PER_SECOND
 
 
 ## A dart landed. target: the hider it hit, or 0 for a real thing, a wall or nothing.

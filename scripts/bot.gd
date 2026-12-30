@@ -21,7 +21,13 @@ var _seen := {}
 func _ready() -> void:
 	_r.seed = hash(Settings.player_name) + int(Platform.arg("seed", "1"))
 	Room.event.connect(_on_event)
-	Room.ended.connect(func(why, more): say("ended %s %s" % [why, more]))
+	Room.ended.connect(func(why, more):
+		if Platform.arg("retry") != "" and why in ["NET_NO_ROOM", "NET_HOST_SILENT", "NET_NO_INTERNET", "NET_NO_SERVER"]:      # the other machine is not that far yet
+			await get_tree().create_timer(5.0).timeout
+			main._connecting()
+			Net.join_online(Platform.arg("join"))
+			return
+		say("ended %s %s" % [why, more]))
 	Room.to_lobby.connect(func(why): say("lobby " + why))
 	Net.joined.connect(func(): say("joined"))
 	Net.rooms_changed.connect(func(): say("sees %s" % JSON.stringify(Net.rooms.keys())))
@@ -93,6 +99,10 @@ func _finish() -> void:
 				where[id] = [snapped(p.global_position.x, 0.01), snapped(p.global_position.y, 0.01), snapped(p.global_position.z, 0.01), p.kind, p.locked, p.visible]
 			say("places " + JSON.stringify(where))
 		say("points " + JSON.stringify(Room.members))
+		if Net.far:
+			for id in Room.members:
+				if id != Net.my_id() and Net.delay_to(id) > 0.0:
+					say("delay to %s %d ms" % [Room.members[id].name, Net.delay_to(id)])
 
 
 ## --tell: where every button is, in pixels of the screen, for tests that press them like a person.

@@ -1,0 +1,24 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$code": {
+        ".read": "$code.matches(/^[0-9]{6}$/)",
+        ".write": "$code.matches(/^[0-9]{6}$/)",
+        ".validate": "newData.hasChild('created')",
+        "created": { ".validate": "newData.isNumber()" },
+        "peers": {
+          "$peer": {
+            ".validate": "newData.hasChild('joined') && $peer.length <= 40",
+            "joined": { ".validate": "newData.isNumber()" },
+            "offer": { ".validate": "newData.isString() && newData.val().length <= 20000" },
+            "answer": { ".validate": "newData.isString() && newData.val().length <= 20000" },
+            "$other": { ".validate": false }
+          }
+        },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}

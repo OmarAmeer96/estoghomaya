@@ -29,6 +29,8 @@ var _roster: VBoxContainer
 var _fly: Tween
 var _result_ui: Control
 var _loading: Control
+var _steps: Array[Label] = []              ## while an online room is joined
+var _missed := false                       ## a friend could not connect to this online room
 
 
 func _ready() -> void:
@@ -56,6 +58,10 @@ func _ready() -> void:
 		if why:
 			_message(tr(why)))
 	Room.ended.connect(_on_ended)
+	Net.step.connect(_show_step)
+	Net.missed.connect(func():
+		_missed = true
+		_show_roster())
 	Settings.changed.connect(func(k):
 		if k == "language":
 			get_window().title = tr("GAME_NAME")
@@ -307,7 +313,7 @@ func show_home() -> void:
 	name_.text_submitted.connect(func(_x): name_.release_focus())
 	r.add_child(name_)
 	col.add_child(Colors.new())
-	col.add_child(Look.space(2))
+	col.add_child(_where(func(): pass))
 	col.add_child(Look.sticker("CREATE_ROOM", _create, Look.STICKER, 30))
 	col.add_child(Look.sticker("JOIN_ROOM", show_join, Look.STICKER, 30))
 	col.add_child(Look.sticker("PRACTICE", show_practice, Look.PAPER, 24))
@@ -336,7 +342,21 @@ func _settings() -> void:
 			was.visible = true)
 
 
+## Same Wi-Fi or online: for the room one opens and for the one one joins.
+func _where(changed: Callable) -> Control:
+	var c := Look.choice([tr("SAME_WIFI"), tr("ONLINE")], int(Settings.online), func(i: int):
+		if Settings.online != (i == 1):
+			Settings.set_value("online", i == 1)
+			changed.call())
+	c.alignment = FlowContainer.ALIGNMENT_CENTER
+	return c
+
+
 func _create() -> void:
+	if Settings.online:
+		_connecting(true)
+		Room.open_online()
+		return
 	var why := Room.open()
 	if why:
 		_message(tr(why))
@@ -346,11 +366,16 @@ func _create() -> void:
 
 func show_join() -> void:
 	var p := _side_page(520)
+	var online := Settings.online
 	_head(p, "JOIN_ROOM", show_home)
-	p.inside.add_child(Look.label(tr("ROOMS_NEAR"), 23, Look.STAMP, false, 600))
-	_join_list = Look.column(8)
-	_join_list.custom_minimum_size.y = 150
-	p.inside.add_child(_join_list)
+	p.inside.add_child(_where(show_join))
+	if online:
+		p.inside.add_child(Look.words(tr("ONLINE_HINT"), 20))
+	else:
+		p.inside.add_child(Look.label(tr("ROOMS_NEAR"), 23, Look.STAMP, false, 600))
+		_join_list = Look.column(8)
+		_join_list.custom_minimum_size.y = 150
+		p.inside.add_child(_join_list)
 	p.inside.add_child(Look.label(tr("CODE"), 23, Look.STAMP, false, 600))
 	var r := Look.row(10)
 	p.inside.add_child(r)
@@ -362,16 +387,24 @@ func show_join() -> void:
 	r.add_child(f)
 	var enter := func():
 		f.release_focus()
-		if Net.join_code(f.text):
+		var six := Net.digits(f.text) != ""
+		var near := not Net.read_code(f.text).is_empty()       # only rooms on Wi-Fi have such a code
+		if online and six and not near:
+			_connecting()
+			Net.join_online(f.text)
+		elif not online and Net.join_code(f.text):
 			_connecting()
 		else:
-			_join_note.text = tr("WRONG_CODE")
+			_join_note.text = tr("WRONG_CODE" if not six else ("CODE_IS_WIFI" if online else "CODE_NOT_WIFI"))
 			Sound.play("no")
 	f.text_submitted.connect(func(_t): enter.call())
 	r.add_child(Look.sticker("ENTER", enter, Look.STICKER, 26))
 	_join_note = Look.words("", 20, Look.STAMP)
 	p.inside.add_child(_join_note)
 	_turn_to("join", p)
+	if online:
+		Net.stop_finding()
+		return
 	Net.start_finding()
 	_list_rooms()
 
@@ -403,19 +436,40 @@ func _list_rooms() -> void:
 		_join_list.add_child(b)
 
 
-func _connecting() -> void:
+func _connecting(opening := false) -> void:
 	Net.stop_finding()
 	Platform.stay_awake(true)
 	var p := _side_page(470)
 	p.inside.add_child(Look.space(20))
-	var l := Look.words(tr("CONNECTING"), 26)
+	var l := Look.words(tr("OPENING_ONLINE" if opening else "CONNECTING"), 26)
 	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	p.inside.add_child(l)
+	_steps.clear()
+	if Settings.online and not opening:
+		for i in 3:
+			var r := Look.row(12)
+			var n := Look.label(str(i + 1), 26, Look.STAMP, true)
+			var w := Look.words(tr("ONLINE_STEP_%d" % (i + 1)), 21)
+			r.add_child(n)
+			r.add_child(w)
+			r.modulate.a = 0.35
+			p.inside.add_child(r)
+			_steps.append(w)
 	p.inside.add_child(Look.space(20))
 	p.inside.add_child(Look.sticker("CANCEL", func():
 		Room.leave()
-		show_join(), Look.PAPER, 24))
+		if opening:
+			show_home()
+		else:
+			show_join(), Look.PAPER, 24))
 	_turn_to("connecting", p)
+
+
+## Joining online: how far it is, so that everybody can say where it stopped.
+func _show_step(n: int) -> void:
+	for i in _steps.size():
+		if is_instance_valid(_steps[i]):
+			_steps[i].get_parent().modulate.a = 1.0 if i < n else 0.35
 
 
 func show_lobby() -> void:
@@ -429,8 +483,15 @@ func show_lobby() -> void:
 	var c := Look.label(Net.code, 40, Look.STAMP, false, 700)
 	c.name = "code"
 	r.add_child(c)
+	_missed = false
+	if host and Net.far:
+		var copy := Look.link(tr("COPY"), Callable(), 20)
+		copy.pressed.connect(func():
+			DisplayServer.clipboard_set(Net.code)
+			copy.text = tr("COPIED"))
+		r.add_child(copy)
 	if host:
-		p.inside.add_child(Look.words(tr("CODE_HINT"), 17, Color(Look.PEN, 0.75)))
+		p.inside.add_child(Look.words(tr("CODE_HINT_ONLINE" if Net.far else "CODE_HINT"), 17, Color(Look.PEN, 0.75)))
 	_roster = Look.column(3)
 	p.inside.add_child(_roster)
 	p.inside.add_child(Look.space(2))
@@ -503,6 +564,8 @@ func _show_roster() -> void:
 		var wait := Look.words(tr("ROUND_RUNNING" if Room.playing and not Room.in_round else "HOST_STARTS"), 22, Look.STAMP)
 		wait.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		_roster.add_child(wait)
+	if _missed:
+		_roster.add_child(Look.words(tr("NET_MISSED"), 17, Look.STAMP))
 	var out := Look.link(tr("LEAVE_ROOM"), func():
 		Room.leave()
 		show_home())
@@ -553,12 +616,26 @@ func _message(text: String, more: Array = []) -> void:
 func _on_ended(reason: String, more: String) -> void:
 	_end_game()
 	show_home()
-	if reason == "NET_NOT_REACHED":
+	if reason == "NET_NO_DIRECT":
+		_message(tr(reason), _why_not_direct(Net.online.net.kind, Net.online.their_kind))
+	elif reason in ["NET_NO_SERVER", "NET_HOST_SILENT"]:
+		_message(tr(reason), [tr(reason + "_1"), tr(reason + "_2")])
+	elif reason == "NET_NOT_REACHED":
 		_message(tr(reason), [tr("NET_HELP_1"), tr("NET_HELP_2"), tr("NET_HELP_3")])
 	elif reason == "NET_VERSION" and more:
 		_message(tr(reason) + "\n" + tr("NET_VERSIONS_X") % [Net.version(), more])
 	else:
 		_message(tr(reason))
+
+
+## What to try, beginning with the network that is in the way, if it is known.
+func _why_not_direct(here: String, there: String) -> Array:
+	var first := "NO_DIRECT_AGAIN"
+	if here in [Stun.STRICT, Stun.BLOCKED]:
+		first = "NO_DIRECT_HERE"
+	elif there in [Stun.STRICT, Stun.BLOCKED]:
+		first = "NO_DIRECT_THERE"
+	return [tr(first), tr("NO_DIRECT_HOST"), tr("NO_DIRECT_WIFI")]
 
 
 func _on_back() -> void:
@@ -796,6 +873,8 @@ func _auto() -> void:
 		var b = load("res://tests/gallery.gd" if Platform.arg("bot") == "gallery" else "res://scripts/bot.gd").new()
 		b.main = self
 		add_child(b)
+	if Platform.arg("online") != "":
+		Settings.online = true
 	if Platform.arg("host") != "":
 		_create()
 	elif Platform.arg("join") != "":
@@ -805,6 +884,8 @@ func _auto() -> void:
 			while Net.rooms.is_empty():
 				await get_tree().create_timer(0.2).timeout
 			Net.join(Net.rooms.keys()[0])
+		elif Settings.online:
+			Net.join_online(to)
 		elif to.contains("."):
 			Net.join(to)
 		else:

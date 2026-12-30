@@ -18,6 +18,29 @@ const FIND_EVERY_SECONDS := 1.0            ## how often "who has a room?" is ask
 const FIND_FORGET_SECONDS := 3.5           ## a room this quiet leaves the list
 const LOAD_WAIT_SECONDS := 20.0            ## a round starts without a device that takes longer
 
+# --- Online rooms (online.gd) ---
+const FIREBASE_DB_URL := "https://hide-and-seek-36ba0-default-rtdb.europe-west1.firebasedatabase.app"      ## no secret: its rules guard it
+const STUN_SERVERS := ["stun.l.google.com:19302", "stun.cloudflare.com:3478", "stun1.l.google.com:19302"]     ## free, and they only tell a device its own address
+const STUN_SECONDS := 2.5                  ## longest wait for them
+const STUN_FRESH_SECONDS := 30.0           ## then a phone may be on another network
+const ROOM_LIFETIME_SECONDS := 900.0       ## a room not refreshed for so long is forgotten
+const ROOM_REFRESH_SECONDS := 240.0
+const SIGNAL_SECONDS := 1.0                ## how often the host looks who wants to join
+const SIGNAL_SECONDS_IN_ROUND := 4.0
+const HOST_ANSWER_SECONDS := 30.0          ## a host who is in another app needs a moment
+const GATHER_SECONDS := 5.0
+const CONNECT_SECONDS := 18.0
+const HTTP_TIMEOUT_SECONDS := 15.0         ## longest wait for the room list
+const HTTP_NEXT_TRY_SECONDS := 1.5         ## a slow address gets company after this long
+const HTTP_ASK_PHONE_SECONDS := 2.0        ## then the system's own network code is asked too
+const QUICK_WAITING := 3000                ## bytes; more places than this are not left waiting on a slow line
+const SMOOTH_MOST_ONLINE := 0.25           ## the internet delivers less evenly than Wi-Fi
+const SILENCE_ONLINE_SECONDS := 12.0
+const SILENCE_LOBBY_ONLINE_SECONDS := 90.0 ## sending the code to friends means leaving the game for a while
+const SHOT_REWIND_ONLINE_SECONDS := 0.6    ## way there and back, and the smoothing
+const STEP_FORGIVES_ONLINE := 2.0          ## units more between what the host has heard and where somebody says they are
+const SHOTS_EARLY_ONLINE := 1.0            ## two darts may arrive together; no more of them than usual
+
 # --- Movement ---
 const GRAVITY := 35.0
 const ROBOT_SPEED := 10.0

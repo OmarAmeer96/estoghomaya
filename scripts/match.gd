@@ -100,6 +100,8 @@ func setup(data: Dictionary, my: int, world_: World, camera_: CameraRig, effects
 	if _is_judge():
 		var starting := _order.filter(func(id): return people[id].hunter)
 		rules = Rules.new(_order, starting, data.minutes, data.watch)
+		if Net.far:
+			rules.early = Config.SHOTS_EARLY_ONLINE
 		for id in _hiders:
 			rules.players[id].kind = players[id].kind
 	camera.follow(me)
@@ -473,6 +475,8 @@ func judge_shot(by: int, s: Dictionary) -> void:
 	s.by = by
 	if s.target != 0 and practice == "" and not _really_hit(by, s):
 		s.target = 0
+		if Platform.arg("bot") != "":
+			print("[match] a hit of %d did not count" % by)
 	if s.target != 0 and (not rules.players.has(s.target) or rules.players[s.target].hunter or rules.players[s.target].found):
 		s.target = 0
 	if practice == "":
@@ -511,7 +515,7 @@ func judge_lock(id: int, on: bool, at: Vector3, yaw: float) -> void:
 		return
 	var why := ""
 	if on and id != my_id:
-		if tracks[id].newest().distance_to(at) > 1.5:
+		if tracks[id].newest().distance_to(at) > 1.5 + Net.step_forgives():
 			why = "LOCK_HIDDEN"
 		else:
 			why = _why_no_lock(players[id], at, yaw)
@@ -529,7 +533,7 @@ func judge_become(id: int, kind: String, look: int, at: Vector3) -> void:
 	# there must be such a thing within reach of where that player is
 	if practice == "":
 		var feet: Vector3 = players[id].global_position if id == my_id else tracks[id].newest()
-		if feet.distance_to(at) > 2.0:
+		if feet.distance_to(at) > 2.0 + Net.step_forgives():
 			return
 		var reach := Config.BECOME_REACH + 3.5
 		var near := world.things.any(func(t): return t.kind == kind and t.global_position.distance_to(feet) < reach + Kinds.bounds(kind).length())

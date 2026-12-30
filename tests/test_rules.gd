@@ -42,6 +42,7 @@ func _ready() -> void:
 	leaving()
 	codes()
 	finding()
+	far()
 	print("RESULT rules: %s   (%d checks, %d failed)" % ["OK" if bad == 0 else "FAILED", good + bad, bad])
 	get_tree().quit(0 if bad == 0 else 1)
 
@@ -302,3 +303,37 @@ func finding() -> void:
 	check("a phone's hotspot", Net.rank(phone) == ["192.168.43.1"])
 	var pc := [{"name": "a", "friendly": "Local Area Connection* 10", "addresses": ["192.168.137.1"]}, {"name": "b", "friendly": "Wi-Fi", "addresses": ["192.168.1.3"]}]
 	check("a computer that shares its Wi-Fi", Net.rank(pc) == ["192.168.1.3", "192.168.137.1"])
+
+
+## Online rooms: their codes, the servers' answers, and more patience for a slow line.
+func far() -> void:
+	var ok := true
+	for i in 3000:
+		var c := Online.new_code()
+		ok = ok and c.length() == 6 and Net.digits(c) == c and Net.read_code(c).is_empty()
+	check("an online code is never a Wi-Fi code", ok)
+	check("typed in Arabic, with a space: " + Net.digits("١٢٣ ٤٥٦"), Net.digits("١٢٣ ٤٥٦") == "123456")
+	var id := Crypto.new().generate_random_bytes(12)
+	var head := PackedByteArray([1, 1, 0, 24, 0x21, 0x12, 0xA4, 0x42]) + id
+	var other := PackedByteArray([0x80, 0x22, 0, 5, 65, 66, 67, 68, 69, 0, 0, 0])
+	check("the port a server saw", Stun.seen_port(head + other + PackedByteArray([0, 0x20, 0, 8, 0, 1, 0x21 ^ 0xC3, 0x12 ^ 0x50, 1, 2, 3, 4])) == 0xC350)
+	check("nonsense is no answer", Stun.seen_port(PackedByteArray([1, 1, 0, 9])) == 0 and Stun.seen_port(head) == 0 and Stun.seen_port(Stun.question(id)) == 0)
+	for online in [false, true]:
+		Net.far = online
+		var t := Track.new()
+		for i in 60:                           # runs 10 units a second
+			t.add(Track.pack(1000 + i * 33, Vector3(i * 0.33, 0, 0), 0, 0, true, false), 1000 + i * 33)
+		var now := 1000.0 + 59 * 33
+		var back := (t.newest().x - t.seen_at(now - 550.0, now).x) / 10.0
+		check("%s: a hit counts as the shooter saw it, %.2f s back" % ["online" if online else "Wi-Fi", back], absf(back - (0.55 if online else 0.3)) < 0.03)
+		var r := Rules.new([1, 2], [1], 3)
+		hunt(r)
+		if online:
+			r.early = Config.SHOTS_EARLY_ONLINE
+		var hits := 0
+		for i in 9:                            # nine darts of three seconds arrive in three bunches
+			if i % 3 == 0 and i:
+				run(r, 1.0)
+			hits += int(r.dart(1, 0))
+		check("%s: darts in bunches, %d counted" % ["online" if online else "Wi-Fi", hits], hits <= 6 and (hits > 3) == online)
+	Net.far = false

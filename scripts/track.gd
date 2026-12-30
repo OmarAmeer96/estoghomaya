@@ -17,7 +17,7 @@ var shown := 0.0                       ## the moment on the screen now, by the s
 var _states: Array[PackedFloat64Array] = []    ## time, x, y, z, yaw, pitch, flags
 var _late := INF                       ## smallest gap seen between the sender's clock and ours, in ms
 var _uneven := 0.0                     ## how late the slow messages come after the quick ones, in ms
-var _delay := Config.SMOOTH_MOST       ## how far behind the newest places it is shown, in seconds
+var _delay := Net.smooth_most()        ## how far behind the newest places it is shown, in seconds
 var _last_look := 0.0
 
 
@@ -66,7 +66,7 @@ func show_at(now_ms: float) -> void:
 	if _states.is_empty():
 		return
 	# Just late enough for the next place to be here already. Changes slowly, so nobody sees it.
-	var want := clampf(1.0 / Config.SEND_RATE + _uneven / 1000.0 + 0.004, Config.SMOOTH_LEAST, Config.SMOOTH_MOST)
+	var want := clampf(1.0 / Config.SEND_RATE + _uneven / 1000.0 + 0.004, Config.SMOOTH_LEAST, Net.smooth_most())
 	_delay = move_toward(_delay, want, clampf((now_ms - _last_look) / 1000.0, 0.0, 0.1) * 0.03)
 	_last_look = now_ms
 	var last := _states[-1]
@@ -107,7 +107,7 @@ func seen_at(moment: float, now_ms: float) -> Vector3:
 	if _states.is_empty():
 		return Vector3.INF
 	var here := now_ms - _late
-	return place_at(clampf(moment, here - Config.SHOT_REWIND_SECONDS * 1000.0, here))
+	return place_at(clampf(moment, here - Net.shot_rewind() * 1000.0, here))
 
 
 func _speed(a: PackedFloat64Array, b: PackedFloat64Array) -> Vector3:

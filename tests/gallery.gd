@@ -51,8 +51,52 @@ func _shot(name_: String, pause := 0.8) -> void:
 	Engine.time_scale = 1.0
 
 
+## --online_only: the screens of online rooms, without any network.
+func _online() -> void:
+	await _shot("home_wifi", 2.0)
+	Settings.online = true
+	main.show_home()
+	await _shot("home_online", 1.0)
+	main.show_join()
+	await _shot("join_online", 1.6)
+	main._join_note.text = tr("CODE_IS_WIFI")
+	await _shot("join_online_wifi_code", 0.5)
+	Settings.online = false
+	main.show_join()
+	main._join_note.text = tr("CODE_NOT_WIFI")
+	await _shot("join_wifi_other_code", 1.6)
+	Settings.online = true
+	main._connecting(true)
+	await _shot("opening_online", 1.0)
+	main._connecting()
+	main._show_step(2)
+	await _shot("connecting_online", 1.0)
+	main.show_home()
+	for m in [["NET_NO_DIRECT", main._why_not_direct(Stun.STRICT, Stun.EASY)], ["NET_HOST_SILENT", [tr("NET_HOST_SILENT_1"), tr("NET_HOST_SILENT_2")]],
+			["NET_NO_SERVER", [tr("NET_NO_SERVER_1"), tr("NET_NO_SERVER_2")]], ["NET_NO_ROOM", []]]:
+		main._message(tr(m[0]), m[1])
+		await _shot("message_" + m[0].substr(4).to_lower(), 1.0)
+		main.ui.get_node("message").free()
+	Net.far = true
+	Net.state = Net.State.HOSTING
+	Net.code = "482915"
+	Room._furnish()
+	for i in 3:
+		Room.members[i + 2] = {"name": (["سارة", "كريم", "منى"] if Settings.language == "ar" else ["Sara", "Karim", "Mona"])[i], "color": (Settings.color + i + 1) % 8, "points": 0, "here": true}
+	main.show_lobby()
+	await _shot("room_online", 1.6)
+	main._missed = true
+	main._show_roster()
+	await _shot("room_online_missed", 0.6)
+	print("GALLERY done")
+	OS.kill(OS.get_process_id())
+
+
 func _run() -> void:
 	await _until(func(): return main.screen == "home")
+	if Platform.arg("online_only") != "":
+		_online()
+		return
 	await _shot("home", 2.0)
 	for page in ["join", "practice", "help"]:
 		main.call("show_" + page)

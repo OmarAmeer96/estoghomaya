@@ -1,0 +1,56 @@
+name: Online test
+# Online rooms over the real internet and the real room list: a Windows machine and an Android emulator with a computer copy, in two different places.
+# Windows opens a room and the others join it; then the phone opens one and Windows joins. After that, the backup ways to the room list.
+on:
+  workflow_dispatch:
+    inputs:
+      release: { default: test }
+      phone: { default: "onjoins onhosts onbackup" }
+      windows: { default: "online backup" }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}" }
+jobs:
+  rooms:
+    runs-on: ubuntu-24.04
+    outputs: { one: "${{ steps.r.outputs.one }}", two: "${{ steps.r.outputs.two }}" }
+    steps:
+      - id: r
+        run: echo "one=$(shuf -i 700000-799999 -n 1)" >> $GITHUB_OUTPUT; echo "two=$(shuf -i 800000-899999 -n 1)" >> $GITHUB_OUTPUT      # Wi-Fi codes end at 655359
+  windows:
+    needs: rooms
+    runs-on: windows-2025
+    timeout-minutes: 90
+    defaults: { run: { shell: bash } }
+    env: { PYTHONIOENCODING: utf-8, PYTHONUTF8: 1, ROOM1: "${{ needs.rooms.outputs.one }}", ROOM2: "${{ needs.rooms.outputs.two }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release download ${{ inputs.release }} -p estoghomaya-windows.zip -D dl && pip install -q pillow
+      - run: |
+          mkdir -p out; BAD=0
+          for p in ${{ inputs.windows }}; do
+            python -u tests/windows_test.py $p > out/$p.txt 2>&1 < /dev/null || BAD=1; cat out/$p.txt
+            echo "::notice title=$p::$(cut -c1-230 out/$p.txt | head -c 3500 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
+          done; exit $BAD
+      - if: always()
+        run: rm -rf out/unzipped && .github/keep.sh online-windows
+  phone:
+    needs: rooms
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env: { IMAGE: "system-images;android-34;google_apis;x86_64", GPU: swiftshader_indirect, LIGHT: "--tiny", WORDS: "--headless", FIRST: 900, ROOM1: "${{ needs.rooms.outputs.one }}", ROOM2: "${{ needs.rooms.outputs.two }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          gh release download ${{ inputs.release }} -p estoghomaya.apk -p estoghomaya-windows.zip -D dl; unzip -q dl/estoghomaya-windows.zip -d win; touch win/.gdignore dl/.gdignore
+          .github/setup-godot.sh templates/android_release.apk
+          sudo cp addons/webrtc_native/lib/libwebrtc_native.linux.template_debug.x86_64.so /usr/local/bin/      # for the computer copy, which plays from the Windows program's files
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift
+          SM=$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager; yes | $SM --licenses > /dev/null || true
+          $SM "platform-tools" emulator "$IMAGE" > /dev/null; pip install -q pillow --break-system-packages
+      - run: .github/swap-engine.sh
+      - run: .github/android-test.sh dl/estoghomaya.apk "${{ inputs.phone }}"
+      - if: always()
+        run: .github/keep.sh online-phone

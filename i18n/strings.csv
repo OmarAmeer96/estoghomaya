@@ -8,6 +8,8 @@ YOUR_NAME,اسمك,Your name
 YOUR_COLOR,لونك,Your colour
 CREATE_ROOM,افتح أوضة,Create room
 JOIN_ROOM,ادخل أوضة,Join room
+SAME_WIFI,نفس الواي فاي,Same Wi-Fi
+ONLINE,أونلاين,Online
 PRACTICE,تدريب,Practice
 SETTINGS,الإعدادات,Settings
 HOW_TO_PLAY,إزاي تلعب,How to play
@@ -20,6 +22,15 @@ NONE_FOUND,مفيش أوض ظاهرة. خد الكود من صاحب الأوض�
 CODE,الكود,Code
 ENTER,ادخل,Join
 WRONG_CODE,الكود ده مش مظبوط. راجعه تاني.,That code isn't right. Please check it.
+CODE_NOT_WIFI,الكود ده مش بتاع أوضة على الواي فاي. راجعه، ولو الأوضة أونلاين اختار «أونلاين» فوق.,"This isn't a Wi-Fi room's code. Check it, or choose Online above if the room is online."
+CODE_IS_WIFI,ده كود أوضة على الواي فاي مش أونلاين. اختار «نفس الواي فاي» فوق.,"This is the code of a Wi-Fi room, not an online one. Choose Same Wi-Fi above."
+ONLINE_HINT,العب مع صحابك من أي مكان. خد الكود من اللي فتح الأوضة أونلاين.,Play with friends anywhere. Ask the one who opened the online room for the code.
+OPENING_ONLINE,بنفتح أوضة أونلاين…,Opening an online room…
+ONLINE_STEP_1,بندوّر على الأوضة,Looking for the room
+ONLINE_STEP_2,مستنيين جهاز صاحب الأوضة,Waiting for the host's device
+ONLINE_STEP_3,بنوصّل الجهازين ببعض,Connecting the two devices
+COPY,انسخ,Copy
+COPIED,اتنسخ,Copied
 CONNECTING,بندخل الأوضة…,Joining the room…
 CANCEL,إلغاء,Cancel
 ROOM_OF_X,أوضة %s,%s's room
@@ -28,6 +39,7 @@ OTHER_VERSION_X,إصدار %s,version %s
 LOBBY,الأوضة,The room
 ROOM_CODE,كود الأوضة,Room code
 CODE_HINT,صحابك على نفس الواي فاي هيشوفوا الأوضة لوحدها، أو يكتبوا الكود ده.,Friends on the same Wi-Fi see the room by itself or type this code.
+CODE_HINT_ONLINE,ابعت الكود لصحابك. أي حد معاه نت ونفس إصدار اللعبة يقدر يدخل.,Send this code to your friends. Anyone with internet and the same version can join.
 ROUND_LENGTH,وقت البحث,Hunt time
 MINUTES_X,%d دقايق,%d min
 WATCH_ONLY,اللي يتمسك يتفرج بس,Found players only watch
@@ -133,7 +145,7 @@ WINDOW_SIZE,حجم الشباك,Window size
 MONITOR,أنهي شاشة,Monitor
 MEASURE_AGAIN,قيس تاني,Measure again
 VERSION_X,إصدار %s,Version %s
-CREDITS,"الخامات والموديلات من Poly Haven و ambientCG (CC0). الأصوات من Kenney و Ben Burnes و rubberduck (CC0). الخطوط: Aref Ruqaa و Readex Pro (Open Font License). معمولة بمحرك Godot.","Materials and models from Poly Haven and ambientCG (CC0). Sounds by Kenney, Ben Burnes and rubberduck (CC0). Fonts: Aref Ruqaa and Readex Pro (Open Font License). Made with Godot Engine."
+CREDITS,"الخامات والموديلات من Poly Haven و ambientCG (CC0). الأصوات من Kenney و Ben Burnes و rubberduck (CC0). الخطوط: Aref Ruqaa و Readex Pro (Open Font License). الاتصال الأونلاين: libdatachannel (MPL 2.0). معمولة بمحرك Godot.","Materials and models from Poly Haven and ambientCG (CC0). Sounds by Kenney, Ben Burnes and rubberduck (CC0). Fonts: Aref Ruqaa and Readex Pro (Open Font License). Online connection: libdatachannel (MPL 2.0). Made with Godot Engine."
 HOW_1,كل واحد مستخبي شكله حاجة من حاجات الدكان. قدامكم 30 ثانية تختاروا الشكل والمكان وتتثبتوا.,"Every hider looks like something in the shop. You have 30 seconds to choose a shape and a place, then lock."
 HOW_2,الصيادين روبوتات زمبلك بتضرب سهام فوم. اللي يضرب حاجة حقيقية الزمبلك بتاعه يفك.,Hunters are wind-up robots with foam darts. Shooting a real thing unwinds their spring.
 HOW_3,كل 35 ثانية المستخبي بيصفّر غصب عنه. لو صفّرت بمزاجك تكسب نقطة، 3 مرات بالكتير.,"Every 35 seconds a hider whistles, like it or not. Whistle on purpose for a point, up to 3 times."
@@ -153,6 +165,22 @@ NET_VERSIONS_X,عندك %s وعند صاحب الأوضة %s,You have %s and the
 NET_FULL,الأوضة مليانة، 8 لاعبين.,The room is full with 8 players.
 NET_HOST_LEFT,صاحب الأوضة خرج، فالأوضة اتقفلت.,"The host left, so the room is closed."
 NET_LOST,الاتصال بالأوضة ضاع. قرّب من الراوتر وجرّب تاني.,The connection to the room was lost. Move closer to the router and try again.
+NET_NO_INTERNET,الجهاز ده مش واصل للنت. اتأكد من النت وجرّب تاني.,This device can't reach the internet. Check the connection and try again.
+NET_NO_SERVER,النت شغال، بس الشبكة دي مش بتوصل لقايمة الأوض الأونلاين.,"The internet works, but this network doesn't reach the list of online rooms."
+NET_NO_SERVER_1,جرّب شبكة تانية: داتا الموبايل بدل الواي فاي، أو العكس.,"Try another network: mobile data instead of Wi-Fi, or the other way round."
+NET_NO_SERVER_2,لو مشغّل VPN اقفله وجرّب تاني.,"If a VPN is on, turn it off and try again."
+NET_NO_ROOM,مفيش أوضة أونلاين مفتوحة بالكود ده. راجع الكود مع صاحب الأوضة.,No online room is open with this code. Check the code with the host.
+NET_HOST_SILENT,لقينا الأوضة، بس جهاز صاحبها ما ردش.,"We found the room, but the host's device didn't answer."
+NET_HOST_SILENT_1,خلّي صاحب الأوضة يرجع للعبة ويسيبها مفتوحة قدامه وإنت بتدخل.,Ask the host to go back to the game and keep it open while you join.
+NET_HOST_SILENT_2,لو لسه، خليه يقفل الأوضة ويفتح واحدة جديدة.,"If it still doesn't work, the host can close the room and open a new one."
+NET_NO_DIRECT,لقينا صاحب الأوضة، بس الشبكتين منعوا الجهازين يوصلوا لبعض مباشرة. جرّبوا بالترتيب:,"We found the host, but the two networks kept your devices from connecting directly. Try these in order:"
+NO_DIRECT_HERE,المشكلة غالبًا من شبكتك إنت. ادخل على شبكة تانية: واي فاي بدل الداتا، أو العكس.,"The problem is probably your own network. Use another one: Wi-Fi instead of mobile data, or the other way round."
+NO_DIRECT_THERE,المشكلة غالبًا من شبكة صاحب الأوضة. خليه يدخل على شبكة تانية ويفتح الأوضة من جديد.,The problem is probably the host's network. Ask them to use another one and open the room again.
+NO_DIRECT_AGAIN,جرّب تاني مرة، وبعدها غيّر الشبكة: واي فاي بدل الداتا، أو العكس.,"Try once more, then change the network: Wi-Fi instead of mobile data, or the other way round."
+NO_DIRECT_HOST,خلّوا حد تاني يفتح الأوضة، ويفضل يكون على واي فاي البيت.,"Let somebody else open the room, best on their Wi-Fi at home."
+NO_DIRECT_WIFI,لو إنتم في نفس المكان، العبوا على نفس الواي فاي أو هوتسبوت.,"If you are in the same place, play on the same Wi-Fi or a hotspot."
+NET_ONLINE_LOST,الاتصال بالأوضة الأونلاين اتقطع. اتأكد من النت وادخل بالكود تاني.,The connection to the online room was lost. Check your internet and join with the code again.
+NET_MISSED,في صاحب حاول يدخل والشبكتين ما وصلوش ببعض. خلّوا حد تاني يفتح الأوضة.,"A friend tried to join, but the two networks don't connect. Let somebody else open the room."
 SORRY,معلش,Sorry
 KIND_can,علبة ساقع,Drinks can
 KIND_soda_bottle,إزازة ساقع,Soda bottle

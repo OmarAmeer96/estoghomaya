@@ -1,6 +1,7 @@
 extends Node
 ## All network setup: the host's address and its 6-digit code, finding rooms, connecting, sending and noticing silence.
-## Everything stays inside the local network. Players talk only to the host.
+## Two kinds of rooms: on the same Wi-Fi, where everything stays inside the local network, and online ones for friends on
+## other networks (online.gd). Players talk only to the host in both.
 ## A message is an array: a kind (see room.gd) and what belongs to it. Places travel by themselves, unreliably but quickly.
 
 signal joined()                            ## this device reached the host
@@ -9,8 +10,11 @@ signal player_left(id: int)                ## host only
 signal message(from: int, m: Array)
 signal places(from: int, bytes: PackedByteArray)
 signal rooms_changed()
+signal opened()                            ## an online room is ready
+signal step(n: int)                        ## joining online: see online.gd
+signal missed()                            ## host: a friend could not connect directly
 
-enum State { OFF, HOSTING, JOINING, JOINED }
+enum State { OFF, HOSTING, JOINING, JOINED, OPENING }
 
 const HOST := 1
 const QUESTION := "ESTOGHOMAYA?"
@@ -27,6 +31,8 @@ var state := State.OFF
 var code := ""
 var rooms := {}                            ## address -> {name, players, version, playing, seen}
 var answer := {}                           ## what the host tells those who look for rooms; room.gd keeps it true
+var online := Online.new()
+var far := false                           ## this room is an online one
 var patient := false                       ## somebody is loading: silence means nothing
 
 var _peer: ENetMultiplayerPeer
@@ -39,10 +45,25 @@ var _asked := 0
 var _gone := false                         ## the host closed the room
 var _try: Array = []                       ## addresses still to try
 var _try_until := 0
+var _delays := {}                          ## online: id -> ms there and back
 
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	online.name = "online"
+	add_child(online)
+	online.opened.connect(func(c: String):
+		state = State.HOSTING
+		code = c
+		opened.emit())
+	online.failed.connect(func(reason: String):
+		leave()
+		closed.emit(reason))
+	online.linked.connect(_on_linked)
+	online.lost.connect(_on_lost)
+	online.step.connect(func(n: int): step.emit(n))
+	online.missed.connect(func(): missed.emit())
+
 
 
 func version() -> String:
@@ -54,6 +75,8 @@ func is_host() -> bool:
 
 
 func my_id() -> int:
+	if far:
+		return HOST if state == State.HOSTING else online.my_id()
 	return _peer.get_unique_id() if _peer and state != State.OFF else HOST
 
 
@@ -112,14 +135,21 @@ static func _check(five: String) -> int:
 	return sum % 10
 
 
-## The last two numbers of the host's address, or nothing if the code cannot be right.
-static func read_code(text: String) -> Array:
+## A typed code as six plain digits, or "" if it isn't one.
+static func digits(text: String) -> String:
 	var t := ""
 	for c in text:                         # Arabic digits are fine too
 		var i := "٠١٢٣٤٥٦٧٨٩".find(c)
 		t += str(i) if i >= 0 else c
 	t = t.strip_edges().replace(" ", "")
-	if t.length() != 6 or not t.is_valid_int() or t[0] in ["-", "+"] or _check(t.left(5)) != int(t[5]) or int(t.left(5)) > 65535:
+	return "" if t.length() != 6 or not t.is_valid_int() or t[0] in ["-", "+"] else t
+
+
+## The last two numbers of the host's address, or nothing if the code cannot be right.
+## Codes of online rooms never pass this test, so the two kinds can be told apart (online.gd, new_code).
+static func read_code(text: String) -> Array:
+	var t := digits(text)
+	if t == "" or _check(t.left(5)) != int(t[5]) or int(t.left(5)) > 65535:
 		return []
 	var n := posmod((int(t.left(5)) - PLUS) * _undo(), 65536)
 	return [n / 256, n % 256]
@@ -179,6 +209,26 @@ func join_code(text: String) -> bool:
 	return true
 
 
+## An online room; opened or closed follows.
+func host_online() -> void:
+	leave()
+	stop_finding()
+	far = true
+	state = State.OPENING
+	Platform.stay_awake(true)
+	online.host()
+
+
+## joined or closed follows.
+func join_online(text: String) -> void:
+	leave()
+	stop_finding()
+	far = true
+	state = State.JOINING
+	Platform.stay_awake(true)
+	online.join(digits(text))
+
+
 func join(address: String) -> void:
 	leave()
 	_begin([address])
@@ -215,6 +265,10 @@ func _connect_peer() -> void:
 
 
 func leave() -> void:
+	if far:
+		online.close()
+		far = false
+		_delays.clear()
 	if _peer:
 		_peer.peer_connected.disconnect(_on_connected)
 		_peer.peer_disconnected.disconnect(_on_disconnected)
@@ -236,6 +290,10 @@ func leave() -> void:
 
 
 func drop(id: int) -> void:
+	if far:
+		if _heard.erase(id):
+			online.drop(id)
+		return
 	if _peer and _heard.has(id):
 		_peer.disconnect_peer(id)
 		_heard.erase(id)
@@ -259,6 +317,22 @@ func _on_disconnected(id: int) -> void:
 		_gone = true                       # the peer is still busy telling us: closed after this
 
 
+func _on_linked(id: int) -> void:
+	_heard[id] = now()
+	if state == State.JOINING:
+		state = State.JOINED
+		joined.emit()
+
+
+func _on_lost(id: int, said: bool) -> void:
+	if state == State.HOSTING:
+		if _heard.erase(id):
+			player_left.emit(id)
+	elif state in [State.JOINED, State.JOINING]:
+		leave()
+		closed.emit("NET_HOST_LEFT" if said else "NET_ONLINE_LOST")
+
+
 # --- Messages --------------------------------------------------------------------
 
 func send(to: int, m: Array) -> void:
@@ -278,6 +352,10 @@ func send_places(to: int, bytes: PackedByteArray) -> void:
 
 
 func _put(to: int, bytes: PackedByteArray, mode: int, channel: int) -> void:
+	if far:
+		if _heard.has(to):
+			online.put(to, bytes, mode != MultiplayerPeer.TRANSFER_MODE_RELIABLE)
+		return
 	if _peer == null or not _heard.has(to):
 		return
 	var link := _peer.get_peer(to)
@@ -291,6 +369,8 @@ func _put(to: int, bytes: PackedByteArray, mode: int, channel: int) -> void:
 
 ## Milliseconds there and back.
 func delay_to(id: int) -> float:
+	if far:
+		return _delays.get(id, 0.0)
 	var link := _peer.get_peer(id) if _peer and _heard.has(id) else null
 	return link.get_statistic(ENetPacketPeer.PEER_ROUND_TRIP_TIME) if link else 0.0
 
@@ -304,6 +384,8 @@ func _process(delta: float) -> void:
 	_find(delta)
 	if state == State.OFF:
 		return
+	if far and state in [State.JOINING, State.OPENING]:
+		return
 	if state == State.JOINING and now() > _try_until:
 		_next_try()
 		return
@@ -312,22 +394,31 @@ func _process(delta: float) -> void:
 		return
 	_beat = 0.0
 	for id in _heard.keys():
-		send(id, [0])
+		send(id, [0, now()] if far else [0])
 		var limit := Config.SILENCE_TIMEOUT_SECONDS if not patient else Config.LOAD_WAIT_SECONDS + 5.0
+		if far and not patient:
+			limit = Config.SILENCE_ONLINE_SECONDS if Room.playing else Config.SILENCE_LOBBY_ONLINE_SECONDS
 		limit *= _calm()
 		if now() - _heard.get(id, now()) > limit * 1000.0:
 			print("[net] %d is silent" % id)
 			if state == State.HOSTING:
 				_heard.erase(id)
-				_peer.disconnect_peer(id, true)
+				if far:
+					online.drop(id, Online.TOO_QUIET)
+				else:
+					_peer.disconnect_peer(id, true)
 				player_left.emit(id)
 			else:
+				var reason := "NET_ONLINE_LOST" if far else "NET_LOST"
 				leave()
-				closed.emit("NET_LOST")
+				closed.emit(reason)
 				return
 
 
 func _poll() -> void:
+	if far:
+		_poll_online()
+		return
 	if _peer == null:
 		return
 	_peer.poll()
@@ -353,6 +444,51 @@ func _poll() -> void:
 		var m = bytes_to_var(b)
 		if m is Array and not m.is_empty() and m[0] is int and m[0] != 0:
 			message.emit(from, m)
+
+
+func _poll_online() -> void:
+	online.poll()
+	if not far:
+		return
+	for got in online.take():
+		var from: int = got[0]
+		if not _heard.has(from):           # refused, or gone with an earlier message
+			continue
+		_heard[from] = now()
+		var b: PackedByteArray = got[2]
+		if got[1]:
+			places.emit(from, b)
+			continue
+		if b.size() == 1:
+			online.drop(from)
+			_on_lost(from, b[0] == Online.BYE)
+		else:
+			var m = bytes_to_var(b)
+			if not m is Array or m.is_empty() or not m[0] is int:
+				continue
+			if m[0] != 0:
+				message.emit(from, m)
+			elif m.size() == 2:            # "still here", with the sender's time: it goes back
+				send(from, [0, m[1], 0])
+			elif m.size() == 3 and m[1] is int:
+				_delays[from] = float(now() - m[1])
+		if not far:
+			return
+
+
+# --- What the way to the others allows -------------------------------------------
+
+func smooth_most() -> float:
+	return Config.SMOOTH_MOST_ONLINE if far else Config.SMOOTH_MOST
+
+
+func shot_rewind() -> float:
+	return Config.SHOT_REWIND_ONLINE_SECONDS if far else Config.SHOT_REWIND_SECONDS
+
+
+## Units between what the host has heard and where somebody says they are.
+func step_forgives() -> float:
+	return Config.STEP_FORGIVES_ONLINE if far else 0.0
 
 
 # --- Finding rooms ---------------------------------------------------------------

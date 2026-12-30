@@ -2,6 +2,8 @@
 """Runs the released Windows zip on a real Windows machine with real clicks and keys.
 windows_test.py open     the program as anybody starts it: full screen, menus, a room, a second player, a round begun with the mouse and keys
 windows_test.py rounds   the app hosts two whole rounds for three copies, minimised for a while; then it joins a room of another copy ("hosts" or "joins": only one of the two)
+windows_test.py online   online rounds over the real internet with an Android emulator on another machine (.github/android-test.sh onjoins onhosts); needs ROOM1 and ROOM2
+windows_test.py backup   the usual way to the room list is blocked for the game, only Windows' own curl.exe gets through
 Needs dl/estoghomaya-windows.zip. Writes out/."""
 import ctypes, faulthandler, json, os, re, subprocess, sys, threading, time, zipfile
 from ctypes import wintypes as wt
@@ -84,7 +86,20 @@ def rounds(which=("hosts", "joins")):
         for f in [app, *copies]: clean(f)
         end_all()
 
+def online():
+    ALL = ["--bot=play", "--no_save", "--no_measure", "--window", "--free_mouse", "--set=pc", "--rounds=2", "--preset=low", "--patient", "--online", "--name=Windows", "--tiny", "--linger=9"]
+    for what, words in (("hosts", ["--host", "--players=3", "--room=" + os.environ["ROOM1"]]), ("joins", ["--join=" + os.environ["ROOM2"], "--retry"])):
+        log = f"{OUT}/online_{what}.log"; run(log, *ALL, *words)
+        ok = wait_for(log, r"round 2 done|BOT .* ended", 2400 if what == "hosts" else 1500); check(ok and "round 2 done" in ok[0], f"online, Windows {what}: two whole rounds"); time.sleep(12)
+        print("\n".join("        " + l[:170] for l in re.findall(r".*(?:online\]|delay to|role \w+ seed|done, winner| ended |did not count).*", text(log))[-30:])); clean(log); end_all()
+
+def backup():
+    rule = ["netsh", "advfirewall", "firewall"]; subprocess.run([*rule, "add", "rule", "name=estoghomaya-test", "dir=out", "action=block", "program=" + EXE.replace("/", "\\"), "protocol=TCP", "enable=yes"], check=True)
+    log = OUT + "/backup.log"; run(log, "--bot=lobby", "--no_save", "--no_measure", "--window", "--online", "--host", "--name=Windows", "--for=40", headless=True)
+    check(wait_for(log, r"online\] room \d+ is open", 300), "a room opens through curl.exe while the game itself is blocked"); print("\n".join("        " + l[:170] for l in re.findall(r".*online\].*", text(log))[:14])); clean(log); end_all()
+    subprocess.run([*rule, "delete", "rule", "name=estoghomaya-test"])
+
 zipfile.ZipFile("dl/estoghomaya-windows.zip").extractall(WHERE); print("in the zip:", {f: os.path.getsize(os.path.dirname(EXE) + "/" + f) for f in os.listdir(os.path.dirname(EXE))})
-try: {"open": open_, "rounds": rounds, "hosts": lambda: rounds(["hosts"]), "joins": lambda: rounds(["joins"])}[sys.argv[1]]()
+try: {"open": open_, "rounds": rounds, "hosts": lambda: rounds(["hosts"]), "joins": lambda: rounds(["joins"]), "online": online, "backup": backup}[sys.argv[1]]()
 finally: end_all()
 print(bad, "failed", flush=True); os._exit(bad > 0)

@@ -37,10 +37,11 @@ var window_size := 1                       ## in Graphics.WINDOW_SIZES
 # --- the host's last choices ---
 var minutes := Config.HUNT_MINUTES_DEFAULT
 var watch_only := false
+var online := false                        ## the last choice between the same Wi-Fi and online
 
 const KEYS := ["player_name", "color", "language", "vibration", "left_handed", "sensitivity", "invert_look", "volume", "room_volume",
 	"measured", "preset", "resolution", "fsr", "textures", "shadows", "reflections", "effects", "ambient", "edges", "frame_limit", "auto_resolution",
-	"show_fps", "window", "monitor", "window_size", "minutes", "watch_only"]
+	"show_fps", "window", "monitor", "window_size", "minutes", "watch_only", "online"]
 var _save_in := -1.0
 
 

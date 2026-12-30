@@ -32,6 +32,7 @@ func _ready() -> void:
 		_random.seed = int(Platform.arg("seed"))
 	Net.joined.connect(func(): Net.send(Net.HOST, [HELLO, Net.version(), Config.PROTOCOL_VERSION, my_name(), Settings.color]))
 	Net.closed.connect(func(reason: String): _over(reason))
+	Net.opened.connect(_furnish)
 	Net.player_left.connect(_on_left)
 	Net.message.connect(_on_message)
 	Net.places.connect(func(from: int, b: PackedByteArray):
@@ -57,12 +58,22 @@ func is_host() -> bool:
 func open() -> String:
 	var why := Net.host()
 	if why == "":
-		_reset()
-		minutes = Settings.minutes if Settings.minutes in Config.HUNT_MINUTES else Config.HUNT_MINUTES_DEFAULT
-		watch_only = Settings.watch_only
-		members[Net.HOST] = {"name": my_name(), "color": Settings.color, "points": 0, "here": true}
-		_changed()
+		_furnish()
 	return why
+
+
+## roster_changed or ended follows.
+func open_online() -> void:
+	_reset()
+	Net.host_online()
+
+
+func _furnish() -> void:
+	_reset()
+	minutes = Settings.minutes if Settings.minutes in Config.HUNT_MINUTES else Config.HUNT_MINUTES_DEFAULT
+	watch_only = Settings.watch_only
+	members[Net.HOST] = {"name": my_name(), "color": Settings.color, "points": 0, "here": true}
+	_changed()
 
 
 func _reset() -> void:
