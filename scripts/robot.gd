@@ -8,6 +8,8 @@ const HIP := 0.60
 const SIZE := 0.90                         ## of the model
 const LEG := 0.62
 
+var _own := false
+var _layers := 0
 var energy := 100.0
 var pitch := 0.0
 var speed := 0.0                           ## over the floor, units a second
@@ -80,10 +82,23 @@ func setup(color: int) -> void:
 				m.set_surface_override_material(i, Mats.find("robot_color_%d" % color))
 
 
+## In the flat a robot belongs to the room it stands in, as things do.
+func _dress_for_room() -> void:
+	var want := LAYER_OWN if _own else (Shop.LAYER_THINGS | Shop.LAYER_IN_SUN)
+	if Place.now == "flat" and not _own and is_inside_tree():
+		want = Flat.thing_layers(global_position) | Flat.LAYER_ROBOTS
+	if want == _layers:
+		return
+	_layers = want
+	for m: MeshInstance3D in meshes():
+		m.layers = want
+
+
 ## own: this device looks out of its eyes. camera: where the launcher is held.
 func view(own: bool, camera: Camera3D) -> void:
-	for m: MeshInstance3D in meshes():
-		m.layers = LAYER_OWN if own else (Shop.LAYER_THINGS | Shop.LAYER_IN_SUN)
+	_own = own
+	_layers = 0
+	_dress_for_room()
 	if _hand:
 		_hand.queue_free()
 		_hand = null
@@ -139,6 +154,7 @@ func _process(delta: float) -> void:
 	_parts.leg_r.rotation.x = s * swing - _air * 0.35
 	_parts.leg_l.position.y = LEG + maxf(0.0, cos(tick)) * 0.05 * pace
 	_parts.leg_r.position.y = LEG + maxf(0.0, -cos(tick)) * 0.05 * pace
+	_dress_for_room()
 	var idle := sin(_t * 1.7) * 0.012 * (1.0 - pace) * (1.0 - _slump)
 	_parts.hips.position = Vector3(cos(tick) * 0.035 * pace, HIP + absf(sin(tick)) * 0.05 * pace + idle - _slump * 0.10, 0)
 	_parts.body.rotation = Vector3(0.10 * pace + _slump * 0.55 - _air * 0.08 - winding * 0.1, s * 0.10 * pace, -cos(tick) * 0.05 * pace + sin(winding * 40.0) * 0.03 * winding)

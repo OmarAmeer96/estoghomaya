@@ -107,7 +107,7 @@ func _make_hideout() -> void:
 	l.light_color = Color(1.0, 0.72, 0.42)
 	l.light_energy = 0.55
 	l.omni_range = 9.0
-	l.light_cull_mask = Shop.LAYER_HIDEOUT | Shop.LAYER_THINGS | Robot.LAYER_OWN
+	l.light_cull_mask = Shop.LAYER_HIDEOUT | Shop.LAYER_THINGS | Robot.LAYER_OWN | Flat.LAYER_ROBOTS
 	hideout.add_child(l)
 	hideout.visible = false
 

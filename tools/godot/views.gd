@@ -67,7 +67,7 @@ func _ready() -> void:
 			var r := Robot.new()
 			shop.add_child(r)
 			r.setup([0, 3][i])
-			r.position = [Vector3(-6.5, 0, 6.0), Vector3(-10.0, 0, 3.0)][i]
+			r.position = ([Vector3(-30.0, 0, 8.0), Vector3(-34.0, 0, 26.5)] if Place.now == "flat" else [Vector3(-6.5, 0, 6.0), Vector3(-10.0, 0, 3.0)])[i]
 			r.rotation.y = [PI + 0.6, 0.4][i]
 			r.speed = [0.0, 10.0][i]
 	add_child(cam)

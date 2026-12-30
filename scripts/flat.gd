@@ -9,7 +9,8 @@ const SUN_DOORS := [[-41.0, -31.0, 0.0, 23.0], [-5.0, 5.0, 0.0, 23.0], [20.5, 29
 const FRONT := 31.0                               ## z of that side
 const SUNNY := ["salon", "dining", "bedroom", "balcony"]
 const FIRST_ROOM_LAYER := 5                       ## every room has a layer of its own, so a room's walls are lit by its own lamp only
-const LAYER_DARK := 1 << 17                       ## the thick blocks round the building
+const LAYER_DARK := 1 << 17                       ## building and furniture that throw a sun shadow: the thick blocks round it all and the rooms on the street
+const LAYER_ROBOTS := 1 << 18                     ## robots are drawn always and lit like things: by the lamp of their room
 const LAMP_REACH := 34.0
 
 const SCENES := {
@@ -26,6 +27,7 @@ var _pieces := {}                                 ## room: its meshes
 var _seen := 0                                    ## the rooms that are drawn, one bit each
 var _all_for := 90                                ## pictures for which nothing is left out: the mirrors are being filled
 var _clock := 0.0
+var _here := ""                                   ## the room the camera is in
 
 
 func _init() -> void:
@@ -105,7 +107,7 @@ func build() -> void:
 		var m := _piece(g)
 		var room := g.get_slice("_", 0)
 		if room in names:
-			m.layers = LAYER_FIXED | (1 << (FIRST_ROOM_LAYER + names.find(room)))
+			m.layers = LAYER_FIXED | (1 << (FIRST_ROOM_LAYER + names.find(room))) | (LAYER_DARK if room in SUNNY else 0)
 			_pieces.get_or_add(room, []).append(m)
 		if g.ends_with("_glass") or g.ends_with("_lamp"):
 			m.gi_mode = GeometryInstance3D.GI_MODE_DYNAMIC
@@ -168,10 +170,24 @@ func _show_from(camera: Camera3D) -> void:
 		var j := clampi(int((at.z - b[1]) / (b[3] - b[1]) * s[1]), 0, int(s[1]) - 1)
 		bits = int(s[2][((0 if at.y < 9.0 else 1 if at.y < 18.0 else 2) * int(s[1]) + j) * int(s[0]) + i])
 	_show(bits)
+	_light_here(here)
 	var all := ((1 << rooms.size()) - 1) << FIRST_ROOM_LAYER
 	var mask := (camera.cull_mask & ~(all | LAYER_IN_SUN)) | (bits << FIRST_ROOM_LAYER)
 	if camera.cull_mask != mask:
 		camera.cull_mask = mask
+
+
+## The player's own robot and the darts have layers that say nothing about the room. The lamp of the camera's room lights them, no other:
+## every lamp whose light something moves in has to draw its shadows again.
+func _light_here(room: String) -> void:
+	if room == _here:
+		return
+	_here = room
+	for i in lamps.size():
+		var mask := room_layers([_lamp_rooms[i]]) | ((LAYER_THINGS | Robot.LAYER_OWN) if _lamp_rooms[i] == room else 0)
+		if lamps[i].light_cull_mask != mask:
+			lamps[i].light_cull_mask = mask
+			lamps[i].shadow_caster_mask = mask
 
 
 func _show(bits: int) -> void:
@@ -218,7 +234,7 @@ static func room_layers(which: Array) -> int:
 func _light() -> void:
 	super()
 	if not baking:                          # the sun never reaches the rooms behind: nothing there is drawn for it
-		sun.shadow_caster_mask = room_layers(SUNNY) | LAYER_DARK | LAYER_IN_SUN | Robot.LAYER_OWN
+		sun.shadow_caster_mask = LAYER_DARK | LAYER_IN_SUN | Robot.LAYER_OWN
 		sun.light_cull_mask = room_layers(SUNNY) | LAYER_THINGS | Robot.LAYER_OWN
 	sun.look_at_from_position(Vector3.ZERO, MORNING)
 	sun.light_color = Color(1.0, 0.90, 0.74)
@@ -240,7 +256,7 @@ func _light() -> void:
 		o.shadow_bias = 0.06
 		o.shadow_normal_bias = 1.0
 		o.light_bake_mode = Light3D.BAKE_DYNAMIC
-		o.light_cull_mask = room_layers([l[0]]) | LAYER_THINGS | Robot.LAYER_OWN
+		o.light_cull_mask = room_layers([l[0]])
 		o.shadow_caster_mask = o.light_cull_mask
 		add_child(o)
 		lamps.append(o)
@@ -349,4 +365,4 @@ static func sunny(at: Vector3) -> bool:
 	var k := (FRONT - at.z) / -MORNING.z
 	var x := at.x - MORNING.x * k
 	var y := at.y - MORNING.y * k
-	return at.z > -2.0 and y < 29.0 and SUN_DOORS.any(func(d): return x > d[0] - 4.0 and x < d[1] + 4.0 and y > d[2] - 5.0)
+	return at.z > 1.0 and y < 26.0 and SUN_DOORS.any(func(d): return x > d[0] - 3.0 and x < d[1] + 3.0 and y > d[2] - 4.5)
