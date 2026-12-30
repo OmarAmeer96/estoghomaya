@@ -1,0 +1,95 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 2.1 s
+[net] trying 10.1.0.135
+BOT P5 3.6 joined
+BOT P5 3.6 code 407629 at 10.1.0.135
+BOT P5 8.6 role hider seed 521078 first (-27.74, 0.0, -30.15) on flat
+BOT P5 11.1 event {"changes":2,"hits_left":1,"id":1754652729,"kind":"tea_box","look":0,"what":"become"}
+BOT P5 16.0 event {"changes":2,"hits_left":2,"id":1754652729,"kind":"table_clock","look":0,"what":"become"}
+BOT P5 19.3 event {"changes":2,"hits_left":3,"id":233208701,"kind":"wooden_stool","look":0,"what":"become"}
+BOT P5 20.5 event {"changes":2,"hits_left":2,"id":713430297,"kind":"table_clock","look":0,"what":"become"}
+BOT P5 28.9 event {"changes":2,"hits_left":1,"id":861606004,"kind":"tea_box","look":0,"what":"become"}
+BOT P5 38.4 event {"changes":2,"hits_left":2,"id":1515726105,"kind":"alarm_clock","look":0,"what":"become"}
+BOT P5 39.1 event {"changes":2,"hits_left":2,"id":632962811,"kind":"table_clock","look":0,"what":"become"}
+BOT P5 40.5 event {"changes":2,"hits_left":3,"id":1515726105,"kind":"paint_bucket","look":0,"what":"become"}
+BOT P5 43.8 event {"changes":2,"hits_left":2,"id":1515726105,"kind":"table_clock","look":0,"what":"become"}
+BOT P5 52.9 event {"what":"hunt"}
+BOT P5 53.5 locked as matchbox at (17.79, 2.5, -13.97)
+BOT P5 56.3 event {"by":1,"id":1754652729,"watch":false,"what":"found"}
+BOT P5 56.7 event {"by":1,"id":1515726105,"watch":false,"what":"found"}
+BOT P5 58.2 event {"by":1,"id":861606004,"watch":false,"what":"found"}
+BOT P5 59.4 event {"id":1754652729,"what":"back"}
+BOT P5 59.7 event {"id":1515726105,"what":"back"}
+BOT P5 60.4 event {"id":233208701,"next":27.5666666666671,"own":true,"what":"whistle","whistles":2}
+BOT P5 61.2 event {"id":861606004,"what":"back"}
+BOT P5 62.2 event {"id":713430297,"next":25.7000000000005,"own":true,"what":"whistle","whistles":2}
+BOT P5 65.2 event {"id":713430297,"next":22.7666666666674,"own":true,"what":"whistle","whistles":1}
+BOT P5 68.8 event {"id":632962811,"next":19.1500000000009,"own":true,"what":"whistle","whistles":2}
+BOT P5 74.6 event {"id":796794927,"next":13.3666666666676,"own":true,"what":"whistle","whistles":2}
+BOT P5 75.5 event {"id":713430297,"next":12.4666666666676,"own":true,"what":"whistle","whistles":0}
+BOT P5 75.6 event {"id":796794927,"next":12.2833333333342,"own":true,"what":"whistle","whistles":1}
+BOT P5 84.9 event {"id":796794927,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P5 87.9 event {"id":233208701,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 87.9 event {"id":632962811,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 87.9 event {"id":713430297,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 87.9 event {"id":796794927,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 92.7 event {"id":233208701,"next":30.2166666666669,"own":true,"what":"whistle","whistles":1}
+BOT P5 94.3 event {"id":632962811,"next":28.6500000000004,"own":true,"what":"whistle","whistles":1}
+BOT P5 95.6 event {"id":233208701,"next":27.3666666666671,"own":true,"what":"whistle","whistles":0}
+BOT P5 103.4 event {"id":632962811,"next":19.5000000000009,"own":true,"what":"whistle","whistles":0}
+BOT P5 104.3 event {"id":796794927,"next":18.6333333333343,"own":true,"what":"whistle","whistles":0}
+BOT P5 119.9 event {"id":796794927,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P5 122.9 event {"id":233208701,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 122.9 event {"id":632962811,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 122.9 event {"id":713430297,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 122.9 event {"id":796794927,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 155.0 event {"id":796794927,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P5 158.0 event {"id":233208701,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 158.0 event {"id":632962811,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 158.0 event {"id":713430297,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 158.0 event {"id":796794927,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 190.0 event {"id":796794927,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P5 193.0 event {"id":233208701,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 193.0 event {"id":632962811,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 193.0 event {"id":713430297,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 193.0 event {"id":796794927,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 225.0 event {"id":796794927,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P5 228.0 event {"id":233208701,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 228.0 event {"id":632962811,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 228.0 event {"id":713430297,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 228.0 event {"id":796794927,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 260.0 event {"id":796794927,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P5 263.0 event {"id":233208701,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 263.0 event {"id":632962811,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 263.0 event {"id":713430297,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 263.0 event {"id":796794927,"next":35.0,"own":false,"what":"whistle"}
+BOT P5 295.0 event {"id":796794927,"in":2.98333333333403,"what":"whistle_soon"}
+BOT P5 298.0 event {"id":233208701,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT P5 298.0 event {"id":632962811,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT P5 298.0 event {"id":713430297,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT P5 298.0 event {"id":796794927,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT P5 329.9 event {"id":796794927,"in":2.99999999994302,"what":"whistle_soon"}
+BOT P5 332.9 event {"id":233208701,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 332.9 event {"id":632962811,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 332.9 event {"id":713430297,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 332.9 event {"id":796794927,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 339.9 event {"id":796794927,"in":2.99999999999992,"what":"whistle_soon"}
+BOT P5 342.9 event {"id":233208701,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 342.9 event {"id":632962811,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 342.9 event {"id":713430297,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 342.9 event {"id":796794927,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 349.9 event {"id":796794927,"in":2.99999999999992,"what":"whistle_soon"}
+BOT P5 352.9 event {"id":233208701,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 352.9 event {"id":632962811,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 352.9 event {"id":713430297,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 352.9 event {"id":796794927,"next":10.0,"own":false,"what":"whistle"}
+BOT P5 352.9 event {"places":{"233208701":{"at":"(11.29, 4.176, -8.37)","found":false,"kind":"wooden_stool","look":0,"yaw":2.39442533435321},"632962811":{"at":"(10.522, -0.01, -11.65)","found":false,"kind":"table_clock","look":0,"yaw":2.41446356991338},"713430297":{"at":"(-17.08, -0.01, 11.834)","found":false,"kind":"table_clock","look":0,"yaw":-0.536046770415984},"796794927":{"at":"(17.792, 2.504, -13.968)","found":false,"kind":"matchbox","look":0,"yaw":-0.911979409800901},"861606004":{"at":"(-18.178, 2.844, -6.052)","found":true,"kind":"tea_box","look":0,"yaw":-0.086001422475968},"1515726105":{"at":"(-39.71, 0.55, -15.758)","found":true,"kind":"table_clock","look":0,"yaw":1.1893507757128},"1754652729":{"at":"(-39.708, -0.008, -15.76)","found":true,"kind":"table_clock","look":0,"yaw":1.4782273486449}},"points":{"1":3,"233208701":6,"632962811":6,"713430297":6,"796794927":6,"861606004":0,"1515726105":0,"1754652729":0},"what":"over","winner":"hiders"}
+BOT P5 352.9 round 1 done, winner hiders
+BOT P5 353.2 places {"1":[-27.63,3.94,-5.26,"",false,true],"233208701":[11.29,4.18,-8.37,"wooden_stool",true,true],"632962811":[10.52,-0.01,-11.65,"table_clock",true,true],"713430297":[-17.08,-0.01,11.83,"table_clock",true,true],"796794927":[17.79,2.5,-13.97,"matchbox",true,true],"861606004":[-48.78,0.26,-0.07,"",false,true],"1515726105":[-48.78,-0.02,-0.08,"",false,true],"1754652729":[-48.78,0.78,-0.08,"",false,true]}
+BOT P5 353.2 points {"1":{"color":5,"here":true,"map":"flat","name":"P1","points":3},"233208701":{"color":0,"here":true,"map":"flat","name":"P6","points":6},"632962811":{"color":2,"here":true,"map":"flat","name":"P7","points":6},"713430297":{"color":3,"here":true,"map":"flat","name":"P8","points":6},"796794927":{"color":4,"here":true,"map":"flat","name":"P5","points":6},"861606004":{"color":7,"here":true,"map":"flat","name":"P4","points":0},"1515726105":{"color":1,"here":true,"map":"flat","name":"P2","points":0},"1754652729":{"color":6,"here":true,"map":"flat","name":"P3","points":0}}
+BOT P5 354.2 bye
+WARNING: 4 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 2 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
