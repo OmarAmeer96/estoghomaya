@@ -1,0 +1,43 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.1 s
+BOT P2 2.1 sees ["10.1.0.19"]
+[net] trying 10.1.0.19
+BOT P2 2.2 joined
+BOT P2 2.2 code 610063 at 10.1.0.19
+BOT P2 7.0 role hider seed 298561 first (2.71, 12.0, -14.11) on shop
+BOT P2 7.5 event {"changes":2,"hits_left":3,"id":542416991,"kind":"oil_tin","look":0,"what":"become"}
+BOT P2 7.7 event {"changes":2,"hits_left":3,"id":1625284171,"kind":"oil_tin","look":0,"what":"become"}
+BOT P2 9.7 event {"changes":2,"hits_left":3,"id":1521039881,"kind":"oil_tin","look":0,"what":"become"}
+BOT P2 12.6 event {"changes":2,"hits_left":3,"id":1391517577,"kind":"rice_sack","look":0,"what":"become"}
+BOT P2 13.2 event {"changes":2,"hits_left":3,"id":1849290020,"kind":"oil_tin","look":0,"what":"become"}
+BOT P2 13.5 event {"changes":2,"hits_left":3,"id":1863549478,"kind":"rice_sack","look":0,"what":"become"}
+BOT P2 16.0 event {"changes":2,"hits_left":3,"id":1391517577,"kind":"oil_tin","look":0,"what":"become"}
+BOT P2 16.9 event {"changes":2,"hits_left":3,"id":1521039881,"kind":"rice_sack","look":0,"what":"become"}
+BOT P2 17.2 event {"changes":2,"hits_left":3,"id":1863549478,"kind":"oil_tin","look":0,"what":"become"}
+BOT P2 20.0 event {"changes":2,"hits_left":3,"id":1849290020,"kind":"rice_sack","look":0,"what":"become"}
+BOT P2 23.0 event {"changes":2,"hits_left":3,"id":1625284171,"kind":"rice_sack","look":0,"what":"become"}
+BOT P2 27.5 event {"changes":2,"hits_left":3,"id":1391517577,"kind":"rice_sack","look":0,"what":"become"}
+BOT P2 27.9 event {"changes":2,"hits_left":3,"id":1849290020,"kind":"oil_tin","look":0,"what":"become"}
+BOT P2 32.2 locked as rice_sack at (-5.66, -0.06, -0.69)
+BOT P2 36.8 event {"what":"hunt"}
+BOT P2 37.6 event {"by":1,"id":1863549478,"watch":false,"what":"found"}
+BOT P2 38.1 event {"id":1849290020,"next":33.7666666666667,"own":true,"what":"whistle","whistles":2}
+BOT P2 38.2 event {"id":1849290020,"next":33.6166666666667,"own":true,"what":"whistle","whistles":1}
+BOT P2 39.7 event {"by":1,"id":1849290020,"watch":false,"what":"found"}
+BOT P2 40.0 event {"by":1,"hits_left":2,"id":1391517577,"what":"hit"}
+BOT P2 40.4 event {"by":1,"hits_left":1,"id":1391517577,"what":"hit"}
+BOT P2 40.5 event {"id":1521039881,"next":31.3500000000002,"own":true,"what":"whistle","whistles":2}
+BOT P2 40.6 event {"id":1863549478,"what":"back"}
+BOT P2 40.7 event {"by":1,"id":1391517577,"watch":false,"what":"found"}
+BOT P2 41.7 event {"id":542416991,"next":30.1500000000003,"own":true,"what":"whistle","whistles":2}
+BOT P2 41.8 event {"by":1,"id":1521039881,"watch":false,"what":"found"}
+BOT P2 42.5 event {"by":1863549478,"id":542416991,"watch":false,"what":"found"}
+BOT P2 42.7 event {"id":1849290020,"what":"back"}
+BOT P2 42.8 event {"by":1,"id":1327376093,"watch":false,"what":"found"}
+BOT P2 43.6 event {"by":1863549478,"id":1625284171,"watch":false,"what":"found"}
+BOT P2 43.6 event {"places":{"542416991":{"at":"(-8.654, -0.028, -0.128)","found":true,"kind":"oil_tin","look":0,"yaw":1.06892960890141},"1327376093":{"at":"(-11.564, -0.012, -2.068)","found":true,"kind":"tuna_tin","look":0,"yaw":2.03153192959118},"1391517577":{"at":"(-5.658, -0.06, -0.692)","found":true,"kind":"rice_sack","look":0,"yaw":1.92865620348559},"1521039881":{"at":"(-7.126, 4.45, -0.062)","found":true,"kind":"rice_sack","look":0,"yaw":-0.83853783832198},"1625284171":{"at":"(-11.588, -0.054, -4.978)","found":true,"kind":"rice_sack","look":0,"yaw":-2.34476119071602},"1849290020":{"at":"(-0.374, -0.028, -1.356)","found":true,"kind":"oil_tin","look":0,"yaw":-0.79050359901266},"1863549478":{"at":"(-0.688, -0.028, 3.742)","found":true,"kind":"oil_tin","look":0,"yaw":-2.7183927886969}},"points":{"1":7,"542416991":1,"1327376093":0,"1391517577":0,"1521039881":1,"1625284171":0,"1849290020":2,"1863549478":2},"what":"over","winner":"hunters"}
+BOT P2 43.6 round 1 done, winner hunters
+BOT P2 43.6 places {"1":[-0.58,-0.01,2.63,"",false,true],"542416991":[-8.65,-0.03,-0.13,"oil_tin",false,false],"1327376093":[-11.56,-0.01,-2.07,"tuna_tin",false,false],"1391517577":[-5.66,-0.06,-0.69,"rice_sack",false,false],"1521039881":[-7.13,4.45,-0.06,"rice_sack",false,false],"1625284171":[-11.59,-0.05,-4.98,"rice_sack",true,false],"1849290020":[-1.3,-0.01,9.02,"",false,true],"1863549478":[-2.73,3.04,8.48,"",false,true]}
+BOT P2 43.6 points {"1":{"color":2,"here":true,"map":"shop","name":"P1","points":7},"542416991":{"color":0,"here":true,"map":"shop","name":"P7","points":1},"1327376093":{"color":1,"here":true,"map":"shop","name":"P4","points":0},"1391517577":{"color":3,"here":true,"map":"shop","name":"P2","points":0},"1521039881":{"color":5,"here":true,"map":"shop","name":"P3","points":1},"1625284171":{"color":7,"here":true,"map":"shop","name":"P5","points":0},"1849290020":{"color":4,"here":true,"map":"shop","name":"P8","points":2},"1863549478":{"color":6,"here":true,"map":"shop","name":"P6","points":2}}
+BOT P2 44.6 bye
