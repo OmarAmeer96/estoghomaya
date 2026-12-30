@@ -1,0 +1,1 @@
+RESULT same flat android low: OK   (20 places, largest difference beyond the usual noise 0.000 of 255)
