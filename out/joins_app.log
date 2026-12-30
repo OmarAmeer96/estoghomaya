@@ -1,0 +1,47 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+ERROR: Required Vulkan instance extension VK_KHR_surface not found.
+   at: _initialize_instance_extensions (drivers/vulkan/rendering_context_driver_vulkan.cpp:494)
+ERROR: Condition "err != OK" is true. Returning: err
+   at: initialize (drivers/vulkan/rendering_context_driver_vulkan.cpp:918)
+D3D12 12_0 - Forward+ - Using Device #0: Microsoft - Microsoft Basic Render Driver
+WARNING: Your video card drivers seem not to support Vulkan, switching to Direct3D 12.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8304)
+ERROR: Condition "hr != ((HRESULT)0x00000000)" is true. Returning: ERR_CANT_OPEN
+   at: audio_device_init (drivers/wasapi/audio_driver_wasapi.cpp:275)
+ERROR: WASAPI: init_output_device error.
+   at: init (drivers/wasapi/audio_driver_wasapi.cpp:600)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+   at: initialize (servers/audio/audio_driver.cpp:244)
+
+[main] loaded in 38.4 s
+[net] trying 127.0.0.1
+BOT Windows 40.8 joined
+BOT Windows 41.6 code 342964 at 10.1.0.185
+BOT Windows 48.1 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 48.7 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 61.5 role hider seed 739396 first (-16.09, 17.5, -14.11)
+BOT Windows 62.3 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Windows 77.1 locked as oil_lantern at (-8.51, -0.03, 0.07)
+BOT Windows 79.8 event {"what":"hunt"}
+BOT Windows 81.5 event {"id":1,"next":33.6333333333334,"own":true,"what":"whistle","whistles":2}
+BOT Windows 82.0 event {"by":1465826027,"id":181059042,"watch":false,"what":"found"}
+BOT Windows 82.0 event {"by":1465826027,"hits_left":1,"id":836235787,"what":"hit"}
+BOT Windows 82.6 event {"by":1465826027,"id":836235787,"watch":false,"what":"found"}
+BOT Windows 84.0 event {"by":1465826027,"id":1,"watch":false,"what":"found"}
+BOT Windows 84.0 event {"places":{"1":{"at":"(-5.732773, 2.895938, -5.546126)","found":true,"kind":"rice_sack","look":0,"yaw":-2.12201864832544},"181059042":{"at":"(-6.838, -0.004, 3.504)","found":true,"kind":"can","look":0,"yaw":-0.0549373635214378},"836235787":{"at":"(-8.514, -0.026, 0.068)","found":true,"kind":"oil_lantern","look":0,"yaw":-1.13911137172461}},"points":{"1":1,"181059042":0,"836235787":0,"1465826027":5},"what":"over","winner":"hunters"}
+BOT Windows 84.0 round 1 done, winner hunters
+BOT Windows 100.7 event {"changes":2,"hits_left":3,"id":1465826027,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Windows 103.7 event {"changes":2,"hits_left":3,"id":1465826027,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 107.6 role hider seed 584297 first (9.0, 0.0, -23.4)
+BOT Windows 112.7 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 120.2 locked as radio at (7.09, -0.01, -3.65)
+BOT Windows 125.4 event {"what":"hunt"}
+BOT Windows 126.9 event {"id":1,"next":34.0166666666667,"own":true,"what":"whistle","whistles":2}
+BOT Windows 127.5 event {"by":181059042,"id":1465826027,"watch":false,"what":"found"}
+BOT Windows 129.4 event {"by":181059042,"id":1,"watch":false,"what":"found"}
+BOT Windows 130.0 event {"by":181059042,"hits_left":1,"id":836235787,"what":"hit"}
+BOT Windows 130.5 event {"by":181059042,"id":836235787,"watch":false,"what":"found"}
+BOT Windows 130.5 event {"places":{"1":{"at":"(-10.99682, 2.915154, 5.21531)","found":true,"kind":"wooden_stool","look":0,"yaw":-0.166862794700581},"836235787":{"at":"(7.09, -0.012, -3.654)","found":true,"kind":"radio","look":0,"yaw":3.04619531204733},"1465826027":{"at":"(-1.882, -0.034, -1.408)","found":true,"kind":"wooden_stool","look":0,"yaw":-1.03240057661229}},"points":{"1":1,"181059042":5,"836235787":0,"1465826027":0},"what":"over","winner":"hunters"}
+BOT Windows 130.5 round 2 done, winner hunters
+BOT Windows 133.1 places {"1":[-11.0,2.92,5.22,"wooden_stool",false,false],"181059042":[-0.57,-0.01,9.86,"",false,true],"836235787":[7.09,-0.01,-3.65,"radio",false,false],"1465826027":[-1.88,-0.03,-1.41,"wooden_stool",false,false]}
+BOT Windows 133.1 points {"1":{"color":5,"here":true,"name":"Copy0","points":2},"836235787":{"color":2,"here":true,"name":"Windows","points":0}}
