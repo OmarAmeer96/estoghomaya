@@ -45,7 +45,7 @@ const FLAT := {
 	"louvre": ["distressed_painted_planks", {"saturation": 0.4, "tint": Color(0.42, 0.66, 0.50), "wear": 0.6, "grime": 0.5, "dust": 0.3}, "shop"],
 	"dark_wood": ["stained_pine", {"saturation": 0.8, "tint": Color(0.62, 0.52, 0.48), "rough_mul": 0.7, "wear": 0.45, "wear_color": Color(0.42, 0.27, 0.17), "dust": 0.3, "grime": 0.4}, "shop"],
 	"gold_wood": ["Metal007", {"saturation": 0.8, "tint": Color(0.80, 0.62, 0.40), "wear": 0.6, "wear_color": Color(0.30, 0.17, 0.11), "wear_rough": 0.8, "dust": 0.3, "grime": 0.6, "rough_mul": 1.2}, "shop"],
-	"enamel": ["green_metal_rust", {"saturation": 0.03, "tint": Color(3.5, 3.45, 3.2), "wear": 0.4, "wear_color": Color(0.28, 0.17, 0.11), "wear_rough": 0.9, "rough_mul": 0.42, "dust": 0.12, "grime": 0.18}, "shop"],
+	"enamel": ["green_metal_rust", {"saturation": 0.03, "tint": Color(2.6, 2.55, 2.38), "wear": 0.4, "wear_color": Color(0.28, 0.17, 0.11), "wear_rough": 0.9, "rough_mul": 0.42, "dust": 0.12, "grime": 0.18}, "shop"],
 	"iron": ["PaintedMetal006", {"saturation": 0.1, "tint": Color(0.16, 0.17, 0.17), "wear": 0.55, "wear_color": Color(0.33, 0.20, 0.13), "wear_rough": 0.85, "dust": 0.3, "grime": 0.5}, "shop"],
 	"frost": ["scuffed_cement", {"saturation": 0.1, "tint": Color(0.95, 1.05, 1.05), "rough_mul": 0.4, "wear": 0.0, "dust": 0.0, "grime": 0.5}, "shop"],
 	"leather_red": ["rough_linen", {"saturation": 0.0, "tint": Color(0.46, 0.14, 0.11), "wear": 0.0, "dust": 0.4, "tone": 0.5}],

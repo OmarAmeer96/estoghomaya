@@ -260,7 +260,7 @@ func _light() -> void:
 			add_child(a)
 	var e := world.environment
 	e.tonemap_exposure = 1.12
-	e.volumetric_fog_density = 0.005
+	e.volumetric_fog_density = 0.0025
 
 
 func use_lamps(on: bool, _all: bool, big: float) -> void:

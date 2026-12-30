@@ -43,3 +43,10 @@ Also seen: black paint lids and bells in the first pictures were only reflection
 3. **The store room hides everything in the dark.** Its lamp is two thirds stronger.
 4. **Things in the next room were lit through the wall.** Now a thing is lit by the lamp of the room it stands in, and a hider in the same place in the same way.
 5. **Some cameras look at the back of a chair or into a cupboard.** Moved, so that they show the rooms.
+
+## Round 3
+1. **The fridge and the stove in the kitchen are plain white patches that glow** (Windows). Their paint is a quarter darker and the kitchen lamp weaker; edges and handles can be seen again.
+2. **On Android the candlestick falls apart into strips.** Its seams are closed before it is made simpler, and it keeps more of its shape.
+3. **The street behind the balcony drowns in haze** (Windows). Half the dust in the air.
+4. **The lobby is the dullest room.** A stronger bulb.
+5. **The children's room, the lobby and the hall were photographed from behind a bed rail, a cupboard and a chair.** New cameras, higher up.

@@ -308,7 +308,7 @@ def kitchen():
     put("WoodenTable_01", 17.5, 13.6, .03, 1, 900, squash=(.72, .95, 1.36), hit=[(0, 0, -2.4, 12, 7.45, .5), (0, 6.6, 0, 12.6, .85, 6.2)]); chair("painted_wooden_chair_01", 13.6, 17.8, 2.9); chair("painted_wooden_chair_01", 21.6, 17.6, -2.7)
     put("wooden_crate_02", 3.3, 20.6, .04, .62, 1100); put("wooden_crate_02", 3.4, 20.5, -.03, .62, 1100, y=2.83); put("wooden_crate_01", 7.0, 19.6, 1.5, .66, 1100); stairs([(1.5, 9.0, 17.9, "left"), (1.5, 12.2, 15.9, "left")])
     shelf_wall(4.6, 1.5, 7.4, 2.8, (13.2, 17.0)); shelf_wall(24.6, 1.5, 9.2, 2.8, (14.4, 18.2)); plates(23.0, 1.7, 14.4, 9); plates(8.0, 1.7, 13.2, 6, 1.0)
-    pbox(24.4, 21.2, 6.2 * .8, 5, 5.6, .12, label="l_kitchen"); lamp(16, 13, 22.5)
+    pbox(24.4, 21.2, 6.2 * .8, 5, 5.6, .12, label="l_kitchen"); lamp(16, 13, 22.5, energy=.8)
     on(2.6, .8, 10.6, 5.6, h, 4.2, [MD, SM, SM]); on(16.8, .8, 22, 5.6, h, 9, [MD, SM]); on(12, 11, 23, 16, 7.45, 9, [SM, MD, SM, SM]); on(.6, 8.6, 6, 14.2, 15, 9, [MD, SM, SM], math.pi / 2); on(1.0, .4, 7.4, 2.8, 13.2, 3.3, [SM, SM, MD]); on(1.0, .4, 8.2, 2.8, 17.0, 9, [MD, SM, SM]); on(24.4, .4, 29, 2.8, 14.4, 3.3, [SM, SM]); on(20.2, .4, 29, 2.8, 18.2, 9, [SM, MD, MD, SM])
     spot(3.3, 5.64, 20.4, .3, MD, 3.2); spot(24.4, 5.6, 21.2, .2, MD, 9); spot(25.6, 8.5, 3.2, .1, MD, 5.5); floor_spots("kitchen", 9, 5, 5)
 def slab_tiles(side, a, b, lo, hi):
@@ -388,7 +388,7 @@ def family():
 def lobby():
     RM[0] = "lobby"; pbox(107.3, 27.35, 4.6, 2.5, 5.0, .02); put("GothicCommode_01", 84.6, 38.9, math.pi, 1, 1900); picture_mirror("front", 84.6, 19.5, 6.4, 8.0); s = .68; put("GothicCabinet_01", 106.3, 34.6, -math.pi / 2, s, 3200, pick=None); put("ClassicNightstand_01", 79.4, 28.4, 0, 1, 1100); rolled(92.6, 28.0, 8.6, .85, 0.05, seed=11)
     stairs([(101.4, 4.0, 40.5, "front"), (104.2, 7.2, 40.5, "front"), (107.2, 10.4, 40.5, "front"), (104.4, 13.4, 40.5, "front")])
-    ghost("back", 93.4, 19, 5, 6.6, "wall_ghost_lobby"); picture("fields", "back", 93.4, 19.0, 6.6, 4.3); lamp(92.5, 33.8, 23); on(79.2, 36.6, 90, 41.4, 12.1, 9, [SM, MD, SM, MD], math.pi); on(77.2, 26.8, 81.6, 30, 7.0, 9, [SM, SM]); on(103, 29.4, 109, 39.4, 23.55 * s, 9, [MD, LG, SM], -math.pi / 2); shelf_wall(78.6, 28.2, 4.8, 3.6, (12.4, 16.4)); on(76.4, 26.6, 81, 29.8, 12.4, 3.4, [SM, SM]); on(76.4, 26.6, 81, 29.8, 16.4, 9, [MD, SM]); floor_spots("lobby", 8, 7, 8)
+    ghost("back", 93.4, 19, 5, 6.6, "wall_ghost_lobby"); picture("fields", "back", 93.4, 19.0, 6.6, 4.3); lamp(92.5, 33.8, 23, energy=1.4); on(79.2, 36.6, 90, 41.4, 12.1, 9, [SM, MD, SM, MD], math.pi); on(77.2, 26.8, 81.6, 30, 7.0, 9, [SM, SM]); on(103, 29.4, 109, 39.4, 23.55 * s, 9, [MD, LG, SM], -math.pi / 2); shelf_wall(78.6, 28.2, 4.8, 3.6, (12.4, 16.4)); on(76.4, 26.6, 81, 29.8, 12.4, 3.4, [SM, SM]); on(76.4, 26.6, 81, 29.8, 16.4, 9, [MD, SM]); floor_spots("lobby", 8, 7, 8)
 def chair_shape(): o = load("ArmChair_01"); decimate(o, 2500); return o
 def sofa_shape(): return load("Sofa_01")
 def salon():
