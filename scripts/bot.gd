@@ -177,6 +177,8 @@ func _play(delta: float) -> void:
 	w.yaw = atan2(-to.x, -to.z)
 	w.pitch = asin(clampf(to.y, -1, 1))
 	var hit := g.camera.looking_at(Config.DART_RANGE, Layers.SOLID)
+	if Platform.arg("why") != "" and int(_t) % 15 == 0 and int(_t - delta) % 15 != 0:
+		say("hunts %s at %s from %s, sees %s at %s, energy %d, down %s" % [best.kind, best.global_position, at, hit.get("collider"), hit.get("position"), g.energy, g.down])
 	if hit and hit.collider.has_meta("player") and _t > float(Platform.arg("mercy", "0")):
 		w.fire = true
 	else:

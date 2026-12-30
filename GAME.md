@@ -4,14 +4,14 @@ Show the name as **استغماية** in Arabic and **Estoghomaya** in English. 
 
 ## 1. The game in one minute
 
-- 2 to 8 friends on the same Wi-Fi, inside a small old Cairo grocery shop after closing time.
+- 2 to 8 friends, on the same Wi-Fi or online from different networks (added in 1.1.0, see section 12), inside a small old Cairo grocery shop after closing time.
 - Most players are **hiders**: each one looks like an ordinary object in the shop, such as a tin, a radio or a crate.
 - One or two are **hunters**: wind-up tin toy robots that shoot foam darts.
 - Hiders get 30 seconds to choose an object and a place. Then the hunters are let out.
 - Shooting a real object costs the robot energy, so hunters must look carefully instead of shooting everything.
 - A found hider becomes a robot and joins the hunt.
 - V1 is for **Android** (APK) and **Windows** (zip) only. Both play in the same room.
-- Everything is free and offline: no server, no Firebase, no accounts, no ads. After installing, no internet is needed at all.
+- Everything is free: no accounts, no ads. On the same Wi-Fi no internet is needed at all. Online rooms use Firebase's free plan only to introduce the devices to each other.
 
 **Two things matter most: it looks real, and it runs smoothly.** The rules stay simple. If a feature is not in this file, do not add it.
 
@@ -240,7 +240,7 @@ Arabic (Egyptian) by default with full right-to-left layout, plus an English swi
 
 - **Engine:** Godot 4.8 stable, GDScript, Jolt physics, physics interpolation on. If Mesh Hamama is available, use the same setup and scripts.
 - **Platforms:** Android arm64 APK, landscape. Windows 10 and 11, 64-bit, as a zip that runs without installing. No web version.
-- **Network:** Godot's own `ENetMultiplayerPeer` over the local network, with the host in the centre. No WebRTC, no Firebase, no server, nothing sent to the internet.
+- **Network:** Godot's own `ENetMultiplayerPeer` over the local network, with the host in the centre. No WebRTC, no Firebase, no server, nothing sent to the internet. (Online rooms are different: section 12.)
 - **Ports:** UDP 47770 for the game, UDP 47771 for finding rooms.
 - **Finding rooms, two ways at the same time:**
   1. The host answers a broadcast question, so rooms appear by themselves in the list. Android needs `CHANGE_WIFI_MULTICAST_STATE` and a held Wi-Fi multicast lock for this on some phones.
@@ -291,4 +291,14 @@ Each step must work before the next one starts.
 
 ## 11. Not in this version
 
-iPhone and web versions, play over the internet, accounts, chat, AI players, more maps, more weapons, skins, a shop, game controllers, Mac and Linux.
+iPhone and web versions, accounts, chat, AI players, more maps, more weapons, skins, a shop, game controllers, Mac and Linux.
+
+## 12. Online rooms (added in 1.1.0)
+
+Omar asked for this on 30 December 2026. It replaces "no Firebase" and "nothing sent to the internet" for online rooms only.
+
+- **Two choices:** "Same Wi-Fi" and "Online", for creating and for joining. Same Wi-Fi stays exactly as described above and works without internet.
+- **The code:** 6 digits, kept in a Firebase Realtime Database on the free Spark plan. It is never a code that a Wi-Fi room could have, so a mix-up gets a helpful message.
+- **The connection:** Firebase introduces the devices, then they connect directly by WebRTC. No server and no paid relay. When two networks do not allow it, both sides are told, with what to try.
+- **The database holds as little as possible, as briefly as possible:** connection details are wiped once two devices are connected, the room when the host leaves. A room nobody refreshed for 15 minutes counts as gone.
+- **A slower line:** others are shown at most 0.25 s late, a hit counts as the shooter saw it up to 0.6 s back, and a device may be silent for 12 s in a round and 90 s in the room, because people leave the game to send the code.

@@ -32,6 +32,19 @@ Things GAME.md leaves open, and what was chosen.
 - Besides the broadcast question, every address of the same network is asked one by one now and then, for Wi-Fi that swallows broadcasts.
 - The APK targets Android 16 (API 36). The extra permission for the local network belongs to API 37, so nothing has to be asked for yet.
 
+## Online rooms
+- The switch between the two kinds is on Home and again on the Join page. It is remembered, so nobody chooses twice.
+- `net.gd` keeps the Wi-Fi way as it was and hands an online room to `online.gd`. The room, the round and the messages do not know which of the two it is.
+- WebRTC by the plugin webrtc-native (libdatachannel), with one channel for messages and one for places. Godot's own WebRTC multiplayer class is not used; it adds nothing here.
+- Connection details travel in one text with all addresses inside, because the database's rules allow one text for each side.
+- Before connecting, two public servers are asked from one port which address they see. Two different ports mean a network that direct connections rarely get through. This only decides which advice is shown; the connection is tried anyway.
+- The room list is asked in the ways that Mesh Hamama needed on Omar's network: every address of the server, and after 2 seconds Android's own network code or Windows' `curl.exe`. Never call `disconnect()` on Java's connection: it closed that game.
+- A port is not opened on the player's router (UPnP), although it would help some: a game should not change somebody's router unasked.
+- No relay. If friends turn out not to reach each other, a relay is the only way that always works.
+- "Copy" beside an online code, because it has to be sent to somebody who is not in the room.
+- Two darts of one hunter may arrive together online; the number over time stays the same.
+- `docs/database.rules.json` has no sign-in, so whoever knows a code can read that room while devices are being introduced.
+
 ## Graphics
 - Real things and players take their light from the same light probes; only the building and fixed furniture have light maps.
 - Reflections show the building and furniture only, never an object or a player.
