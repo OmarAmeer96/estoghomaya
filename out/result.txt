@@ -1,0 +1,95 @@
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 46 ms
+[online]   IPv6 lookup: 1 address(es), 85 ms
+[online]   IPv4 34.107.226.223: connect 18, tls 181, reply 361, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] room 746919 is open
+[online] 842699576 wants to join
+[online] 496613829 wants to join
+[online] 842699576 answered: 1 addresses, 1 seen from outside, network strict
+[online] 496613829 answered: 2 addresses, 1 seen from outside, network strict
+[online] connected to 496613829
+[online] no direct connection to 842699576 (answered: true, ice state 1)
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 9 ms
+[online]   IPv6 lookup: 1 address(es), 9 ms
+[online]   IPv4 34.107.226.223: connect 13, tls 166, reply 335, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] the host: 4 addresses, 1 seen from outside, network strict
+[online] connected to 1
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 33 ms
+[online]   IPv6 lookup: 1 address(es), 72 ms
+[online]   IPv4 34.107.226.223: connect 17, tls 190, reply 383, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] the host: 4 addresses, 1 seen from outside, network strict
+[online] no direct connection to 1 (answered: true, ice state 1)
+[online] stopped: NET_NO_DIRECT (here strict, there strict)
+BOT Windows 960.5 ended NET_NO_DIRECT 
+  FAILED  onwinjoins: round 1 ended the same for all 3
+  FAILED  onwinjoins: round 2 ended the same for all 3
+  FAILED  onwinjoins: everybody had the same shop
+  ok      onwinjoins: the app is still running
+  ok      onwinjoins: no crash
+  ok      onwinjoins: no errors in its log

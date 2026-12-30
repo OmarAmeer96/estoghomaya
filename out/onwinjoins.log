@@ -1,0 +1,27 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 933.7 s
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 46 ms
+[online]   IPv6 lookup: 1 address(es), 85 ms
+[online]   IPv4 34.107.226.223: connect 18, tls 181, reply 361, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] room 746919 is open
+BOT Phone 942.1 code 746919 at 10.0.2.16,10.0.2.15
+[online] 842699576 wants to join
+[online] 496613829 wants to join
+[online] 842699576 answered: 1 addresses, 1 seen from outside, network strict
+[online] 496613829 answered: 2 addresses, 1 seen from outside, network strict
+[online] connected to 496613829
+[online] no direct connection to 842699576 (answered: true, ice state 1)
