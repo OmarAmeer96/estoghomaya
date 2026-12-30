@@ -1,0 +1,3 @@
+MEMORY flat pc high: textures 2220 MB, meshes 78 MB, all 2455 MB
+MEMORY flat pc medium: textures 1032 MB, meshes 72 MB, all 1260 MB
+MEMORY flat pc low: textures 738 MB, meshes 68 MB, all 963 MB
