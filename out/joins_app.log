@@ -1,0 +1,62 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+ERROR: Required Vulkan instance extension VK_KHR_surface not found.
+   at: _initialize_instance_extensions (drivers/vulkan/rendering_context_driver_vulkan.cpp:494)
+ERROR: Condition "err != OK" is true. Returning: err
+   at: initialize (drivers/vulkan/rendering_context_driver_vulkan.cpp:918)
+D3D12 12_0 - Forward+ - Using Device #0: Microsoft - Microsoft Basic Render Driver
+WARNING: Your video card drivers seem not to support Vulkan, switching to Direct3D 12.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8304)
+ERROR: Condition "hr != ((HRESULT)0x00000000)" is true. Returning: ERR_CANT_OPEN
+   at: audio_device_init (drivers/wasapi/audio_driver_wasapi.cpp:275)
+ERROR: WASAPI: init_output_device error.
+   at: init (drivers/wasapi/audio_driver_wasapi.cpp:600)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+   at: initialize (servers/audio/audio_driver.cpp:244)
+
+[main] loaded in 32.9 s
+[net] trying 127.0.0.1
+BOT Windows 34.9 joined
+BOT Windows 35.5 code 013778 at 10.1.0.24
+BOT Windows 42.2 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 44.5 role hunter seed 639593 first (-13.0, 0.0, -35.8) on shop
+BOT Windows 51.6 event {"changes":2,"hits_left":3,"id":1,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Windows 55.7 event {"changes":2,"hits_left":3,"id":1279422621,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Windows 57.2 event {"changes":2,"hits_left":3,"id":1002741902,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Windows 62.7 event {"changes":2,"hits_left":3,"id":1002741902,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 71.9 event {"what":"hunt"}
+BOT Windows 72.1 event {"id":1,"next":34.7833333333333,"own":true,"what":"whistle","whistles":2}
+BOT Windows 74.9 event {"by":622421864,"hits_left":2,"id":1002741902,"what":"hit"}
+BOT Windows 75.9 event {"id":1002741902,"next":31.3000000000002,"own":true,"what":"whistle","whistles":2}
+BOT Windows 76.4 event {"by":622421864,"hits_left":1,"id":1002741902,"what":"hit"}
+BOT Windows 76.9 event {"id":1002741902,"next":30.5666666666669,"own":true,"what":"whistle","whistles":1}
+BOT Windows 78.0 event {"by":622421864,"id":1002741902,"watch":false,"what":"found"}
+BOT Windows 79.7 event {"by":622421864,"hits_left":2,"id":1279422621,"what":"hit"}
+BOT Windows 79.7 event {"id":1279422621,"next":27.6166666666671,"own":true,"what":"whistle","whistles":2}
+BOT Windows 80.4 event {"id":1,"next":27.0833333333338,"own":true,"what":"whistle","whistles":1}
+BOT Windows 81.1 event {"id":1002741902,"what":"back"}
+BOT Windows 81.8 event {"by":622421864,"id":1279422621,"watch":false,"what":"found"}
+BOT Windows 82.6 event {"by":1002741902,"id":1,"watch":false,"what":"found"}
+BOT Windows 82.6 event {"places":{"1":{"at":"(-5.563281, 2.911913, -5.720922)","found":true,"kind":"cardboard_box","look":0,"yaw":-1.93081046528719},"1002741902":{"at":"(-4.402, 2.664, 5.678)","found":true,"kind":"wooden_stool","look":0,"yaw":-3.10046153849259},"1279422621":{"at":"(0.452, 2.93, 0.158)","found":true,"kind":"cardboard_box","look":0,"yaw":-1.84524345258916}},"points":{"1":2,"622421864":4,"1002741902":3,"1279422621":1},"what":"over","winner":"hunters"}
+BOT Windows 82.6 round 1 done, winner hunters
+ERROR: Condition "slot >= slot_max" is true. Returning: nullptr
+   at: get_instance (./core/object/object.h:920)
+ERROR: Condition "slot >= slot_max" is true. Returning: nullptr
+   at: get_instance (./core/object/object.h:920)
+ERROR: Condition "slot >= slot_max" is true. Returning: nullptr
+   at: get_instance (./core/object/object.h:920)
+BOT Windows 96.8 event {"changes":2,"hits_left":3,"id":1002741902,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 100.4 role hider seed 468150 first (18.85, 17.5, -4.84) on shop
+BOT Windows 102.8 event {"changes":2,"hits_left":3,"id":1279422621,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Windows 103.8 event {"changes":2,"hits_left":2,"id":1002741902,"kind":"kettle","look":0,"what":"become"}
+BOT Windows 117.8 event {"what":"hunt"}
+BOT Windows 120.7 event {"by":1,"id":1279422621,"watch":false,"what":"found"}
+BOT Windows 121.3 event {"by":1,"id":1002741902,"watch":false,"what":"found"}
+BOT Windows 123.8 event {"id":1279422621,"what":"back"}
+BOT Windows 124.3 event {"id":1002741902,"what":"back"}
+BOT Windows 130.9 locked as tea_glass at (19.48, 26.12, -11.88)
+BOT Windows 131.6 event {"by":1,"id":622421864,"watch":false,"what":"found"}
+BOT Windows 131.6 event {"places":{"622421864":{"at":"(20.216, 26.118, -12.006)","found":true,"kind":"tea_glass","look":0,"yaw":-1.39586924172533},"1002741902":{"at":"(-12.686, -0.034, -6.934)","found":true,"kind":"kettle","look":0,"yaw":-1.40181359868576},"1279422621":{"at":"(-8.114, -0.02, -1.922)","found":true,"kind":"paint_bucket","look":0,"yaw":-2.26201957689578}},"points":{"1":5,"622421864":0,"1002741902":0,"1279422621":0},"what":"over","winner":"hunters"}
+BOT Windows 131.6 round 2 done, winner hunters
+BOT Windows 134.5 places {"1":[18.25,2.07,-10.93,"",false,true],"622421864":[19.48,26.12,-11.88,"tea_glass",false,false],"1002741902":[17.89,-0.02,-11.57,"",false,true],"1279422621":[18.32,3.93,-11.67,"",false,true]}
+BOT Windows 134.5 points {"1":{"color":2,"here":true,"map":"shop","name":"Copy0","points":7},"622421864":{"color":6,"here":true,"map":"shop","name":"Windows","points":4}}
+BOT Windows 141.1 ended NET_HOST_LEFT 
