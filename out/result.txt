@@ -1,0 +1,25 @@
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 119 ms
+[online]   IPv6 lookup: 1 address(es), 333 ms
+[online]   IPv4 34.107.226.223: connect 11, tls 120, reply 236, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 3 addresses, 1 seen from outside, network easy
+[online] connected to 1
+BOT Phone 2182.5 ended NET_ONLINE_LOST 
+[online] this network: easy, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 134 ms
+[online]   IPv6 lookup: 1 address(es), 172 ms
+[online]   IPv4 34.107.226.223: connect 10, tls 140, reply 261, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 3 addresses, 1 seen from outside, network easy
+[online] connected to 1
+BOT Computer1 2179.8 ended NET_ONLINE_LOST 
+      2 round 1 done, winner hunters
+  ok      onjoins: round 1 ended the same for all 2
+  FAILED  onjoins: round 2 ended the same for all 2
+  ok      onjoins: everybody had the same shop
+  ok      onjoins: the app is still running
+  ok      onjoins: no crash
+  ok      onjoins: no errors in its log

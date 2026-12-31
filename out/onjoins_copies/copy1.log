@@ -1,0 +1,51 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 7.7 s
+[online] this network: easy, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 134 ms
+[online]   IPv6 lookup: 1 address(es), 172 ms
+[online]   IPv4 34.107.226.223: connect 10, tls 140, reply 261, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 3 addresses, 1 seen from outside, network easy
+WARNING: rtc::impl::IceTransport::LogCallback@391: juice: Send failed, errno=101
+     at: LogCallback (src/WebRTCLibPeerConnection.cpp:56)
+[online] connected to 1
+BOT Computer1 17.8 joined
+BOT Computer1 18.3 code 723693 at 10.1.0.63
+BOT Computer1 1544.9 role hider seed 662490 first (-31.14, 18.2, -38.76) on flat
+BOT Computer1 1547.7 event {"changes":2,"hits_left":2,"id":1191582961,"kind":"photo_frame","look":0,"what":"become"}
+BOT Computer1 1564.9 event {"changes":2,"hits_left":3,"id":373135412,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1601.1 event {"changes":2,"hits_left":3,"id":373135412,"kind":"suitcase","look":0,"what":"become"}
+BOT Computer1 1618.9 locked as photo_frame at (17.71, 0.39, -0.5)
+BOT Computer1 1620.6 event {"what":"hunt"}
+BOT Computer1 1622.8 event {"id":373135412,"next":34.55,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 1625.3 event {"id":1191582961,"next":34.0166666666667,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 1625.3 event {"id":373135412,"next":34.0166666666667,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 1625.3 event {"id":373135412,"next":34.0166666666667,"own":true,"what":"whistle","whistles":0}
+BOT Computer1 1627.8 event {"id":1191582961,"next":33.4833333333334,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 1629.6 event {"id":1191582961,"next":33.0833333333334,"own":true,"what":"whistle","whistles":0}
+BOT Computer1 1651.8 event {"by":1,"id":373135412,"watch":false,"what":"found"}
+BOT Computer1 1665.6 event {"id":373135412,"what":"back"}
+BOT Computer1 1674.7 event {"by":1,"hits_left":1,"id":1191582961,"what":"hit"}
+BOT Computer1 1675.8 event {"by":1,"id":1191582961,"watch":false,"what":"found"}
+BOT Computer1 1675.9 event {"places":{"373135412":{"at":"(-21.306, 0.386, -24.048)","found":true,"kind":"suitcase","look":0,"yaw":1.7577080025105},"1191582961":{"at":"(17.708, 0.392, -0.504)","found":true,"kind":"photo_frame","look":0,"yaw":-1.4077579556462}},"points":{"1":4,"373135412":3,"1191582961":3},"what":"over","winner":"hunters"}
+BOT Computer1 1675.9 round 1 done, winner hunters
+BOT Computer1 1684.2 role hunter seed 179018 first (-49.77, 0.0, -25.33) on flat
+BOT Computer1 1696.6 event {"changes":2,"hits_left":2,"id":373135412,"kind":"radio","look":0,"what":"become"}
+BOT Computer1 1702.9 event {"changes":2,"hits_left":1,"id":373135412,"kind":"tea_box","look":0,"what":"become"}
+BOT Computer1 1713.6 event {"changes":2,"hits_left":3,"id":373135412,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1849.1 event {"what":"hunt"}
+BOT Computer1 1860.4 event {"id":373135412,"next":28.1500000000004,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 1863.4 event {"id":373135412,"next":27.0833333333338,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 1890.5 event {"id":373135412,"next":9.61666666666743,"own":true,"what":"whistle","whistles":0}
+BOT Computer1 1903.2 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 1903.2 event {"id":373135412,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 1933.0 event {"id":1,"next":20.9000000000008,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 1968.1 event {"id":1,"next":7.83333333333402,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 1989.3 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 1989.3 event {"id":373135412,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2017.5 event {"id":1,"next":24.4500000000006,"own":true,"what":"whistle","whistles":0}
+BOT Computer1 2083.2 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2083.2 event {"id":373135412,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2179.8 ended NET_ONLINE_LOST 
