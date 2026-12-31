@@ -1,0 +1,9 @@
+  ok      winhosts: the Windows program opens a room
+      4 round 1 done, winner hiders
+      4 round 2 done, winner hunters
+  ok      winhosts: round 1 ended the same for all 4
+  ok      winhosts: round 2 ended the same for all 4
+  ok      winhosts: everybody had the same shop
+  ok      winhosts: the app is still running
+  ok      winhosts: no crash
+  ok      winhosts: no errors in its log
