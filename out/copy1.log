@@ -1,0 +1,95 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 4.9 s
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 153 ms
+[online]   IPv6 lookup: 1 address(es), 262 ms
+[online]   IPv4 34.107.226.223: connect 13, tls 172, reply 346, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 3 addresses, 1 seen from outside, network easy
+WARNING: rtc::impl::IceTransport::LogCallback@391: juice: Send failed, errno=101
+     at: LogCallback (src/WebRTCLibPeerConnection.cpp:56)
+[online] connected to 1
+BOT Computer1 9.5 joined
+BOT Computer1 9.8 code 753635 at 10.1.0.116
+BOT Computer1 2257.2 event {"changes":2,"hits_left":3,"id":962701057,"kind":"suitcase","look":0,"what":"become"}
+BOT Computer1 2257.8 role hider seed 677311 first (-44.83, 0.0, -19.74) on flat
+BOT Computer1 2268.9 event {"changes":2,"hits_left":1,"id":1,"kind":"tea_box","look":0,"what":"become"}
+BOT Computer1 2275.4 event {"changes":2,"hits_left":2,"id":1,"kind":"flower_jug","look":0,"what":"become"}
+BOT Computer1 2279.5 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 2303.0 event {"changes":2,"hits_left":3,"id":962701057,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Computer1 2360.0 locked as cardboard_box at (29.03, 2.93, -8.99)
+BOT Computer1 2379.9 event {"what":"hunt"}
+BOT Computer1 2383.6 event {"id":962701057,"next":33.6166666666667,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 2388.0 event {"id":962701057,"next":31.8833333333335,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 2405.4 event {"id":1,"next":24.9500000000006,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 2406.4 event {"id":962701057,"next":24.6833333333339,"own":true,"what":"whistle","whistles":0}
+BOT Computer1 2460.5 event {"id":962701057,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Computer1 2462.2 event {"id":1,"next":2.28333333333404,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 2468.2 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2468.2 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2472.2 event {"id":1,"next":33.3000000000001,"own":true,"what":"whistle","whistles":0}
+BOT Computer1 2548.9 event {"id":962701057,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Computer1 2556.4 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2556.4 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2636.7 event {"id":962701057,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Computer1 2644.5 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2644.5 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2726.3 event {"id":962701057,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Computer1 2734.1 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2734.1 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2814.8 event {"id":962701057,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Computer1 2822.1 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2822.1 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2902.5 event {"id":962701057,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Computer1 2910.3 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2910.3 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 2991.5 event {"id":962701057,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Computer1 2998.9 event {"id":1,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Computer1 2998.9 event {"id":962701057,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Computer1 3079.4 event {"id":962701057,"in":2.99999999994302,"what":"whistle_soon"}
+BOT Computer1 3086.7 event {"id":1,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 3086.7 event {"id":962701057,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 3104.4 event {"id":962701057,"in":2.99999999999992,"what":"whistle_soon"}
+BOT Computer1 3111.8 event {"id":1,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 3111.8 event {"id":962701057,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 3129.6 event {"id":962701057,"in":2.99999999999992,"what":"whistle_soon"}
+BOT Computer1 3136.9 event {"id":1,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 3136.9 event {"id":962701057,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 3136.9 event {"places":{"1":{"at":"(-9.209688, -0.035743, 4.977492)","found":false,"kind":"wooden_stool","look":0,"yaw":2.63894922372876},"962701057":{"at":"(29.03, 2.93, -8.992)","found":false,"kind":"cardboard_box","look":0,"yaw":1.64361469956022}},"points":{"1":6,"962701057":6,"1553990919":0},"what":"over","winner":"hiders"}
+BOT Computer1 3136.9 round 1 done, winner hiders
+BOT Computer1 3143.3 role hider seed 76419 first (-27.74, 0.0, -30.15) on flat
+BOT Computer1 3148.4 event {"changes":2,"hits_left":3,"id":1553990919,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 3170.2 event {"changes":2,"hits_left":2,"id":962701057,"kind":"radio","look":0,"what":"become"}
+BOT Computer1 3181.0 locked as radio at (-7.3, -0.01, 2.22)
+BOT Computer1 3189.1 event {"what":"hunt"}
+BOT Computer1 3200.9 event {"id":1553990919,"next":30.5333333333336,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 3205.4 event {"id":1553990919,"next":29.066666666667,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 3211.1 event {"id":962701057,"next":27.2000000000004,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 3212.9 event {"id":962701057,"next":26.5333333333338,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 3220.4 event {"id":962701057,"next":23.0666666666673,"own":true,"what":"whistle","whistles":0}
+BOT Computer1 3224.6 event {"id":1553990919,"next":21.0666666666675,"own":true,"what":"whistle","whistles":0}
+BOT Computer1 3225.4 event {"by":1,"hits_left":1,"id":962701057,"what":"hit"}
+BOT Computer1 3226.6 event {"by":1,"id":962701057,"watch":false,"what":"found"}
+BOT Computer1 3235.5 event {"id":962701057,"what":"back"}
+BOT Computer1 3268.9 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 3309.1 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 3348.9 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 3389.3 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 3429.6 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 3470.4 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 3510.9 event {"id":1553990919,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Computer1 3550.8 event {"id":1553990919,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 3562.3 event {"id":1553990919,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 3573.8 event {"id":1553990919,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 3573.8 event {"places":{"962701057":{"at":"(-7.3, -0.012, 2.216)","found":true,"kind":"radio","look":0,"yaw":2.2244359006298},"1553990919":{"at":"(-16.29, 3.98, -4.63)","found":false,"kind":"paint_bucket","look":0,"yaw":-1.47314588221098}},"points":{"1":1,"962701057":3,"1553990919":6},"what":"over","winner":"hiders"}
+BOT Computer1 3573.8 round 2 done, winner hiders
+BOT Computer1 3574.3 places {"1":[-17.63,2.7,3.63,"",false,true],"962701057":[-27.63,2.87,-5.25,"",false,true],"1553990919":[-16.29,3.98,-4.63,"paint_bucket",true,true]}
+BOT Computer1 3574.3 points {"1":{"color":3,"here":true,"map":"flat","name":"Windows","points":7},"962701057":{"color":7,"here":true,"map":"flat","name":"Computer1","points":9},"1553990919":{"color":5,"here":true,"map":"flat","name":"Phone","points":6}}
+BOT Computer1 3574.3 delay to Windows 50 ms
+BOT Computer1 3575.3 bye
+WARNING: 8 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 4 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

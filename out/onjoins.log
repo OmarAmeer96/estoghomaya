@@ -1,0 +1,104 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 2235.8 s
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 75 ms
+[online]   IPv6 lookup: 1 address(es), 123 ms
+[online]   IPv4 34.107.226.223: connect 22, tls 180, reply 364, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 3 addresses, 1 seen from outside, network easy
+[online] connected to 1
+BOT Phone 2251.0 joined
+BOT Phone 2251.5 code 753635 at 10.0.2.16,10.0.2.15
+BOT Phone 2258.7 event {"changes":2,"hits_left":3,"id":962701057,"kind":"suitcase","look":0,"what":"become"}
+BOT Phone 2259.2 role hunter seed 677311 first (-44.83, 0.0, -19.74) on flat
+BOT Phone 2270.4 event {"changes":2,"hits_left":1,"id":1,"kind":"tea_box","look":0,"what":"become"}
+BOT Phone 2276.9 event {"changes":2,"hits_left":2,"id":1,"kind":"flower_jug","look":0,"what":"become"}
+BOT Phone 2280.9 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Phone 2304.5 event {"changes":2,"hits_left":3,"id":962701057,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Phone 2381.4 event {"what":"hunt"}
+BOT Phone 2385.0 event {"id":962701057,"next":33.6166666666667,"own":true,"what":"whistle","whistles":2}
+BOT Phone 2389.5 event {"id":962701057,"next":31.8833333333335,"own":true,"what":"whistle","whistles":1}
+BOT Phone 2406.9 event {"id":1,"next":24.9500000000006,"own":true,"what":"whistle","whistles":2}
+BOT Phone 2407.8 event {"id":962701057,"next":24.6833333333339,"own":true,"what":"whistle","whistles":0}
+BOT Phone 2463.7 event {"id":1,"next":2.28333333333404,"own":true,"what":"whistle","whistles":1}
+BOT Phone 2469.6 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2469.6 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2473.6 event {"id":1,"next":33.3000000000001,"own":true,"what":"whistle","whistles":0}
+BOT Phone 2557.8 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2557.8 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2646.0 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2646.0 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2735.7 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2735.7 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2823.6 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2823.6 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2911.7 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2911.7 event {"id":962701057,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 3000.3 event {"id":1,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Phone 3000.3 event {"id":962701057,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Phone 3088.2 event {"id":1,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 3088.2 event {"id":962701057,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 3113.3 event {"id":1,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 3113.3 event {"id":962701057,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 3138.3 event {"id":1,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 3138.3 event {"id":962701057,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 3138.3 event {"places":{"1":{"at":"(-9.209688, -0.035743, 4.977492)","found":false,"kind":"wooden_stool","look":0,"yaw":2.63894922372876},"962701057":{"at":"(29.03, 2.93, -8.992)","found":false,"kind":"cardboard_box","look":0,"yaw":1.64361469956022}},"points":{"1":6,"962701057":6,"1553990919":0},"what":"over","winner":"hiders"}
+BOT Phone 3138.3 round 1 done, winner hiders
+BOT Phone 3144.6 role hider seed 76419 first (-27.74, 0.0, -30.15) on flat
+BOT Phone 3149.9 event {"changes":2,"hits_left":3,"id":1553990919,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 3171.6 event {"changes":2,"hits_left":2,"id":962701057,"kind":"radio","look":0,"what":"become"}
+BOT Phone 3182.7 locked as paint_bucket at (-16.29, 3.98, -4.63)
+BOT Phone 3190.5 event {"what":"hunt"}
+BOT Phone 3202.4 event {"id":1553990919,"next":30.5333333333336,"own":true,"what":"whistle","whistles":2}
+BOT Phone 3206.9 event {"id":1553990919,"next":29.066666666667,"own":true,"what":"whistle","whistles":1}
+BOT Phone 3212.6 event {"id":962701057,"next":27.2000000000004,"own":true,"what":"whistle","whistles":2}
+BOT Phone 3214.4 event {"id":962701057,"next":26.5333333333338,"own":true,"what":"whistle","whistles":1}
+BOT Phone 3221.9 event {"id":962701057,"next":23.0666666666673,"own":true,"what":"whistle","whistles":0}
+BOT Phone 3226.1 event {"id":1553990919,"next":21.0666666666675,"own":true,"what":"whistle","whistles":0}
+BOT Phone 3228.2 event {"by":1,"id":962701057,"watch":false,"what":"found"}
+BOT Phone 3236.9 event {"id":962701057,"what":"back"}
+BOT Phone 3266.6 event {"id":1553990919,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Phone 3270.4 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 3307.2 event {"id":1553990919,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Phone 3310.6 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 3346.9 event {"id":1553990919,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Phone 3350.4 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 3387.2 event {"id":1553990919,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Phone 3390.8 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 3427.7 event {"id":1553990919,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Phone 3431.0 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 3468.4 event {"id":1553990919,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Phone 3471.9 event {"id":1553990919,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 3509.0 event {"id":1553990919,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Phone 3512.4 event {"id":1553990919,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Phone 3548.8 event {"id":1553990919,"in":2.99999999994302,"what":"whistle_soon"}
+BOT Phone 3552.4 event {"id":1553990919,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 3560.3 event {"id":1553990919,"in":2.99999999999992,"what":"whistle_soon"}
+BOT Phone 3563.7 event {"id":1553990919,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 3571.8 event {"id":1553990919,"in":2.99999999999992,"what":"whistle_soon"}
+BOT Phone 3575.3 event {"id":1553990919,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 3575.3 event {"places":{"962701057":{"at":"(-7.3, -0.012, 2.216)","found":true,"kind":"radio","look":0,"yaw":2.2244359006298},"1553990919":{"at":"(-16.29, 3.98, -4.63)","found":false,"kind":"paint_bucket","look":0,"yaw":-1.47314588221098}},"points":{"1":1,"962701057":3,"1553990919":6},"what":"over","winner":"hiders"}
+BOT Phone 3575.3 round 2 done, winner hiders
+BOT Phone 3575.9 places {"1":[-17.63,2.7,3.63,"",false,true],"962701057":[-27.63,2.87,-5.25,"",false,true],"1553990919":[-16.29,3.98,-4.63,"paint_bucket",true,true]}
+BOT Phone 3575.9 points {"1":{"color":3,"here":true,"map":"flat","name":"Windows","points":7},"962701057":{"color":7,"here":true,"map":"flat","name":"Computer1","points":9},"1553990919":{"color":5,"here":true,"map":"flat","name":"Phone","points":6}}
+BOT Phone 3575.9 delay to Windows 263 ms

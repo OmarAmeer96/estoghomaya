@@ -1,0 +1,26 @@
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 75 ms
+[online]   IPv6 lookup: 1 address(es), 123 ms
+[online]   IPv4 34.107.226.223: connect 22, tls 180, reply 364, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 3 addresses, 1 seen from outside, network easy
+[online] connected to 1
+BOT Phone 3575.9 delay to Windows 263 ms
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 153 ms
+[online]   IPv6 lookup: 1 address(es), 262 ms
+[online]   IPv4 34.107.226.223: connect 13, tls 172, reply 346, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 3 addresses, 1 seen from outside, network easy
+[online] connected to 1
+BOT Computer1 3574.3 delay to Windows 50 ms
+      2 round 1 done, winner hiders
+      2 round 2 done, winner hiders
+  ok      onjoins: round 1 ended the same for all 2
+  ok      onjoins: round 2 ended the same for all 2
+  ok      onjoins: everybody had the same shop
+  ok      onjoins: the app is still running
+  ok      onjoins: no crash
+  ok      onjoins: no errors in its log
