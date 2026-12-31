@@ -1,0 +1,22 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1622820932, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+  ok      the Windows app opens a room
+  ok      minimised for 12 seconds while hosting
+  ok      two whole rounds
+  ok      hosts: round 1 ended the same for all four: {'hunters'}
+  ok      hosts: round 2 ended the same for all four: {'hunters'}
+  ok      hosts: everybody had the same shop ['seed 531792 first (3.4, 0.0, 6.6) on shop', 'seed 731941 first (-18.85, 17.5, 10.12) on shop']
+        roles: [['hider', 'hider'], ['hunter', 'hider'], ['hider', 'hider'], ['hider', 'hunter']]
+  ok      no errors in hosts_app.log
+  ok      no errors in hosts_copy0.log
+  ok      no errors in hosts_copy1.log
+  ok      no errors in hosts_copy2.log
+  ok      two whole rounds
+  ok      joins: round 1 ended the same for all four: {'hunters'}
+  ok      joins: round 2 ended the same for all four: {'hunters'}
+  ok      joins: everybody had the same shop ['seed 406085 first (19.11, 12.0, -11.95) on shop', 'seed 408525 first (18.85, 6.5, -7.94) on shop']
+        roles: [['hider', 'hunter'], ['hider', 'hider'], ['hunter', 'hider'], ['hider', 'hider']]
+  ok      no errors in joins_app.log
+  ok      no errors in joins_copy0.log
+  ok      no errors in joins_copy1.log
+  ok      no errors in joins_copy2.log
+0 failed

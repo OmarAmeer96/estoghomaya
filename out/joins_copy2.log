@@ -1,0 +1,41 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 7.1 s
+[net] trying 127.0.0.1
+BOT Copy2 8.3 joined
+BOT Copy2 8.4 code 168476 at 10.1.0.26
+BOT Copy2 33.6 role hider seed 406085 first (19.11, 12.0, -11.95) on shop
+BOT Copy2 41.5 event {"changes":2,"hits_left":2,"id":1,"kind":"detergent_box","look":0,"what":"become"}
+BOT Copy2 47.2 event {"changes":2,"hits_left":3,"id":2085778441,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Copy2 47.7 event {"changes":2,"hits_left":3,"id":1,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Copy2 49.2 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy2 52.8 event {"changes":2,"hits_left":3,"id":1,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Copy2 56.6 locked as paint_bucket at (-2.67, -0.02, -2.58)
+BOT Copy2 64.0 event {"what":"hunt"}
+BOT Copy2 65.3 event {"id":1,"next":33.6333333333334,"own":true,"what":"whistle","whistles":2}
+BOT Copy2 66.6 event {"by":1174961823,"id":1,"watch":false,"what":"found"}
+BOT Copy2 67.4 event {"by":1174961823,"id":1136771959,"watch":false,"what":"found"}
+BOT Copy2 67.7 event {"by":1174961823,"hits_left":2,"id":2085778441,"what":"hit"}
+BOT Copy2 68.1 event {"by":1174961823,"hits_left":1,"id":2085778441,"what":"hit"}
+BOT Copy2 68.4 event {"by":1174961823,"id":2085778441,"watch":false,"what":"found"}
+BOT Copy2 68.4 event {"places":{"1":{"at":"(-8.137868, -0.020246, 1.988388)","found":true,"kind":"paint_bucket","look":0,"yaw":-0.734947409193254},"1136771959":{"at":"(-10.714, -0.038, 1.55)","found":true,"kind":"oil_lantern","look":0,"yaw":2.9153235821926},"2085778441":{"at":"(-2.672, -0.02, -2.576)","found":true,"kind":"paint_bucket","look":0,"yaw":-1.7105366537277}},"points":{"1":1,"1136771959":0,"1174961823":5,"2085778441":0},"what":"over","winner":"hunters"}
+BOT Copy2 68.4 round 1 done, winner hunters
+BOT Copy2 76.4 event {"changes":2,"hits_left":3,"id":1174961823,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy2 77.2 role hider seed 408525 first (18.85, 6.5, -7.94) on shop
+BOT Copy2 78.8 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Copy2 82.3 event {"changes":2,"hits_left":3,"id":1,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy2 85.6 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Copy2 93.8 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Copy2 99.6 locked as coffee_pot at (-15.3, -0.01, -5.76)
+BOT Copy2 109.6 event {"what":"hunt"}
+BOT Copy2 112.9 event {"by":1136771959,"id":1,"watch":false,"what":"found"}
+BOT Copy2 116.2 event {"id":1,"what":"back"}
+BOT Copy2 118.5 event {"by":1,"id":1174961823,"watch":false,"what":"found"}
+BOT Copy2 121.4 event {"by":1,"hits_left":1,"id":2085778441,"what":"hit"}
+BOT Copy2 121.4 event {"id":1174961823,"what":"back"}
+BOT Copy2 122.3 event {"by":1,"id":2085778441,"watch":false,"what":"found"}
+BOT Copy2 122.3 event {"places":{"1":{"at":"(-3.971014, 2.894665, 4.981598)","found":true,"kind":"rice_sack","look":0,"yaw":-1.69217013521496},"1174961823":{"at":"(-7.824, -0.02, -1.35)","found":true,"kind":"cardboard_box","look":0,"yaw":0.735949742391896},"2085778441":{"at":"(-15.298, -0.008, -5.756)","found":true,"kind":"coffee_pot","look":0,"yaw":1.49932022818193}},"points":{"1":2,"1136771959":3,"1174961823":0,"2085778441":0},"what":"over","winner":"hunters"}
+BOT Copy2 122.3 round 2 done, winner hunters
+BOT Copy2 123.1 places {"1":[-14.61,4.9,-5.12,"",false,true],"1136771959":[-8.8,2.92,0.67,"",false,true],"1174961823":[-0.52,-0.01,10.1,"",false,true],"2085778441":[-15.3,-0.01,-5.76,"coffee_pot",false,false]}
+BOT Copy2 123.1 points {"1":{"color":5,"here":true,"map":"shop","name":"Copy0","points":3},"1136771959":{"color":2,"here":true,"map":"shop","name":"Windows","points":3},"1174961823":{"color":1,"here":true,"map":"shop","name":"Copy1","points":5},"2085778441":{"color":0,"here":true,"map":"shop","name":"Copy2","points":0}}
+BOT Copy2 124.0 bye
