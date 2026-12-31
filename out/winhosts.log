@@ -1,0 +1,54 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 1289.5 s
+[net] trying 10.0.2.2
+BOT Phone 1297.5 joined
+BOT Phone 1298.3 code 559751 at 10.0.2.16,10.0.2.15
+BOT Phone 1306.7 event {"changes":2,"hits_left":3,"id":1327647636,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Phone 1316.0 event {"changes":2,"hits_left":3,"id":1327647636,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1317.9 role hider seed 659805 first (3.4, 0.0, 6.6) on shop
+BOT Phone 1327.6 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Phone 1327.6 locked as tea_box at (-7.97, -0.01, -7.46)
+BOT Phone 1335.6 event {"what":"hunt"}
+BOT Phone 1337.5 event {"by":127466018,"id":1327647636,"watch":false,"what":"found"}
+BOT Phone 1338.5 event {"by":127466018,"id":1,"watch":false,"what":"found"}
+BOT Phone 1342.2 event {"id":1327647636,"what":"back"}
+BOT Phone 1342.2 event {"by":127466018,"id":1356942100,"watch":false,"what":"found"}
+BOT Phone 1342.2 event {"places":{"1":{"at":"(-3.361008, -0.048396, -1.64212)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.35616211710449},"1327647636":{"at":"(-8.548, -0.036, 6.216)","found":true,"kind":"rice_sack","look":0,"yaw":-0.586094420953838},"1356942100":{"at":"(-7.972, -0.006, -7.458)","found":true,"kind":"tea_box","look":0,"yaw":2.68406892108665}},"points":{"1":0,"127466018":5,"1327647636":0,"1356942100":0},"what":"over","winner":"hunters"}
+BOT Phone 1342.2 round 1 done, winner hunters
+ERROR: Condition "slot >= slot_max" is true. Returning: nullptr
+   at: get_instance (./core/object/object.h:920)
+ERROR: Condition "slot >= slot_max" is true. Returning: nullptr
+   at: get_instance (./core/object/object.h:920)
+ERROR: Condition "slot >= slot_max" is true. Returning: nullptr
+   at: get_instance (./core/object/object.h:920)
+ERROR: Condition "slot >= slot_max" is true. Returning: nullptr
+   at: get_instance (./core/object/object.h:920)
+BOT Phone 1349.5 event {"changes":2,"hits_left":3,"id":1327647636,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Phone 1352.0 event {"changes":2,"hits_left":2,"id":127466018,"kind":"tea_tin","look":0,"what":"become"}
+BOT Phone 1352.6 event {"changes":2,"hits_left":2,"id":127466018,"kind":"oil_lantern","look":0,"what":"become"}
+BOT Phone 1358.8 event {"changes":2,"hits_left":3,"id":127466018,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1358.8 event {"changes":2,"hits_left":3,"id":127466018,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 1360.0 role hider seed 815459 first (-19.33, 12.0, 3.5) on shop
+BOT Phone 1365.3 event {"changes":2,"hits_left":3,"id":1327647636,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Phone 1375.5 locked as soda_bottle at (-5.71, -0.02, -7.81)
+BOT Phone 1378.1 event {"what":"hunt"}
+BOT Phone 1380.4 event {"by":1,"id":1327647636,"watch":false,"what":"found"}
+BOT Phone 1382.9 event {"by":1,"id":1356942100,"watch":false,"what":"found"}
+BOT Phone 1382.9 event {"id":1327647636,"what":"back"}
+BOT Phone 1383.7 event {"by":1,"id":127466018,"watch":false,"what":"found"}
+BOT Phone 1383.7 event {"places":{"127466018":{"at":"(-10.83, 2.912, -4.83)","found":true,"kind":"paint_bucket","look":0,"yaw":-1.327892643581},"1327647636":{"at":"(-7.152, 2.914, -2.374)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.59404067615361},"1356942100":{"at":"(-5.71, -0.016, -7.808)","found":true,"kind":"soda_bottle","look":0,"yaw":2.24131020425943}},"points":{"1":5,"127466018":0,"1327647636":0,"1356942100":0},"what":"over","winner":"hunters"}
+BOT Phone 1383.7 round 2 done, winner hunters
+BOT Phone 1387.2 places {"1":[-5.52,2.94,-7.15,"",false,true],"127466018":[-10.83,2.91,-4.83,"paint_bucket",false,false],"1327647636":[0.88,-0.02,13.2,"",false,true],"1356942100":[-5.71,-0.02,-7.81,"soda_bottle",false,false]}
+BOT Phone 1387.2 points {"1":{"color":1,"here":true,"map":"shop","name":"Windows","points":5},"1356942100":{"color":0,"here":true,"map":"shop","name":"Phone","points":0}}
+BOT Phone 1393.7 ended NET_HOST_LEFT 

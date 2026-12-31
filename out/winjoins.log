@@ -1,0 +1,60 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 1223.5 s
+[net] hosting at 10.0.2.16, code 331939
+BOT Phone 1230.2 code 331939 at 10.0.2.16,10.0.2.15
+BOT Phone 1238.4 starts with 4
+BOT Phone 1245.6 event {"changes":2,"hits_left":3,"id":1622473999,"kind":"oil_tin","look":0,"what":"become"}
+BOT Phone 1259.6 role hider seed 838056 first (-19.61, 6.5, 3.25) on shop
+BOT Phone 1277.0 event {"changes":2,"hits_left":3,"id":737482777,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Phone 1280.0 event {"changes":2,"hits_left":3,"id":1622473999,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Phone 1282.1 event {"changes":2,"hits_left":3,"id":1622473999,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1290.9 event {"changes":2,"hits_left":2,"id":737482777,"kind":"enamel_pot","look":0,"what":"become"}
+BOT Phone 1310.6 event {"changes":2,"hits_left":1,"id":1622473999,"kind":"tea_box","look":0,"what":"become"}
+BOT Phone 1311.1 event {"changes":2,"hits_left":3,"id":737482777,"kind":"oil_tin","look":0,"what":"become"}
+BOT Phone 1322.7 event {"changes":2,"hits_left":3,"id":1622473999,"kind":"oil_tin","look":0,"what":"become"}
+BOT Phone 1330.2 event {"changes":2,"hits_left":3,"id":1622473999,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1346.5 locked as tea_box at (-6.08, -0.01, 0.13)
+BOT Phone 1368.7 event {"what":"hunt"}
+BOT Phone 1370.5 event {"id":1622473999,"next":34.75,"own":true,"what":"whistle","whistles":2}
+BOT Phone 1377.0 event {"id":1622473999,"next":34.2166666666667,"own":true,"what":"whistle","whistles":1}
+BOT Phone 1379.0 event {"by":2126201651,"id":1622473999,"watch":false,"what":"found"}
+BOT Phone 1380.3 event {"by":2126201651,"id":1,"watch":false,"what":"found"}
+BOT Phone 1384.8 event {"by":2126201651,"id":737482777,"watch":false,"what":"found"}
+BOT Phone 1384.8 event {"places":{"1":{"at":"(-6.078103, -0.006314, 0.130647)","found":true,"kind":"tea_box","look":0,"yaw":-0.522424429157235},"737482777":{"at":"(2.652, -0.028, -7.992)","found":true,"kind":"oil_tin","look":0,"yaw":1.54160186398115},"1622473999":{"at":"(-9.58, -0.036, 5.782)","found":true,"kind":"rice_sack","look":0,"yaw":-1.25540983935376}},"points":{"1":0,"737482777":0,"1622473999":2,"2126201651":5},"what":"over","winner":"hunters"}
+BOT Phone 1384.8 round 1 done, winner hunters
+BOT Phone 1384.8 starts with 4
+BOT Phone 1398.6 event {"changes":2,"hits_left":3,"id":1622473999,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 1402.8 event {"changes":2,"hits_left":3,"id":1622473999,"kind":"oil_tin","look":0,"what":"become"}
+BOT Phone 1404.0 event {"changes":2,"hits_left":3,"id":2126201651,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 1404.7 role hider seed 670071 first (-11.83, 6.5, -14.75) on shop
+BOT Phone 1417.6 event {"changes":2,"hits_left":3,"id":1622473999,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Phone 1418.9 event {"changes":2,"hits_left":3,"id":2126201651,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Phone 1434.4 event {"changes":2,"hits_left":3,"id":1,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Phone 1454.5 event {"changes":2,"hits_left":3,"id":1622473999,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Phone 1455.8 event {"changes":2,"hits_left":3,"id":2126201651,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Phone 1456.4 event {"changes":2,"hits_left":3,"id":1622473999,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1456.9 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1465.0 event {"changes":2,"hits_left":3,"id":2126201651,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 1465.6 event {"changes":2,"hits_left":3,"id":2126201651,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1533.2 locked as rice_sack at (10.77, -0.04, -18.77)
+BOT Phone 1539.8 event {"what":"hunt"}
+BOT Phone 1544.1 event {"by":737482777,"id":1622473999,"watch":false,"what":"found"}
+BOT Phone 1550.0 event {"by":737482777,"id":2126201651,"watch":false,"what":"found"}
+BOT Phone 1551.6 event {"by":737482777,"hits_left":2,"id":1,"what":"hit"}
+BOT Phone 1554.5 event {"by":737482777,"hits_left":1,"id":1,"what":"hit"}
+BOT Phone 1555.8 event {"by":737482777,"id":1,"watch":false,"what":"found"}
+BOT Phone 1555.8 event {"places":{"1":{"at":"(10.77223, -0.038703, -18.77132)","found":true,"kind":"rice_sack","look":0,"yaw":-0.513426620058942},"1622473999":{"at":"(-1.378, -0.04, 5.432)","found":true,"kind":"rice_sack","look":0,"yaw":-1.03892019392373},"2126201651":{"at":"(5.694, -0.036, -0.656)","found":true,"kind":"rice_sack","look":0,"yaw":3.12280081545681}},"points":{"1":0,"737482777":5,"1622473999":0,"2126201651":0},"what":"over","winner":"hunters"}
+BOT Phone 1555.8 round 2 done, winner hunters
+BOT Phone 1555.8 places {"1":[10.77,-0.04,-18.77,"rice_sack",false,false],"737482777":[4.74,2.94,3.72,"",false,true],"1622473999":[-1.38,-0.04,5.43,"rice_sack",false,false],"2126201651":[5.69,-0.04,-0.66,"rice_sack",false,false]}
+BOT Phone 1555.8 points {"1":{"color":0,"here":true,"map":"shop","name":"Phone","points":0},"737482777":{"color":6,"here":true,"map":"shop","name":"Windows","points":5},"1622473999":{"color":3,"here":true,"map":"shop","name":"Computer2","points":2},"2126201651":{"color":5,"here":true,"map":"shop","name":"Computer1","points":5}}

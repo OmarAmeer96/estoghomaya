@@ -1,0 +1,45 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 3.7 s
+[net] trying 127.0.0.1
+BOT Computer1 5.4 joined
+BOT Computer1 5.5 code 559751 at 10.1.0.64
+BOT Computer1 1309.5 role hunter seed 659805 first (3.4, 0.0, 6.6) on shop
+BOT Computer1 1309.9 event {"changes":2,"hits_left":3,"id":1327647636,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1319.3 event {"changes":2,"hits_left":3,"id":1327647636,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 1330.6 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1338.6 event {"what":"hunt"}
+BOT Computer1 1339.5 event {"by":127466018,"hits_left":2,"id":1327647636,"what":"hit"}
+BOT Computer1 1339.8 event {"by":127466018,"hits_left":1,"id":1327647636,"what":"hit"}
+BOT Computer1 1340.2 event {"by":127466018,"id":1327647636,"watch":false,"what":"found"}
+BOT Computer1 1340.6 event {"by":127466018,"hits_left":2,"id":1,"what":"hit"}
+BOT Computer1 1340.9 event {"by":127466018,"hits_left":1,"id":1,"what":"hit"}
+BOT Computer1 1341.3 event {"by":127466018,"id":1,"watch":false,"what":"found"}
+BOT Computer1 1343.2 event {"id":1327647636,"what":"back"}
+BOT Computer1 1344.0 event {"by":127466018,"id":1356942100,"watch":false,"what":"found"}
+BOT Computer1 1344.0 event {"places":{"1":{"at":"(-3.361008, -0.048396, -1.64212)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.35616211710449},"1327647636":{"at":"(-8.548, -0.036, 6.216)","found":true,"kind":"rice_sack","look":0,"yaw":-0.586094420953838},"1356942100":{"at":"(-7.972, -0.006, -7.458)","found":true,"kind":"tea_box","look":0,"yaw":2.68406892108665}},"points":{"1":0,"127466018":5,"1327647636":0,"1356942100":0},"what":"over","winner":"hunters"}
+BOT Computer1 1344.0 round 1 done, winner hunters
+BOT Computer1 1352.2 role hider seed 815459 first (-19.33, 12.0, 3.5) on shop
+BOT Computer1 1352.6 event {"changes":2,"hits_left":3,"id":1327647636,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer1 1355.4 event {"changes":2,"hits_left":2,"id":127466018,"kind":"tea_tin","look":0,"what":"become"}
+BOT Computer1 1355.7 event {"changes":2,"hits_left":2,"id":127466018,"kind":"oil_lantern","look":0,"what":"become"}
+BOT Computer1 1361.8 event {"changes":2,"hits_left":3,"id":127466018,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer1 1361.9 event {"changes":2,"hits_left":3,"id":127466018,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 1368.4 event {"changes":2,"hits_left":3,"id":1327647636,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Computer1 1373.7 locked as paint_bucket at (-10.83, 2.91, -4.83)
+BOT Computer1 1381.5 event {"what":"hunt"}
+BOT Computer1 1383.4 event {"by":1,"id":1327647636,"watch":false,"what":"found"}
+BOT Computer1 1385.7 event {"by":1,"id":1356942100,"watch":false,"what":"found"}
+BOT Computer1 1386.1 event {"by":1,"hits_left":2,"id":127466018,"what":"hit"}
+BOT Computer1 1386.4 event {"by":1,"hits_left":1,"id":127466018,"what":"hit"}
+BOT Computer1 1386.4 event {"id":1327647636,"what":"back"}
+BOT Computer1 1386.7 event {"by":1,"id":127466018,"watch":false,"what":"found"}
+BOT Computer1 1386.8 event {"places":{"127466018":{"at":"(-10.83, 2.912, -4.83)","found":true,"kind":"paint_bucket","look":0,"yaw":-1.327892643581},"1327647636":{"at":"(-7.152, 2.914, -2.374)","found":true,"kind":"wooden_stool","look":0,"yaw":-2.59404067615361},"1356942100":{"at":"(-5.71, -0.016, -7.808)","found":true,"kind":"soda_bottle","look":0,"yaw":2.24131020425943}},"points":{"1":5,"127466018":0,"1327647636":0,"1356942100":0},"what":"over","winner":"hunters"}
+BOT Computer1 1386.8 round 2 done, winner hunters
+BOT Computer1 1387.8 places {"1":[-5.52,2.94,-7.15,"",false,true],"127466018":[-10.83,2.91,-4.83,"paint_bucket",false,false],"1327647636":[0.88,-0.02,13.2,"",false,true],"1356942100":[-5.71,-0.02,-7.81,"soda_bottle",false,false]}
+BOT Computer1 1387.8 points {"1":{"color":1,"here":true,"map":"shop","name":"Windows","points":5},"127466018":{"color":4,"here":true,"map":"shop","name":"Computer1","points":5},"1327647636":{"color":5,"here":true,"map":"shop","name":"Computer2","points":0},"1356942100":{"color":0,"here":true,"map":"shop","name":"Phone","points":0}}
+BOT Computer1 1388.8 bye
+WARNING: 12 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 6 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
