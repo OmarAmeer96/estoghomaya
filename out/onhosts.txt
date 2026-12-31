@@ -1,0 +1,24 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1622986892, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+  ok      online, Windows hosts: two whole rounds
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] database: answer 200
+        [online]   IPv4 lookup: 1 address(es), 107 ms
+        [online]   IPv6 lookup: 0 address(es), 255 ms
+        [online]   IPv4 34.107.226.223: connect 35, tls 164, reply 310, answer 200
+        [online] room 753635 is open
+        [online] 962701057 wants to join
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] 962701057 answered: 2 addresses, 1 seen from outside, network easy
+        [online] connected to 962701057
+        [online] 1553990919 wants to join
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] 1553990919 answered: 4 addresses, 1 seen from outside, network easy
+        [online] connected to 1553990919
+        BOT Windows 2511.2 role hider seed 677311 first (-44.83, 0.0, -19.74) on flat
+        BOT Windows 3385.4 round 1 done, winner hiders
+        BOT Windows 3392.9 role hunter seed 76419 first (-27.74, 0.0, -30.15) on flat
+        BOT Windows 3822.4 round 2 done, winner hiders
+        BOT Windows 3822.5 delay to Computer1 150 ms
+        BOT Windows 3822.5 delay to Phone 150 ms
+  ok      no errors in online_hosts.log
+0 failed
