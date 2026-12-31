@@ -10,7 +10,7 @@ permissions: { contents: write }
 jobs:
   windows:
     runs-on: windows-2025
-    timeout-minutes: 50
+    timeout-minutes: 90
     defaults: { run: { shell: bash } }
     env: { MAP: "${{ inputs.map }}", GH_TOKEN: "${{ github.token }}", PYTHONIOENCODING: utf-8, PYTHONUTF8: 1 }
     steps:

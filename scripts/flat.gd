@@ -10,7 +10,8 @@ const FRONT := 31.0                               ## z of that side
 const SUNNY := ["salon", "dining", "bedroom", "balcony"]
 const FIRST_ROOM_LAYER := 5                       ## every room has a layer of its own, so a room's walls are lit by its own lamp only
 const LAYER_DARK := 1 << 17                       ## building and furniture that throw a sun shadow: the thick blocks round it all and the rooms on the street
-const LAYER_ROBOTS := 1 << 18                     ## robots are drawn always and lit like things: by the lamp of their room
+const LAYER_ROBOTS := 1 << 18                     ## robots are drawn from everywhere, and lit like things: by the lamp of their room
+const LAYER_MIRROR := 1 << 19                     ## the rooms themselves, for the mirrors, which see all of them at any time
 const LAMP_REACH := 34.0
 
 const SCENES := {
@@ -27,6 +28,7 @@ var _pieces := {}                                 ## room: its meshes
 var _seen := 0                                    ## the rooms that are drawn, one bit each
 var _all_for := 90                                ## pictures for which nothing is left out: the mirrors are being filled
 var _clock := 0.0
+var _camera: Camera3D
 var _here := ""                                   ## the room the camera is in
 
 
@@ -107,7 +109,7 @@ func build() -> void:
 		var m := _piece(g)
 		var room := g.get_slice("_", 0)
 		if room in names:
-			m.layers = LAYER_FIXED | (1 << (FIRST_ROOM_LAYER + names.find(room))) | (LAYER_DARK if room in SUNNY else 0)
+			m.layers = (LAYER_FIXED if baking else LAYER_MIRROR) | (1 << (FIRST_ROOM_LAYER + names.find(room))) | (LAYER_DARK if room in SUNNY else 0)
 			_pieces.get_or_add(room, []).append(m)
 		if g.ends_with("_glass") or g.ends_with("_lamp"):
 			m.gi_mode = GeometryInstance3D.GI_MODE_DYNAMIC
@@ -139,16 +141,19 @@ func _piece(g: String) -> MeshInstance3D:
 	return m
 
 
+## The camera goes on to other maps, where everything is drawn.
+func _exit_tree() -> void:
+	if is_instance_valid(_camera):
+		_camera.cull_mask |= 0xFFFFF & ~Robot.LAYER_OWN
+
+
 func _process(delta: float) -> void:
 	if baking or _pieces.is_empty():
 		return
-	if _all_for > 0:
-		_all_for -= 1
-		_show((1 << Arrangement.plan().rooms.size()) - 1)
-		if _all_for == 0:
-			_clock = 1.0
-		return
+	_all_for = maxi(0, _all_for - 1)
 	_clock += delta
+	if _all_for > 0:
+		_clock = 1.0
 	if _clock < 0.05:
 		return
 	_clock = 0.0
@@ -169,10 +174,12 @@ func _show_from(camera: Camera3D) -> void:
 		var i := clampi(int((at.x - b[0]) / (b[2] - b[0]) * s[0]), 0, int(s[0]) - 1)
 		var j := clampi(int((at.z - b[1]) / (b[3] - b[1]) * s[1]), 0, int(s[1]) - 1)
 		bits = int(s[2][((0 if at.y < 9.0 else 1 if at.y < 18.0 else 2) * int(s[1]) + j) * int(s[0]) + i])
-	_show(bits)
+	_show(bits if _all_for == 0 else (1 << rooms.size()) - 1)          # the mirrors have to see every room, this camera does not
 	_light_here(here)
 	var all := ((1 << rooms.size()) - 1) << FIRST_ROOM_LAYER
-	var mask := (camera.cull_mask & ~(all | LAYER_IN_SUN)) | (bits << FIRST_ROOM_LAYER)
+	# LAYER_DARK and LAYER_IN_SUN stay: what the camera has no layer for throws no shadow either
+	var mask := (camera.cull_mask & ~(all | LAYER_MIRROR)) | LAYER_DARK | LAYER_IN_SUN | (bits << FIRST_ROOM_LAYER)
+	_camera = camera
 	if camera.cull_mask != mask:
 		camera.cull_mask = mask
 
@@ -344,7 +351,7 @@ func use_probes(level: int) -> void:
 			p.box_projection = true
 			p.interior = r != "balcony"
 			p.enable_shadows = forward
-			p.cull_mask = LAYER_FIXED
+			p.cull_mask = LAYER_FIXED | LAYER_MIRROR
 			p.reflection_mask = 0xFFFFF
 			p.ambient_mode = ReflectionProbe.AMBIENT_DISABLED
 			p.update_mode = ReflectionProbe.UPDATE_ONCE

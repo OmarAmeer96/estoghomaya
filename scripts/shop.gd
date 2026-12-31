@@ -109,7 +109,7 @@ func use_lamps(on: bool, all: bool, big: float) -> void:
 func _hide_behind_walls() -> void:
 	for s in Arrangement.plan().solid:
 		var size := Vector3(s.size[0], s.size[1], s.size[2])
-		if s.kind != "wall" and not (s.kind == "wood" and size.y > 5.0 and size[size.min_axis_index()] > 1.5):
+		if s.kind != "wall" and not (s.kind == "wood" and size.y > 5.0 and size[size.min_axis_index()] > 1.5 and Place.now == "shop"):      # the flat's furniture is rounder than its boxes
 			continue
 		var o := OccluderInstance3D.new()
 		var box := BoxOccluder3D.new()

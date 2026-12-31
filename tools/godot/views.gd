@@ -77,7 +77,7 @@ func _ready() -> void:
 	Graphics.shop = shop
 	Graphics.use_preset(Platform.arg("preset", "ultra"))
 	if shop is Flat:
-		shop._all_for = 12                # enough for the mirrors here, and then as in the game: only what this room can see
+		shop._all_for = int(Platform.arg("all_for", "12"))                # enough for the mirrors here, and then as in the game: only what this room can see
 	Settings.auto_resolution = false
 func _process(_d: float) -> void:
 	if frames == 0:
