@@ -1,0 +1,18 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1622986892, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+  ok      the Windows app opens a room
+  ok      minimised for 12 seconds while hosting
+  ok      two whole rounds
+        hosts_copy1.log: ended with code 0x0 after its line: BOT Copy1 181.4 bye | 
+        hosts_copy0.log: ended with code 0x0 after its line: BOT Copy0 181.5 bye | 
+        hosts_copy2.log: ended with code 0x0 after its line: BOT Copy2 182.2 bye | 
+        6516 3583 MB, processor 806 s, answers True
+        free 12566 MB
+  ok      hosts: round 1 ended the same for all four: {'hunters'}
+  ok      hosts: round 2 ended the same for all four: {'hunters'}
+  ok      hosts: everybody had the same shop ['seed 301138 first (-18.85, 17.5, -8.29) on shop', 'seed 772077 first (-19.33, 12.0, 1.89) on shop']
+        roles: [['hider', 'hunter'], ['hunter', 'hider'], ['hider', 'hider'], ['hider', 'hider']]
+  ok      no errors in hosts_app.log
+  ok      no errors in hosts_copy0.log
+  ok      no errors in hosts_copy1.log
+  ok      no errors in hosts_copy2.log
+0 failed
