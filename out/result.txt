@@ -1,0 +1,254 @@
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 58 ms
+[online]   IPv6 lookup: 1 address(es), 105 ms
+[online]   IPv4 34.107.226.223: connect 24, tls 190, reply 383, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] room 874482 is open
+[online] 1491469711 wants to join
+[online] 1491469711 answered: 2 addresses, 1 seen from outside, network strict
+[online] connected to 1491469711
+[online] 2071343692 wants to join
+[online] 2071343692 answered: 3 addresses, 1 seen from outside, network easy
+[online] no direct connection to 2071343692 (answered: true, ice state 1)
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 79 ms
+[online]   IPv6 lookup: 1 address(es), 149 ms
+[online]   IPv4 34.107.226.223: connect 16, tls 165, reply 333, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] the host: 4 addresses, 1 seen from outside, network strict
+[online] connected to 1
+  FAILED  onhosts: round 1 ended the same for all 2
+  FAILED  onhosts: round 2 ended the same for all 2
+  FAILED  onhosts: everybody had the same shop
+  ok      onhosts: the app is still running
+  ok      onhosts: no crash
+  ok      onhosts: no errors in its log
