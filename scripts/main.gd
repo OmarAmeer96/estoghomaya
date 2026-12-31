@@ -12,6 +12,8 @@ var ui := CanvasLayer.new()
 var screen := ""                           ## home, join, lobby, practice, help, game, result, loading, message
 var _now: Control                          ## the page on show
 var _shade: TextureRect
+var _dark: ColorRect                       ## for a moment, instead of flying through a wall
+var _next: Array                           ## where the camera of the page goes after that moment
 var _pose := Vector3.ZERO
 var _aim := Vector3(0, 6, -10)
 var _want: Array = Shop.POSES.home
@@ -39,6 +41,11 @@ func _ready() -> void:
 	_shade.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	_shade.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	ui.add_child(_shade)
+	_dark = ColorRect.new()
+	_dark.color = Color(0.05, 0.04, 0.03, 0.0)
+	_dark.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_dark.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	ui.add_child(_dark)
 	Net.rooms_changed.connect(_list_rooms)
 	Room.roster_changed.connect(_show_roster)
 	Room.roster_changed.connect(func(): _use_map(Room.map))
@@ -209,6 +216,7 @@ func _use_map(map: String) -> void:
 	_want = world.shop.poses().get(screen, world.shop.poses().home)
 	_pose = _want[0]
 	_aim = _want[1]
+	_next = _want
 	Graphics.hold(3.0)
 	print("[main] %s loaded in %.1f s" % [map, (Time.get_ticks_msec() - started) / 1000.0])
 	_changing = false
@@ -283,10 +291,27 @@ func _process(delta: float) -> void:
 	camera.look_at_from_position(_pose + sway, _aim + sway * 0.4)
 
 
+## Dark for a moment, and meanwhile the camera jumps.
+func _blink(jump: Callable) -> void:
+	var t := create_tween()
+	t.tween_property(_dark, "color:a", 1.0, 0.13)
+	t.tween_callback(jump)
+	t.tween_interval(0.06)
+	t.tween_property(_dark, "color:a", 0.0, 0.3)
+
+
 ## Puts a page up; the old one is turned away.
 func _turn_to(name_: String, page: Control) -> void:
 	screen = name_
-	_want = world.shop.poses().get(name_, _want)
+	_next = world.shop.poses().get(name_, _want)
+	if _pose != Vector3.ZERO and world.shop.apart(_pose, _next[0]):
+		_blink(func():
+			_want = _next
+			_pose = _want[0]
+			_aim = _want[1]
+			camera.fov = _want[2])
+	else:
+		_want = _next
 	if _places and is_instance_valid(_places):
 		_places.visible = name_ in ["lobby", "practice"]
 	_shade.visible = true
@@ -870,7 +895,11 @@ func _on_finished() -> void:
 			says.text = tr("X_HID_HERE") % game.people[id].name + ("" if h.found else "  ·  " + tr("STILL_HIDDEN"))
 			if h.found:
 				game.show_again(h))
-		_fly.tween_method(func(k: float): camera.look_at_from_position(a.lerp(eye, k), c.lerp(at, minf(k * 1.3, 1.0))), 0.0, 1.0, 1.1).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+		if world.shop.apart(a, eye):
+			_fly.tween_callback(_blink.bind(func(): camera.look_at_from_position(eye, at)))
+			_fly.tween_interval(0.5)
+		else:
+			_fly.tween_method(func(k: float): camera.look_at_from_position(a.lerp(eye, k), c.lerp(at, minf(k * 1.3, 1.0))), 0.0, 1.0, 1.1).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 		_fly.tween_interval(1.2)
 		from = [eye, at]
 	_fly.tween_callback(func():

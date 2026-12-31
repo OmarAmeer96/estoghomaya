@@ -74,6 +74,10 @@ static func room_at(at: Vector3) -> String:
 	return best
 
 
+func apart(a: Vector3, b: Vector3) -> bool:
+	return room_at(a) != room_at(b)
+
+
 func corner_of(at: Vector3) -> String:
 	return room_at(at)
 

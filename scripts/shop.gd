@@ -57,6 +57,11 @@ func poses() -> Dictionary:
 	return POSES
 
 
+## Whether there are walls between two places. The shop is one room.
+func apart(_a: Vector3, _b: Vector3) -> bool:
+	return false
+
+
 func measured() -> Array:
 	return MEASURED
 
