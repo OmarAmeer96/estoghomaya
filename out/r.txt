@@ -1,0 +1,1 @@
+RESULT net: OK   (8 copies, seed 521078 first (-27.74, 0.0, -30.15) on flat, winner hiders, locked hiders within 0.000 units, points [('P1', 1), ('P2', 6), ('P3', 0), ('P4', 6), ('P5', 6), ('P6', 6), ('P7', 6), ('P8', 6)]) logs in out/a
