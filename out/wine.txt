@@ -1,0 +1,28 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 4.9 s
+[net] hosting at 10.0.2.2, code 559751
+BOT Windows 5.4 code 559751 at 10.0.2.2
+BOT Windows 979.2 starts with 4
+BOT Windows 983.3 role hider seed 104673 first (-53.66, 0.0, -25.29) on flat
+BOT Windows 1019.8 locked as photo_frame at (-4.66, -0.02, -15.13)
+BOT Windows 1027.5 event {"what":"hunt"}
+BOT Windows 1032.5 event {"id":1250185813,"next":30.0500000000003,"own":true,"what":"whistle","whistles":2}
+BOT Windows 1033.4 event {"id":1250185813,"next":29.116666666667,"own":true,"what":"whistle","whistles":1}
+BOT Windows 1038.9 event {"by":1740252685,"hits_left":1,"id":1,"what":"hit"}
+BOT Windows 1039.3 event {"by":1740252685,"id":1,"watch":false,"what":"found"}
+BOT Windows 1039.5 event {"by":2077824270,"id":1250185813,"watch":false,"what":"found"}
+BOT Windows 1039.5 event {"places":{"1":{"at":"(-4.660034, -0.016266, -15.12636)","found":true,"kind":"photo_frame","look":0,"yaw":2.11079804282261},"1250185813":{"at":"(2.366, -0.002, 1.094)","found":true,"kind":"can","look":0,"yaw":-0.857713183355641}},"points":{"1":0,"1250185813":2,"1740252685":3,"2077824270":3},"what":"over","winner":"hunters"}
+BOT Windows 1039.5 round 1 done, winner hunters
+BOT Windows 1040.1 starts with 4
+BOT Windows 1044.2 role hunter seed 782881 first (-31.74, 0.0, -27.63) on flat
+BOT Windows 1066.9 event {"changes":2,"hits_left":3,"id":2077824270,"kind":"rice_sack","look":0,"what":"become"}
+BOT Windows 1070.2 event {"changes":2,"hits_left":2,"id":1740252685,"kind":"photo_frame","look":0,"what":"become"}
+BOT Windows 1088.4 event {"what":"hunt"}
+BOT Windows 1094.8 event {"by":1250185813,"id":1740252685,"watch":false,"what":"found"}
+BOT Windows 1095.8 event {"by":1,"hits_left":2,"id":2077824270,"what":"hit"}
+BOT Windows 1096.1 event {"by":1,"id":2077824270,"watch":false,"what":"found"}
+BOT Windows 1096.1 event {"places":{"1740252685":{"at":"(-12.642, -0.016, -13.292)","found":true,"kind":"photo_frame","look":0,"yaw":-0.539402455796874},"2077824270":{"at":"(-1.928, 2.984, -0.51)","found":true,"kind":"rice_sack","look":0,"yaw":2.76067442449612}},"points":{"1":3,"1250185813":3,"1740252685":0,"2077824270":0},"what":"over","winner":"hunters"}
+BOT Windows 1096.1 round 2 done, winner hunters
+BOT Windows 1096.9 places {"1":[-13.76,-0.02,-11.79,"",false,true],"1250185813":[-13.49,-0.01,-11.54,"",false,true],"1740252685":[-12.64,-0.02,-13.29,"photo_frame",false,false],"2077824270":[-1.93,2.98,-0.51,"rice_sack",false,false]}
+BOT Windows 1096.9 points {"1":{"color":3,"here":true,"map":"flat","name":"Windows","points":3},"1250185813":{"color":7,"here":true,"map":"flat","name":"Phone","points":5},"1740252685":{"color":0,"here":true,"map":"flat","name":"Computer1","points":3},"2077824270":{"color":1,"here":true,"map":"flat","name":"Computer2","points":3}}
