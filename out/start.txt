@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.omar.estoghomaya/com.godot.game.GodotAppLauncher }
+Status: ok
+LaunchState: COLD
+Activity: com.omar.estoghomaya/com.godot.game.GodotApp
+TotalTime: 4873
+WaitTime: 4877
+Complete

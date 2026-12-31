@@ -1,0 +1,40 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 3.1 s
+[net] trying 127.0.0.1
+BOT Computer2 4.5 joined
+BOT Computer2 4.5 code 559751 at 10.1.0.145
+BOT Computer2 1263.1 event {"changes":2,"hits_left":3,"id":1494352106,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer2 1263.9 role hider seed 952663 first (18.85, 6.5, -6.39) on shop
+BOT Computer2 1264.2 event {"changes":2,"hits_left":3,"id":1412362017,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer2 1265.4 event {"changes":2,"hits_left":3,"id":1494352106,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer2 1274.2 event {"changes":2,"hits_left":3,"id":1412362017,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Computer2 1292.9 event {"what":"hunt"}
+BOT Computer2 1293.0 event {"by":1,"id":2103904208,"watch":false,"what":"found"}
+BOT Computer2 1293.8 event {"by":1,"hits_left":2,"id":1412362017,"what":"hit"}
+BOT Computer2 1294.1 event {"by":1,"hits_left":1,"id":1412362017,"what":"hit"}
+BOT Computer2 1294.5 event {"by":1,"id":1412362017,"watch":false,"what":"found"}
+BOT Computer2 1296.0 event {"id":2103904208,"what":"back"}
+BOT Computer2 1296.2 event {"by":1,"id":1494352106,"watch":false,"what":"found"}
+BOT Computer2 1296.2 event {"places":{"1412362017":{"at":"(-11.058, -0.018, 6.41)","found":true,"kind":"bottle_crate","look":0,"yaw":-1.25684799023129},"1494352106":{"at":"(-5.578, -0.036, -0.138)","found":true,"kind":"bottle_crate","look":0,"yaw":0.786380899830423},"2103904208":{"at":"(1.172, -0.002, 5.13)","found":true,"kind":"can","look":0,"yaw":0.454839184198431}},"points":{"1":5,"1412362017":0,"1494352106":0,"2103904208":0},"what":"over","winner":"hunters"}
+BOT Computer2 1296.2 round 1 done, winner hunters
+BOT Computer2 1300.4 role hider seed 219805 first (19.61, 12.0, -1.62) on shop
+BOT Computer2 1302.3 event {"changes":2,"hits_left":3,"id":1412362017,"kind":"rice_sack","look":0,"what":"become"}
+BOT Computer2 1306.1 event {"changes":2,"hits_left":2,"id":1,"kind":"coffee_pot","look":0,"what":"become"}
+BOT Computer2 1315.6 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Computer2 1330.4 event {"what":"hunt"}
+BOT Computer2 1331.6 event {"by":2103904208,"id":1,"watch":false,"what":"found"}
+BOT Computer2 1333.0 event {"id":1494352106,"next":32.4166666666668,"own":true,"what":"whistle","whistles":2}
+BOT Computer2 1333.0 event {"by":2103904208,"hits_left":2,"id":1412362017,"what":"hit"}
+BOT Computer2 1333.5 event {"by":2103904208,"hits_left":1,"id":1412362017,"what":"hit"}
+BOT Computer2 1333.9 event {"by":2103904208,"id":1412362017,"watch":false,"what":"found"}
+BOT Computer2 1334.5 event {"by":2103904208,"id":1494352106,"watch":false,"what":"found"}
+BOT Computer2 1334.5 event {"places":{"1":{"at":"(6.313875, -0.044774, 5.108415)","found":true,"kind":"oil_tin","look":0,"yaw":1.74507306798911},"1412362017":{"at":"(-6.034, 0.288, 8.192)","found":true,"kind":"rice_sack","look":0,"yaw":2.07227953778771},"1494352106":{"at":"(-7.236, -0.002, -0.114)","found":true,"kind":"bulb_box","look":0,"yaw":-2.31120433690712}},"points":{"1":0,"1412362017":0,"1494352106":1,"2103904208":5},"what":"over","winner":"hunters"}
+BOT Computer2 1334.5 round 2 done, winner hunters
+BOT Computer2 1335.0 places {"1":[6.31,-0.04,5.11,"oil_tin",false,false],"1412362017":[-6.02,-0.04,8.2,"rice_sack",false,false],"1494352106":[-7.24,0.0,-0.11,"bulb_box",false,false],"2103904208":[-6.13,-0.01,7.1,"",false,true]}
+BOT Computer2 1335.0 points {"1":{"color":0,"here":true,"map":"shop","name":"Windows","points":5},"1412362017":{"color":1,"here":true,"map":"shop","name":"Computer2","points":0},"1494352106":{"color":4,"here":true,"map":"shop","name":"Computer1","points":1},"2103904208":{"color":6,"here":true,"map":"shop","name":"Phone","points":5}}
+BOT Computer2 1336.0 bye
+WARNING: 16 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 8 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
