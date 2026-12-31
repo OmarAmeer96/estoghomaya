@@ -1,0 +1,38 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 6.6 s
+[net] trying 127.0.0.1
+BOT Copy2 7.8 joined
+BOT Copy2 7.9 code 500386 at 10.1.0.43
+BOT Copy2 34.1 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy2 35.0 role hunter seed 904925 first (19.11, 12.0, -11.95) on shop
+BOT Copy2 35.8 event {"changes":2,"hits_left":3,"id":620230207,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy2 64.1 event {"what":"hunt"}
+BOT Copy2 64.3 event {"by":331551846,"hits_left":2,"id":1,"what":"hit"}
+BOT Copy2 64.5 event {"by":331551846,"hits_left":1,"id":1,"what":"hit"}
+BOT Copy2 65.0 event {"by":331551846,"id":1,"watch":false,"what":"found"}
+BOT Copy2 66.9 event {"by":331551846,"id":1576127249,"watch":false,"what":"found"}
+BOT Copy2 67.2 event {"by":331551846,"hits_left":2,"id":620230207,"what":"hit"}
+BOT Copy2 67.7 event {"by":331551846,"hits_left":1,"id":620230207,"what":"hit"}
+BOT Copy2 68.0 event {"id":1,"what":"back"}
+BOT Copy2 68.0 event {"by":331551846,"id":620230207,"watch":false,"what":"found"}
+BOT Copy2 68.0 event {"places":{"1":{"at":"(-2.998773, -0.035476, -0.418135)","found":true,"kind":"wooden_stool","look":0,"yaw":2.21002126888715},"620230207":{"at":"(-9.136, 2.524, -6.924)","found":true,"kind":"wooden_stool","look":0,"yaw":2.64178728528743},"1576127249":{"at":"(-9.424, -0.008, -0.788)","found":true,"kind":"tea_glass","look":0,"yaw":2.78991682567246}},"points":{"1":0,"331551846":5,"620230207":0,"1576127249":0},"what":"over","winner":"hunters"}
+BOT Copy2 68.0 round 1 done, winner hunters
+BOT Copy2 73.6 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy2 74.0 role hider seed 439788 first (18.85, 6.5, -1.48) on shop
+BOT Copy2 75.3 event {"changes":2,"hits_left":3,"id":331551846,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy2 85.9 event {"changes":2,"hits_left":3,"id":1576127249,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy2 89.5 event {"changes":2,"hits_left":3,"id":331551846,"kind":"oil_tin","look":0,"what":"become"}
+BOT Copy2 96.8 locked as oil_tin at (-2.11, -0.03, -1.77)
+BOT Copy2 103.3 event {"what":"hunt"}
+BOT Copy2 103.3 event {"by":620230207,"hits_left":2,"id":331551846,"what":"hit"}
+BOT Copy2 103.7 event {"by":620230207,"hits_left":1,"id":331551846,"what":"hit"}
+BOT Copy2 104.1 event {"by":620230207,"id":331551846,"watch":false,"what":"found"}
+BOT Copy2 106.8 event {"by":620230207,"id":1,"watch":false,"what":"found"}
+BOT Copy2 107.1 event {"id":331551846,"what":"back"}
+BOT Copy2 107.8 event {"by":620230207,"id":1576127249,"watch":false,"what":"found"}
+BOT Copy2 107.8 event {"places":{"1":{"at":"(-8.474083, -0.027273, 1.222881)","found":true,"kind":"oil_tin","look":0,"yaw":-3.04383963462611},"331551846":{"at":"(-2.114, -0.028, -1.772)","found":true,"kind":"oil_tin","look":0,"yaw":-0.739593057948291},"1576127249":{"at":"(-9.988, 0.816, -6.798)","found":true,"kind":"oil_tin","look":0,"yaw":-2.71551648694185}},"points":{"1":0,"331551846":0,"620230207":5,"1576127249":0},"what":"over","winner":"hunters"}
+BOT Copy2 107.8 round 2 done, winner hunters
+BOT Copy2 107.9 places {"1":[-8.47,-0.03,1.22,"oil_tin",false,false],"331551846":[-0.06,-0.01,10.48,"",false,true],"620230207":[-2.58,3.59,7.64,"",false,true],"1576127249":[-9.99,0.82,-6.8,"oil_tin",true,false]}
+BOT Copy2 107.9 points {"1":{"color":7,"here":true,"map":"shop","name":"Copy0","points":0},"331551846":{"color":0,"here":true,"map":"shop","name":"Copy2","points":5},"620230207":{"color":2,"here":true,"map":"shop","name":"Copy1","points":5},"1576127249":{"color":1,"here":true,"map":"shop","name":"Windows","points":0}}
+BOT Copy2 109.0 bye

@@ -1,0 +1,21 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1622986892, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+  ok      two whole rounds
+        joins_copy1.log: ended with code 0x0 after its line: BOT Copy1 109.3 bye | WARNING: 16 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 8 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+
+        joins_copy2.log: ended with code 0x0 after its line: BOT Copy2 109.0 bye | 
+        2520 3392 MB, processor 387 s, answers True
+        8832 234 MB, processor 8 s, answers True
+        free 10886 MB
+  ok      joins: round 1 ended the same for all four: {'hunters'}
+  ok      joins: round 2 ended the same for all four: {'hunters'}
+  ok      joins: everybody had the same shop ['seed 904925 first (19.11, 12.0, -11.95) on shop', 'seed 439788 first (18.85, 6.5, -1.48) on shop']
+        roles: [['hider', 'hider'], ['hider', 'hider'], ['hider', 'hunter'], ['hunter', 'hider']]
+  ok      no errors in joins_app.log
+  ok      no errors in joins_copy0.log
+  ok      no errors in joins_copy1.log
+  ok      no errors in joins_copy2.log
+        joins_copy0.log: ended with code 0x1 after its line: BOT Copy0 123.3 bye | 
+0 failed

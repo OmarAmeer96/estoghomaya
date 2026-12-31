@@ -1,0 +1,48 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+ERROR: Required Vulkan instance extension VK_KHR_surface not found.
+   at: _initialize_instance_extensions (drivers/vulkan/rendering_context_driver_vulkan.cpp:494)
+ERROR: Condition "err != OK" is true. Returning: err
+   at: initialize (drivers/vulkan/rendering_context_driver_vulkan.cpp:918)
+D3D12 12_0 - Forward+ - Using Device #0: Microsoft - Microsoft Basic Render Driver
+WARNING: Your video card drivers seem not to support Vulkan, switching to Direct3D 12.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8304)
+ERROR: Condition "hr != ((HRESULT)0x00000000)" is true. Returning: ERR_CANT_OPEN
+   at: audio_device_init (drivers/wasapi/audio_driver_wasapi.cpp:275)
+ERROR: WASAPI: init_output_device error.
+   at: init (drivers/wasapi/audio_driver_wasapi.cpp:600)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+   at: initialize (servers/audio/audio_driver.cpp:244)
+
+[main] loaded in 27.5 s
+[net] trying 127.0.0.1
+BOT Windows 29.0 joined
+BOT Windows 29.5 code 500386 at 10.1.0.43
+BOT Windows 34.4 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 35.9 event {"changes":2,"hits_left":3,"id":620230207,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 40.6 role hider seed 904925 first (19.11, 12.0, -11.95) on shop
+BOT Windows 57.7 locked as tea_glass at (-9.42, -0.01, -0.79)
+BOT Windows 64.5 event {"what":"hunt"}
+BOT Windows 65.4 event {"by":331551846,"id":1,"watch":false,"what":"found"}
+BOT Windows 67.1 event {"by":331551846,"id":1576127249,"watch":false,"what":"found"}
+BOT Windows 68.2 event {"id":1,"what":"back"}
+BOT Windows 68.2 event {"by":331551846,"id":620230207,"watch":false,"what":"found"}
+BOT Windows 68.2 event {"places":{"1":{"at":"(-2.998773, -0.035476, -0.418135)","found":true,"kind":"wooden_stool","look":0,"yaw":2.21002126888715},"620230207":{"at":"(-9.136, 2.524, -6.924)","found":true,"kind":"wooden_stool","look":0,"yaw":2.64178728528743},"1576127249":{"at":"(-9.424, -0.008, -0.788)","found":true,"kind":"tea_glass","look":0,"yaw":2.78991682567246}},"points":{"1":0,"331551846":5,"620230207":0,"1576127249":0},"what":"over","winner":"hunters"}
+BOT Windows 68.2 round 1 done, winner hunters
+BOT Windows 73.9 event {"changes":2,"hits_left":3,"id":1,"kind":"oil_tin","look":0,"what":"become"}
+BOT Windows 75.7 event {"changes":2,"hits_left":3,"id":331551846,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 82.2 role hider seed 439788 first (18.85, 6.5, -1.48) on shop
+BOT Windows 86.1 event {"changes":2,"hits_left":3,"id":1576127249,"kind":"oil_tin","look":0,"what":"become"}
+BOT Windows 89.9 event {"changes":2,"hits_left":3,"id":331551846,"kind":"oil_tin","look":0,"what":"become"}
+BOT Windows 95.4 locked as oil_tin at (-9.99, 0.82, -6.8)
+BOT Windows 103.6 event {"what":"hunt"}
+BOT Windows 104.4 event {"by":620230207,"id":331551846,"watch":false,"what":"found"}
+BOT Windows 107.2 event {"by":620230207,"id":1,"watch":false,"what":"found"}
+BOT Windows 107.2 event {"id":331551846,"what":"back"}
+BOT Windows 107.2 event {"by":620230207,"hits_left":2,"id":1576127249,"what":"hit"}
+BOT Windows 107.7 event {"by":620230207,"hits_left":1,"id":1576127249,"what":"hit"}
+BOT Windows 108.2 event {"by":620230207,"id":1576127249,"watch":false,"what":"found"}
+BOT Windows 108.2 event {"places":{"1":{"at":"(-8.474083, -0.027273, 1.222881)","found":true,"kind":"oil_tin","look":0,"yaw":-3.04383963462611},"331551846":{"at":"(-2.114, -0.028, -1.772)","found":true,"kind":"oil_tin","look":0,"yaw":-0.739593057948291},"1576127249":{"at":"(-9.988, 0.816, -6.798)","found":true,"kind":"oil_tin","look":0,"yaw":-2.71551648694185}},"points":{"1":0,"331551846":0,"620230207":5,"1576127249":0},"what":"over","winner":"hunters"}
+BOT Windows 108.2 round 2 done, winner hunters
+BOT Windows 109.7 places {"1":[-8.47,-0.03,1.22,"oil_tin",false,false],"331551846":[-0.06,-0.01,10.48,"",false,true],"620230207":[-2.58,3.59,7.64,"",false,true],"1576127249":[-9.99,0.82,-6.8,"oil_tin",false,false]}
+BOT Windows 109.7 points {"1":{"color":7,"here":true,"map":"shop","name":"Copy0","points":0},"1576127249":{"color":1,"here":true,"map":"shop","name":"Windows","points":0}}
+BOT Windows 117.5 ended NET_HOST_LEFT 
