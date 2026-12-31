@@ -1,0 +1,37 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.4.318 - Forward Mobile - Using Device #0: Unknown - llvmpipe (LLVM 20.1.2, 256 bits)
+
+WARNING: Screen-space ambient occlusion (SSAO) is only available when using the Forward+ or Compatibility renderers.
+     at: environment_set_ssao (servers/rendering/storage/environment_storage.cpp:700)
+     GDScript backtrace (most recent call first):
+         [0] _light (res://scripts/shop.gd:293)
+         [1] _light (res://scripts/flat.gd:280)
+         [2] build (res://scripts/flat.gd:127)
+         [3] _ready (res://tests/test_sight.gd:21)
+         [4] _ready (res://tests/run.gd:11)
+WARNING: Screen-space indirect lighting (SSIL) is only available when using the Forward+ renderer.
+     at: environment_set_ssil (servers/rendering/storage/environment_storage.cpp:775)
+     GDScript backtrace (most recent call first):
+         [0] _light (res://scripts/shop.gd:296)
+         [1] _light (res://scripts/flat.gd:280)
+         [2] build (res://scripts/flat.gd:127)
+         [3] _ready (res://tests/test_sight.gd:21)
+         [4] _ready (res://tests/run.gd:11)
+WARNING: Screen-space reflections (SSR) are only available when using the Forward+ renderer.
+     at: environment_set_ssr (servers/rendering/storage/environment_storage.cpp:653)
+     GDScript backtrace (most recent call first):
+         [0] _light (res://scripts/shop.gd:298)
+         [1] _light (res://scripts/flat.gd:280)
+         [2] build (res://scripts/flat.gd:127)
+         [3] _ready (res://tests/test_sight.gd:21)
+         [4] _ready (res://tests/run.gd:11)
+WARNING: Volumetric fog is only available when using the Forward+ renderer.
+     at: environment_set_volumetric_fog (servers/rendering/storage/environment_storage.cpp:458)
+     GDScript backtrace (most recent call first):
+         [0] _light (res://scripts/shop.gd:299)
+         [1] _light (res://scripts/flat.gd:280)
+         [2] build (res://scripts/flat.gd:127)
+         [3] _ready (res://tests/test_sight.gd:21)
+         [4] _ready (res://tests/run.gd:11)
+RESULT sight flat: OK   (0 of 200 pictures lack something)
+Killed
