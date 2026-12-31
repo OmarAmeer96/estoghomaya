@@ -1,0 +1,11 @@
+  ok      open: it starts and shows the first page after 2720 s
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+[graphics] measured 3500.0 ms a picture (3500.0 ms between pictures): low
+  ok      open: a thumb on Create room opens one
+  ok      open: Leave room goes home
+  ok      open: Join room opens
+  ok      open: the phone's Back goes home from there
+  ok      open: practice begins
+  ok      open: the app is still running
+  ok      open: no crash
+  ok      open: no errors in its log
