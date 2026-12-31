@@ -1,0 +1,7 @@
+  ok      winjoins: the phone opens a room
+  FAILED  winjoins: round 1 ended the same for all 4
+  FAILED  winjoins: round 2 ended the same for all 4
+  FAILED  winjoins: everybody had the same shop
+  ok      winjoins: the app is still running
+  ok      winjoins: no crash
+  ok      winjoins: no errors in its log

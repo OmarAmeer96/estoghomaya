@@ -1,0 +1,21 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 6.2 s
+[net] trying 127.0.0.1
+BOT Computer2 8.7 joined
+BOT Computer2 11.9 code 331939 at 10.1.0.113
+BOT Computer2 29.5 role hunter seed 525428 first (-27.74, 0.0, -30.15) on flat
+BOT Computer2 137.7 event {"changes":2,"hits_left":3,"id":746173929,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Computer2 176.3 event {"what":"hunt"}
+BOT Computer2 195.9 event {"id":746173929,"next":34.4166666666667,"own":true,"what":"whistle","whistles":2}
+BOT Computer2 195.9 event {"id":746173929,"next":34.4166666666667,"own":true,"what":"whistle","whistles":1}
+BOT Computer2 195.9 event {"id":746173929,"next":34.4166666666667,"own":true,"what":"whistle","whistles":0}
+BOT Computer2 204.1 event {"id":676479483,"next":34.0166666666667,"own":true,"what":"whistle","whistles":2}
+BOT Computer2 219.2 event {"id":676479483,"next":33.0833333333334,"own":true,"what":"whistle","whistles":1}
+BOT Computer2 234.2 event {"id":676479483,"next":32.1500000000002,"own":true,"what":"whistle","whistles":0}
+BOT Computer2 763.5 event {"id":676479483,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer2 763.5 event {"id":746173929,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer2 1337.2 event {"id":676479483,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer2 1337.2 event {"id":746173929,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer2 1914.6 event {"id":676479483,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer2 1914.6 event {"id":746173929,"next":35.0,"own":false,"what":"whistle"}
