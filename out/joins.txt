@@ -1,0 +1,16 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1622986892, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+  ok      two whole rounds
+        joins_copy1.log: ended with code 0x0 after its line: BOT Copy1 226.1 bye | 
+        joins_copy2.log: ended with code 0x0 after its line: BOT Copy2 226.4 bye | 
+        joins_copy0.log: ended with code 0x0 after its line: BOT Copy0 243.2 bye | 
+        4064 3432 MB, processor 892 s, answers True
+        free 10995 MB
+  ok      joins: round 1 ended the same for all four: {'hunters'}
+  ok      joins: round 2 ended the same for all four: {'hunters'}
+  ok      joins: everybody had the same shop ['seed 369097 first (-20.1, 5.2, 16.0) on shop', 'seed 839999 first (-3.1, 0.0, -35.8) on shop']
+        roles: [['hunter', 'hider'], ['hider', 'hider'], ['hider', 'hunter'], ['hider', 'hider']]
+  ok      no errors in joins_app.log
+  ok      no errors in joins_copy0.log
+  ok      no errors in joins_copy1.log
+  ok      no errors in joins_copy2.log
+0 failed
