@@ -133,7 +133,41 @@ func build() -> void:
 		add_child(light_map)
 		world.environment.ambient_light_source = Environment.AMBIENT_SOURCE_DISABLED
 	if not baking:
+		_front_door()
 		_hide_behind_walls()
+
+
+## The frame of the flat's own front door and its step. Made here: after the light was baked, so it takes its light from the air.
+func _front_door() -> void:
+	var x := -55.0
+	var a := -11.6                                # the opening, from here
+	var b := -5.6                                 # to here
+	var top := 21.0
+	var wood := _plain_wood()
+	for box: Array in [[Vector3(x - 0.3, top / 2.0, a - 0.35), Vector3(1.2, top, 0.86)], [Vector3(x - 0.3, top / 2.0, b + 0.35), Vector3(1.2, top, 0.86)],
+			[Vector3(x - 0.3, top + 0.4, (a + b) / 2.0), Vector3(1.26, 0.9, b - a + 1.7)], [Vector3(x - 0.45, -0.1, (a + b) / 2.0), Vector3(0.94, 0.24, b - a)]]:
+		var m := MeshInstance3D.new()
+		var mesh := BoxMesh.new()
+		mesh.size = box[1]
+		m.mesh = mesh
+		m.position = box[0]
+		m.material_override = wood
+		m.gi_mode = GeometryInstance3D.GI_MODE_DYNAMIC
+		m.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		m.layers = LAYER_MIRROR | room_layers(["entrance"])
+		add_child(m)
+		_pieces.entrance.append(m)
+
+
+func _plain_wood() -> Material:
+	var m := ORMMaterial3D.new()
+	for map in [["albedo_texture", "diff"], ["orm_texture", "arm"], ["normal_texture", "nor"]]:
+		m.set(map[0], Mats.texture("shop", "distressed_painted_planks", map[1]))
+	m.albedo_color = Color(0.82, 0.74, 0.6)
+	m.normal_enabled = true
+	m.uv1_triplanar = true
+	m.uv1_scale = Vector3.ONE * 0.09
+	return m
 
 
 func _piece(g: String) -> MeshInstance3D:

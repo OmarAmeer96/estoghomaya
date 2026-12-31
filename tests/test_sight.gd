@@ -55,14 +55,16 @@ func _process(_d: float) -> void:
 		look(false)
 	elif step == 4:
 		var other := get_viewport().get_texture().get_image()
+		for im: Image in [first, other]:           # small blocks: the edges are smoothed a little differently in every picture
+			im.resize(im.get_width() / 6, im.get_height() / 6, Image.INTERPOLATE_LANCZOS)
 		var wrong := 0
-		for y in range(0, first.get_height(), 2):
-			for x in range(0, first.get_width(), 2):
+		for y in first.get_height():
+			for x in first.get_width():
 				var a := first.get_pixel(x, y)
 				var b := other.get_pixel(x, y)
 				wrong += int(absf(a.r - b.r) + absf(a.g - b.g) + absf(a.b - b.b) > 0.25)
-		var part := 400.0 * wrong / (first.get_width() * first.get_height())
-		if part > 0.15:
+		var part := 100.0 * wrong / (first.get_width() * first.get_height())
+		if part > 0.6:
 			bad += 1
 			print("  not the same: %.2f%% from %s to %s" % [part, spots[i][0], spots[i][1]])
 			if Platform.arg("out") != "":

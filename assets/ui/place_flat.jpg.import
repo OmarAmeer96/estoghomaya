@@ -3,17 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://wo32knywwtwm"
-path.s3tc="res://.godot/imported/place_flat.jpg-6c70c0d805078a5fc2442195a980214b.s3tc.ctex"
-path.etc2="res://.godot/imported/place_flat.jpg-6c70c0d805078a5fc2442195a980214b.etc2.ctex"
+path="res://.godot/imported/place_flat.jpg-6c70c0d805078a5fc2442195a980214b.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc", "etc2_astc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://assets/ui/place_flat.jpg"
-dest_files=["res://.godot/imported/place_flat.jpg-6c70c0d805078a5fc2442195a980214b.s3tc.ctex", "res://.godot/imported/place_flat.jpg-6c70c0d805078a5fc2442195a980214b.etc2.ctex"]
+dest_files=["res://.godot/imported/place_flat.jpg-6c70c0d805078a5fc2442195a980214b.ctex"]
 
 [params]
 

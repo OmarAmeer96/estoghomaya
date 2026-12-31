@@ -376,7 +376,7 @@ def entrance():
         for k in range(5): GREY or part(tube("bar", [(-.4, -(a + .62 + (b - a - 1.24) * k / 4), 10.3), (-.4, -(a + .62 + (b - a - 1.24) * k / 4), 19.3)], .07, 5, "iron"), "trim")
         for y in (10.2, 14.6, 19.2): bx(-.42, y, c, .16, .16, b - a - 1.0, "iron", bevel=.03, inset=0)
     bx(-.4, 9.0, 32.0, .3, .5, .5, "brass", bevel=.1)
-    put("vintage_grandfather_clock_01", 4.4, 28.2, 0, 1, 1900); put("ClassicConsole_01", 21.6, 28.4, 0, 1, 1700, hit=[(0, 8.6, 0, 14.8, .9, 5.4), (0, 0, -1.8, 14, 8.6, .8)]); picture_mirror("back", 21.6, 17.0, 6, 7.4); lamp(14.5, 34, 23)
+    put("vintage_grandfather_clock_01", 4.4, 28.2, 0, 1, 1900); put("ClassicConsole_01", 21.6, 28.4, 0, 1, 1700, hit=[(0, 8.6, 0, 14.8, .9, 5.4), (0, 0, -1.8, 14, 8.6, .8)]); picture_mirror("back", 21.6, 17.0, 6, 7.4); lamp(14.5, 34, 23, energy=1.8)
     pbox(24.6, 39.0, 6.4, 4.8, 6.2, .08, label="l_salon"); pbox(24.4, 38.9, 5.4, 4.2, 3.4, -.1, 6.2); stairs([(12.4, 3.2, 40.6, "front"), (9.6, 6.4, 40.6, "front")]); on(15, 26.8, 28, 30, 9.5, 9, [SM, MD, SM, SM, MD]); spot(12.4, 3.2, 40.8, 3.1, SM, 6); spot(24.4, 9.6, 38.9, 3.0, MD, 9)
     x, z = on_wall("front", 11.0, .05); shelf_wall(26.4, 38.6, 2.8, 5.6, (12.8, 16.8)); on(25.2, 35.9, 27.8, 41.3, 12.8, 3.4, [SM, MD], -math.pi / 2); on(25.2, 35.9, 27.8, 41.3, 16.8, 9, [MD, SM], -math.pi / 2); floor_spots("entrance", 5, 4, 5)
 def family():

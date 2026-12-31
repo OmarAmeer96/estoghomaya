@@ -45,6 +45,6 @@ Read this first when starting again. Then GAME.md (what to build) and DECISIONS.
 2. `tools/objects/paint.py` and `flat_paint.py` draw the labels on the scanned materials, `tools/textures.py` writes both sets
 3. `tools/blender/objects.py`, `shop.py`, `flat.py`, `robot.py`, then `tools/godot/check_spots.gd` (moves or removes places where something would not fit)
 4. `godot --headless --script tools/godot/build_meshes.gd`, then `godot --headless --import`
-5. `godot --rendering-method forward_plus res://tests/run.tscn -- --do=tools/godot/bake.gd --window pc 0 0.6`, then `phone 0 0.7`, then `phone 0 0.7 sun`; the flat the same way with `flat` at the end, then `tools/lift_light.py` on each of its light maps; import again
+5. `godot --rendering-method forward_plus res://tests/run.tscn -- --do=tools/godot/bake.gd --window pc 0 0.6`, then `phone 0 0.7`, then `phone 0 0.7 sun`; the flat with `pc 0 0.55 - flat`, `phone 0 0.6 - flat` and `phone 0 0.6 sun flat`, then `tools/lift_light.py` on each of its light maps; import again
 6. `tools/godot/icon.gd` and `tools/icon.py` for the icon, `tools/make_sounds.py` for the sounds
 7. `tools/godot/views.gd` photographs the 12 views of the shop and the 16 of the flat

@@ -50,3 +50,9 @@ Also seen: black paint lids and bells in the first pictures were only reflection
 3. **The street behind the balcony drowns in haze** (Windows). Half the dust in the air.
 4. **The lobby is the dullest room.** A stronger bulb.
 5. **The children's room, the lobby and the hall were photographed from behind a bed rail, a cupboard and a chair.** New cameras, higher up.
+
+## After round 3
+1. **Things on a table or a shelf disappeared from some places** (`tests/test_sight.gd` found it). The hiding of what is behind furniture took round furniture for square boxes. Only walls hide now, and 300 random places show everything that is there.
+2. **Going from page to page the camera flew through walls.** In the flat it goes dark for a moment and stands in the other room.
+3. **Hunters step out of their box into a hall that is nearly black.** Its lamp is nearly twice as strong.
+4. **Beside and under the front door there was an open gap.** It has a frame and a step like the other doors.
