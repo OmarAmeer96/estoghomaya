@@ -1,0 +1,18 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1622820932, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+  FAILED  online, Windows hosts: two whole rounds
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] database: answer 200
+        [online]   IPv4 lookup: 1 address(es), 145 ms
+        [online]   IPv6 lookup: 0 address(es), 189 ms
+        [online]   IPv4 34.107.226.223: connect 10, tls 162, reply 334, answer 200
+        [online] room 762189 is open
+        [online] 1355700731 wants to join
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] 1355700731 answered: 2 addresses, 1 seen from outside, network strict
+        [online] no direct connection to 1355700731 (answered: true, ice state 1)
+        [online] 679891350 wants to join
+        [online] this network: easy, by stun.cloudflare.com:3478
+        [online] 679891350 answered: 4 addresses, 1 seen from outside, network strict
+        [online] no direct connection to 679891350 (answered: true, ice state 1)
+  ok      no errors in online_hosts.log
+1 failed
