@@ -1,0 +1,16 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 4.3 s
+[online] this network: strict, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 23 ms
+[online]   IPv6 lookup: 1 address(es), 91 ms
+[online]   IPv4 34.107.226.223: connect 4, tls 90, reply 191, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] stopped: NET_NO_ROOM (here strict, there )
+[online] the host: 1 addresses, 1 seen from outside, network strict
+WARNING: rtc::impl::IceTransport::LogCallback@391: juice: Send failed, errno=101
+     at: LogCallback (src/WebRTCLibPeerConnection.cpp:56)
+[online] connected to 1
+BOT Computer1 14.2 joined
+BOT Computer1 14.3 code 733751 at 10.0.130.50

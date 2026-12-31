@@ -1,0 +1,38 @@
+[online] this network: strict, by stun1.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 38 ms
+[online]   IPv6 lookup: 1 address(es), 79 ms
+[online]   IPv4 34.107.226.223: connect 5, tls 115, reply 241, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 1 addresses, 1 seen from outside, network strict
+[online] no direct connection to 1 (answered: true, ice state 1)
+[online] stopped: NET_NO_DIRECT (here strict, there strict)
+BOT Phone 1148.5 ended NET_NO_DIRECT 
+[online] this network: strict, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 23 ms
+[online]   IPv6 lookup: 1 address(es), 91 ms
+[online]   IPv4 34.107.226.223: connect 4, tls 90, reply 191, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 1 addresses, 1 seen from outside, network strict
+[online] connected to 1
+[online] this network: strict, by stun.l.google.com:19302
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 4 ms
+[online]   IPv6 lookup: 1 address(es), 4 ms
+[online]   IPv4 34.107.226.223: connect 5, tls 94, reply 197, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] room 733751 is open
+[online] 1986604143 wants to join
+[online] 1986604143 answered: 2 addresses, 1 seen from outside, network strict
+[online] connected to 1986604143
+[online] 1539227883 wants to join
+[online] this network: strict, by stun.cloudflare.com:3478
+[online] 1539227883 answered: 4 addresses, 1 seen from outside, network strict
+[online] no direct connection to 1539227883 (answered: true, ice state 1)
+  FAILED  onwinhosts: round 1 ended the same for all 3
+  FAILED  onwinhosts: round 2 ended the same for all 3
+  FAILED  onwinhosts: everybody had the same shop
+  ok      onwinhosts: the app is still running
+  ok      onwinhosts: no crash
+  ok      onwinhosts: no errors in its log
