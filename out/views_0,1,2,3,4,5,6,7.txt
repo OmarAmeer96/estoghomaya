@@ -1,0 +1,8 @@
+saved salon_corner   seen:   74326 triangles   40 draw calls   shadows:   45089 triangles   20 draw calls   memory: 589 MB pictures
+saved salon_whole    seen:   88351 triangles   50 draw calls   shadows:   58114 triangles   28 draw calls   memory: 589 MB pictures
+saved salon_shutters seen:   97661 triangles   53 draw calls   shadows:  240926 triangles   41 draw calls   memory: 589 MB pictures
+saved dining         seen:  204294 triangles  128 draw calls   shadows:   93549 triangles   39 draw calls   memory: 589 MB pictures
+saved bedroom        seen:   65905 triangles   40 draw calls   shadows:   58914 triangles   24 draw calls   memory: 589 MB pictures
+saved family         seen:  272997 triangles  161 draw calls   shadows:  494734 triangles   51 draw calls   memory: 589 MB pictures
+saved family_back    seen:  210896 triangles  115 draw calls   shadows:   99440 triangles   46 draw calls   memory: 589 MB pictures
+saved kitchen        seen:   62025 triangles   29 draw calls   shadows:      36 triangles    3 draw calls   memory: 589 MB pictures
