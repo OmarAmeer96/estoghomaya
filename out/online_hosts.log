@@ -1,0 +1,75 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+ERROR: Required Vulkan instance extension VK_KHR_surface not found.
+   at: _initialize_instance_extensions (drivers/vulkan/rendering_context_driver_vulkan.cpp:494)
+ERROR: Condition "err != OK" is true. Returning: err
+   at: initialize (drivers/vulkan/rendering_context_driver_vulkan.cpp:918)
+D3D12 12_0 - Forward+ - Using Device #0: Microsoft - Microsoft Basic Render Driver
+WARNING: Your video card drivers seem not to support Vulkan, switching to Direct3D 12.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8304)
+ERROR: Condition "hr != ((HRESULT)0x00000000)" is true. Returning: ERR_CANT_OPEN
+   at: audio_device_init (drivers/wasapi/audio_driver_wasapi.cpp:275)
+ERROR: WASAPI: init_output_device error.
+   at: init (drivers/wasapi/audio_driver_wasapi.cpp:600)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+   at: initialize (servers/audio/audio_driver.cpp:244)
+
+[main] loaded in 62.5 s
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 201 ms
+[online]   IPv6 lookup: 0 address(es), 305 ms
+[online]   IPv4 34.107.226.223: connect 24, tls 154, reply 304, answer 200
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] room 723693 is open
+BOT Windows 67.6 code 723693 at 10.1.0.155
+[online] 1191582961 wants to join
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] 1191582961 answered: 2 addresses, 1 seen from outside, network easy
+[online] connected to 1191582961
+[online] 373135412 wants to join
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] 373135412 answered: 4 addresses, 1 seen from outside, network easy
+WARNING: rtc::impl::IceTransport::LogCallback@391: juice: Send failed, errno=10051
+   at: LogCallback (src/WebRTCLibPeerConnection.cpp:56)
+[online] connected to 373135412
+BOT Windows 1784.4 starts with 3
+BOT Windows 1794.2 event {"changes":2,"hits_left":2,"id":1191582961,"kind":"photo_frame","look":0,"what":"become"}
+BOT Windows 1796.2 role hunter seed 662490 first (-31.14, 18.2, -38.76) on flat
+BOT Windows 1811.4 event {"changes":2,"hits_left":3,"id":373135412,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 1847.6 event {"changes":2,"hits_left":3,"id":373135412,"kind":"suitcase","look":0,"what":"become"}
+BOT Windows 1867.1 event {"what":"hunt"}
+BOT Windows 1869.4 event {"id":373135412,"next":34.55,"own":true,"what":"whistle","whistles":2}
+BOT Windows 1871.8 event {"id":1191582961,"next":34.0166666666667,"own":true,"what":"whistle","whistles":2}
+BOT Windows 1871.8 event {"id":373135412,"next":34.0166666666667,"own":true,"what":"whistle","whistles":1}
+BOT Windows 1871.8 event {"id":373135412,"next":34.0166666666667,"own":true,"what":"whistle","whistles":0}
+BOT Windows 1874.3 event {"id":1191582961,"next":33.4833333333334,"own":true,"what":"whistle","whistles":1}
+BOT Windows 1876.2 event {"id":1191582961,"next":33.0833333333334,"own":true,"what":"whistle","whistles":0}
+BOT Windows 1895.7 event {"by":1,"hits_left":2,"id":373135412,"what":"hit"}
+BOT Windows 1897.0 event {"by":1,"hits_left":1,"id":373135412,"what":"hit"}
+BOT Windows 1898.3 event {"by":1,"id":373135412,"watch":false,"what":"found"}
+BOT Windows 1912.1 event {"id":373135412,"what":"back"}
+BOT Windows 1921.3 event {"by":1,"hits_left":1,"id":1191582961,"what":"hit"}
+BOT Windows 1922.4 event {"by":1,"id":1191582961,"watch":false,"what":"found"}
+BOT Windows 1922.4 event {"places":{"373135412":{"at":"(-21.306, 0.386, -24.048)","found":true,"kind":"suitcase","look":0,"yaw":1.7577080025105},"1191582961":{"at":"(17.708, 0.392, -0.504)","found":true,"kind":"photo_frame","look":0,"yaw":-1.4077579556462}},"points":{"1":4,"373135412":3,"1191582961":3},"what":"over","winner":"hunters"}
+BOT Windows 1922.4 round 1 done, winner hunters
+BOT Windows 1924.0 starts with 3
+BOT Windows 1943.2 event {"changes":2,"hits_left":2,"id":373135412,"kind":"radio","look":0,"what":"become"}
+BOT Windows 1943.2 role hider seed 179018 first (-49.77, 0.0, -25.33) on flat
+BOT Windows 1949.4 event {"changes":2,"hits_left":1,"id":373135412,"kind":"tea_box","look":0,"what":"become"}
+BOT Windows 1960.1 event {"changes":2,"hits_left":3,"id":373135412,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 2095.7 event {"what":"hunt"}
+BOT Windows 2106.9 event {"id":373135412,"next":28.1500000000004,"own":true,"what":"whistle","whistles":2}
+BOT Windows 2109.9 event {"id":373135412,"next":27.0833333333338,"own":true,"what":"whistle","whistles":1}
+BOT Windows 2137.1 event {"id":373135412,"next":9.61666666666743,"own":true,"what":"whistle","whistles":0}
+BOT Windows 2145.6 event {"id":1,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Windows 2149.8 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 2149.8 event {"id":373135412,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 2161.5 locked as photo_frame at (-6.75, -0.03, -18.23)
+BOT Windows 2179.5 event {"id":1,"next":20.9000000000008,"own":true,"what":"whistle","whistles":2}
+BOT Windows 2214.7 event {"id":1,"next":7.83333333333402,"own":true,"what":"whistle","whistles":1}
+BOT Windows 2227.9 event {"id":1,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Windows 2235.8 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 2235.8 event {"id":373135412,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 2264.1 event {"id":1,"next":24.4500000000006,"own":true,"what":"whistle","whistles":0}
+BOT Windows 2321.6 event {"id":1,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Windows 2329.8 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 2329.8 event {"id":373135412,"next":35.0,"own":false,"what":"whistle"}
