@@ -1,0 +1,43 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 6.2 s
+[net] hosting at 10.0.2.2, code 559751
+BOT Windows 6.9 code 559751 at 10.0.2.2
+BOT Windows 1695.3 starts with 4
+BOT Windows 1705.4 role hider seed 576790 first (-49.33, 15.0, -28.88) on flat
+BOT Windows 1724.7 event {"changes":2,"hits_left":2,"id":1,"kind":"oil_lantern","look":0,"what":"become"}
+BOT Windows 1741.8 locked as oil_lantern at (-13.02, -0.02, -11.82)
+BOT Windows 1749.7 event {"what":"hunt"}
+BOT Windows 1757.5 event {"by":17951414,"hits_left":1,"id":1,"what":"hit"}
+BOT Windows 1757.8 event {"by":17951414,"id":1,"watch":false,"what":"found"}
+BOT Windows 1758.7 event {"id":890351286,"next":26.0000000000005,"own":true,"what":"whistle","whistles":2}
+BOT Windows 1760.8 event {"id":1,"what":"back"}
+BOT Windows 1766.3 event {"id":890351286,"next":18.4500000000009,"own":true,"what":"whistle","whistles":1}
+BOT Windows 1766.8 event {"id":890351286,"next":18.000000000001,"own":true,"what":"whistle","whistles":0}
+BOT Windows 1784.8 event {"id":890351286,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 1819.9 event {"id":890351286,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 1854.8 event {"id":890351286,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 1889.8 event {"id":890351286,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 1924.8 event {"id":890351286,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 1959.9 event {"id":890351286,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 1994.9 event {"id":890351286,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Windows 2029.7 event {"id":890351286,"next":10.0,"own":false,"what":"whistle"}
+BOT Windows 2039.7 event {"id":890351286,"next":10.0,"own":false,"what":"whistle"}
+BOT Windows 2049.7 event {"id":890351286,"next":10.0,"own":false,"what":"whistle"}
+BOT Windows 2049.7 event {"places":{"1":{"at":"(-13.01783, -0.020248, -11.82475)","found":true,"kind":"oil_lantern","look":0,"yaw":-1.67897704099676},"890351286":{"at":"(24.456, 6.984, -12.882)","found":false,"kind":"photo_frame","look":0,"yaw":2.15703456283649}},"points":{"1":0,"17951414":1,"74756695":0,"890351286":6},"what":"over","winner":"hiders"}
+BOT Windows 2049.7 round 1 done, winner hiders
+BOT Windows 2050.6 starts with 4
+BOT Windows 2057.7 role hunter seed 989414 first (-53.42, 0.0, -33.94) on flat
+BOT Windows 2058.7 event {"changes":2,"hits_left":3,"id":17951414,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Windows 2094.2 event {"changes":2,"hits_left":3,"id":17951414,"kind":"suitcase","look":0,"what":"become"}
+BOT Windows 2102.6 event {"what":"hunt"}
+BOT Windows 2104.4 event {"by":1,"hits_left":2,"id":17951414,"what":"hit"}
+BOT Windows 2104.7 event {"by":1,"id":17951414,"watch":false,"what":"found"}
+BOT Windows 2107.7 event {"id":17951414,"what":"back"}
+BOT Windows 2126.2 event {"by":1,"hits_left":1,"id":74756695,"what":"hit"}
+BOT Windows 2126.6 event {"by":1,"id":74756695,"watch":false,"what":"found"}
+BOT Windows 2126.6 event {"places":{"17951414":{"at":"(-22.942, 2.72, -14.128)","found":true,"kind":"suitcase","look":0,"yaw":2.14965205499853},"74756695":{"at":"(18.094, 0.398, -10.97)","found":true,"kind":"radio","look":0,"yaw":-0.722910507769007}},"points":{"1":4,"17951414":0,"74756695":0,"890351286":2},"what":"over","winner":"hunters"}
+BOT Windows 2126.6 round 2 done, winner hunters
+BOT Windows 2126.8 places {"1":[1.6,2.99,-9.28,"",false,true],"17951414":[0.31,3.98,-13.65,"",false,true],"74756695":[14.29,0.42,-8.25,"radio",false,false],"890351286":[1.05,6.49,-9.95,"",false,true]}
+BOT Windows 2126.8 points {"1":{"color":1,"here":true,"map":"flat","name":"Windows","points":4},"17951414":{"color":5,"here":true,"map":"flat","name":"Computer2","points":1},"74756695":{"color":7,"here":true,"map":"flat","name":"Phone","points":0},"890351286":{"color":0,"here":true,"map":"flat","name":"Computer1","points":8}}
+BOT Windows 2135.8 bye
