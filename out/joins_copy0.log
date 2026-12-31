@@ -1,0 +1,44 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 1.1 s
+[net] hosting at 10.1.0.104, code 303534
+BOT Copy0 1.6 code 303534 at 10.1.0.104
+BOT Copy0 57.1 starts with 4
+BOT Copy0 63.7 role hider seed 346363 first (16.4, 0.0, -1.0) on shop
+BOT Copy0 64.8 event {"changes":2,"hits_left":3,"id":1427801354,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Copy0 66.9 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 79.3 event {"changes":2,"hits_left":3,"id":1,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Copy0 82.3 event {"changes":2,"hits_left":3,"id":1,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy0 86.9 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy0 88.3 locked as wooden_stool at (3.55, -0.04, -3.48)
+BOT Copy0 96.9 event {"what":"hunt"}
+BOT Copy0 96.9 event {"id":1,"next":35.0,"own":true,"what":"whistle","whistles":2}
+[match] a hit of 1719190231 did not count
+BOT Copy0 99.3 event {"by":1719190231,"id":380430093,"watch":false,"what":"found"}
+BOT Copy0 99.8 event {"by":1719190231,"hits_left":2,"id":1,"what":"hit"}
+BOT Copy0 100.3 event {"by":1719190231,"hits_left":1,"id":1,"what":"hit"}
+BOT Copy0 100.7 event {"by":1719190231,"id":1,"watch":false,"what":"found"}
+BOT Copy0 101.9 event {"by":1719190231,"id":1427801354,"watch":false,"what":"found"}
+BOT Copy0 101.9 event {"places":{"1":{"at":"(3.553679, -0.039392, -3.482088)","found":true,"kind":"wooden_stool","look":0,"yaw":2.18948241763514},"380430093":{"at":"(-7.842, 2.302, 1.626)","found":true,"kind":"matchbox","look":0,"yaw":0.924251630622444},"1427801354":{"at":"(-11.412, 2.88, -4.486)","found":true,"kind":"paint_bucket","look":0,"yaw":1.36451755259529}},"points":{"1":1,"380430093":0,"1427801354":0,"1719190231":5},"what":"over","winner":"hunters"}
+BOT Copy0 101.9 round 1 done, winner hunters
+BOT Copy0 102.1 starts with 4
+BOT Copy0 107.6 role hider seed 632904 first (-16.09, 17.5, -14.11) on shop
+BOT Copy0 108.7 event {"changes":2,"hits_left":3,"id":1719190231,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy0 113.5 event {"changes":2,"hits_left":3,"id":1,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy0 118.4 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Copy0 123.0 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Copy0 125.1 event {"changes":2,"hits_left":3,"id":1,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy0 126.0 event {"changes":2,"hits_left":3,"id":1719190231,"kind":"rice_sack","look":0,"what":"become"}
+BOT Copy0 127.5 event {"changes":2,"hits_left":3,"id":380430093,"kind":"rice_sack","look":0,"what":"become"}
+BOT Copy0 130.0 locked as cardboard_box at (0.93, 2.93, 0.66)
+BOT Copy0 138.4 event {"what":"hunt"}
+BOT Copy0 139.3 event {"by":1427801354,"id":380430093,"watch":false,"what":"found"}
+BOT Copy0 139.8 event {"by":1427801354,"hits_left":2,"id":1,"what":"hit"}
+BOT Copy0 140.1 event {"by":1427801354,"hits_left":1,"id":1,"what":"hit"}
+BOT Copy0 140.5 event {"by":1427801354,"id":1,"watch":false,"what":"found"}
+BOT Copy0 142.7 event {"id":380430093,"what":"back"}
+BOT Copy0 143.5 event {"by":1427801354,"id":1719190231,"watch":false,"what":"found"}
+BOT Copy0 143.5 event {"places":{"1":{"at":"(0.930746, 2.92805, 0.659145)","found":true,"kind":"cardboard_box","look":0,"yaw":0.882961405219785},"380430093":{"at":"(-0.89, 3.278, 6.53)","found":true,"kind":"rice_sack","look":0,"yaw":-2.02204013379952},"1719190231":{"at":"(-7.604, 2.912, -2.42)","found":true,"kind":"rice_sack","look":0,"yaw":0.681108255595626}},"points":{"1":0,"380430093":0,"1427801354":5,"1719190231":0},"what":"over","winner":"hunters"}
+BOT Copy0 143.5 round 2 done, winner hunters
+BOT Copy0 143.7 places {"1":[0.93,2.93,0.66,"cardboard_box",false,false],"380430093":[3.4,0.2,15.4,"",false,true],"1427801354":[-1.52,-4.33,7.67,"",false,true],"1719190231":[-7.6,2.91,-2.42,"rice_sack",false,false]}
+BOT Copy0 143.7 points {"1":{"color":1,"here":true,"map":"shop","name":"Copy0","points":1},"380430093":{"color":3,"here":true,"map":"shop","name":"Windows","points":0},"1427801354":{"color":0,"here":true,"map":"shop","name":"Copy1","points":5},"1719190231":{"color":2,"here":true,"map":"shop","name":"Copy2","points":5}}
