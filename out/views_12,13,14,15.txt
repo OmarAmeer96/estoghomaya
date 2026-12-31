@@ -1,0 +1,4 @@
+saved lobby          seen:  366178 triangles  133 draw calls   shadows:  242600 triangles   59 draw calls   memory: 2406 MB pictures
+saved balcony        seen:  666664 triangles  262 draw calls   shadows:  480896 triangles  147 draw calls   memory: 2406 MB pictures
+saved laundry        seen:  238928 triangles  118 draw calls   shadows:  292503 triangles   77 draw calls   memory: 2406 MB pictures
+saved floor          seen:  481800 triangles  167 draw calls   shadows:  418199 triangles  130 draw calls   memory: 2406 MB pictures
