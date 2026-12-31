@@ -1,0 +1,11 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1622821204, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+  FAILED  two whole rounds
+  FAILED  joins: round 1 ended the same for all four: {None}
+  FAILED  joins: round 2 ended the same for all four: {None}
+  FAILED  joins: everybody had the same shop []
+        roles: [[], [], [], []]
+  ok      no errors in joins_app.log
+  ok      no errors in joins_copy0.log
+  ok      no errors in joins_copy1.log
+  ok      no errors in joins_copy2.log
+4 failed
