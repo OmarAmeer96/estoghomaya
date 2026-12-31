@@ -1,0 +1,18 @@
+  ok      arhider--touch: role hider, 0 found
+  ok      arhider: role hider, 0 found
+  ok      arhunter--touch: role hunter, 0 found
+  ok      arhunter: role hunter, 0 found
+  ok      enhider--touch: role hider, 0 found
+  ok      enhider: role hider, 0 found
+  ok      enhunter--touch: role hunter, 0 found
+  ok      enhunter: role hunter, 0 found
+RESULT practice: OK
+  ok      arhider--touch: role hider, 0 found
+  ok      arhider: role hider, 0 found
+  ok      arhunter--touch: role hunter, 0 found
+  ok      arhunter: role hunter, 0 found
+  ok      enhider--touch: role hider, 0 found
+  ok      enhider: role hider, 0 found
+  ok      enhunter--touch: role hunter, 0 found
+  ok      enhunter: role hunter, 0 found
+RESULT practice: OK
