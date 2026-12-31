@@ -1,0 +1,1 @@
+RESULT same flat pc high: OK   (20 places, largest difference beyond the usual noise 0.042 of 255)
