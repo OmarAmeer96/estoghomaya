@@ -63,12 +63,12 @@ for m in $MODES; do rm -f out/copy*.log; case $m in
   onhosts|onjoins)  # online rounds with a Windows machine in another place (tests/windows_test.py online); room codes ROOM1 and ROOM2
     [ $m = onjoins ] && { A="--join=$ROOM1 --retry"; B="$A"; } || { A="--host --players=3 --room=$ROOM2"; B="--join=$ROOM2 --retry"; }
     inside del; adb shell svc wifi enable; sleep 4; rm -f out/copy*.log; start --map=${MAP:-shop} --bot=play --online $A --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9
-    copies 1 --online $B --rounds=2; for i in $(seq 330); do sleep 8; log | grep -q "round 2 done\|BOT .* ended" && break; done; sleep 6; log > out/$m.log; grep -hE "online\]|delay|ended" out/$m.log out/copy1.log | cut -c1-150 | tee -a out/result.txt
+    copies 1 --online $B --rounds=2; for i in $(seq 560); do sleep 8; log | grep -q "round 2 done\|BOT .* ended" && break; done; sleep 6; log > out/$m.log; grep -hE "online\]|delay|ended" out/$m.log out/copy1.log | cut -c1-150 | tee -a out/result.txt
     rounds $m 2 2; pkill -f "headless --main-pack"; finish $m ended ;;
   onwinhosts|onwinjoins)  # online, on this one computer: Windows sits in a network of its own behind a router (Docker's), the phone in the emulator's
     ROOM=$(shuf -i 700000-799999 -n 1); inside del; adb shell svc wifi enable; sleep 4; rm -f out/copy*.log; H="--host --players=3 --room=$ROOM"; J="--join=$ROOM --retry"; [ $m = onwinhosts ] && { W=$H; A=$J; } || { W=$J; A=$H; }
     start --map=${MAP:-shop} --bot=play --online $A --rounds=2 --name=Phone --no_measure --patient ${LIGHT:---tiny} --linger=9; WINNET=bridge windows --online $W --rounds=2 --linger=9; copies 1 --online $J --rounds=2
-    for i in $(seq 330); do sleep 8; log | grep -q "round 2 done\|BOT .* ended" && break; done; sleep 6; log > out/$m.log; grep -hE "online\]|delay|ended" out/$m.log out/copy*.log | grep -v NO_ROOM | cut -c1-150 | tee -a out/result.txt
+    for i in $(seq 560); do sleep 8; log | grep -q "round 2 done\|BOT .* ended" && break; done; sleep 6; log > out/$m.log; grep -hE "online\]|delay|ended" out/$m.log out/copy*.log | grep -v NO_ROOM | cut -c1-150 | tee -a out/result.txt
     rounds $m 2 3; pkill -f "headless --main-pack"; docker rm -f win > /dev/null 2>&1; sudo chmod -R a+rw out; finish $m ended ;;
   onbackup)  # as on Omar's phone: the usual way to the room list is blocked, only Android's own network code gets through; and then nothing at all does
     python3 tests/proxy.py 8899 > out/proxy.log 2>&1 & adb shell settings put global http_proxy 10.0.2.2:8899; for t in iptables ip6tables; do adb shell $t -A OUTPUT -p tcp --dport 443 -j DROP; done

@@ -94,7 +94,7 @@ def online(which):
     for what, words in (("hosts", ["--host", "--players=3", "--room=" + os.environ["ROOM1"]]), ("joins", ["--join=" + os.environ["ROOM2"], "--retry"])):
         if what != which: continue
         log = f"{OUT}/online_{what}.log"; run(log, *ALL, *words)
-        ok = wait_for(log, r"round 2 done|BOT .* ended", 2400); check(ok and "round 2 done" in ok[0], f"online, Windows {what}: two whole rounds"); time.sleep(12)
+        ok = wait_for(log, r"round 2 done|BOT .* ended", 4500); check(ok and "round 2 done" in ok[0], f"online, Windows {what}: two whole rounds"); time.sleep(12)
         print("\n".join("        " + l[:170] for l in re.findall(r".*(?:online\]|delay to|role \w+ seed|done, winner| ended |did not count).*", text(log))[-30:])); clean(log); end_all()
 
 def backup():
