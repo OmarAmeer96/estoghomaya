@@ -1,0 +1,32 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 1243.5 s
+[graphics] measured 3500.0 ms a picture (3500.0 ms between pictures): low
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+BOT  1292.6 tell {"buttons":{"@Button@1265":[1415,306],"@Button@1266":[1364,306],"@Button@1267":[1313,305],"@Button@1268":[1262,305],"@Button@1269":[1211,305],"@Button@1270":[1160,304],"@Button@1271":[1109,304],"@Button@1272":[1058,303],"أونلاين":[1153,360],"إزاي تلعب":[1171,642],"ادخل أوضة":[1235,507],"افتح أوضة":[1235,427],"الإعدادات":[1300,643],"تدريب":[1234,580],"نفس الواي فاي":[1280,361]},"screen":"home"}
+[net] hosting at 10.0.2.16, code 331939
+BOT  1300.4 code 331939 at 10.0.2.16,10.0.2.15
+BOT  1304.2 tell {"buttons":{"4 دقايق":[1176,366],"5 دقايق":[1084,365],"6 دقايق":[992,364],"map_flat":[286,464],"map_shop":[288,277],"اخرج من الأوضة":[1189,572],"مفتوح":[987,413],"مقفول":[1076,414]},"screen":"lobby"}
+BOT  1317.5 tell {"buttons":{"@Button@1335":[1415,306],"@Button@1336":[1364,306],"@Button@1337":[1313,305],"@Button@1338":[1262,305],"@Button@1339":[1211,305],"@Button@1340":[1160,304],"@Button@1341":[1109,304],"@Button@1342":[1058,303],"أونلاين":[1153,360],"إزاي تلعب":[1171,642],"ادخل أوضة":[1235,507],"افتح أوضة":[1235,427],"الإعدادات":[1300,643],"تدريب":[1234,580],"نفس الواي فاي":[1280,361]},"screen":"home"}
+BOT  1328.2 tell {"buttons":{"أونلاين":[1129,216],"ادخل":[1035,525],"رجوع":[1014,149],"نفس الواي فاي":[1256,217]},"screen":"join"}
+BOT  1341.0 tell {"buttons":{"@Button@1383":[1415,306],"@Button@1384":[1364,306],"@Button@1385":[1313,305],"@Button@1386":[1262,305],"@Button@1387":[1211,305],"@Button@1388":[1160,304],"@Button@1389":[1109,304],"@Button@1390":[1058,303],"أونلاين":[1153,360],"إزاي تلعب":[1171,642],"ادخل أوضة":[1235,507],"افتح أوضة":[1235,427],"الإعدادات":[1300,643],"تدريب":[1234,580],"نفس الواي فاي":[1280,361]},"screen":"home"}
+BOT  1348.7 tell {"buttons":{"map_flat":[286,464],"map_shop":[288,277],"اتدرب صياد":[1230,443],"اتدرب مستخبي":[1231,307],"رجوع":[1053,231]},"screen":"practice"}
+BOT  1358.6 tell {"buttons":{"@BaseButton@1417":[124,37]},"screen":"game"}
+BOT  1358.6 role hider seed 426720 first (-53.66, 0.0, -25.29) on flat
