@@ -1,0 +1,22 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1622986892, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+  ok      the Windows app opens a room
+  ok      minimised for 12 seconds while hosting
+  ok      two whole rounds
+        hosts_copy1.log: ended with code 0x0 after its line: BOT Copy1 195.5 bye | WARNING: 20 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 10 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+
+        hosts_copy2.log: ended with code 0x0 after its line: BOT Copy2 195.6 bye | 
+        hosts_copy0.log: ended with code 0x0 after its line: BOT Copy0 195.9 bye | 
+        6564 3576 MB, processor 860 s, answers True
+        free 12780 MB
+  ok      hosts: round 1 ended the same for all four: {'hunters'}
+  ok      hosts: round 2 ended the same for all four: {'hunters'}
+  ok      hosts: everybody had the same shop ['seed 619597 first (18.85, 17.5, -7.94) on shop', 'seed 722784 first (-19.33, 12.0, -5.08) on shop']
+        roles: [['hider', 'hunter'], ['hider', 'hider'], ['hunter', 'hider'], ['hider', 'hider']]
+  ok      no errors in hosts_app.log
+  ok      no errors in hosts_copy0.log
+  ok      no errors in hosts_copy1.log
+  ok      no errors in hosts_copy2.log
+0 failed
