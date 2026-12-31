@@ -6,7 +6,7 @@ PATH=$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-t
 export ANDROID_AVD_HOME=$HOME/.android/avd; mkdir -p $ANDROID_AVD_HOME
 echo no | avdmanager create avd -n t -k "$IMAGE" -d pixel_6 > /dev/null
 sed -i "/disk.dataPartition.size/d" $ANDROID_AVD_HOME/t.avd/config.ini; echo "disk.dataPartition.size=6000M" >> $ANDROID_AVD_HOME/t.avd/config.ini
-emulator -avd t -no-window -no-audio -no-boot-anim -no-snapshot -gpu ${GPU:-swiftshader_indirect} -memory 5000 -cores 3 -partition-size 6000 > out/emulator.log 2>&1 &
+emulator -avd t -no-window -no-audio -no-boot-anim -no-snapshot -gpu ${GPU:-swiftshader_indirect} -memory ${MEMORY:-$([ "$MAP" = flat ] && echo 7500 || echo 5000)} -cores 3 -partition-size 6000 > out/emulator.log 2>&1 &
 note() { echo "::notice title=$1::$(head -c 3600 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"; }
 ok() { if [ $1 = 0 ]; then echo "  ok      $2"; else echo "  FAILED  $2"; fi | tee -a out/result.txt; [ $1 = 0 ] || { BAD=1; return 1; }; }
 timeout 180 adb wait-for-device || { tail -15 out/emulator.log | note emulator; exit 1; }
