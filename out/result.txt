@@ -1,0 +1,335 @@
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 169 ms
+[online]   IPv6 lookup: 1 address(es), 302 ms
+[online]   IPv4 34.107.226.223: connect 50, tls 225, reply 426, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] room 883146 is open
+[online] 920776013 wants to join
+[online] 920776013 answered: 2 addresses, 1 seen from outside, network easy
+[online] 1614952648 wants to join
+[online] connected to 920776013
+[online] 1614952648 answered: 3 addresses, 1 seen from outside, network easy
+[online] connected to 1614952648
+BOT Phone 2149.6 delay to Computer1 142 ms
+BOT Phone 2149.6 delay to Windows 142 ms
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 171 ms
+[online]   IPv6 lookup: 1 address(es), 287 ms
+[online]   IPv4 34.107.226.223: connect 21, tls 167, reply 322, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] this network: easy, by stun.l.google.com:19302
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] stopped: NET_NO_ROOM (here easy, there )
+[online] the host: 4 addresses, 1 seen from outside, network easy
+[online] connected to 1
+BOT Computer1 2147.0 delay to Phone 81 ms
+      2 round 1 done, winner hiders
+      2 round 2 done, winner hiders
+  ok      onhosts: round 1 ended the same for all 2
+  ok      onhosts: round 2 ended the same for all 2
+  ok      onhosts: everybody had the same shop
+  ok      onhosts: the app is still running
+  ok      onhosts: no crash
+  ok      onhosts: no errors in its log

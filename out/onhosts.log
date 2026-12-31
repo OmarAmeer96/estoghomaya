@@ -1,0 +1,95 @@
+--------- beginning of main
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Vulkan 1.3.0 - Forward Mobile - Using Device #0: Unknown - SwiftShader Device (Subzero)
+
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+WARNING: Image format ASTC_4x4_HDR not supported by hardware, converting to RGBAHalf.
+   at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2976)
+[main] loaded in 1387.4 s
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 169 ms
+[online]   IPv6 lookup: 1 address(es), 302 ms
+[online]   IPv4 34.107.226.223: connect 50, tls 225, reply 426, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] room 883146 is open
+BOT Phone 1399.0 code 883146 at 10.0.2.16,10.0.2.15
+[online] 920776013 wants to join
+[online] 920776013 answered: 2 addresses, 1 seen from outside, network easy
+[online] 1614952648 wants to join
+[online] connected to 920776013
+[online] 1614952648 answered: 3 addresses, 1 seen from outside, network easy
+[online] connected to 1614952648
+BOT Phone 1412.8 starts with 3
+BOT Phone 1419.2 event {"changes":2,"hits_left":3,"id":920776013,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Phone 1419.2 role hider seed 389168 first (-48.79, 13.2, -39.68) on flat
+BOT Phone 1426.0 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Phone 1434.9 event {"changes":2,"hits_left":3,"id":920776013,"kind":"pouf","look":0,"what":"become"}
+BOT Phone 1467.3 event {"what":"hunt"}
+BOT Phone 1467.8 locked as rice_sack at (-22.45, 3.32, -8.33)
+BOT Phone 1478.9 event {"id":1,"next":23.8666666666673,"own":true,"what":"whistle","whistles":2}
+BOT Phone 1497.5 event {"id":920776013,"next":6.30000000000069,"own":true,"what":"whistle","whistles":2}
+BOT Phone 1500.9 event {"id":1,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Phone 1502.9 event {"id":920776013,"next":1.23333333333404,"own":true,"what":"whistle","whistles":1}
+BOT Phone 1504.2 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1504.2 event {"id":920776013,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1512.0 event {"id":1,"next":27.5666666666671,"own":true,"what":"whistle","whistles":1}
+BOT Phone 1514.4 event {"id":920776013,"next":25.4166666666672,"own":true,"what":"whistle","whistles":0}
+BOT Phone 1522.0 event {"id":1,"next":17.950000000001,"own":true,"what":"whistle","whistles":0}
+BOT Phone 1537.0 event {"by":1614952648,"hits_left":2,"id":1,"what":"hit"}
+BOT Phone 1537.7 event {"id":1,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Phone 1539.4 event {"by":1614952648,"hits_left":1,"id":1,"what":"hit"}
+BOT Phone 1540.9 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1540.9 event {"id":920776013,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1541.9 event {"by":1614952648,"id":1,"watch":false,"what":"found"}
+BOT Phone 1544.8 event {"id":1,"what":"back"}
+BOT Phone 1577.9 event {"id":920776013,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1614.5 event {"id":920776013,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1651.3 event {"id":920776013,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1688.1 event {"id":920776013,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1724.7 event {"id":920776013,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Phone 1761.0 event {"id":920776013,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 1771.4 event {"id":920776013,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 1781.8 event {"id":920776013,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 1781.8 event {"places":{"1":{"at":"(-22.44953, 3.315764, -8.3268)","found":true,"kind":"rice_sack","look":0,"yaw":-0.234871196793229},"920776013":{"at":"(5.694, 3.174, 6.3)","found":false,"kind":"pouf","look":0,"yaw":-2.14533760236595}},"points":{"1":3,"920776013":6,"1614952648":1},"what":"over","winner":"hiders"}
+BOT Phone 1781.8 round 1 done, winner hiders
+BOT Phone 1782.5 starts with 3
+BOT Phone 1787.9 role hunter seed 207557 first (-53.42, 0.0, -33.94) on flat
+BOT Phone 1789.5 event {"changes":2,"hits_left":3,"id":920776013,"kind":"suitcase","look":0,"what":"become"}
+BOT Phone 1832.3 event {"what":"hunt"}
+BOT Phone 1840.9 event {"by":1,"hits_left":2,"id":920776013,"what":"hit"}
+BOT Phone 1841.4 event {"by":1,"hits_left":1,"id":920776013,"what":"hit"}
+BOT Phone 1842.4 event {"by":1,"id":920776013,"watch":false,"what":"found"}
+BOT Phone 1845.6 event {"id":920776013,"what":"back"}
+BOT Phone 1869.4 event {"id":1614952648,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1906.4 event {"id":1614952648,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1943.5 event {"id":1614952648,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1980.3 event {"id":1614952648,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 1992.1 event {"id":1614952648,"next":23.8000000000006,"own":true,"what":"whistle","whistles":2}
+BOT Phone 2011.1 event {"id":1614952648,"next":5.81666666666736,"own":true,"what":"whistle","whistles":1}
+BOT Phone 2017.2 event {"id":1614952648,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2054.1 event {"id":1614952648,"next":35.0,"own":false,"what":"whistle"}
+BOT Phone 2073.1 event {"id":1614952648,"next":17.100000000001,"own":true,"what":"whistle","whistles":0}
+BOT Phone 2091.2 event {"id":1614952648,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Phone 2127.9 event {"id":1614952648,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 2138.2 event {"id":1614952648,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 2148.8 event {"id":1614952648,"next":10.0,"own":false,"what":"whistle"}
+BOT Phone 2148.8 event {"places":{"920776013":{"at":"(-32.722, -0.034, -7.632)","found":true,"kind":"suitcase","look":0,"yaw":-1.16240941594051},"1614952648":{"at":"(-16.082, -0.002, 13.374)","found":false,"kind":"tea_glass","look":0,"yaw":-0.798748997377134}},"points":{"1":1,"920776013":0,"1614952648":6},"what":"over","winner":"hiders"}
+BOT Phone 2148.8 round 2 done, winner hiders
+BOT Phone 2149.6 places {"1":[-34.07,-0.01,0.07,"",false,true],"920776013":[-48.78,0.79,-0.08,"",false,true],"1614952648":[-16.08,0.0,13.37,"tea_glass",true,true]}
+BOT Phone 2149.6 points {"1":{"color":2,"here":true,"map":"flat","name":"Phone","points":4},"920776013":{"color":6,"here":true,"map":"flat","name":"Computer1","points":6},"1614952648":{"color":5,"here":true,"map":"flat","name":"Windows","points":7}}
+BOT Phone 2149.6 delay to Computer1 142 ms
+BOT Phone 2149.6 delay to Windows 142 ms

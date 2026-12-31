@@ -1,0 +1,5 @@
+1672caa270d2c434146e9f7d9b8507e6083ed40d58e06f6174cdc91360457822  dl/estoghomaya.apk
+x86_64,arm64-v8a
+    primaryCpuAbi=x86_64
+    versionCode=10200 minSdk=24 targetSdk=36
+    versionName=1.2.0
