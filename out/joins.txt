@@ -1,0 +1,11 @@
+in the zip: {'Estoghomaya.exe': 104558592, 'Estoghomaya.pck': 1622820932, 'libwebrtc_native.windows.template_release.x86_64.dll': 4058112}
+  ok      two whole rounds
+  ok      joins: round 1 ended the same for all four: {'hiders'}
+  ok      joins: round 2 ended the same for all four: {'hunters'}
+  ok      joins: everybody had the same shop ['seed 845892 first (-31.14, 18.2, -38.76) on flat', 'seed 419360 first (-49.33, 15.0, -28.88) on flat']
+        roles: [['hider', 'hunter'], ['hunter', 'hider'], ['hider', 'hunter'], ['hunter', 'hider']]
+  ok      no errors in joins_app.log
+  ok      no errors in joins_copy0.log
+  ok      no errors in joins_copy1.log
+  ok      no errors in joins_copy2.log
+0 failed

@@ -1,0 +1,46 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 8.5 s
+[net] trying 127.0.0.1
+BOT Copy2 9.4 joined
+BOT Copy2 10.4 code 562474 at 10.1.1.114
+BOT Copy2 61.3 role hunter seed 845892 first (-31.14, 18.2, -38.76) on flat
+BOT Copy2 79.7 event {"changes":2,"hits_left":3,"id":2080963537,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Copy2 83.9 event {"changes":2,"hits_left":3,"id":2080963537,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Copy2 85.5 event {"changes":2,"hits_left":2,"id":2080963537,"kind":"enamel_pot","look":0,"what":"become"}
+BOT Copy2 106.2 event {"what":"hunt"}
+BOT Copy2 112.0 event {"by":435085125,"hits_left":1,"id":78927900,"what":"hit"}
+BOT Copy2 112.3 event {"by":1,"id":78927900,"watch":false,"what":"found"}
+BOT Copy2 114.2 event {"id":2080963537,"next":27.0500000000005,"own":true,"what":"whistle","whistles":2}
+BOT Copy2 114.5 event {"id":2080963537,"next":26.6666666666671,"own":true,"what":"whistle","whistles":1}
+BOT Copy2 115.3 event {"id":78927900,"what":"back"}
+BOT Copy2 115.4 event {"id":2080963537,"next":25.7333333333339,"own":true,"what":"whistle","whistles":0}
+BOT Copy2 142.1 event {"id":2080963537,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 177.0 event {"id":2080963537,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 212.1 event {"id":2080963537,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 247.2 event {"id":2080963537,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 282.2 event {"id":2080963537,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 317.2 event {"id":2080963537,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 352.6 event {"id":2080963537,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Copy2 389.9 event {"id":2080963537,"next":10.0,"own":false,"what":"whistle"}
+BOT Copy2 404.6 event {"id":2080963537,"next":10.0,"own":false,"what":"whistle"}
+BOT Copy2 417.1 event {"id":2080963537,"next":10.0,"own":false,"what":"whistle"}
+BOT Copy2 417.1 event {"places":{"78927900":{"at":"(-28.006, -0.034, -5.616)","found":true,"kind":"kettle","look":0,"yaw":1.3998960641824},"2080963537":{"at":"(2.85, -0.012, -2.202)","found":false,"kind":"enamel_pot","look":0,"yaw":1.75722861888466}},"points":{"1":1,"78927900":0,"435085125":0,"2080963537":6},"what":"over","winner":"hiders"}
+BOT Copy2 417.1 round 1 done, winner hiders
+BOT Copy2 420.1 role hider seed 419360 first (-49.33, 15.0, -28.88) on flat
+BOT Copy2 425.3 event {"changes":2,"hits_left":3,"id":1,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy2 462.2 event {"changes":2,"hits_left":2,"id":1,"kind":"enamel_pot","look":0,"what":"become"}
+BOT Copy2 466.6 locked as enamel_pot at (1.72, -0.01, -9.23)
+BOT Copy2 471.0 event {"what":"hunt"}
+BOT Copy2 474.1 event {"id":1,"next":34.2,"own":true,"what":"whistle","whistles":2}
+BOT Copy2 481.9 event {"id":1,"next":28.4000000000004,"own":true,"what":"whistle","whistles":1}
+BOT Copy2 486.3 event {"id":1,"next":26.0333333333338,"own":true,"what":"whistle","whistles":0}
+BOT Copy2 500.9 event {"id":435085125,"next":18.5833333333343,"own":true,"what":"whistle","whistles":2}
+BOT Copy2 507.4 event {"by":2080963537,"hits_left":1,"id":435085125,"what":"hit"}
+BOT Copy2 509.4 event {"by":78927900,"id":435085125,"watch":false,"what":"found"}
+BOT Copy2 516.8 event {"by":2080963537,"id":1,"watch":false,"what":"found"}
+BOT Copy2 517.1 event {"places":{"1":{"at":"(2.94441, 3.010544, -3.928959)","found":true,"kind":"enamel_pot","look":0,"yaw":1.85560155043746},"435085125":{"at":"(1.722, -0.014, -9.232)","found":true,"kind":"enamel_pot","look":0,"yaw":-2.68598645559002}},"points":{"1":3,"78927900":3,"435085125":1,"2080963537":3},"what":"over","winner":"hunters"}
+BOT Copy2 517.1 round 2 done, winner hunters
+BOT Copy2 518.7 places {"1":[2.94,3.01,-3.93,"enamel_pot",false,false],"78927900":[3.0,-0.01,-3.92,"",false,true],"435085125":[1.72,-0.01,-9.23,"enamel_pot",false,false],"2080963537":[2.19,-0.01,-3.37,"",false,true]}
+BOT Copy2 518.7 points {"1":{"color":1,"here":true,"map":"flat","name":"Copy0","points":4},"78927900":{"color":6,"here":true,"map":"flat","name":"Windows","points":3},"435085125":{"color":4,"here":true,"map":"flat","name":"Copy2","points":1},"2080963537":{"color":0,"here":true,"map":"flat","name":"Copy1","points":9}}
+BOT Copy2 521.5 bye
