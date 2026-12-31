@@ -1,0 +1,38 @@
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 162 ms
+[online]   IPv6 lookup: 1 address(es), 268 ms
+[online]   IPv4 34.107.226.223: connect 11, tls 143, reply 292, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] this network: blocked, by 
+[online] the host: 1 addresses, 1 seen from outside, network easy
+[online] no direct connection to 1 (answered: true, ice state 1)
+[online] stopped: NET_NO_DIRECT (here blocked, there easy)
+BOT Phone 1592.3 ended NET_NO_DIRECT 
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 104 ms
+[online]   IPv6 lookup: 1 address(es), 166 ms
+[online]   IPv4 34.107.226.223: connect 8, tls 105, reply 217, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] the host: 1 addresses, 1 seen from outside, network easy
+[online] connected to 1
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] database: answer 200
+[online]   IPv4 lookup: 1 address(es), 194 ms
+[online]   IPv6 lookup: 1 address(es), 236 ms
+[online]   IPv4 34.107.226.223: connect 17, tls 123, reply 243, answer 200
+[online]   IPv6 2600:1901:0:994f:0:0:0:0: not needed
+[online] room 721126 is open
+[online] 1956557867 wants to join
+[online] 1956557867 answered: 2 addresses, 1 seen from outside, network easy
+[online] connected to 1956557867
+[online] 819727824 wants to join
+[online] this network: easy, by stun.cloudflare.com:3478
+[online] 819727824 answered: 3 addresses, 0 seen from outside, network blocked
+[online] no direct connection to 819727824 (answered: true, ice state 1)
+  FAILED  onwinhosts: round 1 ended the same for all 3
+  FAILED  onwinhosts: round 2 ended the same for all 3
+  FAILED  onwinhosts: everybody had the same shop
+  ok      onwinhosts: the app is still running
+  ok      onwinhosts: no crash
+  ok      onwinhosts: no errors in its log
