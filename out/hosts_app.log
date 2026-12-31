@@ -1,0 +1,197 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+ERROR: Required Vulkan instance extension VK_KHR_surface not found.
+   at: _initialize_instance_extensions (drivers/vulkan/rendering_context_driver_vulkan.cpp:494)
+ERROR: Condition "err != OK" is true. Returning: err
+   at: initialize (drivers/vulkan/rendering_context_driver_vulkan.cpp:918)
+D3D12 12_0 - Forward+ - Using Device #0: Microsoft - Microsoft Basic Render Driver
+WARNING: Your video card drivers seem not to support Vulkan, switching to Direct3D 12.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8304)
+ERROR: Condition "hr != ((HRESULT)0x00000000)" is true. Returning: ERR_CANT_OPEN
+   at: audio_device_init (drivers/wasapi/audio_driver_wasapi.cpp:275)
+ERROR: WASAPI: init_output_device error.
+   at: init (drivers/wasapi/audio_driver_wasapi.cpp:600)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+   at: initialize (servers/audio/audio_driver.cpp:244)
+
+[main] loaded in 46.7 s
+[net] hosting at 10.1.0.13, code 145965
+BOT Windows 52.0 code 145965 at 10.1.0.13
+BOT Windows 65.5 starts with 4
+BOT Windows 79.5 role hider seed 24538 first (-19.75, 1.0, 8.86) on shop
+BOT Windows 82.4 event {"changes":2,"hits_left":3,"id":1,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 97.7 event {"changes":2,"hits_left":3,"id":608861656,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 104.5 event {"changes":2,"hits_left":3,"id":1846935700,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 108.7 event {"changes":2,"hits_left":3,"id":1846935700,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Windows 113.6 event {"changes":2,"hits_left":3,"id":608861656,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Windows 114.7 event {"changes":2,"hits_left":3,"id":608861656,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 123.8 event {"changes":2,"hits_left":3,"id":608861656,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Windows 125.4 event {"changes":2,"hits_left":3,"id":608861656,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 126.9 event {"changes":2,"hits_left":3,"id":608861656,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Windows 140.6 event {"changes":2,"hits_left":3,"id":608861656,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 151.9 event {"changes":2,"hits_left":3,"id":1846935700,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 182.5 locked as bottle_crate at (5.13, 2.88, 2.1)
+BOT Windows 200.7 event {"what":"hunt"}
+BOT Windows 203.5 event {"by":1941939160,"id":1846935700,"watch":false,"what":"found"}
+BOT Windows 204.5 event {"by":1941939160,"hits_left":2,"id":1,"what":"hit"}
+BOT Windows 206.2 event {"by":1941939160,"hits_left":1,"id":1,"what":"hit"}
+BOT Windows 207.4 event {"by":1941939160,"id":1,"watch":false,"what":"found"}
+BOT Windows 213.0 event {"by":1941939160,"id":608861656,"watch":false,"what":"found"}
+BOT Windows 213.0 event {"places":{"1":{"at":"(5.131385, 2.881754, 2.096576)","found":true,"kind":"bottle_crate","look":0,"yaw":0.363692523423517},"608861656":{"at":"(-2.704, -0.018, -0.884)","found":true,"kind":"bottle_crate","look":0,"yaw":2.10056317171236},"1846935700":{"at":"(-3.49, -0.018, 3.958)","found":true,"kind":"bottle_crate","look":0,"yaw":-2.09260540352339}},"points":{"1":0,"608861656":0,"1846935700":0,"1941939160":5},"what":"over","winner":"hunters"}
+BOT Windows 213.0 round 1 done, winner hunters
+BOT Windows 213.5 starts with 4
+BOT Windows 219.2 event {"changes":2,"hits_left":3,"id":1941939160,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 232.9 role hider seed 114989 first (3.4, 0.0, 6.6) on shop
+BOT Windows 237.1 event {"changes":2,"hits_left":3,"id":1,"kind":"rice_sack","look":0,"what":"become"}
+BOT Windows 261.6 event {"changes":2,"hits_left":3,"id":1846935700,"kind":"bottle_crate","look":0,"what":"become"}
+BOT Windows 262.3 event {"changes":2,"hits_left":3,"id":1846935700,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 264.4 event {"changes":2,"hits_left":3,"id":1846935700,"kind":"rice_sack","look":0,"what":"become"}
+BOT Windows 280.9 event {"changes":2,"hits_left":3,"id":1941939160,"kind":"oil_tin","look":0,"what":"become"}
+BOT Windows 280.9 event {"changes":2,"hits_left":3,"id":1,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 285.5 event {"changes":2,"hits_left":3,"id":1846935700,"kind":"oil_tin","look":0,"what":"become"}
+BOT Windows 285.5 event {"changes":2,"hits_left":3,"id":1941939160,"kind":"rice_sack","look":0,"what":"become"}
+BOT Windows 286.2 event {"changes":2,"hits_left":3,"id":1941939160,"kind":"oil_tin","look":0,"what":"become"}
+BOT Windows 288.2 event {"changes":2,"hits_left":3,"id":1846935700,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 304.0 event {"changes":2,"hits_left":3,"id":1941939160,"kind":"wooden_stool","look":0,"what":"become"}
+BOT Windows 326.8 locked as wooden_stool at (20.52, 4.32, 15.52)
+BOT Windows 355.3 event {"what":"hunt"}
+BOT Windows 356.8 event {"id":1846935700,"next":34.6166666666667,"own":true,"what":"whistle","whistles":2}
+BOT Windows 358.5 event {"by":608861656,"id":1846935700,"watch":false,"what":"found"}
+BOT Windows 362.8 event {"id":1941939160,"next":33.2833333333334,"own":true,"what":"whistle","whistles":2}
+BOT Windows 362.8 event {"by":608861656,"id":1941939160,"watch":false,"what":"found"}
+BOT Windows 363.4 event {"id":1,"next":33.0166666666668,"own":true,"what":"whistle","whistles":2}
+BOT Windows 371.5 event {"id":1846935700,"what":"back"}
+BOT Windows 375.4 event {"id":1941939160,"what":"back"}
+BOT Windows 473.8 event {"id":1,"next":7.15000000000069,"own":true,"what":"whistle","whistles":1}
+BOT Windows 488.5 event {"id":1,"next":3.68333333333403,"own":true,"what":"whistle","whistles":0}
+BOT Windows 491.8 event {"id":1,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Windows 503.9 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 637.1 event {"id":1,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Windows 649.8 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 782.3 event {"id":1,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Windows 794.5 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Windows 928.3 event {"id":1,"in":2.98333333333403,"what":"whistle_soon"}
+BOT Windows 940.7 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+ERROR: BUG: Unreferenced static string to 0: _mouse_exit
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _input_event
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _mouse_enter
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _shaped_text_get_carets
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _shaped_text_get_dominant_direction_in_range
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: RaycastOcclusionCullRaycast
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: blur_1
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: hiz
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: importance_pong
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: importance_map
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: deinterleaved_pong
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: deinterleaved
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: rb_ssds
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: linear_depth
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: rb_sslf
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: last_frame
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: .
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _value_changed
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: luminance_buffers
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: rb_sscs
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: sscs
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: mip_level
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: rb_ssr
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: ssr
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: rb_ssil
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: reflection
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: rb_ssao
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: final
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: blur_0
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: back_color
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: back_depth
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: voxel_gi
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: normal_roughness
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: VRS
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: Fog
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: sdfgi
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: RaycastOcclusionCullUpdateCamera
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _make_custom_tooltip
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _get_tooltip
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _create_mesh_array
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: Physics2DConstraintSolveIslands
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: Physics2DConstraintSetup
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _draw_rect
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _gui_input
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _get_cursor_shape
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _has_point
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _process_silence
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _shaped_text_get_line_breaks
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _get_minimum_size
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _get_maximum_size
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _unhandled_key_input
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _shortcut_input
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _enter_tree
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _initialize
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: Variant
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _exists
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _set_path_cache
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _recognize_path
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: _reset_state
+   at: unref (core/string/string_name.cpp:135)
+ERROR: BUG: Unreferenced static string to 0: ShaderCompilation
+   at: unref (core/string/string_name.cpp:135)
+ERROR: 7 RID allocations of type '23NavMeshGeometryParser2D' were leaked at exit.
+ERROR: 6 RID allocations of type '23NavMeshGeometryParser3D' were leaked at exit.
+ERROR: Pages in use exist at exit in PagedAllocator: N12VariantPools11BucketLargeE
+   at: ~PagedAllocator (./core/templates/paged_allocator.h:170)
