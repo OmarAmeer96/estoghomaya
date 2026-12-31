@@ -9,7 +9,7 @@ permissions: { contents: write }
 jobs:
   draw:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 170
     strategy: { fail-fast: false, matrix: { job: "${{ fromJSON(inputs.jobs) }}" } }
     name: "${{ matrix.job[0] }}"
     steps:
