@@ -1,0 +1,4 @@
+  FAILED  winjoins: the phone opens a room
+  FAILED  winjoins: the app is still running
+  ok      winjoins: no crash
+  ok      winjoins: no errors in its log
