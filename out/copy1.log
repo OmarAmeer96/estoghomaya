@@ -1,0 +1,59 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 11.1 s
+[net] trying 127.0.0.1
+BOT Computer1 13.4 joined
+BOT Computer1 13.6 code 331939 at 10.1.0.178
+BOT Computer1 19.2 role hunter seed 326029 first (-49.77, 0.0, -25.33) on flat
+BOT Computer1 24.5 event {"changes":2,"hits_left":1,"id":1,"kind":"book","look":0,"what":"become"}
+BOT Computer1 49.0 event {"changes":2,"hits_left":1,"id":1,"kind":"tea_glass","look":0,"what":"become"}
+BOT Computer1 52.2 event {"changes":2,"hits_left":3,"id":1107985938,"kind":"suitcase","look":0,"what":"become"}
+BOT Computer1 66.3 event {"what":"hunt"}
+BOT Computer1 68.3 event {"id":1,"next":33.1833333333334,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 95.1 event {"id":1107985938,"next":7.28333333333402,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 99.1 event {"id":1107985938,"next":3.38333333333403,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 101.9 event {"id":1107985938,"next":0.78333333333404,"own":true,"what":"whistle","whistles":0}
+BOT Computer1 102.6 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 102.6 event {"id":1107985938,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 110.3 event {"id":1,"next":27.5500000000004,"own":true,"what":"whistle","whistles":1}
+BOT Computer1 122.8 event {"id":1,"next":15.5666666666677,"own":true,"what":"whistle","whistles":0}
+BOT Computer1 139.1 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 139.1 event {"id":1107985938,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 175.3 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 175.3 event {"id":1107985938,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 211.7 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 211.7 event {"id":1107985938,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 248.1 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 248.1 event {"id":1107985938,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 284.6 event {"id":1,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 284.6 event {"id":1107985938,"next":35.0,"own":false,"what":"whistle"}
+BOT Computer1 321.5 event {"id":1,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Computer1 321.5 event {"id":1107985938,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Computer1 358.2 event {"id":1,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 358.2 event {"id":1107985938,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 368.7 event {"id":1,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 368.7 event {"id":1107985938,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 379.0 event {"id":1,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 379.0 event {"id":1107985938,"next":10.0,"own":false,"what":"whistle"}
+BOT Computer1 379.0 event {"places":{"1":{"at":"(3.845641, -0.006174, 8.341)","found":false,"kind":"tea_glass","look":0,"yaw":-1.11689009243019},"1107985938":{"at":"(0.05, -0.034, 5.116)","found":false,"kind":"suitcase","look":0,"yaw":2.45501942465957}},"points":{"1":6,"482388976":0,"1107985938":6,"2014837911":0},"what":"over","winner":"hiders"}
+BOT Computer1 379.0 round 1 done, winner hiders
+BOT Computer1 383.1 role hider seed 965588 first (-49.33, 15.0, -28.88) on flat
+BOT Computer1 383.2 event {"changes":2,"hits_left":2,"id":482388976,"kind":"radio","look":0,"what":"become"}
+BOT Computer1 397.5 event {"changes":2,"hits_left":3,"id":2014837911,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Computer1 403.2 event {"changes":2,"hits_left":3,"id":2014837911,"kind":"pouf","look":0,"what":"become"}
+BOT Computer1 428.3 locked as pouf at (2.05, 9.29, -10.04)
+BOT Computer1 428.4 event {"what":"hunt"}
+BOT Computer1 429.2 event {"id":482388976,"next":34.5,"own":true,"what":"whistle","whistles":2}
+BOT Computer1 434.6 event {"by":1,"id":482388976,"watch":false,"what":"found"}
+BOT Computer1 435.0 event {"by":1,"hits_left":2,"id":2014837911,"what":"hit"}
+BOT Computer1 435.6 event {"by":1,"hits_left":1,"id":2014837911,"what":"hit"}
+BOT Computer1 436.0 event {"by":1,"id":2014837911,"watch":false,"what":"found"}
+BOT Computer1 436.0 event {"places":{"482388976":{"at":"(-13.412, -0.016, -24.65)","found":true,"kind":"radio","look":0,"yaw":1.55761327708425},"2014837911":{"at":"(2.046, 9.294, -10.042)","found":true,"kind":"pouf","look":0,"yaw":-1.15751970295693}},"points":{"1":4,"482388976":1,"1107985938":2,"2014837911":0},"what":"over","winner":"hunters"}
+BOT Computer1 436.0 round 2 done, winner hunters
+BOT Computer1 437.0 places {"1":[-16.63,4.09,-13.58,"",false,true],"482388976":[-13.41,-0.02,-24.65,"radio",false,false],"1107985938":[-14.93,-0.01,-14.39,"",false,true],"2014837911":[2.05,9.29,-10.04,"pouf",false,false]}
+BOT Computer1 437.0 points {"1":{"color":5,"here":true,"map":"flat","name":"Phone","points":10},"482388976":{"color":2,"here":true,"map":"flat","name":"Computer2","points":1},"1107985938":{"color":1,"here":true,"map":"flat","name":"Windows","points":8},"2014837911":{"color":4,"here":true,"map":"flat","name":"Computer1","points":0}}
+BOT Computer1 438.0 bye
+WARNING: 4 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 2 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

@@ -1,0 +1,300 @@
+12-31 02:19:38.025  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:20:01.736  3228  9369 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-31 02:20:01.736  3228  9369 W libc    : Access denied finding property "service.adb.tls.port"
+12-31 02:20:02.347  3228  9369 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-31 02:20:02.348  3228  9369 W libc    : Access denied finding property "service.adb.tls.port"
+12-31 02:20:16.066  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:20:16.068  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:20:16.068  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:20:16.068  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:20:28.090  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:20:28.092  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:20:28.093  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:20:28.093  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:20:33.100  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:20:33.100  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:20:33.100  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:20:33.100  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:20:45.112  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:20:45.113  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:20:45.113  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:20:45.114  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:20:51.122  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:20:51.127  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:20:51.128  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:20:51.128  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:21:08.163  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:21:08.164  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:21:09.168  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:21:09.168  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:21:13.177  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:21:13.178  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:21:13.178  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:21:13.179  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:21:24.184  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:21:24.184  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:21:57.229  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:21:57.230  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:22:06.249  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:22:06.249  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:22:25.295  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:22:25.295  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:22:30.305  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:22:30.306  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:23:21.384  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:23:21.384  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:23:27.401  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:23:27.401  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:24:18.477  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:24:18.477  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:24:23.483  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:24:23.483  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:25:14.526  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:25:14.526  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:25:19.542  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:25:19.542  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:25:21.543  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:25:21.543  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:25:26.545  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:25:26.545  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:25:34.550  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:25:34.550  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:25:39.572  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:25:39.572  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:25:48.580  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:25:48.580  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:25:53.587  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:25:53.587  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:26:13.613  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:26:13.613  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:26:18.615  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:26:18.615  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:26:27.625  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:26:27.625  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:26:32.646  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:26:32.646  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:27:24.740  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:27:24.740  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:27:29.749  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:27:29.749  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:27:31.750  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:27:31.750  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:27:36.752  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:27:36.752  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:27:45.767  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:27:45.767  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:27:50.775  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:27:50.775  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:27:59.788  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:27:59.788  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:28:04.802  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:28:04.802  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:28:24.822  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:28:24.822  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:28:29.824  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:28:29.824  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:28:39.826  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:28:39.826  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:28:44.832  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:28:44.832  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:28:53.867  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:28:53.867  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:28:58.635  5319 10621 I GmsDebugLogger: [73] 1801
+12-31 02:28:58.640  5319 10621 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 02:28:58.645  5319 10621 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-31 02:28:58.883  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:28:58.883  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:29:00.884  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:29:00.884  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:29:05.889  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:29:05.889  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:29:14.907  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:29:14.907  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:29:19.918  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:29:19.918  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:29:28.932  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:29:28.932  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:29:33.939  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:29:33.939  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:29:52.962  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:29:52.962  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:29:57.965  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:29:57.965  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:30:07.980  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:30:07.980  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:30:12.984  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:30:12.984  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:30:21.990  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:30:21.990  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:30:26.991  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:30:26.991  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:30:28.992  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:30:28.992  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:30:33.995  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:30:33.995  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:30:44.001  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:30:44.001  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:30:49.007  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:30:49.007  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:30:58.026  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:30:58.026  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:31:03.029  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:31:03.030  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:31:23.073  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:31:23.073  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:31:28.077  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:31:28.077  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:32:19.186  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:32:19.186  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:32:24.193  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:32:24.193  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:32:33.200  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:32:33.200  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:32:38.211  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:32:38.215  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:32:40.220  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:32:40.220  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:32:45.225  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:32:45.225  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:32:54.237  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:32:54.237  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:32:56.670  3228  9369 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-31 02:32:56.676  3228  9369 W libc    : Access denied finding property "service.adb.tls.port"
+12-31 02:32:59.255  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:32:59.255  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:33:08.265  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:33:08.266  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:33:13.273  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:33:13.273  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:33:34.297  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:33:34.297  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:33:39.305  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:33:39.306  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:33:47.317  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:33:47.318  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:33:52.327  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:33:52.327  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:34:02.336  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:34:02.337  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:34:07.349  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:34:07.349  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:34:09.354  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:34:09.354  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:34:19.496  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:34:19.499  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:34:28.521  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:34:28.522  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:34:33.537  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:34:33.537  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:34:43.553  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:34:43.553  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:34:48.568  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:34:48.568  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:34:56.573  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:34:56.573  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:35:01.578  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:35:01.578  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:35:10.587  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:35:10.588  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:35:15.598  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:35:15.598  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:35:24.616  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:35:24.616  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:35:29.624  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:35:29.624  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:35:38.647  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:35:38.647  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:35:43.660  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:35:43.661  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:35:53.678  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:35:53.679  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:35:58.685  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:35:58.686  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:36:07.696  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:36:07.696  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:36:12.706  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:36:12.706  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:36:21.716  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:36:21.716  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:36:26.729  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:36:26.729  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:36:35.739  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:36:35.739  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:36:40.753  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:36:40.755  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:36:49.760  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:36:49.760  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:36:54.766  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:36:54.766  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:37:03.774  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:37:03.774  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:37:04.808  3228  7648 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-31 02:37:04.808  3228  7648 W libc    : Access denied finding property "service.adb.tls.port"
+12-31 02:37:08.791  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:37:08.791  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:38:00.890  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:38:00.890  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:38:05.897  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:38:05.897  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:38:13.901  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:38:13.901  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:38:18.905  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:38:18.906  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:38:27.923  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:38:27.929  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:38:32.937  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:38:32.937  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:38:41.948  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:38:41.948  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:38:46.950  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:38:46.950  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:38:55.955  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:38:55.955  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:39:00.958  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:39:00.958  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:39:09.976  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:39:09.976  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:39:14.988  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:39:14.988  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:39:24.004  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:39:24.004  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:39:29.010  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:39:29.010  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:39:37.021  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:39:37.024  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:39:43.031  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:39:43.031  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:39:52.036  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:39:52.036  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:39:57.051  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:39:57.051  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:40:03.055  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:40:03.055  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:40:08.065  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:40:08.066  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:40:14.074  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:40:14.074  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:40:19.081  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:40:19.081  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:40:28.087  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:40:28.087  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:40:33.098  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:40:33.098  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:41:09.141  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:41:09.141  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:41:14.151  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:41:14.151  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:41:24.164  5979  6020 E androidemu: 	 file: device/generic/goldfish-opengl/system/vulkan_enc/VkEncoder.cpp
+12-31 02:41:24.165  5979  6020 E androidemu: 	 process name: com.omar.estoghomaya
+12-31 02:48:57.122  5979  6022 D mar.estoghomaya: PlayerBase::stop() from IPlayer
+12-31 02:48:57.706   539   942 I ImeTracker: com.omar.estoghomaya:9efc006a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-31 02:48:57.706   539  2023 I WindowManager: WIN DEATH: Window{9b0195 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher}
+12-31 02:48:57.706   539   942 I ImeTracker: com.omar.estoghomaya:9efc006a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-31 02:48:57.707   539  2023 W InputManager-JNI: Input channel object '9b0195 com.omar.estoghomaya/com.godot.game.GodotAppLauncher (client)' was disposed without first being removed with the input manager!
+12-31 02:48:57.712   539   554 I ActivityManager: Process com.omar.estoghomaya (pid 5979) has died: fg  TOP 
+12-31 02:48:57.713   539   554 W ActivityTaskManager: Force removing ActivityRecord{522ae15 u0 com.omar.estoghomaya/com.godot.game.GodotAppLauncher t8}: app died, no saved state
+12-31 02:48:57.715   882   918 V WindowManagerShell: Transition requested: android.os.BinderProxy@5dfdc0d TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10
+12-31 02:48:57.814  1855  1855 I ContentCaptureHelper: Setting logging level to DEBUG
+12-31 02:48:58.066   882   918 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home ind
+12-31 02:48:58.066   882   918 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.go
+12-31 02:48:58.087   539   558 V WindowManager: Sent Transition #12 createdAt=12-31 02:48:57.713 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0

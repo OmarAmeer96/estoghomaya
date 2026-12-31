@@ -1,0 +1,9 @@
+  ok      winjoins: the phone opens a room
+      4 round 1 done, winner hiders
+      4 round 2 done, winner hunters
+  ok      winjoins: round 1 ended the same for all 4
+  ok      winjoins: round 2 ended the same for all 4
+  ok      winjoins: everybody had the same shop
+  ok      winjoins: the app is still running
+  ok      winjoins: no crash
+  ok      winjoins: no errors in its log
