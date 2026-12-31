@@ -1,0 +1,8 @@
+saved bathroom       seen:   48244 triangles   20 draw calls   shadows:   89170 triangles   47 draw calls   memory: 589 MB pictures
+saved kids           seen:  102383 triangles   47 draw calls   shadows:   78316 triangles   41 draw calls   memory: 589 MB pictures
+saved store          seen:   82856 triangles   47 draw calls   shadows:   71709 triangles   17 draw calls   memory: 589 MB pictures
+saved entrance       seen:  114628 triangles   53 draw calls   shadows:  253388 triangles   14 draw calls   memory: 589 MB pictures
+saved lobby          seen:  120745 triangles   50 draw calls   shadows:  129329 triangles   16 draw calls   memory: 589 MB pictures
+saved balcony        seen:  238933 triangles  149 draw calls   shadows:  137061 triangles   67 draw calls   memory: 589 MB pictures
+saved laundry        seen:   85485 triangles   38 draw calls   shadows:   58504 triangles   11 draw calls   memory: 589 MB pictures
+saved floor          seen:  157478 triangles   93 draw calls   shadows:  112606 triangles   51 draw calls   memory: 589 MB pictures
