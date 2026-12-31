@@ -17,7 +17,7 @@ Counted by `tools/godot/views.gd` on Ultra in the 12 fixed views. Shadows are co
 | fridge | 233,203 / 63 | 225,921 / 53 | 68,531 / 40 | 65,915 / 18 |
 | sacks | 356,922 / 54 | 644,689 / 145 | 102,327 / 29 | 157,417 / 84 |
 
-Limits of GAME.md: 3,000,000 / 1,500 on Windows, 300,000 / 250 on Android. APK up to 330 MB (it is 305), Windows zip up to 1.2 GB (it is 1.1 GB).
+Limits of GAME.md: 3,000,000 / 1,500 on Windows, 300,000 / 250 on Android. APK up to 330 MB (it is 305 MiB, 320 MB), Windows zip up to 1.2 GB (it is 1.1 GB).
 
 ### The flat
 The same in its 16 views. The shadows of a lamp are drawn when it comes into sight and when something moves in its room; the first pictures count those of all lamps in sight.

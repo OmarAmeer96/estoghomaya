@@ -24,7 +24,12 @@ def wait_for(f, pattern, seconds):
         if m: return m
         time.sleep(.4)
 def run(log, *words, headless=False):
-    p = subprocess.Popen([EXE, "--log-file", log, *(["--headless"] if headless else SMALL), "--", "--map=" + os.environ.get("MAP", "shop"), *words], cwd=os.path.dirname(EXE), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, stdin=subprocess.DEVNULL); kids.append(p); return p
+    p = subprocess.Popen([EXE, "--log-file", log, *(["--headless"] if headless else SMALL), "--", "--map=" + os.environ.get("MAP", "shop"), *words], cwd=os.path.dirname(EXE), stdout=subprocess.DEVNULL, stderr=open(log + ".err", "w"), stdin=subprocess.DEVNULL); kids.append(p); threading.Thread(target=watch, args=(p, log), daemon=True).start(); return p
+def watch(p, log):            # says when a program ends by itself, and how
+    code = p.wait()
+    if p in kids: print(f"        {os.path.basename(log)}: ended with code {code & 0xffffffff:#x} after its line: {text(log).strip().splitlines()[-1][:120] if text(log).strip() else ''} | {text(log + '.err')[-600:]}", flush=True)
+def state():                  # what is still there and how much memory is free
+    r = subprocess.run(["powershell", "-NoProfile", "-Command", "Get-Process Estoghomaya -ErrorAction SilentlyContinue | % { \"$($_.Id) $([int]($_.PrivateMemorySize64/1MB)) MB, processor $([int]$_.CPU) s, answers $($_.Responding)\" }; \"free $([int]((Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory/1KB)) MB\""], capture_output=True, text=True); print("        " + r.stdout.strip().replace("\n", "\n        "), flush=True)
 def window(pid):
     found = []
     @ctypes.WINFUNCTYPE(wt.BOOL, wt.HWND, wt.LPARAM)
@@ -83,7 +88,7 @@ def rounds(which=("hosts", "joins")):
             for i, f in enumerate(copies[1:]): run(f, *ALL, f"--name=Copy{i + 1}", "--join=127.0.0.1", headless=True)
             game = run(app, *ALL, "--name=Windows", "--join=127.0.0.1", "--tiny", "--linger=9")
         if what == "hosts" and wait_for(app, r"role \w+", 120): time.sleep(15); picture("hosts_playing"); h = window(game.pid); U.ShowWindow(h, 6); time.sleep(12); U.ShowWindow(h, 9); check(game.poll() is None, "minimised for 12 seconds while hosting")
-        check(wait_for(app, r"round 2 done", 3600), "two whole rounds"); time.sleep(5); picture(what + "_end"); all_ = [text(f) for f in [app, *copies]]
+        check(wait_for(app, r"round 2 done", 3600), "two whole rounds"); state(); time.sleep(5); picture(what + "_end"); all_ = [text(f) for f in [app, *copies]]
         for r in (1, 2): e = {(re.findall(rf"round {r} done, winner (\w+)", t) or [None])[0] for t in all_}; check(len(e) == 1 and None not in e, f"{what}: round {r} ended the same for all four: {e}")
         s = [re.findall(r"role \w+ (seed \d+ first .*)", t) for t in all_]; check(len(s[0]) >= 2 and all(x == s[0] for x in s), f"{what}: everybody had the same shop {s[0]}"); print("        roles:", [re.findall(r"role (\w+)", t) for t in all_])
         for f in [app, *copies]: clean(f)
