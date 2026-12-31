@@ -1,0 +1,33 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[main] loaded in 11.4 s
+[net] trying 127.0.0.1
+BOT Copy2 17.9 joined
+BOT Copy2 18.8 code 326045 at 10.1.0.117
+BOT Copy2 28.1 role hunter seed 196929 first (-49.09, 17.0, -39.58) on flat
+BOT Copy2 39.6 event {"changes":2,"hits_left":2,"id":1193090594,"kind":"coffee_pot","look":0,"what":"become"}
+BOT Copy2 110.0 event {"what":"hunt"}
+BOT Copy2 111.6 event {"by":526058921,"hits_left":1,"id":469699601,"what":"hit"}
+BOT Copy2 113.0 event {"by":526058921,"id":469699601,"watch":false,"what":"found"}
+BOT Copy2 125.7 event {"id":1193090594,"next":31.7500000000002,"own":true,"what":"whistle","whistles":2}
+BOT Copy2 126.8 event {"id":469699601,"what":"back"}
+BOT Copy2 148.7 event {"id":1193090594,"next":26.6833333333338,"own":true,"what":"whistle","whistles":1}
+BOT Copy2 157.8 event {"id":1193090594,"next":24.5500000000006,"own":true,"what":"whistle","whistles":0}
+BOT Copy2 266.9 event {"id":1193090594,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 422.3 event {"id":1193090594,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 580.0 event {"id":1193090594,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 736.4 event {"id":1193090594,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 893.0 event {"id":1193090594,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 1050.2 event {"id":1193090594,"next":35.0,"own":false,"what":"whistle"}
+BOT Copy2 1206.3 event {"id":1193090594,"next":34.8833333332757,"own":false,"what":"whistle"}
+BOT Copy2 1362.2 event {"id":1193090594,"next":10.0,"own":false,"what":"whistle"}
+BOT Copy2 1407.2 event {"id":1193090594,"next":10.0,"own":false,"what":"whistle"}
+BOT Copy2 1452.0 event {"id":1193090594,"next":10.0,"own":false,"what":"whistle"}
+BOT Copy2 1452.1 event {"places":{"469699601":{"at":"(-31.39, 3.358, -10.872)","found":true,"kind":"radio","look":0,"yaw":0.0612652273825458},"1193090594":{"at":"(15.678, -0.012, -0.784)","found":false,"kind":"coffee_pot","look":0,"yaw":2.92481537798426}},"points":{"1":0,"469699601":0,"526058921":1,"1193090594":6},"what":"over","winner":"hiders"}
+BOT Copy2 1452.1 round 1 done, winner hiders
+BOT Copy2 1460.9 role hider seed 338585 first (-36.25, 0.0, -19.64) on flat
+BOT Copy2 1461.7 event {"changes":2,"hits_left":3,"id":526058921,"kind":"cardboard_box","look":0,"what":"become"}
+BOT Copy2 1471.4 event {"changes":2,"hits_left":2,"id":1,"kind":"kettle","look":0,"what":"become"}
+BOT Copy2 1487.9 event {"changes":2,"hits_left":3,"id":1,"kind":"paint_bucket","look":0,"what":"become"}
+BOT Copy2 1514.8 event {"changes":2,"hits_left":2,"id":526058921,"kind":"photo_frame","look":0,"what":"become"}
+BOT Copy2 1559.8 event {"changes":2,"hits_left":3,"id":526058921,"kind":"rice_sack","look":0,"what":"become"}
